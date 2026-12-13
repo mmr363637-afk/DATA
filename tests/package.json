@@ -4,7 +4,7 @@
   "version": "1.0.0",
   "description": "راستی‌آزمایی لایهٔ هایلایت/نشانه‌ها و ممیزی سراسری کتابخانهٔ مدیکال",
   "scripts": {
-    "test": "node test-marks.js && node test-sketches.mjs",
+    "test": "node test-marks.js && node test-sketches.mjs && node test-cardiac-fallback.mjs",
     "audit": "python3 audit-library.py",
     "audit:sketches": "python3 check-sketch-refs.py"
   },

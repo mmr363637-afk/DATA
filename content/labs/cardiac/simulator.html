@@ -1316,6 +1316,21 @@ p, li { line-height: 1.75; }
   .vec-note { font-size: 8px; }
 }
 
+
+/* webgl-fallback: کارت «نمای سه‌بعدی باز نشد» */
+.stage.gl-off .stage-bg{opacity:.5}
+.gl-fallback{position:absolute;inset:0;z-index:6;display:grid;place-items:center;padding:18px;
+  background:radial-gradient(120% 90% at 50% 0%,rgba(13,21,38,.82),rgba(13,21,38,.94))}
+.gl-fallback__in{max-width:440px;background:#111c31;color:#e8eefb;border:1px solid #2a3a58;
+  border-radius:16px;padding:18px 20px;box-shadow:0 18px 50px rgba(0,0,0,.45)}
+.gl-fallback__in b{display:block;font-size:1rem;margin-bottom:8px;color:#ffd9a3}
+.gl-fallback__in p{margin:0;font-size:.85rem;line-height:2;color:#c8d5ea}
+.gl-fallback__acts{display:flex;gap:8px;margin-top:14px;flex-wrap:wrap}
+.gl-fallback__btn{font-family:inherit;font-size:.82rem;font-weight:700;cursor:pointer;
+  padding:8px 14px;border-radius:10px;border:1px solid #3b5c86;background:#1d3a5f;color:#fff;text-decoration:none}
+.gl-fallback__btn--ghost{background:transparent;color:#b8cdea}
+.gl-fallback__in small{display:block;margin-top:10px;font-size:.74rem;color:#8fa4c2;line-height:1.9}
+.is-disabled{opacity:.45;pointer-events:none}
 </style>
 </head>
 <body>
@@ -5129,7 +5144,30 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
       this.activationOn = true;
       this.showLabels = true;
 
-      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+      /* webgl-fallback */
+      /* اگر مرورگر/دستگاه وب‌گل ندهد (iframe محدود، حالت کم‌مصرف، شتاب سخت‌افزاری
+         خاموش، مرورگر قدیمی) این‌جا استثنا می‌داد و کل boot می‌مرد — نمودارها و
+         سناریوها هم بالا نمی‌آمدند. حالا صفحهٔ سه‌بعدی غیرفعال می‌شود ولی بقیهٔ
+         شبیه‌ساز کامل کار می‌کند (کارت توضیح روی استیج + دکمهٔ تلاش دوباره). */
+      let renderer = null;
+      try {
+        renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
+      } catch (err) {
+        console.warn('[simulator] WebGL در دسترس نیست — نمای سه‌بعدی غیرفعال شد.', err);
+        this.disabled = true;
+        this.scene = null;
+        this.camera = null;
+        this.orbit = { az: -0.52, el: 0.10, dist: 372, target: null };
+        this.orbitHome = Object.assign({}, this.orbit);
+        this.autoRotate = false;
+        this.flow = null;
+        this.thorax = null;
+        this.bodyOn = false;
+        this.root = null;
+        this.renderer = null;
+        this._noop = () => {};
+        return;
+      }
       // cap the pixel ratio adaptively: full DPR on small screens, 1.25 on desktop (visual
       // difference is negligible at this camera distance but the fill-rate cost is large)
       const isSmall = Math.min(window.innerWidth, window.innerHeight) < 760;
@@ -5433,6 +5471,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
 
     /* ------------------------------------------------------------ loading */
     async load(url, onProgress) {
+      if (this.disabled) return null;   /* webgl-fallback */
       let buf = null;
       // Prefer the embedded payload (works from file://); fall back to fetch over http(s)
       if (window.HEART_B64) {
@@ -6926,6 +6965,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
     }
 
     _resize() {
+      if (this.disabled) return;   /* webgl-fallback */
       const r = this.container.getBoundingClientRect();
       const w = Math.max(2, Math.round(r.width)), h = Math.max(2, Math.round(r.height));
       this.renderer.setSize(w, h, false);
@@ -6974,6 +7014,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
 
     /* ------------------------------------------------------- frame */
     setQuality(level) {
+      if (this.disabled) return;   /* webgl-fallback */
       // level 0 = high, 1 = low (drop antialias-equivalent resolution)
       const dpr = level ? 1 : Math.min(window.devicePixelRatio || 1, window.innerWidth < 760 ? 2 : 1.35);
       this.renderer.setPixelRatio(dpr);
@@ -6981,6 +7022,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
     }
 
     render(dt) {
+      if (this.disabled) return;   /* webgl-fallback: صحنهٔ سه‌بعدی غیرفعال است */
       // gentle pulse highlight for the current selection
       if (this.selected && this.parts[this.selected]) {
         const p = this.parts[this.selected];
@@ -9335,7 +9377,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
     const three = window.__sim && window.__sim.three;
     const show = state.bodyOn && state.elecLabels && three && three.thorax;
     host.style.display = show ? '' : 'none';
-    if (!show) return;
+    if (!show || three.disabled) return;   /* webgl-fallback */
     buildLabelEls();
     const cv = three.renderer.domElement;
     const w = cv.clientWidth, h = cv.clientHeight;
@@ -10123,6 +10165,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
       const b = e.target.closest('button'); if (!b) return;
       $('#set-quality').querySelectorAll('button').forEach(x => x.classList.remove('active'));
       b.classList.add('active');
+      if (three.disabled) return;   /* webgl-fallback */
       three.renderer.setPixelRatio(+b.dataset.value === 1 ? Math.min(devicePixelRatio || 1, 1.75) : 1);
       three._resize();
     });
@@ -10395,6 +10438,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
       if (hit) {
         const info = STRUCT_INFO[hit];
         tip.textContent = info ? (info.fa + ' · ' + info.en) : hit;
+        if (three.disabled) return;   /* webgl-fallback: tooltip سه‌بعدی وجود ندارد */
         const rect = three.renderer.domElement.getBoundingClientRect();
         tip.style.left = (x - rect.left) + 'px';
         tip.style.top = (y - rect.top) + 'px';
@@ -10419,6 +10463,41 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
   }
 
   /* --------------------------------------------------------------- boot */
+
+  /* webgl-fallback */
+  /* کارت فارسیِ «نمای سه‌بعدی باز نشد». عمداً روی خود استیج می‌نشیند تا کاربر
+     بداند فقط مدل سه‌بعدی غایب است — نه اینکه کل شبیه‌ساز خراب شده باشد. */
+  function showNoWebGL(stage) {
+    if (!stage || stage.querySelector('.gl-fallback')) return;
+    stage.classList.add('gl-off');
+    const card = document.createElement('div');
+    card.className = 'gl-fallback';
+    card.innerHTML = `
+      <div class="gl-fallback__in">
+        <b>نمای سه‌بعدی در این مرورگر باز نشد</b>
+        <p>این دستگاه یا این قاب، شتاب گرافیکی (WebGL) نمی‌دهد؛ معمولاً با خاموش‌بودن
+           شتاب سخت‌افزاری یا بازکردن صفحه در قاب تنگ رخ می‌دهد.
+           <b>بقیهٔ شبیه‌ساز کار می‌کند</b>: نمودار ECG، فشار و حجم، پویانمایی دریچه‌ها،
+           سناریوها، صداها و توضیح بالینی پایین صفحه.</p>
+        <div class="gl-fallback__acts">
+          <button type="button" class="gl-fallback__btn" data-gl-retry>تلاش دوباره</button>
+          <a class="gl-fallback__btn gl-fallback__btn--ghost"
+             href="simulator.html" target="_blank" rel="noopener">بازکردن در پنجرهٔ کامل ↗</a>
+        </div>
+        <small>در پنجرهٔ کامل یا مرورگری با WebGL روشن، مدل سه‌بعدی قلبی هم نمایش داده می‌شود.</small>
+      </div>`;
+    stage.appendChild(card);
+    card.querySelector('[data-gl-retry]').addEventListener('click', () => location.reload());
+    // کنترل‌های مخصوص مدل سه‌بعدی دیگر بی‌اثرند — غیرفعال و با توضیح علامت می‌خورند
+    document.querySelectorAll(
+      '#sec-toggle, #sec-range, #mode-anatomy, #mode-xray, #body-toggle, #elec-toggle, #layer-list input'
+    ).forEach((el) => {
+      el.disabled = true;
+      el.setAttribute('title', 'فقط با فعال‌بودن WebGL کار می‌کند');
+      el.closest('.layer, label, .field')?.classList.add('is-disabled');
+    });
+  }
+
   async function boot() {
     cacheEls();
     const bar = $('#loader-bar-fill');
@@ -10441,17 +10520,22 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
     buildLegends();
     setProgress(0.15, 'ساخت مدل و شبیه‌سازی گردش خون…');
 
-    // three view
+    // three view  (webgl-fallback: اگر وب‌گل نبود، سه‌بعدی می‌رود ولی بقیهٔ اپ می‌ماند)
     three = new ThreeView($('#stage'));
-    three.camera.up.set(0, 0, 1);
-    three._applyCamera();
-    try {
-      await three.load('assets/heart.bin', setProgress);
-    } catch (e) {
-      console.error(e);
-      setProgress(1, 'خطا در بارگذاری مدل سه‌بعدی');
+    if (three.disabled) {
+      showNoWebGL($('#stage'));
+    } else {
+      three.camera.up.set(0, 0, 1);
+      three._applyCamera();
+      try {
+        await three.load('assets/heart.bin', setProgress);
+      } catch (e) {
+        console.error(e);
+        setProgress(1, 'خطا در بارگذاری مدل سه‌بعدی');
+      }
     }
-    try {
+    // اگر نمای سه‌بعدی غیرفعال است، بخش گردش خون هم ساخته نمی‌شود (وابسته به صحنه است)
+    if (!three.disabled) try {
       three.flow = new FlowSystem(three.scene, three.bounds, three.parts);
       /* The particle group has to be a CHILD of the anatomy root, not of the scene.
          setSqueeze() animates root.scale, so a scene-parented particle group stays at
@@ -10503,7 +10587,7 @@ window.HEART_B64 = "Q0FSRBBaAgB7InZlcnNpb24iOiAzLCAiYm91bmRzIjogW1stNzQuOTQ1NTAz
     // fade the interaction hint after the first pointer interaction
     const hint = $('#view-hint');
     const hideHint = () => { if (hint) hint.classList.add('fade'); };
-    three.renderer.domElement.addEventListener('pointerdown', hideHint, { once: true });
+    if (!three.disabled) three.renderer.domElement.addEventListener('pointerdown', hideHint, { once: true });
     setTimeout(hideHint, 12000);
     setProgress(1, 'آماده');
     setTimeout(() => {

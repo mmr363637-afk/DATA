@@ -5,7 +5,7 @@
 این بخش از درس‌نامه‌ها و از بخش اسکچ‌نوت جداست:
   labs/index.html                  برگهٔ آرشیو آزمایشگاه‌ها
   labs/cardiac/index.html          صفحهٔ شبیه‌ساز قلب + راهنمای سناریوها
-  labs/cardiac/simulator.html      خود شبیه‌ساز (بدون هیچ ویرایشی)
+  labs/cardiac/simulator.html      خود شبیه‌ساز + وصلهٔ «بدون وب‌گل هم بالا بیاید»
   labs/pulmolab/**                 آزمایشگاه ریه (بستهٔ چندفایلی، بدون ویرایش)
   labs/neurolab/**                 آزمایشگاه نورولوژی (بستهٔ چندفایلی، بدون ویرایش)
 
@@ -38,6 +38,20 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 OUT = CONTENT / "labs"
+
+# وصلهٔ شبیه‌ساز قلب: بدون آن، هر دستگاه/قابی که WebGL ندهد کل شبیه‌ساز را
+# روی لودر ۱۵٪ قفل می‌کند (چون new ThreeView داخل boot استثنا می‌داد).
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import patch_cardiac_webgl_fallback as cardiac_patch  # noqa: E402
+
+
+def apply_cardiac_fallback(path: Path) -> bool:
+    """وصلهٔ WebGL را روی فایل مقصد اعمال می‌کند. True اگر فایل عوض شد."""
+    text = path.read_text(encoding="utf-8")
+    if cardiac_patch.PATCH_MARK in text:
+        return False
+    path.write_text(cardiac_patch.patch_text(text), encoding="utf-8")
+    return True
 PORTAL_HOME = CONTENT / "index.html"
 AUTHOR = "مهدی محمدرحیمی"
 FA_DIGITS = str.maketrans("0123456789", "۰۱۲۳۴۵۶۷۸۹")
@@ -774,6 +788,11 @@ def main() -> int:
         if (not lab["dest"].exists()
                 or lab["dest"].stat().st_size != lab["src"].stat().st_size):
             shutil.copy2(lab["src"], lab["dest"])
+        # وصلهٔ «شبیه‌ساز بدون وب‌گل هم بالا بیاید» — چون کپی بالا فایل را از
+        # منبع خام بازمی‌نویسد، وصله باید همین‌جا و بعد از کپی اعمال شود،
+        # وگرنه با هر بار ساخت پاک می‌شود (idempotent؛ بار دوم صفر تغییر).
+        if lab["key"] == "cardiac":
+            apply_cardiac_fallback(lab["dest"])
 
     build_index(labs)
     for lab in labs:
