@@ -6,6 +6,8 @@
 |---|---|---|
 | `audit-library.py` | ممیزی ایستا: همهٔ ۴۴۰ فایل HTML کتابخانه (`content/` + بانک‌های ریشه) را می‌شمارد و می‌گوید کدام لایهٔ هایلایت را دارد و آیا اعتبار نویسنده در آن هست. سه ابزار خودبسندهٔ آزمایشگاه (`labs/cardiac/simulator.html` و بسته‌های `labs/pulmolab/` و `labs/neurolab/`) `VENDORED` شناخته می‌شوند و بیرون می‌مانند | فقط پایتون ۳ |
 | `test-marks.js` | راستی‌آزمایی رفتاری در jsdom: واقعاً متن انتخاب می‌کند، هایلایت می‌سازد، ذخیره/بازیابی/حذف و جابه‌جایی بین سؤال‌ها را می‌سنجد | Node + jsdom |
+| `check-sketch-refs.py` | نگهبان اسکچ‌نوت: هر ارجاع تصویر فایل دارد، هیچ صفحهٔ HTML واسطه‌ای نیست، لایت‌باکس فقط پینچ-زوم دارد (بدون دکمهٔ زوم) و مانیفست برای هر مجموعه فهرست `items` دارد | فقط پایتون ۳ |
+| `test-sketches.mjs` | راستی‌آزمایی رفتاری همهٔ ۶ صفحهٔ اسکچ‌نوت در jsdom: باز شدن لایت‌باکس، **زوم واقعی با پینچ دو انگشت**، دوبار-کلیک، نبودِ دکمهٔ زوم، و نبودِ لینک `.html` داخل کارت‌ها | Node + jsdom |
 
 ## اجرا
 
@@ -15,8 +17,11 @@ python3 tests/audit-library.py
 python3 tests/audit-library.py --json      # خروجی ماشین‌خوان
 python3 tests/audit-library.py --quiet     # فقط خلاصه و موارد مشکل‌دار
 
-# راستی‌آزمایی رفتاری
-cd tests && npm install jsdom && node test-marks.js
+# راستی‌آزمایی رفتاری (هایلایت + اسکچ‌نوت)
+cd tests && npm install jsdom && npm test
+
+# نگهبان اسکچ‌نوت (PNG مستقیم + پینچ-زوم + یکپارچگی مشتق‌ها)
+python3 tests/check-sketch-refs.py
 ```
 
 ## آنچه `test-marks.js` می‌سنجد (۱۳ گروه)
@@ -63,6 +68,11 @@ cd tests && npm install jsdom && node test-marks.js
   کافی است `python3 build/build_labs.py` را دوباره اجرا کنی.
 - **نوار «آزمایشگاه تعاملی» یا «اسکچ‌نوت» در صفحهٔ خانه نیست** → `medx_build.py --portal-only`
   صفحهٔ خانه را از نو می‌سازد و این دو نوار را پاک می‌کند؛ بعدش
-  `python3 build/build_labs.py` و `build_sketch_library.patch_portal()` را اجرا کن.
+  `python3 build/build_labs.py` و `python3 build/build_sketch_library.py` را اجرا کن
+  (هر دو idempotent هستند). همین ترتیب در `build.yml` هم گذاشته شده است.
+- **`✗ مشتق اسکچ‌نوت نیست` یا `✗ صفحهٔ واسطهٔ اضافی`** → `python3 build/build_sketch_library.py`
+  (اگر فقط thumb/mid لازم است: `--thumbs-only`).
+- **`✗ دکمهٔ زوم ممنوع`** → لایت‌باکس گالری نباید `data-sk-in`/`data-sk-out`/`data-sk-reset`
+  داشته باشد؛ زوم فقط پینچ دو انگشت (+ دوبار-کلیک/چرخ ماوس روی دسکتاپ) است.
 
 > `node_modules/` و `package-lock.json` در `.gitignore` هستند؛ فقط کد تست در مخزن می‌ماند.

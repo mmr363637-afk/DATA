@@ -1,19 +1,1645 @@
 {
  "built": "content/sketches",
- "total": 67,
+ "total": 156,
  "sets": {
-  "orthopedics": {
-   "count": 20,
-   "bytes": 8111241,
-   "pages": [
-    "content/sketches/orthopedics.html"
-   ]
-  },
   "infectious": {
    "count": 47,
    "bytes": 22297182,
+   "name": "عفونی",
+   "nameEn": "Infectious Diseases",
+   "theme": {
+    "h": 168,
+    "c": 62,
+    "a": 174
+   },
    "pages": [
     "content/sketches/infectious.html"
+   ],
+   "items": [
+    {
+     "slug": "01-124-approach-infectious-disease",
+     "png": "content/sketches/img/infectious/01-124-approach-infectious-disease.png",
+     "title": "رویکرد به بیمار عفونی: تاریخچه، معاینه، آزمایش و درمان تجربی",
+     "kicker": "درس ۱۲۴",
+     "lesson": "infectious/124-approach-infectious-disease.html",
+     "w": 4080,
+     "h": 6024,
+     "bytes": 705875
+    },
+    {
+     "slug": "02-127-acutely-ill-febrile-patient",
+     "png": "content/sketches/img/infectious/02-127-acutely-ill-febrile-patient.png",
+     "title": "رویکرد به بیمار تب‌دار شدیداً بدحال با عفونت",
+     "kicker": "درس ۱۲۷",
+     "lesson": "infectious/127-acutely-ill-febrile-patient.html",
+     "w": 4080,
+     "h": 4731,
+     "bytes": 593173
+    },
+    {
+     "slug": "03-131-pneumonia",
+     "png": "content/sketches/img/infectious/03-131-pneumonia.png",
+     "title": "پنومونی",
+     "kicker": "درس ۱۳۱",
+     "lesson": "infectious/131-pneumonia.html",
+     "w": 4080,
+     "h": 4317,
+     "bytes": 506882
+    },
+    {
+     "slug": "04-132-lung-abscess",
+     "png": "content/sketches/img/infectious/04-132-lung-abscess.png",
+     "title": "آبسهٔ ریه",
+     "kicker": "درس ۱۳۲",
+     "lesson": "infectious/132-lung-abscess.html",
+     "w": 4080,
+     "h": 4254,
+     "bytes": 534816
+    },
+    {
+     "slug": "05-133-infective-endocarditis",
+     "png": "content/sketches/img/infectious/05-133-infective-endocarditis.png",
+     "title": "اندوکاردیت عفونی",
+     "kicker": "درس ۱۳۳",
+     "lesson": "infectious/133-infective-endocarditis.html",
+     "w": 4080,
+     "h": 9915,
+     "bytes": 1280366
+    },
+    {
+     "slug": "06-134-skin-muscles-soft-tissue-infections",
+     "png": "content/sketches/img/infectious/06-134-skin-muscles-soft-tissue-infections.png",
+     "title": "عفونت‌های پوست، عضله و بافت نرم",
+     "kicker": "درس ۱۳۴",
+     "lesson": "infectious/134-skin-muscles-soft-tissue-infections.html",
+     "w": 4080,
+     "h": 5568,
+     "bytes": 613068
+    },
+    {
+     "slug": "07-135-infectious-arthritis",
+     "png": "content/sketches/img/infectious/07-135-infectious-arthritis.png",
+     "title": "آرتریت عفونی",
+     "kicker": "درس ۱۳۵",
+     "lesson": "infectious/135-infectious-arthritis.html",
+     "w": 4080,
+     "h": 4371,
+     "bytes": 532896
+    },
+    {
+     "slug": "08-138-acute-infectious-diarrhea",
+     "png": "content/sketches/img/infectious/08-138-acute-infectious-diarrhea.png",
+     "title": "اسهال عفونی حاد و مسمومیت غذایی باکتریایی",
+     "kicker": "درس ۱۳۸",
+     "lesson": "infectious/138-acute-infectious-diarrhea.html",
+     "w": 4080,
+     "h": 4335,
+     "bytes": 513652
+    },
+    {
+     "slug": "09-139-clostridioides-difficile",
+     "png": "content/sketches/img/infectious/09-139-clostridioides-difficile.png",
+     "title": "عفونت کلستریدیوئیدس دیفیسیل و کولیت سودوممبرانو",
+     "kicker": "درس ۱۳۹",
+     "lesson": "infectious/139-clostridioides-difficile.html",
+     "w": 4080,
+     "h": 4188,
+     "bytes": 464716
+    },
+    {
+     "slug": "10-140-urinary-tract-infection",
+     "png": "content/sketches/img/infectious/10-140-urinary-tract-infection.png",
+     "title": "عفونت‌های مجاری ادراری: سیستیت، پروستاتیت و پیلونفریت",
+     "kicker": "درس ۱۴۰",
+     "lesson": "infectious/140-urinary-tract-infection.html",
+     "w": 4080,
+     "h": 4401,
+     "bytes": 520395
+    },
+    {
+     "slug": "11-141-sti-overview",
+     "png": "content/sketches/img/infectious/11-141-sti-overview.png",
+     "title": "عفونت‌های مقاربتی: مرور و رویکرد بالینی",
+     "kicker": "درس ۱۴۱",
+     "lesson": "infectious/141-sti-overview.html",
+     "w": 4080,
+     "h": 3906,
+     "bytes": 454881
+    },
+    {
+     "slug": "12-143-acute-meningitis",
+     "png": "content/sketches/img/infectious/12-143-acute-meningitis.png",
+     "title": "مننژیت حاد",
+     "kicker": "درس ۱۴۳",
+     "lesson": "infectious/143-acute-meningitis.html",
+     "w": 4080,
+     "h": 4269,
+     "bytes": 465746
+    },
+    {
+     "slug": "13-146-bite-infections",
+     "png": "content/sketches/img/infectious/13-146-bite-infections.png",
+     "title": "عفونت‌های ناشی از گاز گرفتگی: سگ، گربه، انسان و حیوانات دیگر",
+     "kicker": "درس ۱۴۶",
+     "lesson": "infectious/146-bite-infections.html",
+     "w": 4080,
+     "h": 4089,
+     "bytes": 454608
+    },
+    {
+     "slug": "14-151-pneumococcal-infections",
+     "png": "content/sketches/img/infectious/14-151-pneumococcal-infections.png",
+     "title": "عفونت‌های پنوموکوکی",
+     "kicker": "درس ۱۵۱",
+     "lesson": "infectious/151-pneumococcal-infections.html",
+     "w": 4080,
+     "h": 3738,
+     "bytes": 406013
+    },
+    {
+     "slug": "15-152-staphylococcal-infections",
+     "png": "content/sketches/img/infectious/15-152-staphylococcal-infections.png",
+     "title": "عفونت‌های استافیلوکوکی",
+     "kicker": "درس ۱۵۲",
+     "lesson": "infectious/152-staphylococcal-infections.html",
+     "w": 4080,
+     "h": 3783,
+     "bytes": 440337
+    },
+    {
+     "slug": "16-153-streptococcal-infections",
+     "png": "content/sketches/img/infectious/16-153-streptococcal-infections.png",
+     "title": "عفونت‌های استرپتوکوکی: از فارنژیت و مخملک تا فاسیایتیس نکروزان",
+     "kicker": "درس ۱۵۳",
+     "lesson": "infectious/153-streptococcal-infections.html",
+     "w": 4080,
+     "h": 3810,
+     "bytes": 453281
+    },
+    {
+     "slug": "17-155-diphtheria-corynebacteria",
+     "png": "content/sketches/img/infectious/17-155-diphtheria-corynebacteria.png",
+     "title": "دیفتری و سایر عفونت‌های کورینه‌باکتری: توکسین، شبه‌غشا و پادزهر",
+     "kicker": "درس ۱۵۵",
+     "lesson": "infectious/155-diphtheria-corynebacteria.html",
+     "w": 4080,
+     "h": 3891,
+     "bytes": 447018
+    },
+    {
+     "slug": "18-157-tetanus",
+     "png": "content/sketches/img/infectious/18-157-tetanus.png",
+     "title": "کزاز: از تریسموس تا اختلال خودکار",
+     "kicker": "درس ۱۵۷",
+     "lesson": "infectious/157-tetanus.html",
+     "w": 4080,
+     "h": 3756,
+     "bytes": 434046
+    },
+    {
+     "slug": "19-158-botulism",
+     "png": "content/sketches/img/infectious/19-158-botulism.png",
+     "title": "بوتولیسم: فلج نزولی و آنتی‌توکسین",
+     "kicker": "درس ۱۵۸",
+     "lesson": "infectious/158-botulism.html",
+     "w": 4080,
+     "h": 3633,
+     "bytes": 439717
+    },
+    {
+     "slug": "20-160-meningococcal-infections",
+     "png": "content/sketches/img/infectious/20-160-meningococcal-infections.png",
+     "title": "عفونت‌های مننگوکوکی",
+     "kicker": "درس ۱۶۰",
+     "lesson": "infectious/160-meningococcal-infections.html",
+     "w": 4080,
+     "h": 3651,
+     "bytes": 412943
+    },
+    {
+     "slug": "21-161-gonococcal-infections",
+     "png": "content/sketches/img/infectious/21-161-gonococcal-infections.png",
+     "title": "عفونت‌های گونوکوکی",
+     "kicker": "درس ۱۶۱",
+     "lesson": "infectious/161-gonococcal-infections.html",
+     "w": 4080,
+     "h": 3897,
+     "bytes": 436654
+    },
+    {
+     "slug": "22-171-salmonellosis",
+     "png": "content/sketches/img/infectious/22-171-salmonellosis.png",
+     "title": "سالمونلوز: تب روده‌ای و سالمونلای غیرحصبه‌ای",
+     "kicker": "درس ۱۷۱",
+     "lesson": "infectious/171-salmonellosis.html",
+     "w": 4080,
+     "h": 3741,
+     "bytes": 447964
+    },
+    {
+     "slug": "23-172-shigellosis",
+     "png": "content/sketches/img/infectious/23-172-shigellosis.png",
+     "title": "شیگلوز: دیسانتری، مگاکولون توکسیک و HUS",
+     "kicker": "درس ۱۷۲",
+     "lesson": "infectious/172-shigellosis.html",
+     "w": 4080,
+     "h": 3810,
+     "bytes": 415900
+    },
+    {
+     "slug": "24-173-cholera-vibrioses",
+     "png": "content/sketches/img/infectious/24-173-cholera-vibrioses.png",
+     "title": "وبا و سایر ویبریوزها: توکسین، مایع و صدف",
+     "kicker": "درس ۱۷۳",
+     "lesson": "infectious/173-cholera-vibrioses.html",
+     "w": 4080,
+     "h": 3915,
+     "bytes": 442028
+    },
+    {
+     "slug": "25-174-brucellosis",
+     "png": "content/sketches/img/infectious/25-174-brucellosis.png",
+     "title": "بروسلوز: تب موجی، ماکروفاژ و داکسی‌سیکلین",
+     "kicker": "درس ۱۷۴",
+     "lesson": "infectious/174-brucellosis.html",
+     "w": 4080,
+     "h": 3996,
+     "bytes": 438557
+    },
+    {
+     "slug": "26-183-tuberculosis",
+     "png": "content/sketches/img/infectious/26-183-tuberculosis.png",
+     "title": "سل",
+     "kicker": "درس ۱۸۳",
+     "lesson": "infectious/183-tuberculosis.html",
+     "w": 4080,
+     "h": 3882,
+     "bytes": 452323
+    },
+    {
+     "slug": "27-189-leptospirosis",
+     "png": "content/sketches/img/infectious/27-189-leptospirosis.png",
+     "title": "لپتوسپیروز: از سیل و موش تا سندرم وایل",
+     "kicker": "درس ۱۸۹",
+     "lesson": "infectious/189-leptospirosis.html",
+     "w": 4080,
+     "h": 3786,
+     "bytes": 426903
+    },
+    {
+     "slug": "28-197-herpes-simplex-virus-infections",
+     "png": "content/sketches/img/infectious/28-197-herpes-simplex-virus-infections.png",
+     "title": "عفونت‌های ویروس هرپس سیمپلکس",
+     "kicker": "درس ۱۹۷",
+     "lesson": "infectious/197-herpes-simplex-virus-infections.html",
+     "w": 4080,
+     "h": 3846,
+     "bytes": 431871
+    },
+    {
+     "slug": "29-198-varicella-zoster",
+     "png": "content/sketches/img/infectious/29-198-varicella-zoster.png",
+     "title": "آبله‌مرغان و زوستر: نهفتگی، درماتوم و نورالژی",
+     "kicker": "درس ۱۹۸",
+     "lesson": "infectious/198-varicella-zoster.html",
+     "w": 4080,
+     "h": 3759,
+     "bytes": 423077
+    },
+    {
+     "slug": "30-199-ebv-mononucleosis",
+     "png": "content/sketches/img/infectious/30-199-ebv-mononucleosis.png",
+     "title": "EBV و مونونوکلئوز عفونی: CD21، CD8 و هتروفیل",
+     "kicker": "درس ۱۹۹",
+     "lesson": "infectious/199-ebv-mononucleosis.html",
+     "w": 4080,
+     "h": 3888,
+     "bytes": 430142
+    },
+    {
+     "slug": "31-204-viral-respiratory-infections",
+     "png": "content/sketches/img/infectious/31-204-viral-respiratory-infections.png",
+     "title": "عفونت‌های ویروسی تنفسی: از سرماخوردگی تا آنفلوآنزا",
+     "kicker": "درس ۲۰۴",
+     "lesson": "infectious/204-viral-respiratory-infections.html",
+     "w": 4080,
+     "h": 3924,
+     "bytes": 443453
+    },
+    {
+     "slug": "32-205-covid-19",
+     "png": "content/sketches/img/infectious/32-205-covid-19.png",
+     "title": "کووید-۱۹",
+     "kicker": "درس ۲۰۵",
+     "lesson": "infectious/205-covid-19.html",
+     "w": 4080,
+     "h": 3777,
+     "bytes": 413906
+    },
+    {
+     "slug": "33-206-influenza",
+     "png": "content/sketches/img/infectious/33-206-influenza.png",
+     "title": "آنفلوانزا",
+     "kicker": "درس ۲۰۶",
+     "lesson": "infectious/206-influenza.html",
+     "w": 4080,
+     "h": 3777,
+     "bytes": 420515
+    },
+    {
+     "slug": "34-209-viral-gastroenteritis",
+     "png": "content/sketches/img/infectious/34-209-viral-gastroenteritis.png",
+     "title": "گاستروانتریت ویروسی: نوروویروس، روتاویروس و مایع‌درمانی",
+     "kicker": "درس ۲۰۹",
+     "lesson": "infectious/209-viral-gastroenteritis.html",
+     "w": 4080,
+     "h": 3903,
+     "bytes": 432958
+    },
+    {
+     "slug": "35-211-measles",
+     "png": "content/sketches/img/infectious/35-211-measles.png",
+     "title": "سرخک (روبلا): از لکهٔ کوپلیک تا SSPE",
+     "kicker": "درس ۲۱۱",
+     "lesson": "infectious/211-measles.html",
+     "w": 4080,
+     "h": 3897,
+     "bytes": 420823
+    },
+    {
+     "slug": "36-222-candidiasis",
+     "png": "content/sketches/img/infectious/36-222-candidiasis.png",
+     "title": "کاندیدیازیس",
+     "kicker": "درس ۲۲۲",
+     "lesson": "infectious/222-candidiasis.html",
+     "w": 4080,
+     "h": 3753,
+     "bytes": 420907
+    },
+    {
+     "slug": "37-223-aspergillosis",
+     "png": "content/sketches/img/infectious/37-223-aspergillosis.png",
+     "title": "آسپرژیلوز",
+     "kicker": "درس ۲۲۳",
+     "lesson": "infectious/223-aspergillosis.html",
+     "w": 4080,
+     "h": 3720,
+     "bytes": 417888
+    },
+    {
+     "slug": "38-224-mucormycosis",
+     "png": "content/sketches/img/infectious/38-224-mucormycosis.png",
+     "title": "موکورمایکوزیس: از کتواسیدوز تا اسکار سیاه",
+     "kicker": "درس ۲۲۴",
+     "lesson": "infectious/224-mucormycosis.html",
+     "w": 4080,
+     "h": 3966,
+     "bytes": 428600
+    },
+    {
+     "slug": "39-230-amebiasis-free-living-amebae",
+     "png": "content/sketches/img/infectious/39-230-amebiasis-free-living-amebae.png",
+     "title": "آمیبیاز و آمیب‌های آزادزی: از اسهال خونی تا PAM",
+     "kicker": "درس ۲۳۰",
+     "lesson": "infectious/230-amebiasis-free-living-amebae.html",
+     "w": 4080,
+     "h": 3978,
+     "bytes": 444292
+    },
+    {
+     "slug": "40-231-malaria",
+     "png": "content/sketches/img/infectious/40-231-malaria.png",
+     "title": "مالاریا",
+     "kicker": "درس ۲۳۱",
+     "lesson": "infectious/231-malaria.html",
+     "w": 4080,
+     "h": 3768,
+     "bytes": 422422
+    },
+    {
+     "slug": "41-235-toxoplasmosis",
+     "png": "content/sketches/img/infectious/41-235-toxoplasmosis.png",
+     "title": "توکسوپلاسموز: از گربه تا انسفالیت حلقه‌ای",
+     "kicker": "درس ۲۳۵",
+     "lesson": "infectious/235-toxoplasmosis.html",
+     "w": 4080,
+     "h": 3867,
+     "bytes": 425284
+    },
+    {
+     "slug": "42-239-intestinal-nematodes",
+     "png": "content/sketches/img/infectious/42-239-intestinal-nematodes.png",
+     "title": "نماتودهای روده‌ای: آسکاریس، کرم قلاب‌دار و استرونژیلوئیدس",
+     "kicker": "درس ۲۳۹",
+     "lesson": "infectious/239-intestinal-nematodes.html",
+     "w": 4080,
+     "h": 3864,
+     "bytes": 453743
+    },
+    {
+     "slug": "43-242-cestode-infections",
+     "png": "content/sketches/img/infectious/43-242-cestode-infections.png",
+     "title": "عفونت‌های سستود: از کرم نواری تا هیداتید و نوروسیستیسرکوز",
+     "kicker": "درس ۲۴۲",
+     "lesson": "infectious/242-cestode-infections.html",
+     "w": 4080,
+     "h": 4077,
+     "bytes": 443915
+    },
+    {
+     "slug": "44-315-sepsis-septic-shock",
+     "png": "content/sketches/img/infectious/44-315-sepsis-septic-shock.png",
+     "title": "سپسیس و شوک سپتیک: از PAMP تا احیای همودینامیک",
+     "kicker": "درس ۳۱۵",
+     "lesson": "infectious/315-sepsis-septic-shock.html",
+     "w": 4080,
+     "h": 4056,
+     "bytes": 436300
+    },
+    {
+     "slug": "45-tb-1403-treatment",
+     "png": "content/sketches/img/infectious/45-tb-1403-treatment.png",
+     "title": "درمان سل (مصوبه ۱۴۰۳ کمیته کشوری سل)",
+     "kicker": "سل ۱۴۰۳",
+     "lesson": "infectious/tb-1403-treatment.html",
+     "w": 4080,
+     "h": 3753,
+     "bytes": 405930
+    },
+    {
+     "slug": "46-tb-1403-latent-tb",
+     "png": "content/sketches/img/infectious/46-tb-1403-latent-tb.png",
+     "title": "مدیریت عفونت سل نهفته (مصوبه ۱۴۰۳ کمیته کشوری سل)",
+     "kicker": "سل ۱۴۰۳",
+     "lesson": "infectious/tb-1403-latent-tb.html",
+     "w": 4080,
+     "h": 3756,
+     "bytes": 422297
+    },
+    {
+     "slug": "47-tb-1403-diagnosis-algorithms",
+     "png": "content/sketches/img/infectious/47-tb-1403-diagnosis-algorithms.png",
+     "title": "الگوریتم‌های تشخیص سل ریوی در یک نگاه (مصوبه ۱۴۰۳ کمیته کشوری سل)",
+     "kicker": "سل ۱۴۰۳",
+     "lesson": "infectious/tb-1403-diagnosis-algorithms.html",
+     "w": 4080,
+     "h": 3684,
+     "bytes": 424101
+    }
+   ]
+  },
+  "surgery": {
+   "count": 29,
+   "bytes": 12012525,
+   "name": "جراحی",
+   "nameEn": "Surgery",
+   "theme": {
+    "h": 240,
+    "c": 46,
+    "a": 214
+   },
+   "pages": [
+    "content/sketches/surgery.html"
+   ],
+   "items": [
+    {
+     "slug": "01-surg01-perioperative-care",
+     "png": "content/sketches/img/surgery/01-surg01-perioperative-care.png",
+     "title": "فصل ۱ — ارزیابی و مراقبت پیرامون عمل",
+     "kicker": "فصل ۱",
+     "lesson": "surgery/01-perioperative-care.html",
+     "w": 3960,
+     "h": 3336,
+     "bytes": 398693
+    },
+    {
+     "slug": "02-surg02-fluids-electrolytes-nutrition",
+     "png": "content/sketches/img/surgery/02-surg02-fluids-electrolytes-nutrition.png",
+     "title": "فصل ۲ — مایعات، الکترولیت و تغذیه",
+     "kicker": "فصل ۲",
+     "lesson": "surgery/02-fluids-electrolytes-nutrition.html",
+     "w": 3960,
+     "h": 3426,
+     "bytes": 405212
+    },
+    {
+     "slug": "03-surg03-surgical-bleeding",
+     "png": "content/sketches/img/surgery/03-surg03-surgical-bleeding.png",
+     "title": "فصل ۳ — خونریزی جراحی و انعقاد",
+     "kicker": "فصل ۳",
+     "lesson": "surgery/03-surgical-bleeding.html",
+     "w": 3960,
+     "h": 3447,
+     "bytes": 409216
+    },
+    {
+     "slug": "04-surg04-surgical-shock",
+     "png": "content/sketches/img/surgery/04-surg04-surgical-shock.png",
+     "title": "فصل ۴ — شوک جراحی",
+     "kicker": "فصل ۴",
+     "lesson": "surgery/04-surgical-shock.html",
+     "w": 3960,
+     "h": 3420,
+     "bytes": 407959
+    },
+    {
+     "slug": "05-surg05-wounds-and-healing",
+     "png": "content/sketches/img/surgery/05-surg05-wounds-and-healing.png",
+     "title": "فصل ۵ — زخم و ترمیم",
+     "kicker": "فصل ۵",
+     "lesson": "surgery/05-wounds-and-healing.html",
+     "w": 3960,
+     "h": 3480,
+     "bytes": 401572
+    },
+    {
+     "slug": "06-surg06-surgical-infection",
+     "png": "content/sketches/img/surgery/06-surg06-surgical-infection.png",
+     "title": "فصل ۶ — عفونت جراحی",
+     "kicker": "فصل ۶",
+     "lesson": "surgery/06-surgical-infection.html",
+     "w": 3960,
+     "h": 3429,
+     "bytes": 401111
+    },
+    {
+     "slug": "07-surg07-trauma",
+     "png": "content/sketches/img/surgery/07-surg07-trauma.png",
+     "title": "فصل ۷ — تروما",
+     "kicker": "فصل ۷",
+     "lesson": "surgery/07-trauma.html",
+     "w": 3960,
+     "h": 3531,
+     "bytes": 422071
+    },
+    {
+     "slug": "08-surg08-burns",
+     "png": "content/sketches/img/surgery/08-surg08-burns.png",
+     "title": "فصل ۸ — سوختگی",
+     "kicker": "فصل ۸",
+     "lesson": "surgery/08-burns.html",
+     "w": 3960,
+     "h": 3429,
+     "bytes": 410103
+    },
+    {
+     "slug": "09-surg09-surgical-critical-care",
+     "png": "content/sketches/img/surgery/09-surg09-surgical-critical-care.png",
+     "title": "فصل ۹ — مراقبت‌های ویژهٔ جراحی",
+     "kicker": "فصل ۹",
+     "lesson": "surgery/09-surgical-critical-care.html",
+     "w": 3960,
+     "h": 3438,
+     "bytes": 419177
+    },
+    {
+     "slug": "10-surg10-abdominal-wall-hernia",
+     "png": "content/sketches/img/surgery/10-surg10-abdominal-wall-hernia.png",
+     "title": "فصل ۱۰ — دیوارهٔ شکم و فتق",
+     "kicker": "فصل ۱۰",
+     "lesson": "surgery/10-abdominal-wall-hernia.html",
+     "w": 3960,
+     "h": 3483,
+     "bytes": 408155
+    },
+    {
+     "slug": "11-surg11-esophagus",
+     "png": "content/sketches/img/surgery/11-surg11-esophagus.png",
+     "title": "فصل ۱۱ — مری",
+     "kicker": "فصل ۱۱",
+     "lesson": "surgery/11-esophagus.html",
+     "w": 3960,
+     "h": 3519,
+     "bytes": 415620
+    },
+    {
+     "slug": "12-surg12-stomach-duodenum",
+     "png": "content/sketches/img/surgery/12-surg12-stomach-duodenum.png",
+     "title": "فصل ۱۲ — معده و دوازدهه",
+     "kicker": "فصل ۱۲",
+     "lesson": "surgery/12-stomach-duodenum.html",
+     "w": 3960,
+     "h": 3588,
+     "bytes": 428396
+    },
+    {
+     "slug": "13-surg13-small-intestine-appendix",
+     "png": "content/sketches/img/surgery/13-surg13-small-intestine-appendix.png",
+     "title": "فصل ۱۳ — رودهٔ کوچک و آپاندیس",
+     "kicker": "فصل ۱۳",
+     "lesson": "surgery/13-small-intestine-appendix.html",
+     "w": 3960,
+     "h": 3474,
+     "bytes": 410215
+    },
+    {
+     "slug": "14-surg14-colon-rectum-anus",
+     "png": "content/sketches/img/surgery/14-surg14-colon-rectum-anus.png",
+     "title": "فصل ۱۴ — کولون، رکتوم و مقعد",
+     "kicker": "فصل ۱۴",
+     "lesson": "surgery/14-colon-rectum-anus.html",
+     "w": 3960,
+     "h": 3606,
+     "bytes": 414568
+    },
+    {
+     "slug": "15-surg15-biliary-tract",
+     "png": "content/sketches/img/surgery/15-surg15-biliary-tract.png",
+     "title": "فصل ۱۵ — مجاری صفراوی",
+     "kicker": "فصل ۱۵",
+     "lesson": "surgery/15-biliary-tract.html",
+     "w": 3960,
+     "h": 3573,
+     "bytes": 421812
+    },
+    {
+     "slug": "16-surg16-pancreas",
+     "png": "content/sketches/img/surgery/16-surg16-pancreas.png",
+     "title": "فصل ۱۶ — پانکراس",
+     "kicker": "فصل ۱۶",
+     "lesson": "surgery/16-pancreas.html",
+     "w": 3960,
+     "h": 3534,
+     "bytes": 419778
+    },
+    {
+     "slug": "17-surg17-breast",
+     "png": "content/sketches/img/surgery/17-surg17-breast.png",
+     "title": "فصل ۱۷ — پستان",
+     "kicker": "فصل ۱۷",
+     "lesson": "surgery/17-breast.html",
+     "w": 3960,
+     "h": 3480,
+     "bytes": 426422
+    },
+    {
+     "slug": "18-surg18-surgical-endocrinology",
+     "png": "content/sketches/img/surgery/18-surg18-surgical-endocrinology.png",
+     "title": "فصل ۱۸ — غدد جراحی",
+     "kicker": "فصل ۱۸",
+     "lesson": "surgery/18-surgical-endocrinology.html",
+     "w": 3960,
+     "h": 3498,
+     "bytes": 418529
+    },
+    {
+     "slug": "19-surg19-liver-spleen",
+     "png": "content/sketches/img/surgery/19-surg19-liver-spleen.png",
+     "title": "فصل ۱۹ — کبد و طحال",
+     "kicker": "فصل ۱۹",
+     "lesson": "surgery/19-liver-spleen.html",
+     "w": 3960,
+     "h": 3420,
+     "bytes": 404402
+    },
+    {
+     "slug": "20-surg20-transplantation",
+     "png": "content/sketches/img/surgery/20-surg20-transplantation.png",
+     "title": "فصل ۲۰ — پیوند",
+     "kicker": "فصل ۲۰",
+     "lesson": "surgery/20-transplantation.html",
+     "w": 3960,
+     "h": 3468,
+     "bytes": 409310
+    },
+    {
+     "slug": "21-surg21-pediatric-surgery",
+     "png": "content/sketches/img/surgery/21-surg21-pediatric-surgery.png",
+     "title": "فصل ۲۱ — جراحی اطفال",
+     "kicker": "فصل ۲۱",
+     "lesson": "surgery/21-pediatric-surgery.html",
+     "w": 3960,
+     "h": 3594,
+     "bytes": 425913
+    },
+    {
+     "slug": "22-surg22-plastic-surgery-skin",
+     "png": "content/sketches/img/surgery/22-surg22-plastic-surgery-skin.png",
+     "title": "فصل ۲۲ — جراحی پلاستیک، پوست، صورت و دست",
+     "kicker": "فصل ۲۲",
+     "lesson": "surgery/22-plastic-surgery-skin.html",
+     "w": 3960,
+     "h": 3480,
+     "bytes": 399987
+    },
+    {
+     "slug": "23-surg23-cardiothoracic-surgery",
+     "png": "content/sketches/img/surgery/23-surg23-cardiothoracic-surgery.png",
+     "title": "فصل ۲۳ — جراحی قلب و توراکس",
+     "kicker": "فصل ۲۳",
+     "lesson": "surgery/23-cardiothoracic-surgery.html",
+     "w": 3960,
+     "h": 3453,
+     "bytes": 416483
+    },
+    {
+     "slug": "24-surg24-vascular-system",
+     "png": "content/sketches/img/surgery/24-surg24-vascular-system.png",
+     "title": "فصل ۲۴ — سیستم عروقی",
+     "kicker": "فصل ۲۴",
+     "lesson": "surgery/24-vascular-system.html",
+     "w": 3960,
+     "h": 3438,
+     "bytes": 419780
+    },
+    {
+     "slug": "25-surg25-otolaryngology-head-neck",
+     "png": "content/sketches/img/surgery/25-surg25-otolaryngology-head-neck.png",
+     "title": "فصل ۲۵ — گوش، حلق و بینی و سر و گردن",
+     "kicker": "فصل ۲۵",
+     "lesson": "surgery/25-otolaryngology-head-neck.html",
+     "w": 3960,
+     "h": 3516,
+     "bytes": 427600
+    },
+    {
+     "slug": "26-surg26-orthopedic-surgery",
+     "png": "content/sketches/img/surgery/26-surg26-orthopedic-surgery.png",
+     "title": "فصل ۲۶ — جراحی ارتوپدی",
+     "kicker": "فصل ۲۶",
+     "lesson": "surgery/26-orthopedic-surgery.html",
+     "w": 3960,
+     "h": 3450,
+     "bytes": 411940
+    },
+    {
+     "slug": "27-surg27-urology-genitourinary",
+     "png": "content/sketches/img/surgery/27-surg27-urology-genitourinary.png",
+     "title": "فصل ۲۷ — اورولوژی و سیستم ادراری-تناسلی",
+     "kicker": "فصل ۲۷",
+     "lesson": "surgery/27-urology-genitourinary.html",
+     "w": 3960,
+     "h": 3441,
+     "bytes": 414573
+    },
+    {
+     "slug": "28-surg28-neurosurgery",
+     "png": "content/sketches/img/surgery/28-surg28-neurosurgery.png",
+     "title": "فصل ۲۸ — جراحی مغز و اعصاب",
+     "kicker": "فصل ۲۸",
+     "lesson": "surgery/28-neurosurgery.html",
+     "w": 3960,
+     "h": 3462,
+     "bytes": 413392
+    },
+    {
+     "slug": "29-surg29-gi-renal-pregnancy-complications",
+     "png": "content/sketches/img/surgery/29-surg29-gi-renal-pregnancy-complications.png",
+     "title": "تخصصی عوارض گوارشی، کلیوی و جراحی در بارداری",
+     "kicker": "عوارض بارداری",
+     "lesson": "surgery/gastrointestinal-renal-and-surgical-complications.html",
+     "w": 3960,
+     "h": 3516,
+     "bytes": 430536
+    }
+   ]
+  },
+  "ent": {
+   "count": 32,
+   "bytes": 11881546,
+   "name": "گوش، حلق و بینی",
+   "nameEn": "Otolaryngology (ENT)",
+   "theme": {
+    "h": 272,
+    "c": 58,
+    "a": 174
+   },
+   "pages": [
+    "content/sketches/ent.html"
+   ],
+   "items": [
+    {
+     "slug": "01-ent01-patient-imaging-heme",
+     "png": "content/sketches/img/ent/01-ent01-patient-imaging-heme.png",
+     "title": "ارزیابی بیمار، تصویربرداری سر و گردن و هماتولوژی",
+     "kicker": "درس ۱",
+     "lesson": "ent/01-1-0-to-1-2-patient-approach-imaging-hematology.html",
+     "w": 3960,
+     "h": 4008,
+     "bytes": 416607
+    },
+    {
+     "slug": "02-ent02-obstructive-sleep-apnea",
+     "png": "content/sketches/img/ent/02-ent02-obstructive-sleep-apnea.png",
+     "title": "آپنهٔ انسدادی خواب",
+     "kicker": "درس ۲",
+     "lesson": "ent/02-1-3-obstructive-sleep-apnea.html",
+     "w": 3960,
+     "h": 3822,
+     "bytes": 389546
+    },
+    {
+     "slug": "03-ent03-oral-tmj-geriatric",
+     "png": "content/sketches/img/ent/03-ent03-oral-tmj-geriatric.png",
+     "title": "ضایعات خوش‌خیم دهان، اختلالات TMJ و اتولارینگولوژی سالمندی",
+     "kicker": "درس ۳",
+     "lesson": "ent/03-1-4-to-1-6-oral-tmj-geriatric.html",
+     "w": 3960,
+     "h": 3648,
+     "bytes": 390039
+    },
+    {
+     "slug": "04-ent04-preop-airway",
+     "png": "content/sketches/img/ent/04-ent04-preop-airway.png",
+     "title": "ارزیابی پیش‌عمل و ارزیابی/مدیریت راه هوایی",
+     "kicker": "درس ۴",
+     "lesson": "ent/04-2-0-to-2-1-preoperative-airway.html",
+     "w": 3960,
+     "h": 3735,
+     "bytes": 387313
+    },
+    {
+     "slug": "05-ent05-anesthesia-perioperative",
+     "png": "content/sketches/img/ent/05-ent05-anesthesia-perioperative.png",
+     "title": "بیهوشی، مایعات و الکترولیت‌ها و مشکلات شایع پس از عمل",
+     "kicker": "درس ۵",
+     "lesson": "ent/05-2-2-to-2-4-anesthesia-perioperative.html",
+     "w": 3960,
+     "h": 3837,
+     "bytes": 393857
+    },
+    {
+     "slug": "06-ent06-ear-anatomy-emergencies",
+     "png": "content/sketches/img/ent/06-ent06-ear-anatomy-emergencies.png",
+     "title": "آناتومی گوش و اورژانس‌های Otology",
+     "kicker": "درس ۶",
+     "lesson": "ent/06-3-0-to-3-1-ear-anatomy-otologic-emergencies.html",
+     "w": 3960,
+     "h": 3975,
+     "bytes": 400755
+    },
+    {
+     "slug": "07-ent07-otitis-media-cholesteatoma",
+     "png": "content/sketches/img/ent/07-ent07-otitis-media-cholesteatoma.png",
+     "title": "اوتیت میانی و کلستئاتوم",
+     "kicker": "درس ۷",
+     "lesson": "ent/07-3-2-otitis-media-cholesteatoma.html",
+     "w": 3960,
+     "h": 3690,
+     "bytes": 392928
+    },
+    {
+     "slug": "08-ent08-otitis-externa",
+     "png": "content/sketches/img/ent/08-ent08-otitis-externa.png",
+     "title": "اوتیت خارجی",
+     "kicker": "درس ۸",
+     "lesson": "ent/08-3-3-otitis-externa.html",
+     "w": 3960,
+     "h": 3738,
+     "bytes": 387829
+    },
+    {
+     "slug": "09-ent09-audiology-hearing-loss",
+     "png": "content/sketches/img/ent/09-ent09-audiology-hearing-loss.png",
+     "title": "ادیولوژی و کم‌شنوایی",
+     "kicker": "درس ۹",
+     "lesson": "ent/09-3-4-to-3-5-audiology-hearing-loss.html",
+     "w": 3960,
+     "h": 3960,
+     "bytes": 397274
+    },
+    {
+     "slug": "10-ent10-vertigo-balance",
+     "png": "content/sketches/img/ent/10-ent10-vertigo-balance.png",
+     "title": "سرگیجه و ارزیابی تعادل",
+     "kicker": "درس ۱۰",
+     "lesson": "ent/10-3-6-vertigo-balance.html",
+     "w": 3960,
+     "h": 3696,
+     "bytes": 381869
+    },
+    {
+     "slug": "11-ent11-tinnitus-cpa-sscd",
+     "png": "content/sketches/img/ent/11-ent11-tinnitus-cpa-sscd.png",
+     "title": "وزوز، تومورهای CPA و SSCD",
+     "kicker": "درس ۱۱",
+     "lesson": "ent/11-3-7-to-3-9-tinnitus-cpa-sscd.html",
+     "w": 3960,
+     "h": 3642,
+     "bytes": 370706
+    },
+    {
+     "slug": "12-ent12-nose-sinus-anatomy",
+     "png": "content/sketches/img/ent/12-ent12-nose-sinus-anatomy.png",
+     "title": "آناتومی و فیزیولوژی بینی و سینوس‌های پارانازال",
+     "kicker": "درس ۱۲",
+     "lesson": "ent/12-4-0-nose-paranasal-sinus-anatomy.html",
+     "w": 3960,
+     "h": 3516,
+     "bytes": 366924
+    },
+    {
+     "slug": "13-ent13-rhinologic-emergencies",
+     "png": "content/sketches/img/ent/13-ent13-rhinologic-emergencies.png",
+     "title": "اورژانس‌های Rhinology",
+     "kicker": "درس ۱۳",
+     "lesson": "ent/13-4-1-rhinologic-emergencies.html",
+     "w": 3960,
+     "h": 3393,
+     "bytes": 382099
+    },
+    {
+     "slug": "14-ent14-rhinitis-sinusitis-olfaction",
+     "png": "content/sketches/img/ent/14-ent14-rhinitis-sinusitis-olfaction.png",
+     "title": "رینوسینوزیت، رینیت و اختلالات بویایی/چشایی",
+     "kicker": "درس ۱۴",
+     "lesson": "ent/14-4-2-to-4-6-rhinitis-rhinosinusitis-olfaction.html",
+     "w": 3960,
+     "h": 3396,
+     "bytes": 370186
+    },
+    {
+     "slug": "15-ent15-upper-aerodigestive-emergencies",
+     "png": "content/sketches/img/ent/15-ent15-upper-aerodigestive-emergencies.png",
+     "title": "آناتومی راه هوایی فوقانی و اورژانس‌های حنجره/مری",
+     "kicker": "درس ۱۵",
+     "lesson": "ent/15-5-0-to-5-1-upper-aerodigestive-emergencies.html",
+     "w": 3960,
+     "h": 3381,
+     "bytes": 371775
+    },
+    {
+     "slug": "16-ent16-voice-disorders",
+     "png": "content/sketches/img/ent/16-ent16-voice-disorders.png",
+     "title": "پاپیلوماتوز حنجره و ضایعات خوش‌خیم چین صوتی",
+     "kicker": "درس ۱۶",
+     "lesson": "ent/16-5-3-voice-disorders.html",
+     "w": 3960,
+     "h": 3309,
+     "bytes": 342067
+    },
+    {
+     "slug": "17-ent17-swallowing-reflux",
+     "png": "content/sketches/img/ent/17-ent17-swallowing-reflux.png",
+     "title": "اختلالات بلع، آسپیراسیون و رفلاکس",
+     "kicker": "درس ۱۷",
+     "lesson": "ent/17-5-4-to-5-5-swallowing-reflux.html",
+     "w": 3960,
+     "h": 3312,
+     "bytes": 355212
+    },
+    {
+     "slug": "18-ent18-neck-anatomy-emergencies",
+     "png": "content/sketches/img/ent/18-ent18-neck-anatomy-emergencies.png",
+     "title": "آناتومی گردن و اورژانس‌های گردنی",
+     "kicker": "درس ۱۸",
+     "lesson": "ent/18-6-0-to-6-1-neck-anatomy-emergencies.html",
+     "w": 3960,
+     "h": 3324,
+     "bytes": 362539
+    },
+    {
+     "slug": "19-ent19-neck-mass-evaluation",
+     "png": "content/sketches/img/ent/19-ent19-neck-mass-evaluation.png",
+     "title": "رویکرد سیستماتیک به توده‌های گردن",
+     "kicker": "درس ۱۹",
+     "lesson": "ent/19-6-2-neck-mass-evaluation.html",
+     "w": 3960,
+     "h": 3315,
+     "bytes": 356196
+    },
+    {
+     "slug": "20-ent20-sinonasal-npc-cancer",
+     "png": "content/sketches/img/ent/20-ent20-sinonasal-npc-cancer.png",
+     "title": "سرطان‌های سینونازال و نازوفارنکس",
+     "kicker": "درس ۲۰",
+     "lesson": "ent/20-6-3-head-neck-cancer-sinonasal-nasopharyngeal.html",
+     "w": 3960,
+     "h": 3483,
+     "bytes": 362423
+    },
+    {
+     "slug": "21-ent21-oral-hpv-cancer",
+     "png": "content/sketches/img/ent/21-ent21-oral-hpv-cancer.png",
+     "title": "سرطان‌های حفرهٔ دهان، اوروفارنکس و HPV",
+     "kicker": "درس ۲۱",
+     "lesson": "ent/21-6-3-oral-oropharyngeal-hpv-cancer.html",
+     "w": 3960,
+     "h": 3309,
+     "bytes": 356737
+    },
+    {
+     "slug": "22-ent22-larynx-otalgia-paraganglioma",
+     "png": "content/sketches/img/ent/22-ent22-larynx-otalgia-paraganglioma.png",
+     "title": "سرطان حنجره، گوش‌درد ارجاعی و پاراگانگلیوما",
+     "kicker": "درس ۲۲",
+     "lesson": "ent/22-6-3-laryngeal-otalgia-paragangliomas.html",
+     "w": 3960,
+     "h": 3297,
+     "bytes": 357599
+    },
+    {
+     "slug": "23-ent23-salivary-glands",
+     "png": "content/sketches/img/ent/23-ent23-salivary-glands.png",
+     "title": "غدد بزاقی: آناتومی، بیماری‌ها و تومورها",
+     "kicker": "درس ۲۳",
+     "lesson": "ent/23-6-4-salivary-glands.html",
+     "w": 3960,
+     "h": 3303,
+     "bytes": 356547
+    },
+    {
+     "slug": "24-ent24-thyroid-nodules-cancer",
+     "png": "content/sketches/img/ent/24-ent24-thyroid-nodules-cancer.png",
+     "title": "گره‌ها، کیست‌ها و سرطان تیروئید",
+     "kicker": "درس ۲۴",
+     "lesson": "ent/24-7-3-to-7-8-thyroid-nodules-cancer.html",
+     "w": 3960,
+     "h": 3309,
+     "bytes": 354889
+    },
+    {
+     "slug": "25-ent25-pediatric-airway",
+     "png": "content/sketches/img/ent/25-ent25-pediatric-airway.png",
+     "title": "ارزیابی راه هوایی کودکان، لارنگومالاسی، فلج چین‌ها و تنگی ساب‌گلوت",
+     "kicker": "درس ۲۵",
+     "lesson": "ent/25-8-1-to-8-7-pediatric-airway.html",
+     "w": 3960,
+     "h": 3297,
+     "bytes": 360839
+    },
+    {
+     "slug": "26-ent26-adenoids-tonsils-hearing",
+     "png": "content/sketches/img/ent/26-ent26-adenoids-tonsils-hearing.png",
+     "title": "آدنوئید و لوزه‌ها و کم‌شنوایی کودکان",
+     "kicker": "درس ۲۶",
+     "lesson": "ent/26-8-10-to-8-12-adenoids-tonsils-hearing.html",
+     "w": 3960,
+     "h": 3387,
+     "bytes": 359990
+    },
+    {
+     "slug": "27-ent27-pediatric-neck-masses",
+     "png": "content/sketches/img/ent/27-ent27-pediatric-neck-masses.png",
+     "title": "توده‌های گردنی و ناهنجاری‌های عروقی کودکان",
+     "kicker": "درس ۲۷",
+     "lesson": "ent/27-8-13-to-8-16-pediatric-neck-masses.html",
+     "w": 3960,
+     "h": 3306,
+     "bytes": 365482
+    },
+    {
+     "slug": "28-ent28-congenital-nasal-orofacial",
+     "png": "content/sketches/img/ent/28-ent28-congenital-nasal-orofacial.png",
+     "title": "توده‌های مادرزادی بینی، آترزی کوآن و شکاف لب/کام",
+     "kicker": "درس ۲۸",
+     "lesson": "ent/28-8-17-to-8-19-congenital-nasal-orofacial.html",
+     "w": 3960,
+     "h": 3390,
+     "bytes": 372998
+    },
+    {
+     "slug": "29-ent29-facial-trauma-paralysis",
+     "png": "content/sketches/img/ent/29-ent29-facial-trauma-paralysis.png",
+     "title": "شکستگی‌های صورت، فلج عصب صورت و بازتوانی",
+     "kicker": "درس ۲۹",
+     "lesson": "ent/29-9-1-1-9-2-facial-trauma-paralysis.html",
+     "w": 3960,
+     "h": 3300,
+     "bytes": 359493
+    },
+    {
+     "slug": "30-ent30-procedures-appendix-a",
+     "png": "content/sketches/img/ent/30-ent30-procedures-appendix-a.png",
+     "title": "ضمیمهٔ A — مرور پروسیجرهای پایهٔ ENT",
+     "kicker": "درس ۳۰",
+     "lesson": "ent/30-appendix-a-basic-procedures-methods.html",
+     "w": 3960,
+     "h": 3294,
+     "bytes": 360183
+    },
+    {
+     "slug": "31-ent31-cranial-nerves-appendix-b",
+     "png": "content/sketches/img/ent/31-ent31-cranial-nerves-appendix-b.png",
+     "title": "ضمیمهٔ B — دوازده عصب جمجمه‌ای برای ENT",
+     "kicker": "درس ۳۱",
+     "lesson": "ent/31-appendix-b-cranial-nerves.html",
+     "w": 3960,
+     "h": 3477,
+     "bytes": 346370
+    },
+    {
+     "slug": "32-ent32-emergencies-appendix-c",
+     "png": "content/sketches/img/ent/32-ent32-emergencies-appendix-c.png",
+     "title": "ضمیمهٔ C — فهرست ارجاعی اورژانس‌های ENT",
+     "kicker": "درس ۳۲",
+     "lesson": "ent/32-appendix-c-ent-emergencies.html",
+     "w": 3960,
+     "h": 3360,
+     "bytes": 352275
+    }
+   ]
+  },
+  "urology": {
+   "count": 28,
+   "bytes": 10814027,
+   "name": "اورولوژی",
+   "nameEn": "Urology",
+   "theme": {
+    "h": 44,
+    "c": 72,
+    "a": 174
+   },
+   "pages": [
+    "content/sketches/urology.html"
+   ],
+   "items": [
+    {
+     "slug": "01-uro01-emergencies",
+     "png": "content/sketches/img/urology/01-uro01-emergencies.png",
+     "title": "اورژانس‌های ارولوژی",
+     "kicker": "فصل ۱",
+     "lesson": "urology/chapter-01.html",
+     "w": 3960,
+     "h": 3294,
+     "bytes": 370079
+    },
+    {
+     "slug": "02-uro02-patient-evaluation",
+     "png": "content/sketches/img/urology/02-uro02-patient-evaluation.png",
+     "title": "ارزیابی بیماران ارولوژی",
+     "kicker": "فصل ۲",
+     "lesson": "urology/chapter-02.html",
+     "w": 3960,
+     "h": 3345,
+     "bytes": 377450
+    },
+    {
+     "slug": "03-uro03-urography-cystourethrography",
+     "png": "content/sketches/img/urology/03-uro03-urography-cystourethrography.png",
+     "title": "اوروگرافی و سیستویورتروگرافی",
+     "kicker": "فصل ۳",
+     "lesson": "urology/chapter-03.html",
+     "w": 3960,
+     "h": 3297,
+     "bytes": 377362
+    },
+    {
+     "slug": "04-uro04-urinary-ultrasound",
+     "png": "content/sketches/img/urology/04-uro04-urinary-ultrasound.png",
+     "title": "کاربرد سونوگرافی در دستگاه ادراری",
+     "kicker": "فصل ۴",
+     "lesson": "urology/chapter-04.html",
+     "w": 3960,
+     "h": 3354,
+     "bytes": 369654
+    },
+    {
+     "slug": "05-uro05-ct-mri-urology",
+     "png": "content/sketches/img/urology/05-uro05-ct-mri-urology.png",
+     "title": "کاربرد CT Scan و MRI در ارولوژی",
+     "kicker": "فصل ۵",
+     "lesson": "urology/chapter-05.html",
+     "w": 3960,
+     "h": 3456,
+     "bytes": 378705
+    },
+    {
+     "slug": "06-uro07-nonspecific-uti",
+     "png": "content/sketches/img/urology/06-uro07-nonspecific-uti.png",
+     "title": "عفونت‌های غیراختصاصی ادراری",
+     "kicker": "فصل ۷",
+     "lesson": "urology/chapter-07.html",
+     "w": 3960,
+     "h": 3351,
+     "bytes": 389177
+    },
+    {
+     "slug": "07-uro13-female-urethral-disorders",
+     "png": "content/sketches/img/urology/07-uro13-female-urethral-disorders.png",
+     "title": "اختلالات مجرای ادراری در زنان",
+     "kicker": "فصل ۱۳",
+     "lesson": "urology/chapter-13.html",
+     "w": 3960,
+     "h": 3297,
+     "bytes": 373964
+    },
+    {
+     "slug": "08-uro14-pelvic-floor-sui",
+     "png": "content/sketches/img/urology/08-uro14-pelvic-floor-sui.png",
+     "title": "آناتومی کف لگن و بی‌اختیاری استرسی",
+     "kicker": "فصل ۱۴",
+     "lesson": "urology/chapter-14.html",
+     "w": 3960,
+     "h": 3294,
+     "bytes": 378439
+    },
+    {
+     "slug": "09-uro16-neurogenic-bladder",
+     "png": "content/sketches/img/urology/09-uro16-neurogenic-bladder.png",
+     "title": "مثانه عصبی",
+     "kicker": "فصل ۱۶",
+     "lesson": "urology/chapter-16.html",
+     "w": 3960,
+     "h": 3384,
+     "bytes": 381058
+    },
+    {
+     "slug": "10-uro17-kidney-upj-disorders",
+     "png": "content/sketches/img/urology/10-uro17-kidney-upj-disorders.png",
+     "title": "اختلالات کلیه و محل اتصال حالب به لگنچه",
+     "kicker": "فصل ۱۷",
+     "lesson": "urology/chapter-17.html",
+     "w": 3960,
+     "h": 3297,
+     "bytes": 384785
+    },
+    {
+     "slug": "11-uro18-congenital-ureter-anomalies",
+     "png": "content/sketches/img/urology/11-uro18-congenital-ureter-anomalies.png",
+     "title": "ناهنجاری‌های مادرزادی حالب",
+     "kicker": "فصل ۱۸",
+     "lesson": "urology/chapter-18.html",
+     "w": 3960,
+     "h": 3360,
+     "bytes": 377914
+    },
+    {
+     "slug": "12-uro19-pediatric-uti",
+     "png": "content/sketches/img/urology/12-uro19-pediatric-uti.png",
+     "title": "عفونت‌های ادراری در اطفال",
+     "kicker": "فصل ۱۹",
+     "lesson": "urology/chapter-19.html",
+     "w": 3960,
+     "h": 3336,
+     "bytes": 375777
+    },
+    {
+     "slug": "13-uro20-vesicoureteral-reflux",
+     "png": "content/sketches/img/urology/13-uro20-vesicoureteral-reflux.png",
+     "title": "برگشت ادرار از مثانه به حالب (رفلاکس)",
+     "kicker": "فصل ۲۰",
+     "lesson": "urology/chapter-20.html",
+     "w": 3960,
+     "h": 3339,
+     "bytes": 379843
+    },
+    {
+     "slug": "14-uro21-pediatric-neurogenic-voiding",
+     "png": "content/sketches/img/urology/14-uro21-pediatric-neurogenic-voiding.png",
+     "title": "مثانهٔ عصبی و اختلالات ادراری در اطفال",
+     "kicker": "فصل ۲۱",
+     "lesson": "urology/chapter-21.html",
+     "w": 3960,
+     "h": 3372,
+     "bytes": 385405
+    },
+    {
+     "slug": "15-uro22-enuresis",
+     "png": "content/sketches/img/urology/15-uro22-enuresis.png",
+     "title": "شب‌ادراری (انورزی)",
+     "kicker": "فصل ۲۲",
+     "lesson": "urology/chapter-22.html",
+     "w": 3960,
+     "h": 3372,
+     "bytes": 370821
+    },
+    {
+     "slug": "16-uro25-congenital-bladder-anomalies",
+     "png": "content/sketches/img/urology/16-uro25-congenital-bladder-anomalies.png",
+     "title": "آنومالی‌های مادرزادی مثانه",
+     "kicker": "فصل ۲۵",
+     "lesson": "urology/chapter-25.html",
+     "w": 3960,
+     "h": 3381,
+     "bytes": 378186
+    },
+    {
+     "slug": "17-uro28-hypospadias",
+     "png": "content/sketches/img/urology/17-uro28-hypospadias.png",
+     "title": "هیپوسپادیاس",
+     "kicker": "فصل ۲۸",
+     "lesson": "urology/chapter-28.html",
+     "w": 3960,
+     "h": 3294,
+     "bytes": 375253
+    },
+    {
+     "slug": "18-uro30-urolithiasis",
+     "png": "content/sketches/img/urology/18-uro30-urolithiasis.png",
+     "title": "سنگ‌های ادراری",
+     "kicker": "فصل ۳۰",
+     "lesson": "urology/chapter-30.html",
+     "w": 3960,
+     "h": 3498,
+     "bytes": 389776
+    },
+    {
+     "slug": "19-uro31-stone-interventions",
+     "png": "content/sketches/img/urology/19-uro31-stone-interventions.png",
+     "title": "درمان‌های مداخله‌ای در سنگ‌های ادراری (۲)",
+     "kicker": "فصل ۳۱",
+     "lesson": "urology/chapter-31.html",
+     "w": 3960,
+     "h": 3498,
+     "bytes": 397770
+    },
+    {
+     "slug": "20-uro32-bph",
+     "png": "content/sketches/img/urology/20-uro32-bph.png",
+     "title": "بزرگی خوش‌خیم پروستات",
+     "kicker": "فصل ۳۲",
+     "lesson": "urology/chapter-32.html",
+     "w": 3960,
+     "h": 3390,
+     "bytes": 397264
+    },
+    {
+     "slug": "21-uro34-prostate-cancer",
+     "png": "content/sketches/img/urology/21-uro34-prostate-cancer.png",
+     "title": "سرطان پروستات",
+     "kicker": "فصل ۳۴",
+     "lesson": "urology/chapter-34.html",
+     "w": 3960,
+     "h": 3546,
+     "bytes": 405865
+    },
+    {
+     "slug": "22-uro36-upper-tract-urothelial",
+     "png": "content/sketches/img/urology/22-uro36-upper-tract-urothelial.png",
+     "title": "تومور یوروتلیال لگنچه و حالب",
+     "kicker": "فصل ۳۶",
+     "lesson": "urology/chapter-36.html",
+     "w": 3960,
+     "h": 3597,
+     "bytes": 391532
+    },
+    {
+     "slug": "23-uro37-superficial-bladder-cancer",
+     "png": "content/sketches/img/urology/23-uro37-superficial-bladder-cancer.png",
+     "title": "سرطان سطحی مثانه",
+     "kicker": "فصل ۳۷",
+     "lesson": "urology/chapter-37.html",
+     "w": 3960,
+     "h": 3465,
+     "bytes": 405574
+    },
+    {
+     "slug": "24-uro39-testicular-cancer",
+     "png": "content/sketches/img/urology/24-uro39-testicular-cancer.png",
+     "title": "سرطان بیضه",
+     "kicker": "فصل ۳۹",
+     "lesson": "urology/chapter-39.html",
+     "w": 3960,
+     "h": 3387,
+     "bytes": 390503
+    },
+    {
+     "slug": "25-uro40-penile-cancer",
+     "png": "content/sketches/img/urology/25-uro40-penile-cancer.png",
+     "title": "سرطان‌های آلت",
+     "kicker": "فصل ۴۰",
+     "lesson": "urology/chapter-40.html",
+     "w": 3960,
+     "h": 3462,
+     "bytes": 400981
+    },
+    {
+     "slug": "26-uro41-pediatric-gu-tumors",
+     "png": "content/sketches/img/urology/26-uro41-pediatric-gu-tumors.png",
+     "title": "تومورهای سیستم ادراری تناسلی در کودکان",
+     "kicker": "فصل ۴۱",
+     "lesson": "urology/chapter-41.html",
+     "w": 3960,
+     "h": 3501,
+     "bytes": 403368
+    },
+    {
+     "slug": "27-uro45-adrenal",
+     "png": "content/sketches/img/urology/27-uro45-adrenal.png",
+     "title": "آدرنال",
+     "kicker": "فصل ۴۵",
+     "lesson": "urology/chapter-45.html",
+     "w": 3960,
+     "h": 3465,
+     "bytes": 404461
+    },
+    {
+     "slug": "28-uro47-bowel-in-urology",
+     "png": "content/sketches/img/urology/28-uro47-bowel-in-urology.png",
+     "title": "کاربرد روده در ارولوژی",
+     "kicker": "فصل ۴۷",
+     "lesson": "urology/chapter-47.html",
+     "w": 3960,
+     "h": 3546,
+     "bytes": 403061
+    }
+   ]
+  },
+  "orthopedics": {
+   "count": 20,
+   "bytes": 8111241,
+   "name": "ارتوپدی",
+   "nameEn": "Orthopedics",
+   "theme": {
+    "h": 16,
+    "c": 62,
+    "a": 214
+   },
+   "pages": [
+    "content/sketches/orthopedics.html"
+   ],
+   "items": [
+    {
+     "slug": "01-ch01-basics",
+     "png": "content/sketches/img/orthopedics/01-ch01-basics.png",
+     "title": "کلیات",
+     "kicker": "فصل ۱",
+     "lesson": "orthopedics/chapter-01.html",
+     "w": 4080,
+     "h": 3897,
+     "bytes": 428277
+    },
+    {
+     "slug": "02-ch03-complications",
+     "png": "content/sketches/img/orthopedics/02-ch03-complications.png",
+     "title": "عوارض ناشی از شکستگی‌ها و دررفتگی‌ها",
+     "kicker": "فصل ۳",
+     "lesson": "orthopedics/chapter-03.html",
+     "w": 4080,
+     "h": 3651,
+     "bytes": 411703
+    },
+    {
+     "slug": "03-ch04-spine-trauma",
+     "png": "content/sketches/img/orthopedics/03-ch04-spine-trauma.png",
+     "title": "شکستگی‌ها و آسیب‌های ستون فقرات",
+     "kicker": "فصل ۴",
+     "lesson": "orthopedics/chapter-04.html",
+     "w": 4080,
+     "h": 4011,
+     "bytes": 423077
+    },
+    {
+     "slug": "04-ch05-upper-limb-trauma",
+     "png": "content/sketches/img/orthopedics/04-ch05-upper-limb-trauma.png",
+     "title": "شکستگی‌ها و دررفتگی‌های اندام بالایی",
+     "kicker": "فصل ۵",
+     "lesson": "orthopedics/chapter-05.html",
+     "w": 4080,
+     "h": 3726,
+     "bytes": 418892
+    },
+    {
+     "slug": "05-ch06-pelvis-chest-trauma",
+     "png": "content/sketches/img/orthopedics/05-ch06-pelvis-chest-trauma.png",
+     "title": "شکستگی‌ها و دررفتگی‌های لگن خاصره و قفسهٔ سینه",
+     "kicker": "فصل ۶",
+     "lesson": "orthopedics/chapter-06.html",
+     "w": 4080,
+     "h": 3849,
+     "bytes": 417466
+    },
+    {
+     "slug": "06-ch07-lower-limb-trauma",
+     "png": "content/sketches/img/orthopedics/06-ch07-lower-limb-trauma.png",
+     "title": "شکستگی‌ها و دررفتگی‌های اندام پایینی",
+     "kicker": "فصل ۷",
+     "lesson": "orthopedics/chapter-07.html",
+     "w": 4080,
+     "h": 3489,
+     "bytes": 410671
+    },
+    {
+     "slug": "07-ch08-spine-disorders",
+     "png": "content/sketches/img/orthopedics/07-ch08-spine-disorders.png",
+     "title": "ستون فقرات و بیماری‌های آن",
+     "kicker": "فصل ۸",
+     "lesson": "orthopedics/chapter-08.html",
+     "w": 4080,
+     "h": 3747,
+     "bytes": 409686
+    },
+    {
+     "slug": "08-ch09-shoulder-disorders",
+     "png": "content/sketches/img/orthopedics/08-ch09-shoulder-disorders.png",
+     "title": "شانه و بیماری‌های آن",
+     "kicker": "فصل ۹",
+     "lesson": "orthopedics/chapter-09.html",
+     "w": 4080,
+     "h": 3678,
+     "bytes": 415313
+    },
+    {
+     "slug": "09-ch10-elbow-disorders",
+     "png": "content/sketches/img/orthopedics/09-ch10-elbow-disorders.png",
+     "title": "آرنج و بیماری‌های آن",
+     "kicker": "فصل ۱۰",
+     "lesson": "orthopedics/chapter-10.html",
+     "w": 4080,
+     "h": 3678,
+     "bytes": 392548
+    },
+    {
+     "slug": "10-ch11-wrist-disorders",
+     "png": "content/sketches/img/orthopedics/10-ch11-wrist-disorders.png",
+     "title": "مچ دست و بیماری‌های آن",
+     "kicker": "فصل ۱۱",
+     "lesson": "orthopedics/chapter-11.html",
+     "w": 4080,
+     "h": 3564,
+     "bytes": 397505
+    },
+    {
+     "slug": "11-ch12-hand-disorders",
+     "png": "content/sketches/img/orthopedics/11-ch12-hand-disorders.png",
+     "title": "بیماری‌های دست",
+     "kicker": "فصل ۱۲",
+     "lesson": "orthopedics/chapter-12.html",
+     "w": 4080,
+     "h": 3816,
+     "bytes": 389598
+    },
+    {
+     "slug": "12-ch13-hip-disorders",
+     "png": "content/sketches/img/orthopedics/12-ch13-hip-disorders.png",
+     "title": "بیماری‌های مفصل ران",
+     "kicker": "فصل ۱۳",
+     "lesson": "orthopedics/chapter-13.html",
+     "w": 4080,
+     "h": 3795,
+     "bytes": 390177
+    },
+    {
+     "slug": "13-ch14-knee-disorders",
+     "png": "content/sketches/img/orthopedics/13-ch14-knee-disorders.png",
+     "title": "زانو و بیماری‌های آن",
+     "kicker": "فصل ۱۴",
+     "lesson": "orthopedics/chapter-14.html",
+     "w": 4080,
+     "h": 3666,
+     "bytes": 395301
+    },
+    {
+     "slug": "14-ch15-foot-ankle-disorders",
+     "png": "content/sketches/img/orthopedics/14-ch15-foot-ankle-disorders.png",
+     "title": "پا، مچ پا و بیماری‌های آنها",
+     "kicker": "فصل ۱۵",
+     "lesson": "orthopedics/chapter-15.html",
+     "w": 4080,
+     "h": 3774,
+     "bytes": 385359
+    },
+    {
+     "slug": "15-ch17-pediatric-ortho",
+     "png": "content/sketches/img/orthopedics/15-ch17-pediatric-ortho.png",
+     "title": "ارتوپدی کودکان",
+     "kicker": "فصل ۱۷",
+     "lesson": "orthopedics/chapter-17.html",
+     "w": 4080,
+     "h": 3948,
+     "bytes": 421295
+    },
+    {
+     "slug": "16-ch18-joint-diseases",
+     "png": "content/sketches/img/orthopedics/16-ch18-joint-diseases.png",
+     "title": "بیماری‌های مفصلی",
+     "kicker": "فصل ۱۸",
+     "lesson": "orthopedics/chapter-18.html",
+     "w": 4080,
+     "h": 3645,
+     "bytes": 399689
+    },
+    {
+     "slug": "17-ch20-metabolic-bone",
+     "png": "content/sketches/img/orthopedics/17-ch20-metabolic-bone.png",
+     "title": "بیماری‌های متابولیک استخوان",
+     "kicker": "فصل ۲۰",
+     "lesson": "orthopedics/chapter-20.html",
+     "w": 4080,
+     "h": 3654,
+     "bytes": 406395
+    },
+    {
+     "slug": "18-ch21-bone-joint-infections",
+     "png": "content/sketches/img/orthopedics/18-ch21-bone-joint-infections.png",
+     "title": "عفونت‌های استخوان و مفاصل",
+     "kicker": "فصل ۲۱",
+     "lesson": "orthopedics/chapter-21.html",
+     "w": 4080,
+     "h": 3780,
+     "bytes": 401056
+    },
+    {
+     "slug": "19-ch22-musculoskeletal-tumors",
+     "png": "content/sketches/img/orthopedics/19-ch22-musculoskeletal-tumors.png",
+     "title": "تومورهای استخوان و نسج نرم اندام‌ها",
+     "kicker": "فصل ۲۲",
+     "lesson": "orthopedics/chapter-22.html",
+     "w": 4080,
+     "h": 3648,
+     "bytes": 400616
+    },
+    {
+     "slug": "20-ch23-amputation",
+     "png": "content/sketches/img/orthopedics/20-ch23-amputation.png",
+     "title": "قطع اندام",
+     "kicker": "فصل ۲۳",
+     "lesson": "orthopedics/chapter-23.html",
+     "w": 4080,
+     "h": 3744,
+     "bytes": 396617
+    }
    ]
   }
  }

@@ -4,8 +4,9 @@
   "version": "1.0.0",
   "description": "راستی‌آزمایی لایهٔ هایلایت/نشانه‌ها و ممیزی سراسری کتابخانهٔ مدیکال",
   "scripts": {
-    "test": "node test-marks.js",
-    "audit": "python3 audit-library.py"
+    "test": "node test-marks.js && node test-sketches.mjs",
+    "audit": "python3 audit-library.py",
+    "audit:sketches": "python3 check-sketch-refs.py"
   },
   "devDependencies": {
     "jsdom": "^31.0.0"

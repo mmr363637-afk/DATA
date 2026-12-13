@@ -106,7 +106,7 @@ def sync_docs():
 # و آمار همان مقادیر manifest باقی می‌ماند (آمار را build/sync_family.py از خود
 # صفحه‌ها می‌خواند و هم‌خط می‌کند).
 PREBUILT_PREFIXES = ("ophthalmology/", "orthopedics/", "infectious/", "urology/", "ent/",
-                     "neurology/")
+                     "neurology/", "gi/", "endo/")
 
 
 def prebuilt_importance() -> dict:

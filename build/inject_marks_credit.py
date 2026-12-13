@@ -266,6 +266,14 @@ def neurology_files():
     return sorted(f for f in (CONTENT / "neurology").glob("*.html") if f.name != "manifest.json")
 
 
+def endo_files():
+    return sorted(f for f in (CONTENT / "endo").glob("*.html") if f.name != "manifest.json")
+
+
+def gi_files():
+    return sorted(f for f in (CONTENT / "gi").glob("*.html") if f.name != "manifest.json")
+
+
 BOOK_OPH = "منبع محتوا: چشم‌پزشکی عمومی جوادی — ویراست دوم ۱۳۹۷"
 BOOK_ORTHO = "منبع محتوا: درسنامهٔ ارتوپدی و شکستگی‌ها — دکتر بهادر اعلمی هرندی و همکاران، ویراست ششم ۱۳۹۷"
 BOOK_INF = "منبع محتوا: اصول طب داخلی هاریسون، ویراست ۲۲ (۲۰۲۵) — ۴۴ فصل"
@@ -291,6 +299,9 @@ LIB_NAV = {
     "neurology": [("index.html", "کتابخانهٔ مدیکال"),
                   ("subject/neuro.html", "داشبورد مغز و اعصاب"),
                   ("qbank/neuro.html", "بانک ۲۰۰ سؤالی نورولوژی")],
+    "endo": [("index.html", "کتابخانهٔ مدیکال"),
+             ("subject/endo.html", "داشبورد غدد"),
+             ("endo/manifest.json", "شناسنامهٔ درس")],
 }
 
 
@@ -382,6 +393,11 @@ def main(check_only: bool = False) -> int:
     #     تزریق نمی‌شود و فقط راه برگشت به کتابخانه اضافه می‌شود.
     for f in neurology_files():
         handle(f, marks=False, ar="../", nav=LIB_NAV["neurology"])
+
+    # --- درسنامه‌های غدد: با قالب خود کتابخانه ساخته شده‌اند (موتور خوانندهٔ
+    #     درون‌خطی، پانویس نویسنده و منبع کتاب)؛ فقط راه برگشت به کتابخانه.
+    for f in endo_files():
+        handle(f, marks=False, ar="../", nav=LIB_NAV["endo"])
 
     # --- بانک آزمون ۷۰۵ سؤالی عفونی ---------------------------------------
     exam = CONTENT / "subject" / "infectious-exam.html"

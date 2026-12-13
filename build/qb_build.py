@@ -146,8 +146,10 @@ def page(title, desc, theme, ar, body, style_extra="", scripts="", theme_dark=No
             (("key", marks.get("key", "qbank")), ("scope", marks.get("scope", "#qb-app")),
              ("roots", marks.get("roots", "#qb-app")), ("label", marks.get("label", "نشانه‌ها")))
         )
-        marks_head = f'\n<link rel="stylesheet" href="{{ar}}assets/theme/marks-lite.css">'
-        marks_script = f'\n<script src="{{ar}}assets/theme/marks-lite.js" defer></script>'
+        # ar همان پیشوند نسبی صفحه است ("../" برای qbank/*.html)؛ اینجا مستقیم
+        # جای‌گذاری می‌شود، وگرنه «{ar}» به‌صورت خام در HTML می‌ماند و ۴۰۴ می‌دهد.
+        marks_head = f'\n<link rel="stylesheet" href="{ar}assets/theme/marks-lite.css">'
+        marks_script = f'\n<script src="{ar}assets/theme/marks-lite.js" defer></script>'
     else:
         marks_meta, marks_head, marks_script = "", "", ""
     return f"""<!DOCTYPE html>
@@ -363,6 +365,22 @@ def build_index(parts) -> None:
         <a class="btn btn--ghost" href="{p['part']}-standalone.html" title="همه‌چیز درون یک فایل؛ آفلاین و قابل ارسال">تک‌فایلی</a>
       </div>
     </article>""")
+    # تک‌فایلی‌هایی که بخش آزمونی ندارند (مثل gi-standalone.html از بستهٔ تحویلی)
+    extra_solo = ""
+    solo = OUT / "gi-standalone.html"
+    if solo.exists():
+        extra_solo = f"""
+    <article class="qb-card" style="--h:38;--c:78%">
+      <div class="qb-card__top">
+        <span class="qb-card__subj">گوارش و کبد</span>
+        <span class="qb-card__n">{fa(200)} سؤال</span>
+      </div>
+      <h3>بانک ۲۰۰ سؤالی گوارش — نسخهٔ آفلاین</h3>
+      <p class="qb-card__meta">تک‌فایلی و آفلاین · پاسخ تشریحی · تحلیل گزینه‌های نادرست · نکتهٔ کلیدی</p>
+      <div class="qb-card__acts">
+        <a class="btn btn--brand" href="gi-standalone.html">بازکردن تک‌فایلی</a>
+      </div>
+    </article>"""
     body = f"""{HEADER.format(ar='../', app=APP_URL, now='فهرست').replace('../qbank/index.html', 'index.html')}
 <main style="padding-bottom:60px">
   <div class="wrap">
@@ -377,7 +395,7 @@ def build_index(parts) -> None:
     </div>
   </section>
   <div class="qb-grid">
-{chr(10).join(cards)}
+{chr(10).join(cards)}{extra_solo}
   </div>
   </div>
 </main>

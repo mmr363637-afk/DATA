@@ -12,6 +12,9 @@ name: sketch-derivatives
 #   ۱) اگر PNG اصلی تغییر کرده باشد، مشتق‌ها را بازمی‌سازد و کامیت می‌کند.
 #   ۲) اگر مشتق گم‌شده باشد (بدون تغییر منبع)، بازهم می‌سازد.
 # اجرای دستی هم دارد. هیچ فایل دست‌نخورده‌ای را پاک نمی‌کند.
+#
+# فقط با --thumbs-only اجرا می‌شود: صفحه‌های گالری و مانیفست دست نمی‌خورند، پس
+# این workflow هرگز پورتال/صفحه‌ها را بازنویسی نمی‌کند و دیفِ کامیتش فقط مشتق‌هاست.
 
 on:
   push:
@@ -47,7 +50,18 @@ jobs:
           convert --version | head -2
 
       - name: ساخت مشتق‌ها (thumb + mid) در هر دو درخت
-        run: python3 build/build_sketch_library.py
+        run: python3 build/build_sketch_library.py --thumbs-only
+
+      # مشتق‌ها در content/ ساخته می‌شوند؛ آینهٔ docs/lib را هم‌گام کن (بدون لمسِ
+      # صفحه‌ها و مانیفست، چون --thumbs-only آن‌ها را نمی‌نویسد).
+      - name: هم‌گام‌سازی مشتق‌ها با docs/lib
+        run: |
+          for d in thumb mid; do
+            if [ -d "content/sketches/$d" ]; then
+              rm -rf "docs/lib/sketches/$d"
+              cp -r "content/sketches/$d" "docs/lib/sketches/$d"
+            fi
+          done
 
       - name: بررسی اینکه هیچ ارجاعی بی‌فایل نمانده
         run: python3 tests/check-sketch-refs.py
