@@ -3,18 +3,35 @@
 """ساخت بخش «اسکچ‌نوت» — آرشیو مستقل خلاصه‌های تصویری (PNG دست‌نویس)
 
 این بخش از درس‌نامه‌ها کاملاً جداست:
-  • محتوا:      content/sketches/index.html  (برگهٔ آرشیو)
+  • محتوا:      content/sketches/index.html  (برگهٔ آرشیو؛ فهرست همهٔ تصاویر)
                 content/sketches/<subject>.html (یک صفحه برای هر درس)
-  • تصاویر:     content/sketches/img/<subject>/NN-<slug>.png   (اندازهٔ اصلی، بدون تغییر)
+  • تصاویر:     content/sketches/img/<subject>/NN-<slug>.png   (اندازهٔ اصلی، بدون تغییر، ۴۰۸۰px)
+  • مشتق‌ها:    content/sketches/thumb/<subject>/*.jpg  (۶۰۰px، کارت‌ها)
+                content/sketches/mid/<subject>/*.webp   (۱۶۰۰px، پیش‌نمایش سبک)
   • انتشار:     docs/lib/... با همان مسیرهای نسبی، بدون هیچ ویرایشی
 
-منبع تصاویر، زیپ‌های آپلودشده در ریشهٔ مخزن است:
+اصل طراحی (از نسخهٔ ۲ — «PNG مستقیم، بدون صفحهٔ واسطه»)
+  هر تصویر فقط از طریق خودِ فایل PNG باز می‌شود (lightbox روی همین صفحه‌ها یا
+  لینک مستقیم PNG). برای هیچ اسکچ‌نوتی صفحهٔ HTML جدا ساخته نمی‌شود؛ نسخهٔ قبلی
+  برای هر تصویر یک «صفحهٔ تک‌تصویر» می‌ساخت که حذف شد. عنوان هر تصویر از عنوان
+  درسنامهٔ متناظر (h1) می‌آید و جای دیگری تکرار نمی‌شود.
+
+  در لایت‌باکس، بزرگ‌نمایی فقط با «پینچ دو انگشت» (TouchEvent با دو اشاره‌گر)،
+  دو-ضربه و چرخ ماوس/ترک‌پد انجام می‌شود؛ هیچ دکمهٔ زوم (+/−/اندازهٔ صفحه) وجود
+  ندارد. تک‌انگشتی تصویر را جابه‌جا می‌کند.
+
+منبع تصاویر، زیپ‌های آپلودشده در ریشهٔ مخزن یا خود processall.zip:
     orthopedics-sketchnotes-20-png.zip     → ۲۰ تصویر، فصل ۱–۲۳ ارتوپدی
-    infectious-sketchnotes-47-png(1).zip   → ۴۷ تصویر، درس ۱۲۴–۳۱۵ عفونی + سه صفحهٔ سل ۱۴۰۳
+    infectious-sketchnotes-47-png(1).zip   → ۴۷ تصویر، درس ۱۲۴–۳۱۵ عفونی + سل ۱۴۰۳
+    processall.zip (سه زیپ درونش):
+        ent-sketchnotes-32-png (1).zip     → ۳۲ تصویر، ۳۲ درسنامهٔ ENT
+        surgery-sketchnotes-29-png (1).zip → ۲۹ تصویر، ۲۸ فصل جراحی + ۱ درس تخصصی
+        urology-sketchnotes-28-png (1).zip → ۲۸ تصویر، ۲۸ درسنامهٔ اورولوژی
 
 اجرا:
     python3 build/build_sketch_library.py             # بازسازی کامل
     python3 build/build_sketch_library.py --check     # فقط بررسی هم‌خوانی، بدون نوشتن
+    python3 build/build_sketch_library.py --thumbs-only  # فقط مشتق‌ها (بدون بازنویسی صفحات)
 """
 from __future__ import annotations
 
@@ -37,11 +54,48 @@ THUMB = OUT / "thumb"
 MID = OUT / "mid"
 AUTHOR = "مهدی محمدرحیمی"
 
-# ── رنگ/تم هر درس (هم‌خوان با manifest.json کتابخانه) ─────────────────────────
-THEME = {
-    "orthopedics": {"h": 196, "c": 62, "a": 214, "name": "ارتوپدی", "en": "Orthopedics"},
-    "infectious": {"h": 152, "c": 58, "a": 174, "name": "عفونی", "en": "Infectious Diseases"},
+# ── رنگ/تم هر درس — از content/manifest.json خوانده می‌شود ─────────────────────
+# یک منبعِ رنگ برای کل کتابخانه: هر درس همان hue/chroma/نامی را می‌گیرد که
+# صفحهٔ خانه و صفحهٔ درسش دارند. مقادیر زیر فقط fallback‌اند (اگر مانیفست نبود
+# یا درس تازه بود). اعداد هم‌خوان با build/subjects.json و بررسی‌شده‌اند:
+# ارتوپدی ۱۶ · عفونی ۱۶۸ · جراحی ۲۴۰ · اورولوژی ۴۴ · ENT ۲۷۲.
+THEME_FALLBACK = {
+    "orthopedics": {"h": 16, "c": 62, "a": 214, "name": "ارتوپدی", "en": "Orthopedics"},
+    "infectious": {"h": 168, "c": 62, "a": 174, "name": "عفونی", "en": "Infectious Diseases"},
+    "surgery": {"h": 240, "c": 46, "a": 214, "name": "جراحی", "en": "Surgery"},
+    "urology": {"h": 44, "c": 72, "a": 174, "name": "اورولوژی", "en": "Urology"},
+    "ent": {"h": 272, "c": 58, "a": 174, "name": "گوش، حلق و بینی", "en": "Otolaryngology (ENT)"},
 }
+
+
+def load_theme() -> dict[str, dict]:
+    """hue/chroma/نام هر درس را از manifest ریشهٔ کتابخانه می‌خواند (fallback ثابت)."""
+    theme = {k: dict(v) for k, v in THEME_FALLBACK.items()}
+    man = CONTENT / "manifest.json"
+    if man.exists():
+        try:
+            rows = json.loads(man.read_text(encoding="utf-8")).get("subjects", [])
+        except (ValueError, OSError):
+            rows = []
+        for row in rows:
+            key = row.get("key")
+            if key not in theme:
+                continue
+            if isinstance(row.get("hue"), int):
+                theme[key]["h"] = row["hue"]
+            if isinstance(row.get("chroma"), int):
+                theme[key]["c"] = row["chroma"]
+            if row.get("name"):
+                theme[key]["name"] = row["name"]
+            if row.get("nameEn"):
+                theme[key]["en"] = row["nameEn"]
+    return theme
+
+
+THEME = load_theme()
+
+# ترتیب نمایش در برگهٔ آرشیو — مثل ترتیب درس‌ها در صفحهٔ خانه
+ORDER = ("infectious", "surgery", "ent", "urology", "orthopedics")
 
 SETS = [
     {
@@ -59,6 +113,34 @@ SETS = [
         "lesson": "infectious",
         "page": "subject/infectious.html",
         "note": "۴۷ اسکچ‌نوت · درس ۱۲۴ تا ۳۱۵ + سل ۱۴۰۳",
+    },
+    # سه مجموعهٔ تازه — درون processall.zip هستند (اگر مستقلاً در ریشه باشند، همان‌ها مبنا می‌شوند)
+    {
+        "key": "ent",
+        "zip": ROOT / "processall.zip",
+        "member_prefix": "ent-sketchnotes-32-png (1).zip",
+        "inner_prefix": "ent",
+        "lesson": "ent",
+        "page": "subject/ent.html",
+        "note": "۳۲ اسکچ‌نوت · ۳۲ درسنامهٔ هندبوک اتولارینگولوژی",
+    },
+    {
+        "key": "surgery",
+        "zip": ROOT / "processall.zip",
+        "member_prefix": "surgery-sketchnotes-29-png (1).zip",
+        "inner_prefix": "surg",
+        "lesson": "surgery",
+        "page": "subject/surgery.html",
+        "note": "۲۹ اسکچ‌نوت · ۲۸ فصل جراحی + عوارض بارداری",
+    },
+    {
+        "key": "urology",
+        "zip": ROOT / "processall.zip",
+        "member_prefix": "urology-sketchnotes-28-png (1).zip",
+        "inner_prefix": "uro",
+        "lesson": "urology",
+        "page": "subject/urology.html",
+        "note": "۲۸ اسکچ‌نوت · ۲۸ درسنامهٔ اورولوژی سیم‌فروش",
     },
 ]
 
@@ -78,9 +160,11 @@ def norm(s: str) -> str:
 # ── استخراج عنوان درس از صفحات درس‌نامه (بدون وابستگی به کتابخانهٔ بیرونی) ────
 def page_titles() -> dict[str, dict[str, str]]:
     titles: dict[str, dict[str, str]] = {}
-    for key in ("orthopedics", "infectious"):
+    for key in THEME:
         d = CONTENT / key
         titles[key] = {}
+        if not d.is_dir():
+            continue
         for f in d.glob("*.html"):
             t = f.read_text(encoding="utf-8", errors="ignore")
             m = re.search(r"<h1[^>]*>(.*?)</h1>", t, re.S)
@@ -105,8 +189,50 @@ def inf_lesson_for(png_name: str) -> str | None:
     return f"{m.group(1)}.html" if m else None
 
 
+def ent_lesson_for(png_name: str) -> str | None:
+    """01-ent01-patient-imaging-heme.png → 01-1-0-to-1-2-patient-approach-imaging-hematology.html
+
+    اسکچ‌نوت‌های ENT با شمارهٔ ترتیب درس صفحه‌گذاری شده‌اند (ent01 … ent32) و
+    درسنامه‌ها هم با همان ترتیب در content/ent/ هستند.
+    """
+    m = re.match(r"\d+-ent(\d+)-", png_name)
+    if not m:
+        return None
+    n = int(m.group(1))
+    files = sorted(p.name for p in (CONTENT / "ent").glob("*.html"))
+    return files[n - 1] if 1 <= n <= len(files) else None
+
+
+def surgery_lesson_for(png_name: str) -> str | None:
+    """01-surg01-perioperative-care.png → 01-perioperative-care.html
+    29-surg29-gi-renal-pregnancy-complications.png → gastrointestinal-renal-and-surgical-complications.html
+    """
+    m = re.match(r"\d+-surg(\d+)-(.+)\.png$", png_name)
+    if not m:
+        return None
+    n, slug = int(m.group(1)), m.group(2)
+    candidate = f"{n:02d}-{slug}.html"
+    if (CONTENT / "surgery" / candidate).exists():
+        return candidate
+    if n == 29:
+        return "gastrointestinal-renal-and-surgical-complications.html"
+    return None
+
+
+def urology_lesson_for(png_name: str) -> str | None:
+    """01-uro01-emergencies.png → chapter-01.html ؛ 06-uro07-nonspecific-uti.png → chapter-07.html"""
+    m = re.match(r"\d+-uro(\d+)-", png_name)
+    return f"chapter-{m.group(1)}.html" if m else None
+
+
 def lesson_for(key: str, png_name: str) -> str | None:
-    return ortho_lesson_for(png_name) if key == "orthopedics" else inf_lesson_for(png_name)
+    return {
+        "orthopedics": ortho_lesson_for,
+        "infectious": inf_lesson_for,
+        "ent": ent_lesson_for,
+        "surgery": surgery_lesson_for,
+        "urology": urology_lesson_for,
+    }[key](png_name)
 
 
 def label_for(key: str, png_name: str, titles: dict[str, dict[str, str]]) -> tuple[str, str]:
@@ -122,9 +248,57 @@ def label_for(key: str, png_name: str, titles: dict[str, dict[str, str]]) -> tup
         m = re.match(r"\d+-(\d+)-", png_name)
         if m:
             return f"درس {fa(int(m.group(1)))}", title
-        if png_name.startswith(tuple(f"{i:02d}-tb" for i in range(0, 100))) or "tb-1403" in png_name:
+        if "tb-1403" in png_name:
             return "سل ۱۴۰۳", title
+    if key == "surgery":
+        m = re.match(r"\d+-surg(\d+)-", png_name)
+        if m:
+            n = int(m.group(1))
+            return ("عوارض بارداری" if n == 29 else f"فصل {fa(n)}"), title
+    if key == "urology":
+        m = re.match(r"\d+-uro(\d+)-", png_name)
+        if m:
+            return f"فصل {fa(int(m.group(1)))}", title
+    if key == "ent":
+        m = re.match(r"\d+-ent(\d+)-", png_name)
+        if m:
+            n = int(m.group(1))
+            return f"درس {fa(n)}", title
     return "—", title
+
+
+# ── فهرست تصاویر درون زیپ‌ها ─────────────────────────────────────────────────
+def zip_png_names(spec: dict) -> list[str]:
+    """نام فایل‌های PNG یک مجموعه؛ چه زیپ مستقیم باشد چه زیپی درون processall.zip."""
+    if "member_prefix" in spec:
+        outer = spec["zip"]
+        if not outer.exists():
+            return []
+        with zipfile.ZipFile(outer) as z:
+            member = next((n for n in z.namelist() if n.startswith(spec["member_prefix"])), None)
+            if member is None:
+                return []
+            import io
+
+            with zipfile.ZipFile(io.BytesIO(z.read(member))) as inner:
+                return sorted(n for n in inner.namelist() if n.lower().endswith(".png"))
+    if not spec["zip"].exists():
+        return []
+    with zipfile.ZipFile(spec["zip"]) as z:
+        return sorted(n for n in z.namelist() if n.lower().endswith(".png"))
+
+
+def read_png(spec: dict, name: str) -> bytes:
+    """بایت‌های یک PNG — بایت‌به‌بایت از همان زیپ."""
+    if "member_prefix" in spec:
+        import io
+
+        with zipfile.ZipFile(spec["zip"]) as z:
+            member = next(n for n in z.namelist() if n.startswith(spec["member_prefix"]))
+            with zipfile.ZipFile(io.BytesIO(z.read(member))) as inner:
+                return inner.read(name)
+    with zipfile.ZipFile(spec["zip"]) as z:
+        return z.read(name)
 
 
 # ── CSS اختصاصی بخش (فقط روی صفحات اسکچ‌نوت بار می‌شود) ───────────────────────
@@ -152,7 +326,7 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 .sk-hero h1{margin:10px 0 6px;font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.35}
 .sk-hero p{margin:0;color:var(--ink-3);max-width:70ch;font-size:.95rem}
 
-/* شبکهٔ کارت‌ها */
+/* شبکهٔ کارت‌ها (برگهٔ آرشیو) */
 .sk-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));padding-block:18px 8px}
 .sk-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;
   color:inherit;box-shadow:var(--sh-1);transition:transform .18s,box-shadow .18s,border-color .18s;display:flex;flex-direction:column}
@@ -181,26 +355,29 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 .sk-chip[aria-pressed="true"]{background:hsl(var(--h) var(--c) 34%);border-color:transparent;color:#fff;font-weight:700}
 .sk-count{font-size:.78rem;color:var(--ink-4);margin-inline-start:auto}
 
-/* گالری تصاویر */
+/* گالری تصاویر — خود PNG، بدون هیچ صفحهٔ واسطه */
 .sk-gallery{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));padding-block:10px 40px}
 .sk-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-1);
-  display:flex;flex-direction:column}
+  display:flex;flex-direction:column;scroll-margin-top:80px}
 .sk-item__btn{display:block;width:100%;padding:0;border:0;background:var(--surface-3);cursor:zoom-in;position:relative;line-height:0}
 .sk-item__btn img{width:100%;height:auto;display:block}
-.sk-item__btn::after{content:"⤢ بزرگ‌نمایی";position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(17,24,39,.74);color:#fff;
+.sk-item__btn::after{content:"⤢ تمام‌صفحه";position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(17,24,39,.74);color:#fff;
   font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:var(--r-full);opacity:0;transform:translateY(4px);transition:.18s;
   font-family:var(--font);line-height:1.7}
 .sk-item__btn:hover::after,.sk-item__btn:focus-visible::after{opacity:1;transform:none}
 .sk-item__cap{padding:10px 14px 12px;display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line-2)}
 .sk-item__no{flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:.74rem;font-weight:800;
   background:var(--b-100);color:hsl(var(--h) var(--c) 34%)}
-.sk-item__txt{min-width:0}
+.sk-item__txt{min-width:0;flex:1}
 .sk-item__txt b{display:block;font-size:.9rem;line-height:1.6}
 .sk-item__txt a{font-size:.74rem;color:var(--ink-3);text-decoration:none;border-bottom:1px dashed var(--line)}
 .sk-item__txt a:hover{color:hsl(var(--h) var(--c) 40%);border-color:currentColor;text-decoration:none}
+.sk-item__png{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px;font-size:.72rem}
+.sk-item__png a{color:hsl(var(--h) var(--c) 40%);font-weight:700;border:0}
+.sk-item__png code{font-size:.68rem;color:var(--ink-4);direction:ltr;unicode-bidi:embed}
 
-/* لایت‌باکس */
-.sk-lb{position:fixed;inset:0;z-index:120;background:rgba(10,14,22,.94);display:none;flex-direction:column}
+/* لایت‌باکس — زوم فقط با پینچ/دوبار-ضربه/چرخ ماوس */
+.sk-lb{position:fixed;inset:0;z-index:120;background:rgba(10,14,22,.94);display:none;flex-direction:column;touch-action:none}
 .sk-lb[open]{display:flex}
 .sk-lb__bar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff;flex-wrap:wrap}
 .sk-lb__ttl{font-size:.86rem;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -209,12 +386,11 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
   padding:6px 12px;border-radius:var(--r-full);cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .sk-lb__btn:hover{background:rgba(255,255,255,.24)}
 .sk-lb__btn[disabled]{opacity:.35;cursor:not-allowed}
-.sk-lb__stage{flex:1 1 auto;overflow:auto;display:grid;place-items:center;padding:12px;overscroll-behavior:contain}
+.sk-lb__stage{flex:1 1 auto;overflow:hidden;display:grid;place-items:center;padding:0;overscroll-behavior:contain;touch-action:none;position:relative}
 .sk-lb__stage img{max-width:none;display:block;transform-origin:center center;background:#fff;border-radius:6px;
-  box-shadow:0 24px 70px -20px rgba(0,0,0,.7);cursor:grab}
-.sk-lb__stage img.is-fit{max-width:100%;max-height:calc(100dvh - 130px);width:auto;height:auto;cursor:zoom-in}
-.sk-lb__stage.is-drag img{cursor:grabbing}
-.sk-lb__zoom{font-size:.8rem;font-variant-numeric:tabular-nums;min-width:52px;text-align:center;color:#fff}
+  box-shadow:0 24px 70px -20px rgba(0,0,0,.7);cursor:grab;touch-action:none;will-change:transform;
+  max-width:100vw;max-height:calc(100dvh - 108px);width:auto;height:auto}
+.sk-lb__stage img.is-drag{cursor:grabbing}
 .sk-lb__hint{padding:0 14px 10px;color:rgba(255,255,255,.55);font-size:.74rem;text-align:center}
 @media (max-width:620px){
   .sk-lb__hint{display:none}
@@ -230,7 +406,7 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 }
 """
 
-# ── JS گالری: جست‌وجو/فیلتر + لایت‌باکس با زوم و کشیدن ────────────────────────
+# ── JS گالری: جست‌وجو/فیلتر + لایت‌باکس با پینچ-زوم (بدون دکمهٔ زوم) ─────────
 JS = r"""
 (function () {
   'use strict';
@@ -248,8 +424,6 @@ JS = r"""
       if (fb && img.src.indexOf(fb) === -1) img.src = fb;
     });
   }
-  [].slice.call(d.querySelectorAll('img[data-fallback]')).forEach(guard);
-
   function guardMid(node) {
     if (node.__midGuarded) return;
     node.__midGuarded = true;
@@ -258,9 +432,11 @@ JS = r"""
       if (fb && node.src.indexOf(fb) === -1) node.src = fb;
     });
   }
+  [].slice.call(d.querySelectorAll('img[data-fallback]')).forEach(guard);
 
-  var items = [].slice.call(gallery.querySelectorAll('.sk-item'));
-  var single = !d.querySelector('[data-sk-gallery]');
+  /* برگهٔ آرشیو برای هر درس یک گالری دارد، پس قلم‌ها از کل سند جمع می‌شوند */
+  var items = [].slice.call(d.querySelectorAll('.sk-item'));
+  var listMode = Boolean(d.querySelector('[data-sk-section]'));
   var chips = [].slice.call(d.querySelectorAll('[data-sk-filter]'));
   var search = d.querySelector('[data-sk-search]');
   var countEl = d.querySelector('[data-sk-count]');
@@ -271,7 +447,6 @@ JS = r"""
   }
 
   function apply() {
-    if (single) { if (countEl) countEl.textContent = '۱ تصویر'; return; }
     var q = state.q.trim().toLowerCase();
     var shown = 0;
     items.forEach(function (it) {
@@ -281,6 +456,13 @@ JS = r"""
       it.hidden = !ok;
       if (ok) shown++;
     });
+    /* در حالت فهرست، سرتیتر هر درس اگر هیچ کارتی از آن نمانده پنهان می‌شود */
+    if (listMode) {
+      [].slice.call(d.querySelectorAll('[data-sk-section]')).forEach(function (sec) {
+        var any = [].slice.call(sec.querySelectorAll('.sk-item')).some(function (it) { return !it.hidden; });
+        sec.hidden = !any;
+      });
+    }
     if (countEl) countEl.textContent = faNum(shown) + ' تصویر';
   }
 
@@ -296,36 +478,53 @@ JS = r"""
   }
   apply();
 
-  /* ---------- لایت‌باکس ---------- */
-  /* صفحهٔ آرشیو (index) لایت‌باکس ندارد و فقط کارت دارد؛ در آن حالت
-     اسکریپت باید همین‌جا تمام شود، نه اینکه روی null خطا بدهد. */
+  /* ---------- لایت‌باکس (روی خود PNG؛ بدون هیچ صفحهٔ واسطه) ---------- */
   var lb = d.querySelector('[data-sk-lb]');
   if (!lb) return;
   var stage = lb.querySelector('[data-sk-stage]');
   var im = lb.querySelector('[data-sk-img]');
   var ttl = lb.querySelector('[data-sk-title]');
-  var zoomEl = lb.querySelector('[data-sk-zoom]');
   var prevBtn = lb.querySelector('[data-sk-prev]');
   var nextBtn = lb.querySelector('[data-sk-next]');
   var linkEl = lb.querySelector('[data-sk-link]');
   var idx = -1, zoom = 1, px = 0, py = 0, drag = null;
+  /* حالت پایه: تصویر در اندازهٔ «جا شدن در صفحه» است و پینچ از همان بزرگ می‌کند.
+     هیچ دکمهٔ زومی وجود ندارد — فقط پینچ دو انگشت، دوبار-ضربه و چرخ ماوس. */
+  var MIN = 1, MAX = 8;
+  var pointers = {};
+  var pinch = null;
+  var lastTap = 0;
 
   function visible() {
     return items.filter(function (i) { return !i.hidden; });
   }
-  function setZoom(z) {
-    zoom = Math.min(8, Math.max(0.5, z));
-    /* نسخهٔ اصلی (۴۰۸۰px) فقط وقتی لازم است بارگذاری می‌شود که کاربر زوم کند */
-    if (zoom > 1.02 && im.getAttribute('data-loaded') !== '1') {
-      im.setAttribute('data-loaded', '1');
-      guardMid(im);
-      im.src = im.getAttribute('data-full');
-    }
-    im.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')';
-    im.classList.toggle('is-fit', Math.abs(zoom - 1) < 0.01 && !px && !py);
-    if (zoomEl) zoomEl.textContent = Math.round(zoom * 100) + '٪';
+  function clampPan() {
+    if (zoom <= 1.01) { px = 0; py = 0; return; }
+    var ir = im.getBoundingClientRect();
+    var baseW = ir.width / zoom, baseH = ir.height / zoom;
+    var maxX = Math.max(0, (baseW * zoom - stage.clientWidth) / 2);
+    var maxY = Math.max(0, (baseH * zoom - stage.clientHeight) / 2);
+    px = Math.min(maxX, Math.max(-maxX, px));
+    py = Math.min(maxY, Math.max(-maxY, py));
   }
-  function reset() { px = 0; py = 0; setZoom(1); }
+  function paint() {
+    im.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')';
+  }
+  function setZoom(z, cx, cy) {
+    var prev = zoom;
+    zoom = Math.min(MAX, Math.max(MIN, z));
+    /* زوم حول نقطهٔ بین دو انگشت (یا نشانگر ماوس) */
+    if (cx != null && cy != null && prev !== zoom) {
+      var r = stage.getBoundingClientRect();
+      var ox = cx - r.left - r.width / 2;
+      var oy = cy - r.top - r.height / 2;
+      px = (px - ox) * (zoom / prev) + ox;
+      py = (py - oy) * (zoom / prev) + oy;
+    }
+    clampPan();
+    paint();
+  }
+  function reset() { px = 0; py = 0; zoom = 1; paint(); }
 
   function show(i) {
     var list = visible();
@@ -333,23 +532,21 @@ JS = r"""
     idx = (i + list.length) % list.length;
     var it = list[idx];
     var img = it.querySelector('img');
-    var a = it.querySelector('.sk-item__txt a');
     var t = it.querySelector('.sk-item__txt b');
-    im.setAttribute('data-full', img.getAttribute('data-full') || img.src);
-    im.setAttribute('data-fit', img.getAttribute('data-fit') || im.getAttribute('data-full'));
-    im.setAttribute('data-loaded', '0');
+    var full = img.getAttribute('data-full') || img.src;
+    im.setAttribute('data-full', full);
+    im.setAttribute('data-mid', img.getAttribute('data-fit') || full);
     guardMid(im);
-    im.src = im.getAttribute('data-fit');
+    im.src = im.getAttribute('data-mid');
     im.alt = img.alt || '';
     if (ttl) {
       var b = t ? t.textContent.replace(/\s*—\s*\d+\/\d+\s*$/, '') : '';
       ttl.textContent = b + (list.length > 1 ? ' — ' + faNum(idx + 1) + ' از ' + faNum(list.length) : '');
     }
-    if (linkEl) { linkEl.href = a ? a.href : '#'; }
+    if (linkEl) { linkEl.href = full; }
     if (prevBtn) prevBtn.hidden = prevBtn.disabled = list.length < 2;
     if (nextBtn) nextBtn.hidden = nextBtn.disabled = list.length < 2;
     reset();
-    stage.scrollTop = 0; stage.scrollLeft = 0;
   }
 
   function open(i) {
@@ -362,6 +559,7 @@ JS = r"""
     lb.removeAttribute('open');
     lb.setAttribute('aria-hidden', 'true');
     d.documentElement.style.overflow = '';
+    pointers = {}; pinch = null; drag = null;
     im.removeAttribute('src');
     var opener = items[idx];
     if (opener) opener.querySelector('.sk-item__btn').focus({ preventScroll: true });
@@ -372,56 +570,108 @@ JS = r"""
       open(visible().indexOf(it));
     });
   });
-  if (single) {
-    [].slice.call(d.querySelectorAll('[data-sk-open]')).forEach(function (b) {
-      b.addEventListener('click', function () { open(0); });
-    });
-  }
 
   lb.addEventListener('click', function (e) {
     if (e.target === lb || e.target === stage) { close(); return; }
     if (e.target.closest('[data-sk-close]')) { close(); return; }
     if (e.target.closest('[data-sk-prev]')) { show(idx - 1); return; }
     if (e.target.closest('[data-sk-next]')) { show(idx + 1); return; }
-    if (e.target.closest('[data-sk-in]')) { setZoom(zoom * 1.5); return; }
-    if (e.target.closest('[data-sk-out]')) { setZoom(zoom / 1.5); return; }
-    if (e.target.closest('[data-sk-reset]')) { reset(); return; }
   });
 
-  /* چرخ ماوس = زوم، با نگه‌داشتن نقطهٔ زیر نشانگر */
-  stage.addEventListener('wheel', function (e) {
-    e.preventDefault();
-    setZoom(zoom * (e.deltaY < 0 ? 1.12 : 1 / 1.12));
+  /* ---------- پینچ دو انگشت (Pinch to Zoom) ---------- */
+  function dist() {
+    var ids = Object.keys(pointers);
+    if (ids.length < 2) return 0;
+    var a = pointers[ids[0]], b = pointers[ids[1]];
+    return Math.hypot(a.x - b.x, a.y - b.y);
+  }
+  function center() {
+    var ids = Object.keys(pointers);
+    var a = pointers[ids[0]], b = pointers[ids[1]];
+    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+  }
+
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    try { stage.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    if (Object.keys(pointers).length === 2) {
+      drag = null;
+      var c = center();
+      pinch = { startDist: Math.max(1, dist()), startZoom: zoom };
+      im.classList.remove('is-drag');
+      e.preventDefault();
+      return;
+    }
+    if (Object.keys(pointers).length === 1) {
+      if (e.pointerType === 'mouse') {
+        var now = Date.now();
+        if (now - lastTap < 300) {
+          /* دوبار-کلیک ماوس = زوم/بازگشت — همان رفتار لمسی */
+          setZoom(zoom > 1.01 ? 1 : 2.5, e.clientX, e.clientY);
+          lastTap = 0;
+          e.preventDefault();
+          return;
+        }
+        lastTap = now;
+      }
+      if (zoom > 1.01) {
+        drag = { x: e.clientX, y: e.clientY, px: px, py: py };
+        im.classList.add('is-drag');
+      }
+    }
   }, { passive: false });
 
-  /* کشیدن تصویر بزرگ‌شده */
-  stage.addEventListener('pointerdown', function (e) {
-    if (e.target !== im || zoom <= 1.01) return;
-    drag = { x: e.clientX, y: e.clientY, px: px, py: py };
-    stage.classList.add('is-drag');
-    stage.setPointerCapture(e.pointerId);
-  });
   stage.addEventListener('pointermove', function (e) {
-    if (!drag) return;
-    px = drag.px + (e.clientX - drag.x);
-    py = drag.py + (e.clientY - drag.y);
-    setZoom(zoom);
-  });
-  stage.addEventListener('pointerup', function () {
-    drag = null;
-    stage.classList.remove('is-drag');
+    if (!(e.pointerId in pointers)) return;
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (pinch) {
+      var c = center();
+      var factor = Math.max(1, dist()) / pinch.startDist;
+      setZoom(pinch.startZoom * factor, c.x, c.y);
+      e.preventDefault();
+      return;
+    }
+    if (drag) {
+      px = drag.px + (e.clientX - drag.x);
+      py = drag.py + (e.clientY - drag.y);
+      clampPan();
+      paint();
+      e.preventDefault();
+    }
+  }, { passive: false });
+
+  function endPointer(e) {
+    delete pointers[e.pointerId];
+    if (pinch && Object.keys(pointers).length < 2) pinch = null;
+    if (Object.keys(pointers).length === 0) drag = null;
+    im.classList.toggle('is-drag', Boolean(drag));
+    if (zoom < 1.02) reset();
+  }
+  stage.addEventListener('pointerup', endPointer);
+  stage.addEventListener('pointercancel', endPointer);
+  stage.addEventListener('lostpointercapture', function (e) {
+    delete pointers[e.pointerId];
+    if (pinch && Object.keys(pointers).length < 2) pinch = null;
   });
 
-  /* دو-ضربه برای بزرگ‌نمایی، کلیدهای جهت و Esc */
-  im.addEventListener('dblclick', function () { zoom > 1.01 ? reset() : setZoom(2.2); });
+  /* چرخ ماوس/ترک‌پد = زوم، با نگه‌داشتن نقطهٔ زیر نشانگر (روی دسکتاپ) */
+  stage.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    var delta = e.ctrlKey ? e.deltaY * 2 : e.deltaY;
+    setZoom(zoom * (delta < 0 ? 1.12 : 1 / 1.12), e.clientX, e.clientY);
+  }, { passive: false });
+
+  /* دو-ضربه = زوم/بازگشت (میان‌بر لمسی و ماوس) */
+  im.addEventListener('dblclick', function (e) {
+    setZoom(zoom > 1.01 ? 1 : 2.5, e.clientX, e.clientY);
+  });
+
   d.addEventListener('keydown', function (e) {
     if (!lb.hasAttribute('open')) return;
     if (e.key === 'Escape') { close(); }
     else if (e.key === 'ArrowRight') { show(idx - 1); }
     else if (e.key === 'ArrowLeft') { show(idx + 1); }
-    else if (e.key === '+' || e.key === '=') { setZoom(zoom * 1.25); }
-    else if (e.key === '-') { setZoom(zoom / 1.25); }
-    else if (e.key === '0') { reset(); }
     else { return; }
     e.preventDefault();
   });
@@ -432,13 +682,9 @@ JS = r"""
 def shell(*, title: str, desc: str, h: int, c: int, a: int, rel: str,
           body: str, extra_head: str = "", nav_current: str = "") -> str:
     """قالب مشترک صفحه‌های بخش اسکچ‌نوت."""
-    nav = [
-        ("index.html", "همهٔ اسکچ‌نوت‌ها", "all"),
-        ("orthopedics.html", "ارتوپدی", "orthopedics"),
-        ("infectious.html", "عفونی", "infectious"),
-        ("../index.html", "درس‌نامه‌ها", "lib"),
-        ("../qbank/index.html", "بانک سؤال", "qbank"),
-    ]
+    nav = [(f"{key}.html", THEME[key]["name"], key) for key in ORDER]
+    nav.append(("../index.html", "درس‌نامه‌ها", "lib"))
+    nav.append(("../qbank/index.html", "بانک سؤال", "qbank"))
     nav_html = "".join(
         f'<a href="{hp}"{" aria-current=page" if cur == nav_current else ""}>{lbl}</a>'
         for hp, lbl, cur in nav
@@ -490,23 +736,19 @@ def shell(*, title: str, desc: str, h: int, c: int, a: int, rel: str,
 
 
 def lb_html() -> str:
-    """لایت‌باکس مشترک."""
+    """لایت‌باکس مشترک — بدون هیچ دکمهٔ زوم؛ فقط بستن/قبلی/بعدی/PNG اصلی."""
     return """
 <div class="sk-lb" data-sk-lb role="dialog" aria-modal="true" aria-label="نمایش تمام‌صفحهٔ اسکچ‌نوت" aria-hidden="true">
   <div class="sk-lb__bar">
     <button type="button" class="sk-lb__btn" data-sk-close aria-label="بستن (Esc)">✕ بستن</button>
     <span class="sk-lb__ttl" data-sk-title></span>
     <span class="sk-lb__sp"></span>
-    <button type="button" class="sk-lb__btn" data-sk-out aria-label="کوچک‌تر">−</button>
-    <span class="sk-lb__zoom" data-sk-zoom>۱۰۰٪</span>
-    <button type="button" class="sk-lb__btn" data-sk-in aria-label="بزرگ‌تر">+</button>
-    <button type="button" class="sk-lb__btn" data-sk-reset>اندازهٔ صفحه</button>
     <button type="button" class="sk-lb__btn" data-sk-prev aria-label="تصویر قبلی">‹</button>
     <button type="button" class="sk-lb__btn" data-sk-next aria-label="تصویر بعدی">›</button>
-    <a class="sk-lb__btn" data-sk-link href="#" target="_blank" rel="noopener">فایل اصلی ↗</a>
+    <a class="sk-lb__btn" data-sk-link href="#" target="_blank" rel="noopener">PNG اصلی ↗</a>
   </div>
   <div class="sk-lb__stage" data-sk-stage><img data-sk-img alt=""></div>
-  <p class="sk-lb__hint">چرخ ماوس یا + و − برای زوم · کشیدن تصویر برای جابه‌جایی · کلیدهای ← → برای تصویر بعد/قبل · Esc برای بستن</p>
+  <p class="sk-lb__hint">بزرگ‌نمایی با پینچ دو انگشت (یا چرخ ماوس/دوبار-ضربه) · تک‌انگشتی برای جابه‌جایی وقتی زوم شده · ← → تصویر قبل/بعد · Esc بستن</p>
 </div>
 """
 
@@ -516,8 +758,7 @@ def collect(titles) -> list[dict]:
     for s in SETS:
         key = s["key"]
         th = THEME[key]
-        with zipfile.ZipFile(s["zip"]) as z:
-            names = sorted(n for n in z.namelist() if n.lower().endswith(".png"))
+        names = zip_png_names(s)
         for n in names:
             lesson = lesson_for(key, n)
             kicker, title = label_for(key, n, titles)
@@ -531,7 +772,7 @@ def collect(titles) -> list[dict]:
                     w, hgt = struct.unpack(">II", head[16:24])
             out.append({
                 "w": w, "h": hgt,
-                "key": key, "zip": s["zip"], "name": n, "dest": dest,
+                "key": key, "spec": s, "name": n, "dest": dest,
                 "lesson": lesson, "kicker": kicker, "title": title,
                 "theme": th, "set": s,
             })
@@ -544,85 +785,82 @@ def search_blob(rec: dict, titles) -> str:
     return norm(" ".join(parts))
 
 
-def make_thumbs(records: list[dict]) -> None:
-    """بندانگشتی ۶۰۰px برای کارت‌ها.
-
-    کارت‌ها نباید PNG ۴۰۸۰ پیکسلی را دانلود کنند؛ همان تصویر با عرض ۷۲۰ و
-    کیفیت ۷۸ حدود ۶۰–۹۰ کیلوبایت می‌شود و ظاهر کارت هم تمیز می‌ماند.
-    تصویر اصلی در گالری و لایت‌باکس دست‌نخورده می‌ماند.
-    """
+def _imagemagick() -> list[str] | None:
     if shutil.which("magick"):
-        conv = ["magick"]
-    elif shutil.which("convert"):
-        conv = ["convert"]
-    else:
+        return ["magick"]
+    if shutil.which("convert"):
+        return ["convert"]
+    return None
+
+
+def make_thumbs(records: list[dict]) -> None:
+    """بندانگشتی ۶۰۰px برای کارت‌ها و نسخهٔ میانی ۱۶۰۰px برای پیش‌نمایش.
+
+    PNG اصلی (۴۰۸۰px) دست‌نخورده می‌ماند و همان چیزی است که لینک مستقیم و
+    «PNG اصلی» در لایت‌باکس باز می‌کنند؛ مشتق‌ها فقط برای سبک‌ماندن کارت‌ها و
+    بارگذاری اولیهٔ لایت‌باکس‌اند.
+    """
+    conv = _imagemagick()
+    if not conv:
         print("! ImageMagick نیست — بندانگشتی ساخته نشد (کارت‌ها از تصویر اصلی استفاده می‌کنند)")
         return
 
-    made = 0
+    made = mid_made = 0
     for r in records:
         th_dir = THUMB / r["key"]
         th_dir.mkdir(parents=True, exist_ok=True)
         out = th_dir / (r["name"][:-4] + ".jpg")
         if out.exists() and out.stat().st_mtime >= r["dest"].stat().st_mtime:
             r["thumb"] = out
-            continue
-        cmd = conv + [str(r["dest"]), "-resize", "600x", "-strip",
-                      "-sampling-factor", "4:2:0", "-interlace", "JPEG",
-                      "-quality", "72", str(out)]
-        if subprocess.run(cmd, capture_output=True).returncode != 0:
-            r["thumb"] = None
         else:
-            r["thumb"] = out
-            made += 1
-    mid_made = 0
-    for r in records:
+            cmd = conv + [str(r["dest"]), "-resize", "600x", "-strip",
+                          "-sampling-factor", "4:2:0", "-interlace", "JPEG",
+                          "-quality", "72", str(out)]
+            if subprocess.run(cmd, capture_output=True).returncode != 0:
+                r["thumb"] = None
+            else:
+                r["thumb"] = out
+                made += 1
+
         mid_dir = MID / r["key"]
         mid_dir.mkdir(parents=True, exist_ok=True)
-        out = mid_dir / (r["name"][:-4] + ".webp")
-        if out.exists() and out.stat().st_mtime >= r["dest"].stat().st_mtime:
-            r["mid"] = out
-            continue
-        cmd = conv + [str(r["dest"]), "-resize", "1600x", "-strip", "-quality", "78", str(out)]
-        if subprocess.run(cmd, capture_output=True).returncode != 0 or not out.exists():
-            r["mid"] = None
+        mout = mid_dir / (r["name"][:-4] + ".webp")
+        if mout.exists() and mout.stat().st_mtime >= r["dest"].stat().st_mtime:
+            r["mid"] = mout
         else:
-            r["mid"] = out
-            mid_made += 1
+            cmd = conv + [str(r["dest"]), "-resize", "1600x", "-strip", "-quality", "78", str(mout)]
+            if subprocess.run(cmd, capture_output=True).returncode != 0 or not mout.exists():
+                r["mid"] = None
+            else:
+                r["mid"] = mout
+                mid_made += 1
     print(f"✓ {made} بندانگشتی ۶۰۰px و {mid_made} نسخهٔ میانی ۱۶۰۰px")
 
 
 def mid_rel(r: dict) -> str:
-    """نسخهٔ میانی برای نمای تمام‌صفحه؛ اگر نبود، تصویر اصلی."""
-    if r.get("mid"):
+    """نسخهٔ میانی برای پیش‌نمایش داخل لایت‌باکس؛ اگر نبود، تصویر اصلی."""
+    if r.get("mid") and Path(r["mid"]).exists():
         return f"mid/{r['key']}/{r['name'][:-4]}.webp"
     return f"img/{r['key']}/{r['name']}"
 
 
 def fallback_attr(r: dict) -> str:
-    """نشانی پشتیبان: اگر مشتق در دسترس نبود، PNG اصلی بارگذاری شود.
-
-    این لایه عمداً اضافه شده است: اگر روزی بیلد مشتق‌ها اجرا نشود یا فایلی
-    از دست برود، کاربر به‌جای آیکون شکسته همان PNG اصلی را می‌بیند.
-    """
+    """نشانی پشتیبان: اگر مشتق در دسترس نبود، PNG اصلی بارگذاری شود."""
     return f' data-fallback="img/{r["key"]}/{r["name"]}"'
 
 
 def thumb_rel(r: dict) -> str:
     """مسیر نسبی بندانگشتی برای کارت؛ اگر نبود، تصویر اصلی."""
-    if r.get("thumb"):
+    if r.get("thumb") and Path(r["thumb"]).exists():
         return f"thumb/{r['key']}/{r['name'][:-4]}.jpg"
     return f"img/{r['key']}/{r['name']}"
 
 
-def write_pages(records: list[dict], titles) -> None:
-    # ── صفحهٔ هر درس ─────────────────────────────────────────────────────────
-    for key, th in THEME.items():
-        recs = [r for r in records if r["key"] == key]
-        cards = []
-        for i, r in enumerate(recs, 1):
-            rel_img = f"img/{key}/{r['name']}"
-            cards.append(f"""      <figure class="sk-item" data-group="{th['name']}" data-search="{html.escape(search_blob(r, titles))}">
+def item_html(r: dict, i: int, titles) -> str:
+    """یک قلم گالری — خود PNG، بدون هیچ صفحهٔ واسطه."""
+    key = r["key"]
+    rel_img = f"img/{key}/{r['name']}"
+    return f"""      <figure class="sk-item" id="{r['name'][:-4]}" data-group="{key}" data-search="{html.escape(search_blob(r, titles))}">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: {html.escape(r['title'])}">
           <img src="{thumb_rel(r)}"{fallback_attr(r)} data-fit="{mid_rel(r)}" data-mid-fallback="{rel_img}" data-full="{rel_img}" alt="{html.escape(r['kicker'] + ' — ' + r['title'])}" width="{r['w']}" height="{r['h']}" loading="lazy" decoding="async">
         </button>
@@ -630,31 +868,37 @@ def write_pages(records: list[dict], titles) -> None:
           <span class="sk-item__no">{fa(i)}</span>
           <span class="sk-item__txt">
             <b>{html.escape(r['title'])}</b>
-            <a href="../{key}/{r['lesson']}">{r['kicker']} · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="{rel_img}" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>{html.escape(rel_img)}</code>
+            </span>
           </span>
         </figcaption>
-      </figure>""")
+      </figure>"""
 
-        mini = []
-        for i, r in enumerate(recs, 1):
-            mini.append(f"""      <a class="sk-card" href="{r['name'].replace('.png', '')}.html">
-        <span class="sk-card__thumb"><img src="{thumb_rel(r)}"{fallback_attr(r)} alt="" width="600" height="450" loading="lazy" decoding="async"><span class="sk-card__badge">{r['kicker']}</span></span>
-        <span class="sk-card__body"><span class="sk-card__title">{html.escape(r['title'])}</span>
-          <span class="sk-card__foot"><span>{fa(i)} از {fa(len(recs))}</span><span>بزرگ‌نمایی ←</span></span></span>
-      </a>""")
 
+def write_pages(records: list[dict], titles) -> None:
+    # ── صفحهٔ هر درس ─────────────────────────────────────────────────────────
+    for key in ORDER:
+        th = THEME[key]
+        recs = [r for r in records if r["key"] == key]
+        cards = [item_html(r, i, titles) for i, r in enumerate(recs, 1)]
+        chips = "".join(
+            f'<button class="sk-chip" type="button" data-sk-filter="{k}" aria-pressed="{"true" if k == key else "false"}">{THEME[k]["name"]}</button>'
+            for k in ORDER
+        )
         body = f"""
 <section class="wrap sk-hero">
   <span class="eyebrow">{th['name']} · {th['en']}</span>
   <h1>اسکچ‌نوت‌های {th['name']}</h1>
-  <p>{fa(len(recs))} خلاصهٔ تصویری فارسی، به ترتیب فصل/درس. هر تصویر در اندازهٔ اصلی خودش (۴۰۸۰ پیکسل) ذخیره شده است؛
-     برای خواندن ریزه‌کاری‌ها روی تصویر بزنید تا تمام‌صفحه باز شود و با زوم یا کشیدن، جزئیات را ببینید.
-     کنار هر تصویر، پیوند به درسنامهٔ تشریحی همان مبحث هست.</p>
+  <p>{fa(len(recs))} خلاصهٔ تصویری فارسی، به ترتیب فصل/درس. هر تصویر در اندازهٔ اصلی خودش (حدود ۴۰۸۰ پیکسل) با فرمت PNG ذخیره شده است؛
+     روی تصویر بزنید تا تمام‌صفحه باز شود و با پینچ دو انگشت بزرگ/کوچک کنید. لینک «PNG اصلی» فایل خام را در تبِ تازه باز می‌کند.</p>
   <div class="sk-tools">
     <label class="sk-search">
       <input type="search" data-sk-search placeholder="جست‌وجو در عنوان‌ها…" aria-label="جست‌وجو در اسکچ‌نوت‌ها">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     </label>
+    {chips}
     <span class="sk-count" data-sk-count>{fa(len(recs))} تصویر</span>
   </div>
 </section>
@@ -666,184 +910,216 @@ def write_pages(records: list[dict], titles) -> None:
 </section>
 {lb_html()}
 """
-        p = OUT / f"{key}.html"
-        p.write_text(shell(
+        (OUT / f"{key}.html").write_text(shell(
             title=f"اسکچ‌نوت‌های {th['name']} — کتابخانهٔ مدیکال",
-            desc=f"{len(recs)} خلاصهٔ تصویری دست‌نویس فارسی از {th['name']}، با بزرگ‌نمایی تمام‌صفحه و پیوند به درسنامهٔ هر مبحث.",
+            desc=f"{len(recs)} خلاصهٔ تصویری دست‌نویس فارسی از {th['name']}؛ هر تصویر PNG مستقیم با پینچ-زوم تمام‌صفحه.",
             h=th["h"], c=th["c"], a=th["a"], rel="../", body=body, nav_current=key,
         ), encoding="utf-8")
 
-    # ── برگهٔ آرشیو ─────────────────────────────────────────────────────────
+    # ── برگهٔ آرشیو ─── فهرست همهٔ تصاویر، هر کارت → خود PNG (بدون صفحهٔ واسطه)
+    #
+    # این برگه «فهرست» است، نه گالری: کارت‌ها همان PNG را در تبِ تازه باز می‌کنند
+    # (Planner هم همین را می‌خواهد)؛ لایت‌باکسِ پینچ-زوم هم دارد تا بدون ترک
+    # صفحه، بزرگ‌نمایی ممکن باشد. ترتیب کارت‌ها = ترتیب ORDER (همان ترتیب درس‌ها).
     total = len(records)
-    blocks = []
-    for key, th in THEME.items():
+    per_set = {k: len([r for r in records if r["key"] == k]) for k in ORDER if records}
+    sections = []
+    for key in ORDER:
         recs = [r for r in records if r["key"] == key]
-        jump = "\n".join(
-            f'        <a class="sk-chip" href="{key}.html#{r["name"][:-4]}">{fa(i)}. {html.escape(r["title"])}</a>'
-            for i, r in enumerate(recs, 1)
-        )
-        blocks.append(f"""
-  <section class="wrap" id="{key}">
+        if not recs:
+            continue
+        th = THEME[key]
+        cards = [item_html(r, i, titles) for i, r in enumerate(recs, 1)]
+        sections.append(f"""
+  <section class="wrap" id="{key}" data-sk-section style="--h:{th['h']};--c:{th['c']}">
     <div class="sec-title" style="margin-top:26px">
       <div><span class="eyebrow">{th['en']}</span><h2>اسکچ‌نوت‌های {th['name']}</h2>
-      <p>{fa(len(recs))} تصویر · {th['name']} · پیوند به درسنامهٔ تشریحی هر مبحث</p></div>
-      <a class="btn btn--brand" href="{key}.html">دیدن گالری ←</a>
+      <p>{fa(len(recs))} تصویر PNG · پیوند به گالری درس و درسنامهٔ هر مبحث</p></div>
+      <a class="btn btn--brand" href="{key}.html">گالری {th['name']} ←</a>
     </div>
-    <div class="sk-grid">
-{chr(10).join(mini_cards(recs, key, th))}
+    <div class="sk-gallery" data-sk-gallery>
+{chr(10).join(cards)}
     </div>
   </section>""")
 
+    parts = "".join(
+        f'<a class="qpart" href="#{k}">{THEME[k]["name"]} — {fa(per_set[k])} اسکچ‌نوت<b>{fa(per_set[k])}</b></a>'
+        for k in ORDER if per_set.get(k)
+    )
     body = f"""
 <section class="wrap sk-hero">
-  <span class="eyebrow">بخش مستقل · جدا از درسنامه‌ها</span>
+  <span class="eyebrow">بخش مستقل · جدا از درس‌نامه‌ها</span>
   <h1>کتابخانهٔ اسکچ‌نوت</h1>
-  <p>{fa(total)} خلاصهٔ تصویری دست‌نویس در ۲ درس ({fa(len([r for r in records if r['key'] == 'orthopedics']))} ارتوپدی و
-     {fa(len([r for r in records if r['key'] == 'infectious']))} عفونی). این بخش از درس‌نامه‌ها جدا نگه داشته شده و فقط تصویر است؛
-     هر کارت را بزنید تا گالری آن درس باز شود. تصاویر در اندازهٔ اصلی (۴۰۸۰ پیکسل) و با بزرگ‌نمایی تمام‌صفحه ذخیره شده‌اند.</p>
+  <p>{fa(total)} خلاصهٔ تصویری دست‌نویس در {fa(len(per_set))} درس ({'، '.join(THEME[k]['name'] for k in ORDER if per_set.get(k))}).
+     هر فایل PNG در اندازهٔ اصلی (حدود ۴۰۸۰ پیکسل) است؛ هر کارت مستقیم همان PNG را باز می‌کند و داخل همین صفحه هم
+     با پینچ دو انگشت تمام‌صفحه بزرگ می‌شود. هیچ صفحهٔ HTML واسطه‌ای برای تصاویر وجود ندارد.</p>
   <div class="sk-tools">
-    <a class="btn btn--brand" href="orthopedics.html">ارتوپدی — {fa(len([r for r in records if r['key'] == 'orthopedics']))} تصویر</a>
-    <a class="btn btn--ghost" href="infectious.html">عفونی — {fa(len([r for r in records if r['key'] == 'infectious']))} تصویر</a>
-    <span class="sk-count">مجموع {fa(total)} تصویر</span>
+    <label class="sk-search">
+      <input type="search" data-sk-search placeholder="جست‌وجو در همهٔ اسکچ‌نوت‌ها…" aria-label="جست‌وجو در اسکچ‌نوت‌ها">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </label>
+    <button class="sk-chip" type="button" data-sk-filter="all" aria-pressed="true">همه</button>
+    {"".join(f'<button class="sk-chip" type="button" data-sk-filter="{k}" aria-pressed="false">{THEME[k]["name"]}</button>' for k in ORDER if per_set.get(k))}
+    <span class="sk-count" data-sk-count>مجموع {fa(total)} تصویر</span>
   </div>
+  <div class="sk-tools" style="padding-top:0">{parts}</div>
 </section>
-{''.join(blocks)}
+{''.join(sections)}
+{lb_html()}
 """
     (OUT / "index.html").write_text(shell(
         title="کتابخانهٔ اسکچ‌نوت — خلاصه‌های تصویری",
-        desc=f"{total} خلاصهٔ تصویری دست‌نویس فارسی از ارتوپدی و عفونی، در اندازهٔ اصلی، با بزرگ‌نمایی تمام‌صفحه.",
+        desc=f"{total} خلاصهٔ تصویری دست‌نویس فارسی در {len(per_set)} درس؛ فایل‌های PNG مستقیم با پینچ-زوم.",
         h=262, c=44, a=24, rel="../", body=body, nav_current="all",
     ), encoding="utf-8")
 
 
-def write_per_image_pages(records: list[dict]) -> None:
-    """برای هر اسکچ‌نوت یک صفحهٔ مستقل: تصویر تمام‌عرض + لایت‌باکس + پیوند درسنامه."""
-    for r in records:
-        th = r["theme"]
-        key = r["key"]
-        rel_img = f"img/{key}/{r['name']}"
-        body = f"""
-<section class="wrap sk-hero">
-  <nav aria-label="مسیر" style="font-size:.8rem;color:var(--ink-3);margin-bottom:10px">
-    <a href="index.html">اسکچ‌نوت‌ها</a> › <a href="{key}.html">{th['name']}</a> › {r['kicker']}
-  </nav>
-  <span class="eyebrow">{th['name']} · {r['kicker']}</span>
-  <h1>{html.escape(r['title'])}</h1>
-  <p>اسکچ‌نوت دست‌نویس، اندازهٔ اصلی ۴۰۸۰ پیکسل. روی تصویر بزنید تا تمام‌صفحه باز شود؛
-     برای جزئیات از زوم (چرخ ماوس یا دکمه‌های + و −) استفاده کنید.
-     <a href="../{key}/{r['lesson']}">درسنامهٔ تشریحی همین مبحث ↗</a></p>
-</section>
-<section class="wrap" style="padding-bottom:40px">
-  <figure class="sk-item" style="margin:0">
-    <button type="button" class="sk-item__btn" data-sk-open aria-label="بزرگ‌نمایی تمام‌صفحه">
-      <img src="{rel_img}" data-fit="{mid_rel(r)}" data-mid-fallback="{rel_img}" data-full="{rel_img}" alt="{html.escape(r['kicker'] + ' — ' + r['title'])}" width="{r['w']}" height="{r['h']}" decoding="async">
-    </button>
-    <figcaption class="sk-item__cap">
-      <span class="sk-item__no">✎</span>
-      <span class="sk-item__txt"><b>{html.escape(r['kicker'])} — {html.escape(r['title'])}</b>
-        <a href="../{key}/{r['lesson']}">درسنامهٔ کامل ↗</a></span>
-    </figcaption>
-  </figure>
-  <div class="sk-tools" style="padding-top:18px">
-    <a class="btn btn--brand" href="{key}.html">بازگشت به گالری {th['name']}</a>
-    <a class="btn btn--ghost" href="index.html">همهٔ اسکچ‌نوت‌ها</a>
-  </div>
-</section>
-{lb_html()}"""
-        # ترتیب تصاویر همان درس برای کلیدهای ←/→
-        same = [x for x in records if x["key"] == key]
-        p = OUT / f"{r['name'][:-4]}.html"
-        p.write_text(shell(
-            title=f"{r['title']} — اسکچ‌نوت {th['name']}",
-            desc=f"اسکچ‌نوت دست‌نویس {r['kicker']} {th['name']}: {r['title']} — اندازهٔ اصلی با بزرگ‌نمایی.",
-            h=th["h"], c=th["c"], a=th["a"], rel="../", body=body,
-        ), encoding="utf-8")
-        r["page"] = p.name
-
-
 # ── پیوند دادن بخش به درگاه کتابخانه (idempotent) ────────────────────────────
 PORTAL_HOME = CONTENT / "index.html"
-PORTAL_SUBJECTS = {"orthopedics": 20, "infectious": 47}
 
 
-def patch_portal() -> list[str]:
-    """لینک بخش اسکچ‌نوت را در صفحهٔ خانه و دو صفحهٔ درس اضافه می‌کند (تکرارپذیر)."""
+def portal_block(records: list[dict]) -> str:
+    per_set = {k: len([r for r in records if r["key"] == k]) for k in ORDER}
+    total = len(records)
+    parts = "".join(
+        f'<a class="qpart" href="sketches/{k}.html">{THEME[k]["name"]} — {fa(per_set[k])} اسکچ‌نوت<b>{fa(per_set[k])}</b></a>'
+        for k in ORDER if per_set[k]
+    )
+    parts += f'<a class="qpart" href="sketches/index.html">همهٔ اسکچ‌نوت‌ها<b>{fa(total)}</b></a>'
+    return (
+        '<div class="qband">\n      <div>\n'
+        '        <div class="qband__title"><span class="ico"><svg class="uicon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5c3-1.5 6-1.5 8.5.5 2.5-2 5.5-2 8.5-.5v11c-3-1.5-6-1.5-8.5.5-2.5-2-5.5-2-8.5-.5Z"/><path d="M12 7v11.5"/></svg></span>'
+        '<h2>کتابخانهٔ اسکچ‌نوت</h2></div>\n'
+        f'        <p>{fa(total)} خلاصهٔ تصویری دست‌نویس در {fa(len([k for k in ORDER if per_set[k]]))} درس، جدا از درس‌نامه‌ها. '
+        'هر فایل PNG در اندازهٔ اصلی (حدود ۴۰۸۰ پیکسل) و مستقیم — با بزرگ‌نمایی پینچ دو انگشت.</p>\n'
+        f'        <div class="qband__parts">{parts}</div>\n'
+        '      </div>\n      <div class="qband__act">\n'
+        '        <a class="btn btn--brand" href="sketches/index.html">ورود به اسکچ‌نوت‌ها</a>\n'
+        f'        <span class="muted" style="font-size:.72rem;text-align:center">{fa(total)} تصویر · {fa(len([k for k in ORDER if per_set[k]]))} درس</span>\n'
+        '      </div>\n    </div>\n    '
+    )
+
+
+SKETCH_BAR_RE = re.compile(
+    r'<section class="wrap" style="padding-block:8px 4px">\s*'
+    r'<div class="card" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 18px">\s*'
+    r'<span class="ico"[^>]*>✎</span>\s*'
+    r'<div style="flex:1 1 260px;min-width:0">\s*'
+    r'<h2[^>]*>اسکچ‌نوت‌های این درس</h2>.*?</section>',
+    re.S,
+)
+
+
+def sketch_bar(key: str, n: int) -> str:
+    """نوار یکسان «اسکچ‌نوت‌های این درس» برای صفحهٔ هر درس (idempotent)."""
+    return (
+        '<section class="wrap" style="padding-block:8px 4px">\n'
+        '  <div class="card" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 18px">\n'
+        '    <span class="ico" aria-hidden="true" style="font-size:1.3rem">✎</span>\n'
+        '    <div style="flex:1 1 260px;min-width:0">\n'
+        '      <h2 style="margin:0 0 4px;font-size:1rem">اسکچ‌نوت‌های این درس</h2>\n'
+        f'      <p style="margin:0;color:var(--ink-3);font-size:.86rem">{fa(n)} اسکچ‌نوت تصویری PNG در اندازهٔ اصلی، با بزرگ‌نمایی پینچ دو انگشت — بخشی جدا از درس‌نامه‌ها.</p>\n'
+        '    </div>\n'
+        f'    <a class="btn btn--brand" href="../sketches/{key}.html">دیدن اسکچ‌نوت‌ها ←</a>\n'
+        '  </div>\n'
+        '</section>\n'
+    )
+
+
+def patch_portal(records: list[dict]) -> list[str]:
+    """بلوک اسکچ‌نوتِ صفحهٔ خانه و نوار هر صفحهٔ درس را idempotent به‌روز می‌کند."""
     changed = []
-
     if PORTAL_HOME.exists():
         h = PORTAL_HOME.read_text(encoding="utf-8")
         orig = h
-        if 'href="sketches/index.html">اسکچ‌نوت<' not in h:
-            anchor = '<a href="qbank/index.html">بانک سؤال</a>'
+        block = portal_block(records)
+        start = h.find('<div class="qband__title">')
+        while start != -1:
+            # فقط بلوکی که عنوانش «کتابخانهٔ اسکچ‌نوت» است
+            head = h[start:start + 900]
+            if "کتابخانهٔ اسکچ‌نوت" in head:
+                qstart = h.rfind('<div class="qband">', 0, start)
+                qend = h.find('<div class="qband">', start)
+                if qstart != -1 and qend != -1:
+                    h = h[:qstart] + block + h[qend:]
+                break
+            start = h.find('<div class="qband__title">', start + 1)
+        else:
+            anchor = '<div class="qband">'
             if anchor in h:
-                h = h.replace(anchor, anchor + '\n      <a href="sketches/index.html">اسکچ‌نوت</a>', 1)
-        if "کتابخانهٔ اسکچ‌نوت</h2>" not in h:
-            qband = '<div class="qband">\n      <div>\n        <div class="qband__title">'
-            if qband in h:
-                block = (
-                    '<div class="qband">\n      <div>\n'
-                    '        <div class="qband__title"><span class="ico"><svg class="uicon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5c3-1.5 6-1.5 8.5.5 2.5-2 5.5-2 8.5-.5v11c-3-1.5-6-1.5-8.5.5-2.5-2-5.5-2-8.5-.5Z"/><path d="M12 7v11.5"/></svg></span>'
-                    '<h2>کتابخانهٔ اسکچ‌نوت</h2></div>\n'
-                    '        <p>۶۷ خلاصهٔ تصویری دست‌نویس از ارتوپدی و عفونی، جدا از درس‌نامه‌ها. '
-                    'تصاویر در اندازهٔ اصلی (۴۰۸۰ پیکسل) با بزرگ‌نمایی تمام‌صفحه.</p>\n'
-                    '        <div class="qband__parts">'
-                    '<a class="qpart" href="sketches/orthopedics.html">ارتوپدی — ۲۰ اسکچ‌نوت<b>۲۰</b></a>'
-                    '<a class="qpart" href="sketches/infectious.html">عفونی — ۴۷ اسکچ‌نوت<b>۴۷</b></a>'
-                    '<a class="qpart" href="sketches/index.html">همهٔ اسکچ‌نوت‌ها<b>۶۷</b></a></div>\n'
-                    '      </div>\n      <div class="qband__act">\n'
-                    '        <a class="btn btn--brand" href="sketches/index.html">ورود به اسکچ‌نوت‌ها</a>\n'
-                    '        <span class="muted" style="font-size:.72rem;text-align:center">۶۷ تصویر · ۲ درس</span>\n'
-                    '      </div>\n    </div>\n    '
-                )
-                h = h.replace(qband, block + qband, 1)
+                h = h.replace(anchor, block + h[h.find(anchor):], 1)
         if h != orig:
             PORTAL_HOME.write_text(h, encoding="utf-8")
             changed.append("content/index.html")
 
-    for key, n in PORTAL_SUBJECTS.items():
+    # نوار «اسکچ‌نوت‌های این درس» در صفحهٔ هر درس — با شمار و پیوند تازه
+    for s in SETS:
+        key = s["key"]
         p = CONTENT / "subject" / f"{key}.html"
         if not p.exists():
             continue
+        n = len([r for r in records if r["key"] == key])
+        if not n:
+            continue
         h = p.read_text(encoding="utf-8")
-        if "اسکچ‌نوت‌های این درس</h2>" in h:
-            continue
-        m = re.search(r"<h2>بانک سؤال این درس</h2>", h)
-        if not m:
-            continue
-        start = h.rfind("<section", 0, m.start())
-        if start < 0:
-            start = m.start()
-        block = (
-            '<section class="wrap" style="padding-block:8px 4px">\n'
-            '  <div class="card" style="display:flex;gap:16px;align-items:center;flex-wrap:wrap;padding:16px 18px">\n'
-            '    <span class="ico" aria-hidden="true" style="font-size:1.3rem">✎</span>\n'
-            '    <div style="flex:1 1 260px;min-width:0">\n'
-            '      <h2 style="margin:0 0 4px;font-size:1rem">اسکچ‌نوت‌های این درس</h2>\n'
-            f'      <p style="margin:0;color:var(--ink-3);font-size:.86rem">{fa(n)} اسکچ‌نوت تصویری در اندازهٔ اصلی با بزرگ‌نمایی تمام‌صفحه — بخشی جدا از درس‌نامه‌ها.</p>\n'
-            '    </div>\n'
-            f'    <a class="btn btn--brand" href="../sketches/{key}.html">دیدن اسکچ‌نوت‌ها ←</a>\n'
-            '  </div>\n'
-            '</section>\n'
-        )
-        p.write_text(h[:start] + block + h[start:], encoding="utf-8")
-        changed.append(f"content/subject/{key}.html")
-
+        orig = h
+        block = sketch_bar(key, n)
+        if SKETCH_BAR_RE.search(h):
+            # بلوکِ بیلد قبلی را عیناً با بلوک تازه عوض کن (تکرارپذیر، بدون دوباره‌کاری)
+            h = SKETCH_BAR_RE.sub(lambda m: block, h, count=1)
+        else:
+            m = re.search(r"<h2>بانک سؤال این درس</h2>", h)
+            start = h.rfind("<section", 0, m.start()) if m else -1
+            if start < 0:
+                # بعضی صفحه‌ها (مثل ENT) بلوک بانک سؤال ندارند؛ نوار اسکچ‌نوت
+                # درست قبل از فوتر/اسکریپت پایانی می‌نشیند.
+                anchor = h.find('<footer')
+                start = anchor if anchor != -1 else h.rfind('</main>')
+            if start >= 0:
+                h = h[:start] + block + h[start:]
+        if h != orig:
+            p.write_text(h, encoding="utf-8")
+            changed.append(f"content/subject/{key}.html")
     return changed
 
 
-def mini_cards(recs, key, th) -> list[str]:
-    out = []
-    for i, r in enumerate(recs, 1):
-        out.append(f"""      <a class="sk-card" href="{key}.html#{r['name'][:-4]}">
-        <span class="sk-card__thumb"><img src="{thumb_rel(r)}"{fallback_attr(r)} alt="" width="600" height="450" loading="lazy" decoding="async"><span class="sk-card__badge">{r['kicker']}</span></span>
-        <span class="sk-card__body"><span class="sk-card__title">{html.escape(r['title'])}</span>
-          <span class="sk-card__foot"><span>{fa(i)} از {fa(len(recs))}</span><span>گالری ←</span></span></span>
-      </a>""")
-    return out
+def clean_legacy(records: list[dict]) -> list[str]:
+    """پاک‌سازی آثار نسخهٔ قبلی: صفحهٔ تک‌تصویرِ هر اسکچ‌نوت و مجموعه‌های حذف‌شده.
+
+    نسخهٔ قدیمی برای هر PNG یک فایل HTML هم‌نام می‌ساخت (مثل
+    01-124-approach-infectious-disease.html) و برگهٔ آرشیو را به آن‌ها وصل می‌کرد.
+    این صفحه‌ها باید بروند تا هیچ صفحهٔ واسطه‌ای باقی نماند. فایل PNG دست‌نخورده
+    می‌ماند.
+    """
+    removed: list[str] = []
+    keep_pages = {f"{k}.html" for k in ORDER} | {"index.html"}
+    names = {r["name"][:-4] for r in records}
+    for f in sorted(OUT.glob("*.html")):
+        if f.name in keep_pages:
+            continue
+        if f.stem in names:
+            f.unlink()
+            removed.append(f"content/sketches/{f.name}")
+    # پوشهٔ مجموعه‌هایی که دیگر در SETS نیستند (اگر PNG‌ای نداشته باشند)
+    for base in (IMG, THUMB, MID):
+        if not base.is_dir():
+            continue
+        for d in sorted(base.iterdir()):
+            if not d.is_dir() or d.name in THEME:
+                continue
+            if any(d.iterdir()):
+                continue
+            d.rmdir()
+            removed.append(str(d.relative_to(ROOT)))
+    return removed
 
 
 def main() -> int:
     check = "--check" in sys.argv
+    # رنگ/نام درس‌ها از manifest خوانده می‌شود؛ در حالت --check هم باید تازه باشد
+    global THEME
+    THEME = load_theme()
+    thumbs_only = "--thumbs-only" in sys.argv
     titles = page_titles()
     OUT.mkdir(parents=True, exist_ok=True)
     IMG.mkdir(parents=True, exist_ok=True)
@@ -863,55 +1139,86 @@ def main() -> int:
         print(f"✓ {len(records)} اسکچ‌نوت، همه با درسنامهٔ متناظر جفت شدند.")
         return 0
 
-    # استخراج تصاویر (اندازهٔ اصلی، بایت‌به‌بایت)
+    # استخراج تصاویر (اندازهٔ اصلی، بایت‌به‌بایت) — فقط اگر نبودند یا عوض شده‌اند
+    extracted = 0
     for r in records:
         if not r["dest"].exists():
-            with zipfile.ZipFile(r["zip"]) as z:
-                r["dest"].write_bytes(z.read(r["name"]))
+            r["dest"].write_bytes(read_png(r["spec"], r["name"]))
+            head = r["dest"].read_bytes()[:26]
+            if head[:8] == b"\x89PNG\r\n\x1a\n":
+                r["w"], r["h"] = struct.unpack(">II", head[16:24])
+            extracted += 1
 
     make_thumbs(records)
+    if thumbs_only:
+        print(f"✓ مشتق‌ها به‌روز شد ({extracted} PNG تازه استخراج شد)")
+        return 0
 
+    removed = clean_legacy(records)
     write_pages(records, titles)
-    write_per_image_pages(records)
+    changed = patch_portal(records)
 
-    # اگر docs/lib (خروجی منتشرشده) وجود دارد، فقط پوشهٔ اسکچ‌نوت را هم‌گام کن.
-    # عمداً کل docs/lib بازسازی نمی‌شود تا بقیهٔ درس‌نامه‌ها دست‌نخورده بمانند.
-    changed = patch_portal()
-
-    lib = ROOT / "docs" / "lib"
-    if lib.is_dir():
-        import shutil as _sh
-        dst = lib / "sketches"
-        if dst.exists():
-            _sh.rmtree(dst)
-        _sh.copytree(OUT, dst)
-        # همان فایل‌های درگاهی که ویرایش شدند (docs/lib آینهٔ content است)
-        mirrors = ["index.html", "subject/orthopedics.html", "subject/infectious.html"]
-        for rel in mirrors:
-            src, dst2 = CONTENT / rel, lib / rel
-            if src.exists() and dst2.parent.is_dir():
-                _sh.copy2(src, dst2)
-        print("✓ docs/lib/sketches و صفحه‌های درگاهی هم‌گام شد")
-
-    # گزارش
+    # گزارش/مانیفست ساخت — پیش از آینه‌سازی نوشته می‌شود تا docs/lib یکی باشد
+    per_set = {k: len([r for r in records if r["key"] == k]) for k in ORDER}
     rep = {
         "built": "content/sketches",
         "total": len(records),
         "sets": {
             k: {
-                "count": len([r for r in records if r["key"] == k]),
+                "count": per_set[k],
                 "bytes": sum(r["dest"].stat().st_size for r in records if r["key"] == k),
+                "name": THEME[k]["name"],
+                "nameEn": THEME[k]["en"],
+                "theme": {"h": THEME[k]["h"], "c": THEME[k]["c"], "a": THEME[k]["a"]},
                 "pages": [f"content/sketches/{k}.html"],
-            } for k in THEME
+                # فهرست تختِ همین PNG‌ها — برای هر مصرف‌کننده‌ای (مثل اپ Planner)
+                # که بخواهد بی‌واسطه خود فایل PNG را باز کند، نه صفحهٔ گالری را.
+                "items": [
+                    {
+                        "slug": r["name"][:-4],
+                        "png": f"content/sketches/img/{r['key']}/{r['name']}",
+                        "title": r["title"],
+                        "kicker": r["kicker"],
+                        "lesson": f"{r['key']}/{r['lesson']}" if r["lesson"] else "",
+                        "w": r["w"],
+                        "h": r["h"],
+                        "bytes": r["dest"].stat().st_size,
+                    }
+                    for r in records if r["key"] == k
+                ],
+            } for k in ORDER if per_set[k]
         },
     }
     (OUT / "sketch-manifest.json").write_text(
         json.dumps(rep, ensure_ascii=False, indent=1), encoding="utf-8")
 
-    print(f"✓ {len(records)} اسکچ‌نوت در content/sketches/img/")
+    # اگر docs/lib (خروجی منتشرشده) وجود دارد، فقط پوشهٔ اسکچ‌نوت را هم‌گام کن.
+    # عمداً کل docs/lib بازسازی نمی‌شود تا بقیهٔ درس‌نامه‌ها دست‌نخورده بمانند.
+    lib = ROOT / "docs" / "lib"
+    if lib.is_dir():
+        dst = lib / "sketches"
+        if dst.exists():
+            shutil.rmtree(dst)
+        shutil.copytree(OUT, dst)
+        # گزارش ساخت بعد از کپی نوشته می‌شود؛ آینه باید همان لحظه یکی شود
+        man_src = OUT / "sketch-manifest.json"
+        if man_src.exists():
+            shutil.copy2(man_src, dst / "sketch-manifest.json")
+        # همان فایل‌های درگاهی که ویرایش شدند (docs/lib آینهٔ content است)
+        mirrors = ["index.html"] + [f"subject/{k}.html" for k in THEME]
+        for rel in mirrors:
+            src, dst2 = CONTENT / rel, lib / rel
+            if src.exists() and dst2.parent.is_dir():
+                shutil.copy2(src, dst2)
+        print("✓ docs/lib/sketches و صفحه‌های درگاهی هم‌گام شد")
+
+    # گزارش
+    print(f"✓ {len(records)} اسکچ‌نوت در content/sketches/img/ ({extracted} تازه)")
     for k, v in rep["sets"].items():
         print(f"   {k}: {v['count']} تصویر، {v['bytes'] / 1048576:.1f} مگابایت")
-    print("✓ صفحه‌ها: content/sketches/{index,orthopedics,infectious}.html")
+    print("✓ صفحه‌ها: content/sketches/{index,<subject>}.html — بدون صفحهٔ تک‌تصویر")
+    if removed:
+        print(f"✓ {len(removed)} فایل/پوشهٔ قدیمی پاک شد (صفحه‌های واسطه)")
     if changed:
         print("✓ لینک‌های درگاه: " + "، ".join(changed))
     return 0

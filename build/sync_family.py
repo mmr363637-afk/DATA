@@ -164,6 +164,42 @@ def extract_ent(path: Path) -> dict:
     }
 
 
+
+def extract_gi(path: Path) -> dict:
+    """درسنامهٔ گوارش و کبد (پیش‌ساختهٔ MedX، خودبسنده با تم مشترک `../assets/`).
+
+    ساختار صفحه: `<body class="reader" data-lesson="gi/…" data-secs="۱۱"
+    data-minutes="۷۸">` + ۱۳ `<section class="sec">` (۱۱ بخش محتوایی + اطلس +
+    فلش‌کارت + آزمون) + ۸۰ `.fx` + ۲۰ `.qx__q` + ۴ تصویر در `../assets/img/`.
+
+    عنوان انگلیسی از متای description خوانده می‌شود که قالب
+    «عنوان فارسی (English Title) — …» دارد؛ شمارهٔ فصل کتاب از پیشوند شناسه.
+    """
+    text = path.read_text(encoding="utf-8", errors="replace")
+    slug = path.stem
+    lesson = first(text, r'data-lesson="([^"]+)"') or f"gi/{slug}"
+    chapter_m = re.match(r"(\d+)", slug)
+    return {
+        "id": lesson,
+        "slug": slug,
+        "lessonKey": lesson,
+        "chapter": int(chapter_m.group(1)) if chapter_m else 0,
+        "title": first(text, r"<h1[^>]*>(.*?)</h1>"),
+        "titleEn": first(text, r'<meta name="description" content="[^"]*?\(([^()]+)\)'),
+        "path": f"gi/{path.name}",
+        "minutes": num(first(text, r'data-minutes="([۰-۹٠-٩\d]+)"')),
+        "sections": num(first(text, r'data-secs="([۰-۹٠-٩\d]+)"')),
+        "words": visible_words(text),
+        "tables": count(text, r"<table"),
+        "mcq": count(text, r'class="qx__q"'),
+        "flashcards": count(text, r'class="fx"'),
+        "cases": count(text, r'class="pm-stage"'),
+        "figures": count(text, r"<figure"),
+        "images": count(text, r"<img"),
+        "callouts": count(text, r'class="pm-callout'),
+        "source": first(text, r'class="hm hm--author"><b>(.*?)</b>'),
+    }
+
 def identity_list(text: str) -> dict[str, str]:
     """جدول «شناسنامه درسنامه» (`dl.identity-list`) → نگاشت عنوان→مقدار.
 
@@ -223,6 +259,46 @@ def extract_neurology(path: Path) -> dict:
         "bookTitle": ident.get("کتاب", ""),
     }
 
+
+
+def extract_endo(path: Path) -> dict:
+    """درسنامهٔ غدد (پیش‌ساخته با قالب خود کتابخانه؛ موتور خوانندهٔ درون‌خطی).
+
+    صفحه‌ها با قالب خود کتابخانه ساخته شده‌اند (`.sec[data-sec-id]`، `.qx__q`،
+    `.fx__q`) و فرادادهٔ کتاب را در «شناسنامه» دارند؛ پس آمار و عنوان‌ها از خود
+    صفحه خوانده می‌شود، نه از فهرست بیرونی.
+    """
+    text = path.read_text(encoding="utf-8", errors="replace")
+    ident = identity_list(text)
+    slug = path.stem
+
+    section = ident.get("عنوان فصل", "")
+    chapter, title_en = 0, ""
+    m = re.match(r"\s*([۰-۹٠-٩\d]+)\.\s*(.*?)\s*—\s*\S", section)
+    if m:
+        chapter, title_en = num(m.group(1)), m.group(2).strip()
+
+    book = ident.get("کتاب", "")
+    return {
+        "id": first(text, r'data-lesson="([^"]+)"') or f"endo/{slug}",
+        "slug": slug,
+        "chapter": chapter or None,
+        "title": clean(re.sub(r"<[^>]+>", " ", first(text, r"<h1[^>]*>(.*?)</h1>"))),
+        "titleEn": title_en,
+        "path": f"endo/{path.name}",
+        "minutes": num(first(text, r'data-minutes="([۰-۹٠-٩\d]+)"')),
+        "sourcePages": ident.get("صفحات کتاب", "").replace(" تا ", "–"),
+        "sections": num(first(text, r'data-secs="([۰-۹٠-٩\d]+)"')),
+        "words": visible_words(text),
+        "tables": count(text, r"<table"),
+        "mcq": count(text, r'class="qx__q"'),
+        "flashcards": count(text, r'class="fx__q"'),
+        "images": count(text, r"<img"),
+        "atlasImages": count(text, r'<figure class="atlas"'),
+        "figures": count(text, r'class="(?:flow|bars|crit|labtool|caseq)"'),
+        "bookTitle": book,
+        "book": "harrison" if "Harrison" in book else "cecil",
+    }
 
 # ---------------------------------------------------------------------------
 # تعریف خانواده‌ها
@@ -291,10 +367,63 @@ FAMILIES: dict[str, dict] = {
         },
         "sourceLabel": lambda row: f"· فصل {row['chapter']}" if row.get("chapter") else "· پیوست",
     },
+
+    "gi": {
+        "dir": "gi",
+        "pattern": "*.html",
+        "extract": extract_gi,
+        "name": "گوارش و کبد",
+        "nameEn": "Gastroenterology & Hepatology",
+        "qbankPart": "gi",
+        "progressStorageKey": "medx.state.v1",
+        "source": ("درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + "
+                   "Harrison's Principles of Internal Medicine, 22nd ed. 2025"),
+        "book": {
+            "title": "Cecil Essentials of Medicine + Harrison's Principles of Internal Medicine",
+            "authors": ["Edward J. Wing", "Fred J. Schiffman",
+                        "Joseph Loscalzo", "Anthony S. Fauci", "Dennis L. Kasper"],
+            "edition": 22,
+            "editionYear": 2025,
+            "deliveredChapters": 44,
+            "note": ("۴۴ درسنامهٔ موضوعی؛ هر درس چند فصل کتاب را ترکیب می‌کند و در "
+                     "سربرگ خود شمارهٔ فصل‌های منبع را می‌آورد (مثل «سیسیل ۲۰۲۲ — "
+                     "فصل ۴۵ · هریسون ۲۰۲۵ — فصل ۵۲ و ۳۴۹»). تصویرهای بالینی از "
+                     "Wikimedia Commons با ذکر اثر و مجوز (CC BY-SA / CC0 / مالکیت عمومی) "
+                     "و شماتیک‌ها اختصاصی‌اند. هر درس: ۱۱ بخش، ۸۰ فلش‌کارت، ۲۰ پرسش "
+                     "چهارگزینه‌ای، ۴ تصویر اطلس، ۳ کیس شش‌مرحله‌ای و ۱۰ خطای شایع."),
+        },
+        "sourceLabel": lambda row: f"· {row['source']}" if row.get("source") else "",
+    },
+
+    "endo": {
+        "dir": "endo",
+        "pattern": "*.html",
+        "extract": extract_endo,
+        "name": "غدد",
+        "nameEn": "Endocrinology",
+        # درس‌های پیش‌ساخته بانک آزمون مستقل ندارند؛ آزمونشان درون‌درسی است
+        "qbankPart": None,
+        "qbankCount": None,
+        # موتور درون‌خطی این صفحه‌ها همان کلید استاندارد کتابخانه را دارد
+        "progressStorageKey": "medx.state.v1",
+        "source": "درسنامهٔ غدد",
+        "book": {
+            "title": "Endocrinology — Harrison 22e + Cecil 10e",
+            "authors": ["J. Larry Jameson (Harrison)", "Theodore C. Friedman و همکاران (Cecil)"],
+            "editionYear": 2025,
+            "deliveredChapters": 16,
+            "note": ("۹ فصل از هریسون ویراست ۲۲ (۲۰۲۵) و ۷ فصل از سیسیل ویراست ۱۰ (۲۰۲۲)؛ هر درسنامه یک فصل مستقل "
+                     "با آزمون تعاملی، فلش‌کارت، کیس مرحله‌ای، ابزار تفسیر آزمایش و الگوریتم است. ترتیب نمایش: "
+                     "تیروئید ← دیابت ← متابولیک ← هیپوفیز ← آدرنال ← تناسلی ← چاقی ← لیپید ← استخوان."),
+        },
+        "sourceLabel": lambda row: (
+            (f"· فصل {row['chapter']} — Harrison 22e" if row.get("book") == "harrison"
+             else f"· فصل {row['chapter']} — Cecil 10e") if row.get("chapter") else ""),
+    },
 }
 
 # ترتیب نمایش در پورتال/manifest: خانواده‌های تازه بعد از قبلی‌ها
-PREBUILT_ORDER = ["ophthalmology", "orthopedics", "infectious", "urology", "ent", "neuro"]
+PREBUILT_ORDER = ["ophthalmology", "orthopedics", "infectious", "urology", "ent", "neuro", "gi", "endo"]
 
 
 def scan(key: str) -> list[dict]:
@@ -509,7 +638,7 @@ def sync(check_only: bool, only: str | None = None) -> int:
 
 def main() -> int:
     ap = argparse.ArgumentParser(description="هم‌خط‌سازی خانواده‌های پیش‌ساخته با manifest/گزارش")
-    ap.add_argument("--family", help="فقط یک خانواده (urology|ent)")
+    ap.add_argument("--family", help="فقط یک خانواده (urology|ent|neuro|gi)")
     ap.add_argument("--check", action="store_true", help="فقط بررسی؛ چیزی نمی‌نویسد")
     args = ap.parse_args()
     if args.family and args.family not in FAMILIES:

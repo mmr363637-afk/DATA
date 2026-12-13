@@ -90,6 +90,16 @@ def check() -> int:
             if not mirror.exists() or not filecmp.cmp(src, mirror, shallow=False):
                 print(f"  ✗ {mirror.relative_to(ROOT)} با assets/theme/{name} یکی نیست")
                 bad += 1
+    # content/assets/img → docs/assets/img (تصویرهای اطلس/درسنامه‌ها)
+    img_root = CONTENT / "assets" / "img"
+    if img_root.is_dir():
+        for f in sorted(img_root.rglob("*")):
+            if not f.is_file():
+                continue
+            mirror = DOCS / "assets" / f.relative_to(CONTENT / "assets")
+            if not mirror.exists() or not filecmp.cmp(f, mirror, shallow=False):
+                print(f"  ✗ {mirror.relative_to(ROOT)} با {f.relative_to(ROOT)} یکی نیست")
+                bad += 1
     for root, dirs, files in os.walk(CONTENT):
         dirs[:] = [d for d in dirs if d != "assets" or root != str(CONTENT)]
         for f in files:

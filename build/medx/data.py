@@ -85,15 +85,18 @@ SUBJECTS = [
     },
     {
         "key": "gi", "name": "گوارش و کبد", "nameEn": "Gastroenterology", "icon": "gi",
-        "motif": "gut", "hue": 34, "chroma": 72, "accent": 12,
+        # hue/chroma/accent دقیقاً همان‌هایی است که ۴۴ درسنامهٔ پیش‌ساختهٔ گوارش
+        # در style="--h:38;--c:78;--a:24" دارند و build/subjects.json هم همان را دارد.
+        "motif": "gut", "hue": 38, "chroma": 78, "accent": 24,
         "tagline": "بیماری‌های گوارش، کبد، پانکراس و صفرا",
-        "soon": True,
     },
     {
         "key": "endo", "name": "غدد", "nameEn": "Endocrinology", "icon": "endo",
-        "motif": "gland", "hue": 282, "chroma": 54, "accent": 312,
-        "tagline": "دیابت، تیروئید، هیپوفیز و آدرنال",
-        "soon": True,
+        # hue/chroma/accent دقیقاً همان‌هایی است که ۱۶ درسنامهٔ پیش‌ساختهٔ این درس
+        # با آن ساخته شده‌اند (hsl(270 66% …) با لهجهٔ hsl(12 …))؛ subjects.json
+        # و manifest هم همین پالت را دارند.
+        "motif": "gland", "hue": 270, "chroma": 66, "accent": 12,
+        "tagline": "تیروئید، دیابت، هیپوفیز، آدرنال، لیپید و استخوان",
     },
     {
         "key": "neuro", "name": "مغز و اعصاب", "nameEn": "Neurology", "icon": "neuro",

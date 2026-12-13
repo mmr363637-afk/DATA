@@ -173,6 +173,28 @@ def main() -> int:
           f"lite={total_hl['lite']} own={total_hl['own']} none={total_hl['none']}")
     print(f"اعتبار نویسنده: {total_author} از {len(rows)} فایل")
 
+    # تصویرنامه: هر <img> باید alt، زیرنویس/اعتبارنامه و فایل موجود داشته باشد
+    IMG = re.compile(r'<img\b[^>]*>', re.S)
+    CITED = re.compile(r'(CC BY|CC0|Public domain|مالکیت عمومی|مجوز)')
+    for dr in ("endo",):
+        for page in sorted((CONTENT / dr).glob("*.html")):
+            html_img = page.read_text(encoding="utf-8")
+            for m in IMG.finditer(html_img):
+                tag = m.group(0)
+                tail = html_img[m.end():m.end() + 900]
+                problems_img = []
+                if 'alt="' not in tag:
+                    problems_img.append("بدون alt")
+                src = re.search(r'src="([^"]+)"', tag)
+                if not src or not src.group(1).startswith("../assets/img/"):
+                    problems_img.append("مسیر تصویر غیراستاندارد")
+                elif not (CONTENT / src.group(1).replace("../", "", 1)).exists():
+                    problems_img.append(f"فایل نیست: {src.group(1)}")
+                if not CITED.search(tail):
+                    problems_img.append("اعتبارنامه/مجوز در زیرنویس نیست")
+                for pb in problems_img:
+                    problems.append(f"تصویر {page.relative_to(CONTENT)}: {pb}")
+
     if problems:
         print(f"\n✗ {len(problems)} مورد مشکل‌دار:")
         for p in problems[:40]:

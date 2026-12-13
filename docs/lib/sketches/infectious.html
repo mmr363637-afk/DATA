@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="fa" dir="rtl" style="--h:152;--c:58;--a:174">
+<html lang="fa" dir="rtl" style="--h:168;--c:62;--a:174">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>اسکچ‌نوت‌های عفونی — کتابخانهٔ مدیکال</title>
-<meta name="description" content="47 خلاصهٔ تصویری دست‌نویس فارسی از عفونی، با بزرگ‌نمایی تمام‌صفحه و پیوند به درسنامهٔ هر مبحث.">
+<meta name="description" content="47 خلاصهٔ تصویری دست‌نویس فارسی از عفونی؛ هر تصویر PNG مستقیم با پینچ-زوم تمام‌صفحه.">
 <meta name="theme-color" content="#1f2937">
 <meta name="color-scheme" content="light">
 <meta name="author" content="مهدی محمدرحیمی">
@@ -36,7 +36,7 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 .sk-hero h1{margin:10px 0 6px;font-size:clamp(1.6rem,3.6vw,2.2rem);line-height:1.35}
 .sk-hero p{margin:0;color:var(--ink-3);max-width:70ch;font-size:.95rem}
 
-/* شبکهٔ کارت‌ها */
+/* شبکهٔ کارت‌ها (برگهٔ آرشیو) */
 .sk-grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));padding-block:18px 8px}
 .sk-card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;text-decoration:none;
   color:inherit;box-shadow:var(--sh-1);transition:transform .18s,box-shadow .18s,border-color .18s;display:flex;flex-direction:column}
@@ -65,26 +65,29 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 .sk-chip[aria-pressed="true"]{background:hsl(var(--h) var(--c) 34%);border-color:transparent;color:#fff;font-weight:700}
 .sk-count{font-size:.78rem;color:var(--ink-4);margin-inline-start:auto}
 
-/* گالری تصاویر */
+/* گالری تصاویر — خود PNG، بدون هیچ صفحهٔ واسطه */
 .sk-gallery{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));padding-block:10px 40px}
 .sk-item{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;box-shadow:var(--sh-1);
-  display:flex;flex-direction:column}
+  display:flex;flex-direction:column;scroll-margin-top:80px}
 .sk-item__btn{display:block;width:100%;padding:0;border:0;background:var(--surface-3);cursor:zoom-in;position:relative;line-height:0}
 .sk-item__btn img{width:100%;height:auto;display:block}
-.sk-item__btn::after{content:"⤢ بزرگ‌نمایی";position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(17,24,39,.74);color:#fff;
+.sk-item__btn::after{content:"⤢ تمام‌صفحه";position:absolute;inset-inline-end:10px;bottom:10px;background:rgba(17,24,39,.74);color:#fff;
   font-size:.72rem;font-weight:700;padding:4px 10px;border-radius:var(--r-full);opacity:0;transform:translateY(4px);transition:.18s;
   font-family:var(--font);line-height:1.7}
 .sk-item__btn:hover::after,.sk-item__btn:focus-visible::after{opacity:1;transform:none}
 .sk-item__cap{padding:10px 14px 12px;display:flex;gap:10px;align-items:flex-start;border-top:1px solid var(--line-2)}
 .sk-item__no{flex:0 0 auto;width:26px;height:26px;border-radius:8px;display:grid;place-items:center;font-size:.74rem;font-weight:800;
   background:var(--b-100);color:hsl(var(--h) var(--c) 34%)}
-.sk-item__txt{min-width:0}
+.sk-item__txt{min-width:0;flex:1}
 .sk-item__txt b{display:block;font-size:.9rem;line-height:1.6}
 .sk-item__txt a{font-size:.74rem;color:var(--ink-3);text-decoration:none;border-bottom:1px dashed var(--line)}
 .sk-item__txt a:hover{color:hsl(var(--h) var(--c) 40%);border-color:currentColor;text-decoration:none}
+.sk-item__png{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:6px;font-size:.72rem}
+.sk-item__png a{color:hsl(var(--h) var(--c) 40%);font-weight:700;border:0}
+.sk-item__png code{font-size:.68rem;color:var(--ink-4);direction:ltr;unicode-bidi:embed}
 
-/* لایت‌باکس */
-.sk-lb{position:fixed;inset:0;z-index:120;background:rgba(10,14,22,.94);display:none;flex-direction:column}
+/* لایت‌باکس — زوم فقط با پینچ/دوبار-ضربه/چرخ ماوس */
+.sk-lb{position:fixed;inset:0;z-index:120;background:rgba(10,14,22,.94);display:none;flex-direction:column;touch-action:none}
 .sk-lb[open]{display:flex}
 .sk-lb__bar{display:flex;align-items:center;gap:10px;padding:10px 14px;color:#fff;flex-wrap:wrap}
 .sk-lb__ttl{font-size:.86rem;font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -93,12 +96,11 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
   padding:6px 12px;border-radius:var(--r-full);cursor:pointer;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
 .sk-lb__btn:hover{background:rgba(255,255,255,.24)}
 .sk-lb__btn[disabled]{opacity:.35;cursor:not-allowed}
-.sk-lb__stage{flex:1 1 auto;overflow:auto;display:grid;place-items:center;padding:12px;overscroll-behavior:contain}
+.sk-lb__stage{flex:1 1 auto;overflow:hidden;display:grid;place-items:center;padding:0;overscroll-behavior:contain;touch-action:none;position:relative}
 .sk-lb__stage img{max-width:none;display:block;transform-origin:center center;background:#fff;border-radius:6px;
-  box-shadow:0 24px 70px -20px rgba(0,0,0,.7);cursor:grab}
-.sk-lb__stage img.is-fit{max-width:100%;max-height:calc(100dvh - 130px);width:auto;height:auto;cursor:zoom-in}
-.sk-lb__stage.is-drag img{cursor:grabbing}
-.sk-lb__zoom{font-size:.8rem;font-variant-numeric:tabular-nums;min-width:52px;text-align:center;color:#fff}
+  box-shadow:0 24px 70px -20px rgba(0,0,0,.7);cursor:grab;touch-action:none;will-change:transform;
+  max-width:100vw;max-height:calc(100dvh - 108px);width:auto;height:auto}
+.sk-lb__stage img.is-drag{cursor:grabbing}
 .sk-lb__hint{padding:0 14px 10px;color:rgba(255,255,255,.55);font-size:.74rem;text-align:center}
 @media (max-width:620px){
   .sk-lb__hint{display:none}
@@ -123,7 +125,7 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 6.5c3-1.5 6-1.5 8.5.5 2.5-2 5.5-2 8.5-.5v11c-3-1.5-6-1.5-8.5.5-2.5-2-5.5-2-8.5-.5Z"/><path d="M12 7v11.5"/></svg>
       <span><b>کتابخانهٔ اسکچ‌نوت</b><small>خلاصه‌های تصویری دست‌نویس</small></span>
     </a>
-    <nav class="sk-top__nav" aria-label="ناوبری بخش اسکچ‌نوت"><a href="index.html">همهٔ اسکچ‌نوت‌ها</a><a href="orthopedics.html">ارتوپدی</a><a href="infectious.html" aria-current=page>عفونی</a><a href="../index.html">درس‌نامه‌ها</a><a href="../qbank/index.html">بانک سؤال</a></nav>
+    <nav class="sk-top__nav" aria-label="ناوبری بخش اسکچ‌نوت"><a href="infectious.html" aria-current=page>عفونی</a><a href="surgery.html">جراحی</a><a href="ent.html">گوش، حلق و بینی</a><a href="urology.html">اورولوژی</a><a href="orthopedics.html">ارتوپدی</a><a href="../index.html">درس‌نامه‌ها</a><a href="../qbank/index.html">بانک سؤال</a></nav>
     <span class="sk-top__sp"></span>
   </div>
 </header>
@@ -132,21 +134,21 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
 <section class="wrap sk-hero">
   <span class="eyebrow">عفونی · Infectious Diseases</span>
   <h1>اسکچ‌نوت‌های عفونی</h1>
-  <p>۴۷ خلاصهٔ تصویری فارسی، به ترتیب فصل/درس. هر تصویر در اندازهٔ اصلی خودش (۴۰۸۰ پیکسل) ذخیره شده است؛
-     برای خواندن ریزه‌کاری‌ها روی تصویر بزنید تا تمام‌صفحه باز شود و با زوم یا کشیدن، جزئیات را ببینید.
-     کنار هر تصویر، پیوند به درسنامهٔ تشریحی همان مبحث هست.</p>
+  <p>۴۷ خلاصهٔ تصویری فارسی، به ترتیب فصل/درس. هر تصویر در اندازهٔ اصلی خودش (حدود ۴۰۸۰ پیکسل) با فرمت PNG ذخیره شده است؛
+     روی تصویر بزنید تا تمام‌صفحه باز شود و با پینچ دو انگشت بزرگ/کوچک کنید. لینک «PNG اصلی» فایل خام را در تبِ تازه باز می‌کند.</p>
   <div class="sk-tools">
     <label class="sk-search">
       <input type="search" data-sk-search placeholder="جست‌وجو در عنوان‌ها…" aria-label="جست‌وجو در اسکچ‌نوت‌ها">
       <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
     </label>
+    <button class="sk-chip" type="button" data-sk-filter="infectious" aria-pressed="true">عفونی</button><button class="sk-chip" type="button" data-sk-filter="surgery" aria-pressed="false">جراحی</button><button class="sk-chip" type="button" data-sk-filter="ent" aria-pressed="false">گوش، حلق و بینی</button><button class="sk-chip" type="button" data-sk-filter="urology" aria-pressed="false">اورولوژی</button><button class="sk-chip" type="button" data-sk-filter="orthopedics" aria-pressed="false">ارتوپدی</button>
     <span class="sk-count" data-sk-count>۴۷ تصویر</span>
   </div>
 </section>
 
 <section class="wrap" id="gallery">
   <div class="sk-gallery" data-sk-gallery>
-      <figure class="sk-item" data-group="عفونی" data-search="رویکردبهبیمارعفونی:تاریخچه،معاینه،آزمایشودرمانتجربیدرس۱۲۴01124approachinfectiousdisease.pngرویکردبهبیمارعفونی:تاریخچه،معاینه،آزمایشودرمانتجربیعفونی">
+      <figure class="sk-item" id="01-124-approach-infectious-disease" data-group="infectious" data-search="رویکردبهبیمارعفونی:تاریخچه،معاینه،آزمایشودرمانتجربیدرس۱۲۴01124approachinfectiousdisease.pngرویکردبهبیمارعفونی:تاریخچه،معاینه،آزمایشودرمانتجربیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: رویکرد به بیمار عفونی: تاریخچه، معاینه، آزمایش و درمان تجربی">
           <img src="thumb/infectious/01-124-approach-infectious-disease.jpg" data-fallback="img/infectious/01-124-approach-infectious-disease.png" data-fit="mid/infectious/01-124-approach-infectious-disease.webp" data-mid-fallback="img/infectious/01-124-approach-infectious-disease.png" data-full="img/infectious/01-124-approach-infectious-disease.png" alt="درس ۱۲۴ — رویکرد به بیمار عفونی: تاریخچه، معاینه، آزمایش و درمان تجربی" width="4080" height="6024" loading="lazy" decoding="async">
         </button>
@@ -154,11 +156,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱</span>
           <span class="sk-item__txt">
             <b>رویکرد به بیمار عفونی: تاریخچه، معاینه، آزمایش و درمان تجربی</b>
-            <a href="../infectious/124-approach-infectious-disease.html">درس ۱۲۴ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/01-124-approach-infectious-disease.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/01-124-approach-infectious-disease.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="رویکردبهبیمارتب‌دارشدیداًبدحالباعفونتدرس۱۲۷02127acutelyillfebrilepatient.pngرویکردبهبیمارتب‌دارشدیداًبدحالباعفونتعفونی">
+      <figure class="sk-item" id="02-127-acutely-ill-febrile-patient" data-group="infectious" data-search="رویکردبهبیمارتب‌دارشدیداًبدحالباعفونتدرس۱۲۷02127acutelyillfebrilepatient.pngرویکردبهبیمارتب‌دارشدیداًبدحالباعفونتعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: رویکرد به بیمار تب‌دار شدیداً بدحال با عفونت">
           <img src="thumb/infectious/02-127-acutely-ill-febrile-patient.jpg" data-fallback="img/infectious/02-127-acutely-ill-febrile-patient.png" data-fit="mid/infectious/02-127-acutely-ill-febrile-patient.webp" data-mid-fallback="img/infectious/02-127-acutely-ill-febrile-patient.png" data-full="img/infectious/02-127-acutely-ill-febrile-patient.png" alt="درس ۱۲۷ — رویکرد به بیمار تب‌دار شدیداً بدحال با عفونت" width="4080" height="4731" loading="lazy" decoding="async">
         </button>
@@ -166,11 +171,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲</span>
           <span class="sk-item__txt">
             <b>رویکرد به بیمار تب‌دار شدیداً بدحال با عفونت</b>
-            <a href="../infectious/127-acutely-ill-febrile-patient.html">درس ۱۲۷ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/02-127-acutely-ill-febrile-patient.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/02-127-acutely-ill-febrile-patient.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="پنومونیدرس۱۳۱03131pneumonia.pngپنومونیعفونی">
+      <figure class="sk-item" id="03-131-pneumonia" data-group="infectious" data-search="پنومونیدرس۱۳۱03131pneumonia.pngپنومونیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: پنومونی">
           <img src="thumb/infectious/03-131-pneumonia.jpg" data-fallback="img/infectious/03-131-pneumonia.png" data-fit="mid/infectious/03-131-pneumonia.webp" data-mid-fallback="img/infectious/03-131-pneumonia.png" data-full="img/infectious/03-131-pneumonia.png" alt="درس ۱۳۱ — پنومونی" width="4080" height="4317" loading="lazy" decoding="async">
         </button>
@@ -178,11 +186,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳</span>
           <span class="sk-item__txt">
             <b>پنومونی</b>
-            <a href="../infectious/131-pneumonia.html">درس ۱۳۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/03-131-pneumonia.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/03-131-pneumonia.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آبسهٔریهدرس۱۳۲04132lungabscess.pngآبسهٔریهعفونی">
+      <figure class="sk-item" id="04-132-lung-abscess" data-group="infectious" data-search="آبسهٔریهدرس۱۳۲04132lungabscess.pngآبسهٔریهعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آبسهٔ ریه">
           <img src="thumb/infectious/04-132-lung-abscess.jpg" data-fallback="img/infectious/04-132-lung-abscess.png" data-fit="mid/infectious/04-132-lung-abscess.webp" data-mid-fallback="img/infectious/04-132-lung-abscess.png" data-full="img/infectious/04-132-lung-abscess.png" alt="درس ۱۳۲ — آبسهٔ ریه" width="4080" height="4254" loading="lazy" decoding="async">
         </button>
@@ -190,11 +201,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴</span>
           <span class="sk-item__txt">
             <b>آبسهٔ ریه</b>
-            <a href="../infectious/132-lung-abscess.html">درس ۱۳۲ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/04-132-lung-abscess.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/04-132-lung-abscess.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="اندوکاردیتعفونیدرس۱۳۳05133infectiveendocarditis.pngاندوکاردیتعفونیعفونی">
+      <figure class="sk-item" id="05-133-infective-endocarditis" data-group="infectious" data-search="اندوکاردیتعفونیدرس۱۳۳05133infectiveendocarditis.pngاندوکاردیتعفونیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: اندوکاردیت عفونی">
           <img src="thumb/infectious/05-133-infective-endocarditis.jpg" data-fallback="img/infectious/05-133-infective-endocarditis.png" data-fit="mid/infectious/05-133-infective-endocarditis.webp" data-mid-fallback="img/infectious/05-133-infective-endocarditis.png" data-full="img/infectious/05-133-infective-endocarditis.png" alt="درس ۱۳۳ — اندوکاردیت عفونی" width="4080" height="9915" loading="lazy" decoding="async">
         </button>
@@ -202,11 +216,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۵</span>
           <span class="sk-item__txt">
             <b>اندوکاردیت عفونی</b>
-            <a href="../infectious/133-infective-endocarditis.html">درس ۱۳۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/05-133-infective-endocarditis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/05-133-infective-endocarditis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایپوست،عضلهوبافتنرمدرس۱۳۴06134skinmusclessofttissueinfections.pngعفونت‌هایپوست،عضلهوبافتنرمعفونی">
+      <figure class="sk-item" id="06-134-skin-muscles-soft-tissue-infections" data-group="infectious" data-search="عفونت‌هایپوست،عضلهوبافتنرمدرس۱۳۴06134skinmusclessofttissueinfections.pngعفونت‌هایپوست،عضلهوبافتنرمعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های پوست، عضله و بافت نرم">
           <img src="thumb/infectious/06-134-skin-muscles-soft-tissue-infections.jpg" data-fallback="img/infectious/06-134-skin-muscles-soft-tissue-infections.png" data-fit="mid/infectious/06-134-skin-muscles-soft-tissue-infections.webp" data-mid-fallback="img/infectious/06-134-skin-muscles-soft-tissue-infections.png" data-full="img/infectious/06-134-skin-muscles-soft-tissue-infections.png" alt="درس ۱۳۴ — عفونت‌های پوست، عضله و بافت نرم" width="4080" height="5568" loading="lazy" decoding="async">
         </button>
@@ -214,11 +231,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۶</span>
           <span class="sk-item__txt">
             <b>عفونت‌های پوست، عضله و بافت نرم</b>
-            <a href="../infectious/134-skin-muscles-soft-tissue-infections.html">درس ۱۳۴ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/06-134-skin-muscles-soft-tissue-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/06-134-skin-muscles-soft-tissue-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آرتریتعفونیدرس۱۳۵07135infectiousarthritis.pngآرتریتعفونیعفونی">
+      <figure class="sk-item" id="07-135-infectious-arthritis" data-group="infectious" data-search="آرتریتعفونیدرس۱۳۵07135infectiousarthritis.pngآرتریتعفونیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آرتریت عفونی">
           <img src="thumb/infectious/07-135-infectious-arthritis.jpg" data-fallback="img/infectious/07-135-infectious-arthritis.png" data-fit="mid/infectious/07-135-infectious-arthritis.webp" data-mid-fallback="img/infectious/07-135-infectious-arthritis.png" data-full="img/infectious/07-135-infectious-arthritis.png" alt="درس ۱۳۵ — آرتریت عفونی" width="4080" height="4371" loading="lazy" decoding="async">
         </button>
@@ -226,11 +246,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۷</span>
           <span class="sk-item__txt">
             <b>آرتریت عفونی</b>
-            <a href="../infectious/135-infectious-arthritis.html">درس ۱۳۵ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/07-135-infectious-arthritis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/07-135-infectious-arthritis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="اسهالعفونیحادومسمومیتغذاییباکتریاییدرس۱۳۸08138acuteinfectiousdiarrhea.pngاسهالعفونیحادومسمومیتغذاییباکتریاییعفونی">
+      <figure class="sk-item" id="08-138-acute-infectious-diarrhea" data-group="infectious" data-search="اسهالعفونیحادومسمومیتغذاییباکتریاییدرس۱۳۸08138acuteinfectiousdiarrhea.pngاسهالعفونیحادومسمومیتغذاییباکتریاییعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: اسهال عفونی حاد و مسمومیت غذایی باکتریایی">
           <img src="thumb/infectious/08-138-acute-infectious-diarrhea.jpg" data-fallback="img/infectious/08-138-acute-infectious-diarrhea.png" data-fit="mid/infectious/08-138-acute-infectious-diarrhea.webp" data-mid-fallback="img/infectious/08-138-acute-infectious-diarrhea.png" data-full="img/infectious/08-138-acute-infectious-diarrhea.png" alt="درس ۱۳۸ — اسهال عفونی حاد و مسمومیت غذایی باکتریایی" width="4080" height="4335" loading="lazy" decoding="async">
         </button>
@@ -238,11 +261,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۸</span>
           <span class="sk-item__txt">
             <b>اسهال عفونی حاد و مسمومیت غذایی باکتریایی</b>
-            <a href="../infectious/138-acute-infectious-diarrhea.html">درس ۱۳۸ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/08-138-acute-infectious-diarrhea.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/08-138-acute-infectious-diarrhea.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونتکلستریدیوئیدسدیفیسیلوکولیتسودوممبرانودرس۱۳۹09139clostridioidesdifficile.pngعفونتکلستریدیوئیدسدیفیسیلوکولیتسودوممبرانوعفونی">
+      <figure class="sk-item" id="09-139-clostridioides-difficile" data-group="infectious" data-search="عفونتکلستریدیوئیدسدیفیسیلوکولیتسودوممبرانودرس۱۳۹09139clostridioidesdifficile.pngعفونتکلستریدیوئیدسدیفیسیلوکولیتسودوممبرانوعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت کلستریدیوئیدس دیفیسیل و کولیت سودوممبرانو">
           <img src="thumb/infectious/09-139-clostridioides-difficile.jpg" data-fallback="img/infectious/09-139-clostridioides-difficile.png" data-fit="mid/infectious/09-139-clostridioides-difficile.webp" data-mid-fallback="img/infectious/09-139-clostridioides-difficile.png" data-full="img/infectious/09-139-clostridioides-difficile.png" alt="درس ۱۳۹ — عفونت کلستریدیوئیدس دیفیسیل و کولیت سودوممبرانو" width="4080" height="4188" loading="lazy" decoding="async">
         </button>
@@ -250,11 +276,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۹</span>
           <span class="sk-item__txt">
             <b>عفونت کلستریدیوئیدس دیفیسیل و کولیت سودوممبرانو</b>
-            <a href="../infectious/139-clostridioides-difficile.html">درس ۱۳۹ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/09-139-clostridioides-difficile.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/09-139-clostridioides-difficile.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایمجاریادراری:سیستیت،پروستاتیتوپیلونفریتدرس۱۴۰10140urinarytractinfection.pngعفونت‌هایمجاریادراری:سیستیت،پروستاتیتوپیلونفریتعفونی">
+      <figure class="sk-item" id="10-140-urinary-tract-infection" data-group="infectious" data-search="عفونت‌هایمجاریادراری:سیستیت،پروستاتیتوپیلونفریتدرس۱۴۰10140urinarytractinfection.pngعفونت‌هایمجاریادراری:سیستیت،پروستاتیتوپیلونفریتعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های مجاری ادراری: سیستیت، پروستاتیت و پیلونفریت">
           <img src="thumb/infectious/10-140-urinary-tract-infection.jpg" data-fallback="img/infectious/10-140-urinary-tract-infection.png" data-fit="mid/infectious/10-140-urinary-tract-infection.webp" data-mid-fallback="img/infectious/10-140-urinary-tract-infection.png" data-full="img/infectious/10-140-urinary-tract-infection.png" alt="درس ۱۴۰ — عفونت‌های مجاری ادراری: سیستیت، پروستاتیت و پیلونفریت" width="4080" height="4401" loading="lazy" decoding="async">
         </button>
@@ -262,11 +291,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۰</span>
           <span class="sk-item__txt">
             <b>عفونت‌های مجاری ادراری: سیستیت، پروستاتیت و پیلونفریت</b>
-            <a href="../infectious/140-urinary-tract-infection.html">درس ۱۴۰ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/10-140-urinary-tract-infection.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/10-140-urinary-tract-infection.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایمقاربتی:مرورورویکردبالینیدرس۱۴۱11141stioverview.pngعفونت‌هایمقاربتی:مرورورویکردبالینیعفونی">
+      <figure class="sk-item" id="11-141-sti-overview" data-group="infectious" data-search="عفونت‌هایمقاربتی:مرورورویکردبالینیدرس۱۴۱11141stioverview.pngعفونت‌هایمقاربتی:مرورورویکردبالینیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های مقاربتی: مرور و رویکرد بالینی">
           <img src="thumb/infectious/11-141-sti-overview.jpg" data-fallback="img/infectious/11-141-sti-overview.png" data-fit="mid/infectious/11-141-sti-overview.webp" data-mid-fallback="img/infectious/11-141-sti-overview.png" data-full="img/infectious/11-141-sti-overview.png" alt="درس ۱۴۱ — عفونت‌های مقاربتی: مرور و رویکرد بالینی" width="4080" height="3906" loading="lazy" decoding="async">
         </button>
@@ -274,11 +306,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۱</span>
           <span class="sk-item__txt">
             <b>عفونت‌های مقاربتی: مرور و رویکرد بالینی</b>
-            <a href="../infectious/141-sti-overview.html">درس ۱۴۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/11-141-sti-overview.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/11-141-sti-overview.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="مننژیتحاددرس۱۴۳12143acutemeningitis.pngمننژیتحادعفونی">
+      <figure class="sk-item" id="12-143-acute-meningitis" data-group="infectious" data-search="مننژیتحاددرس۱۴۳12143acutemeningitis.pngمننژیتحادعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: مننژیت حاد">
           <img src="thumb/infectious/12-143-acute-meningitis.jpg" data-fallback="img/infectious/12-143-acute-meningitis.png" data-fit="mid/infectious/12-143-acute-meningitis.webp" data-mid-fallback="img/infectious/12-143-acute-meningitis.png" data-full="img/infectious/12-143-acute-meningitis.png" alt="درس ۱۴۳ — مننژیت حاد" width="4080" height="4269" loading="lazy" decoding="async">
         </button>
@@ -286,11 +321,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۲</span>
           <span class="sk-item__txt">
             <b>مننژیت حاد</b>
-            <a href="../infectious/143-acute-meningitis.html">درس ۱۴۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/12-143-acute-meningitis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/12-143-acute-meningitis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایناشیازگازگرفتگی:سگ،گربه،انسانوحیواناتدیگردرس۱۴۶13146biteinfections.pngعفونت‌هایناشیازگازگرفتگی:سگ،گربه،انسانوحیواناتدیگرعفونی">
+      <figure class="sk-item" id="13-146-bite-infections" data-group="infectious" data-search="عفونت‌هایناشیازگازگرفتگی:سگ،گربه،انسانوحیواناتدیگردرس۱۴۶13146biteinfections.pngعفونت‌هایناشیازگازگرفتگی:سگ،گربه،انسانوحیواناتدیگرعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های ناشی از گاز گرفتگی: سگ، گربه، انسان و حیوانات دیگر">
           <img src="thumb/infectious/13-146-bite-infections.jpg" data-fallback="img/infectious/13-146-bite-infections.png" data-fit="mid/infectious/13-146-bite-infections.webp" data-mid-fallback="img/infectious/13-146-bite-infections.png" data-full="img/infectious/13-146-bite-infections.png" alt="درس ۱۴۶ — عفونت‌های ناشی از گاز گرفتگی: سگ، گربه، انسان و حیوانات دیگر" width="4080" height="4089" loading="lazy" decoding="async">
         </button>
@@ -298,11 +336,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۳</span>
           <span class="sk-item__txt">
             <b>عفونت‌های ناشی از گاز گرفتگی: سگ، گربه، انسان و حیوانات دیگر</b>
-            <a href="../infectious/146-bite-infections.html">درس ۱۴۶ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/13-146-bite-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/13-146-bite-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایپنوموکوکیدرس۱۵۱14151pneumococcalinfections.pngعفونت‌هایپنوموکوکیعفونی">
+      <figure class="sk-item" id="14-151-pneumococcal-infections" data-group="infectious" data-search="عفونت‌هایپنوموکوکیدرس۱۵۱14151pneumococcalinfections.pngعفونت‌هایپنوموکوکیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های پنوموکوکی">
           <img src="thumb/infectious/14-151-pneumococcal-infections.jpg" data-fallback="img/infectious/14-151-pneumococcal-infections.png" data-fit="mid/infectious/14-151-pneumococcal-infections.webp" data-mid-fallback="img/infectious/14-151-pneumococcal-infections.png" data-full="img/infectious/14-151-pneumococcal-infections.png" alt="درس ۱۵۱ — عفونت‌های پنوموکوکی" width="4080" height="3738" loading="lazy" decoding="async">
         </button>
@@ -310,11 +351,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۴</span>
           <span class="sk-item__txt">
             <b>عفونت‌های پنوموکوکی</b>
-            <a href="../infectious/151-pneumococcal-infections.html">درس ۱۵۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/14-151-pneumococcal-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/14-151-pneumococcal-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایاستافیلوکوکیدرس۱۵۲15152staphylococcalinfections.pngعفونت‌هایاستافیلوکوکیعفونی">
+      <figure class="sk-item" id="15-152-staphylococcal-infections" data-group="infectious" data-search="عفونت‌هایاستافیلوکوکیدرس۱۵۲15152staphylococcalinfections.pngعفونت‌هایاستافیلوکوکیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های استافیلوکوکی">
           <img src="thumb/infectious/15-152-staphylococcal-infections.jpg" data-fallback="img/infectious/15-152-staphylococcal-infections.png" data-fit="mid/infectious/15-152-staphylococcal-infections.webp" data-mid-fallback="img/infectious/15-152-staphylococcal-infections.png" data-full="img/infectious/15-152-staphylococcal-infections.png" alt="درس ۱۵۲ — عفونت‌های استافیلوکوکی" width="4080" height="3783" loading="lazy" decoding="async">
         </button>
@@ -322,11 +366,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۵</span>
           <span class="sk-item__txt">
             <b>عفونت‌های استافیلوکوکی</b>
-            <a href="../infectious/152-staphylococcal-infections.html">درس ۱۵۲ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/15-152-staphylococcal-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/15-152-staphylococcal-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایاسترپتوکوکی:ازفارنژیتومخملکتافاسیایتیسنکروزاندرس۱۵۳16153streptococcalinfections.pngعفونت‌هایاسترپتوکوکی:ازفارنژیتومخملکتافاسیایتیسنکروزانعفونی">
+      <figure class="sk-item" id="16-153-streptococcal-infections" data-group="infectious" data-search="عفونت‌هایاسترپتوکوکی:ازفارنژیتومخملکتافاسیایتیسنکروزاندرس۱۵۳16153streptococcalinfections.pngعفونت‌هایاسترپتوکوکی:ازفارنژیتومخملکتافاسیایتیسنکروزانعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های استرپتوکوکی: از فارنژیت و مخملک تا فاسیایتیس نکروزان">
           <img src="thumb/infectious/16-153-streptococcal-infections.jpg" data-fallback="img/infectious/16-153-streptococcal-infections.png" data-fit="mid/infectious/16-153-streptococcal-infections.webp" data-mid-fallback="img/infectious/16-153-streptococcal-infections.png" data-full="img/infectious/16-153-streptococcal-infections.png" alt="درس ۱۵۳ — عفونت‌های استرپتوکوکی: از فارنژیت و مخملک تا فاسیایتیس نکروزان" width="4080" height="3810" loading="lazy" decoding="async">
         </button>
@@ -334,11 +381,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۶</span>
           <span class="sk-item__txt">
             <b>عفونت‌های استرپتوکوکی: از فارنژیت و مخملک تا فاسیایتیس نکروزان</b>
-            <a href="../infectious/153-streptococcal-infections.html">درس ۱۵۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/16-153-streptococcal-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/16-153-streptococcal-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="دیفتریوسایرعفونت‌هایکورینه‌باکتری:توکسین،شبه‌غشاوپادزهردرس۱۵۵17155diphtheriacorynebacteria.pngدیفتریوسایرعفونت‌هایکورینه‌باکتری:توکسین،شبه‌غشاوپادزهرعفونی">
+      <figure class="sk-item" id="17-155-diphtheria-corynebacteria" data-group="infectious" data-search="دیفتریوسایرعفونت‌هایکورینه‌باکتری:توکسین،شبه‌غشاوپادزهردرس۱۵۵17155diphtheriacorynebacteria.pngدیفتریوسایرعفونت‌هایکورینه‌باکتری:توکسین،شبه‌غشاوپادزهرعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: دیفتری و سایر عفونت‌های کورینه‌باکتری: توکسین، شبه‌غشا و پادزهر">
           <img src="thumb/infectious/17-155-diphtheria-corynebacteria.jpg" data-fallback="img/infectious/17-155-diphtheria-corynebacteria.png" data-fit="mid/infectious/17-155-diphtheria-corynebacteria.webp" data-mid-fallback="img/infectious/17-155-diphtheria-corynebacteria.png" data-full="img/infectious/17-155-diphtheria-corynebacteria.png" alt="درس ۱۵۵ — دیفتری و سایر عفونت‌های کورینه‌باکتری: توکسین، شبه‌غشا و پادزهر" width="4080" height="3891" loading="lazy" decoding="async">
         </button>
@@ -346,11 +396,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۷</span>
           <span class="sk-item__txt">
             <b>دیفتری و سایر عفونت‌های کورینه‌باکتری: توکسین، شبه‌غشا و پادزهر</b>
-            <a href="../infectious/155-diphtheria-corynebacteria.html">درس ۱۵۵ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/17-155-diphtheria-corynebacteria.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/17-155-diphtheria-corynebacteria.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="کزاز:ازتریسموستااختلالخودکاردرس۱۵۷18157tetanus.pngکزاز:ازتریسموستااختلالخودکارعفونی">
+      <figure class="sk-item" id="18-157-tetanus" data-group="infectious" data-search="کزاز:ازتریسموستااختلالخودکاردرس۱۵۷18157tetanus.pngکزاز:ازتریسموستااختلالخودکارعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: کزاز: از تریسموس تا اختلال خودکار">
           <img src="thumb/infectious/18-157-tetanus.jpg" data-fallback="img/infectious/18-157-tetanus.png" data-fit="mid/infectious/18-157-tetanus.webp" data-mid-fallback="img/infectious/18-157-tetanus.png" data-full="img/infectious/18-157-tetanus.png" alt="درس ۱۵۷ — کزاز: از تریسموس تا اختلال خودکار" width="4080" height="3756" loading="lazy" decoding="async">
         </button>
@@ -358,11 +411,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۸</span>
           <span class="sk-item__txt">
             <b>کزاز: از تریسموس تا اختلال خودکار</b>
-            <a href="../infectious/157-tetanus.html">درس ۱۵۷ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/18-157-tetanus.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/18-157-tetanus.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="بوتولیسم:فلجنزولیوآنتی‌توکسیندرس۱۵۸19158botulism.pngبوتولیسم:فلجنزولیوآنتی‌توکسینعفونی">
+      <figure class="sk-item" id="19-158-botulism" data-group="infectious" data-search="بوتولیسم:فلجنزولیوآنتی‌توکسیندرس۱۵۸19158botulism.pngبوتولیسم:فلجنزولیوآنتی‌توکسینعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: بوتولیسم: فلج نزولی و آنتی‌توکسین">
           <img src="thumb/infectious/19-158-botulism.jpg" data-fallback="img/infectious/19-158-botulism.png" data-fit="mid/infectious/19-158-botulism.webp" data-mid-fallback="img/infectious/19-158-botulism.png" data-full="img/infectious/19-158-botulism.png" alt="درس ۱۵۸ — بوتولیسم: فلج نزولی و آنتی‌توکسین" width="4080" height="3633" loading="lazy" decoding="async">
         </button>
@@ -370,11 +426,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۱۹</span>
           <span class="sk-item__txt">
             <b>بوتولیسم: فلج نزولی و آنتی‌توکسین</b>
-            <a href="../infectious/158-botulism.html">درس ۱۵۸ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/19-158-botulism.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/19-158-botulism.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایمننگوکوکیدرس۱۶۰20160meningococcalinfections.pngعفونت‌هایمننگوکوکیعفونی">
+      <figure class="sk-item" id="20-160-meningococcal-infections" data-group="infectious" data-search="عفونت‌هایمننگوکوکیدرس۱۶۰20160meningococcalinfections.pngعفونت‌هایمننگوکوکیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های مننگوکوکی">
           <img src="thumb/infectious/20-160-meningococcal-infections.jpg" data-fallback="img/infectious/20-160-meningococcal-infections.png" data-fit="mid/infectious/20-160-meningococcal-infections.webp" data-mid-fallback="img/infectious/20-160-meningococcal-infections.png" data-full="img/infectious/20-160-meningococcal-infections.png" alt="درس ۱۶۰ — عفونت‌های مننگوکوکی" width="4080" height="3651" loading="lazy" decoding="async">
         </button>
@@ -382,11 +441,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۰</span>
           <span class="sk-item__txt">
             <b>عفونت‌های مننگوکوکی</b>
-            <a href="../infectious/160-meningococcal-infections.html">درس ۱۶۰ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/20-160-meningococcal-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/20-160-meningococcal-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایگونوکوکیدرس۱۶۱21161gonococcalinfections.pngعفونت‌هایگونوکوکیعفونی">
+      <figure class="sk-item" id="21-161-gonococcal-infections" data-group="infectious" data-search="عفونت‌هایگونوکوکیدرس۱۶۱21161gonococcalinfections.pngعفونت‌هایگونوکوکیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های گونوکوکی">
           <img src="thumb/infectious/21-161-gonococcal-infections.jpg" data-fallback="img/infectious/21-161-gonococcal-infections.png" data-fit="mid/infectious/21-161-gonococcal-infections.webp" data-mid-fallback="img/infectious/21-161-gonococcal-infections.png" data-full="img/infectious/21-161-gonococcal-infections.png" alt="درس ۱۶۱ — عفونت‌های گونوکوکی" width="4080" height="3897" loading="lazy" decoding="async">
         </button>
@@ -394,11 +456,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۱</span>
           <span class="sk-item__txt">
             <b>عفونت‌های گونوکوکی</b>
-            <a href="../infectious/161-gonococcal-infections.html">درس ۱۶۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/21-161-gonococcal-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/21-161-gonococcal-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="سالمونلوز:تبروده‌ایوسالمونلایغیرحصبه‌ایدرس۱۷۱22171salmonellosis.pngسالمونلوز:تبروده‌ایوسالمونلایغیرحصبه‌ایعفونی">
+      <figure class="sk-item" id="22-171-salmonellosis" data-group="infectious" data-search="سالمونلوز:تبروده‌ایوسالمونلایغیرحصبه‌ایدرس۱۷۱22171salmonellosis.pngسالمونلوز:تبروده‌ایوسالمونلایغیرحصبه‌ایعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: سالمونلوز: تب روده‌ای و سالمونلای غیرحصبه‌ای">
           <img src="thumb/infectious/22-171-salmonellosis.jpg" data-fallback="img/infectious/22-171-salmonellosis.png" data-fit="mid/infectious/22-171-salmonellosis.webp" data-mid-fallback="img/infectious/22-171-salmonellosis.png" data-full="img/infectious/22-171-salmonellosis.png" alt="درس ۱۷۱ — سالمونلوز: تب روده‌ای و سالمونلای غیرحصبه‌ای" width="4080" height="3741" loading="lazy" decoding="async">
         </button>
@@ -406,11 +471,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۲</span>
           <span class="sk-item__txt">
             <b>سالمونلوز: تب روده‌ای و سالمونلای غیرحصبه‌ای</b>
-            <a href="../infectious/171-salmonellosis.html">درس ۱۷۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/22-171-salmonellosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/22-171-salmonellosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="شیگلوز:دیسانتری،مگاکولونتوکسیکوhusدرس۱۷۲23172shigellosis.pngشیگلوز:دیسانتری،مگاکولونتوکسیکوhusعفونی">
+      <figure class="sk-item" id="23-172-shigellosis" data-group="infectious" data-search="شیگلوز:دیسانتری،مگاکولونتوکسیکوhusدرس۱۷۲23172shigellosis.pngشیگلوز:دیسانتری،مگاکولونتوکسیکوhusعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: شیگلوز: دیسانتری، مگاکولون توکسیک و HUS">
           <img src="thumb/infectious/23-172-shigellosis.jpg" data-fallback="img/infectious/23-172-shigellosis.png" data-fit="mid/infectious/23-172-shigellosis.webp" data-mid-fallback="img/infectious/23-172-shigellosis.png" data-full="img/infectious/23-172-shigellosis.png" alt="درس ۱۷۲ — شیگلوز: دیسانتری، مگاکولون توکسیک و HUS" width="4080" height="3810" loading="lazy" decoding="async">
         </button>
@@ -418,11 +486,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۳</span>
           <span class="sk-item__txt">
             <b>شیگلوز: دیسانتری، مگاکولون توکسیک و HUS</b>
-            <a href="../infectious/172-shigellosis.html">درس ۱۷۲ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/23-172-shigellosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/23-172-shigellosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="وباوسایرویبریوزها:توکسین،مایعوصدفدرس۱۷۳24173choleravibrioses.pngوباوسایرویبریوزها:توکسین،مایعوصدفعفونی">
+      <figure class="sk-item" id="24-173-cholera-vibrioses" data-group="infectious" data-search="وباوسایرویبریوزها:توکسین،مایعوصدفدرس۱۷۳24173choleravibrioses.pngوباوسایرویبریوزها:توکسین،مایعوصدفعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: وبا و سایر ویبریوزها: توکسین، مایع و صدف">
           <img src="thumb/infectious/24-173-cholera-vibrioses.jpg" data-fallback="img/infectious/24-173-cholera-vibrioses.png" data-fit="mid/infectious/24-173-cholera-vibrioses.webp" data-mid-fallback="img/infectious/24-173-cholera-vibrioses.png" data-full="img/infectious/24-173-cholera-vibrioses.png" alt="درس ۱۷۳ — وبا و سایر ویبریوزها: توکسین، مایع و صدف" width="4080" height="3915" loading="lazy" decoding="async">
         </button>
@@ -430,11 +501,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۴</span>
           <span class="sk-item__txt">
             <b>وبا و سایر ویبریوزها: توکسین، مایع و صدف</b>
-            <a href="../infectious/173-cholera-vibrioses.html">درس ۱۷۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/24-173-cholera-vibrioses.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/24-173-cholera-vibrioses.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="بروسلوز:تبموجی،ماکروفاژوداکسی‌سیکلیندرس۱۷۴25174brucellosis.pngبروسلوز:تبموجی،ماکروفاژوداکسی‌سیکلینعفونی">
+      <figure class="sk-item" id="25-174-brucellosis" data-group="infectious" data-search="بروسلوز:تبموجی،ماکروفاژوداکسی‌سیکلیندرس۱۷۴25174brucellosis.pngبروسلوز:تبموجی،ماکروفاژوداکسی‌سیکلینعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: بروسلوز: تب موجی، ماکروفاژ و داکسی‌سیکلین">
           <img src="thumb/infectious/25-174-brucellosis.jpg" data-fallback="img/infectious/25-174-brucellosis.png" data-fit="mid/infectious/25-174-brucellosis.webp" data-mid-fallback="img/infectious/25-174-brucellosis.png" data-full="img/infectious/25-174-brucellosis.png" alt="درس ۱۷۴ — بروسلوز: تب موجی، ماکروفاژ و داکسی‌سیکلین" width="4080" height="3996" loading="lazy" decoding="async">
         </button>
@@ -442,11 +516,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۵</span>
           <span class="sk-item__txt">
             <b>بروسلوز: تب موجی، ماکروفاژ و داکسی‌سیکلین</b>
-            <a href="../infectious/174-brucellosis.html">درس ۱۷۴ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/25-174-brucellosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/25-174-brucellosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="سلدرس۱۸۳26183tuberculosis.pngسلعفونی">
+      <figure class="sk-item" id="26-183-tuberculosis" data-group="infectious" data-search="سلدرس۱۸۳26183tuberculosis.pngسلعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: سل">
           <img src="thumb/infectious/26-183-tuberculosis.jpg" data-fallback="img/infectious/26-183-tuberculosis.png" data-fit="mid/infectious/26-183-tuberculosis.webp" data-mid-fallback="img/infectious/26-183-tuberculosis.png" data-full="img/infectious/26-183-tuberculosis.png" alt="درس ۱۸۳ — سل" width="4080" height="3882" loading="lazy" decoding="async">
         </button>
@@ -454,11 +531,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۶</span>
           <span class="sk-item__txt">
             <b>سل</b>
-            <a href="../infectious/183-tuberculosis.html">درس ۱۸۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/26-183-tuberculosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/26-183-tuberculosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="لپتوسپیروز:ازسیلوموشتاسندرموایلدرس۱۸۹27189leptospirosis.pngلپتوسپیروز:ازسیلوموشتاسندرموایلعفونی">
+      <figure class="sk-item" id="27-189-leptospirosis" data-group="infectious" data-search="لپتوسپیروز:ازسیلوموشتاسندرموایلدرس۱۸۹27189leptospirosis.pngلپتوسپیروز:ازسیلوموشتاسندرموایلعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: لپتوسپیروز: از سیل و موش تا سندرم وایل">
           <img src="thumb/infectious/27-189-leptospirosis.jpg" data-fallback="img/infectious/27-189-leptospirosis.png" data-fit="mid/infectious/27-189-leptospirosis.webp" data-mid-fallback="img/infectious/27-189-leptospirosis.png" data-full="img/infectious/27-189-leptospirosis.png" alt="درس ۱۸۹ — لپتوسپیروز: از سیل و موش تا سندرم وایل" width="4080" height="3786" loading="lazy" decoding="async">
         </button>
@@ -466,11 +546,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۷</span>
           <span class="sk-item__txt">
             <b>لپتوسپیروز: از سیل و موش تا سندرم وایل</b>
-            <a href="../infectious/189-leptospirosis.html">درس ۱۸۹ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/27-189-leptospirosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/27-189-leptospirosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایویروسهرپسسیمپلکسدرس۱۹۷28197herpessimplexvirusinfections.pngعفونت‌هایویروسهرپسسیمپلکسعفونی">
+      <figure class="sk-item" id="28-197-herpes-simplex-virus-infections" data-group="infectious" data-search="عفونت‌هایویروسهرپسسیمپلکسدرس۱۹۷28197herpessimplexvirusinfections.pngعفونت‌هایویروسهرپسسیمپلکسعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های ویروس هرپس سیمپلکس">
           <img src="thumb/infectious/28-197-herpes-simplex-virus-infections.jpg" data-fallback="img/infectious/28-197-herpes-simplex-virus-infections.png" data-fit="mid/infectious/28-197-herpes-simplex-virus-infections.webp" data-mid-fallback="img/infectious/28-197-herpes-simplex-virus-infections.png" data-full="img/infectious/28-197-herpes-simplex-virus-infections.png" alt="درس ۱۹۷ — عفونت‌های ویروس هرپس سیمپلکس" width="4080" height="3846" loading="lazy" decoding="async">
         </button>
@@ -478,11 +561,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۸</span>
           <span class="sk-item__txt">
             <b>عفونت‌های ویروس هرپس سیمپلکس</b>
-            <a href="../infectious/197-herpes-simplex-virus-infections.html">درس ۱۹۷ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/28-197-herpes-simplex-virus-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/28-197-herpes-simplex-virus-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آبله‌مرغانوزوستر:نهفتگی،درماتومونورالژیدرس۱۹۸29198varicellazoster.pngآبله‌مرغانوزوستر:نهفتگی،درماتومونورالژیعفونی">
+      <figure class="sk-item" id="29-198-varicella-zoster" data-group="infectious" data-search="آبله‌مرغانوزوستر:نهفتگی،درماتومونورالژیدرس۱۹۸29198varicellazoster.pngآبله‌مرغانوزوستر:نهفتگی،درماتومونورالژیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آبله‌مرغان و زوستر: نهفتگی، درماتوم و نورالژی">
           <img src="thumb/infectious/29-198-varicella-zoster.jpg" data-fallback="img/infectious/29-198-varicella-zoster.png" data-fit="mid/infectious/29-198-varicella-zoster.webp" data-mid-fallback="img/infectious/29-198-varicella-zoster.png" data-full="img/infectious/29-198-varicella-zoster.png" alt="درس ۱۹۸ — آبله‌مرغان و زوستر: نهفتگی، درماتوم و نورالژی" width="4080" height="3759" loading="lazy" decoding="async">
         </button>
@@ -490,11 +576,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۲۹</span>
           <span class="sk-item__txt">
             <b>آبله‌مرغان و زوستر: نهفتگی، درماتوم و نورالژی</b>
-            <a href="../infectious/198-varicella-zoster.html">درس ۱۹۸ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/29-198-varicella-zoster.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/29-198-varicella-zoster.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="ebvومونونوکلئوزعفونی:cd21،cd8وهتروفیلدرس۱۹۹30199ebvmononucleosis.pngebvومونونوکلئوزعفونی:cd21،cd8وهتروفیلعفونی">
+      <figure class="sk-item" id="30-199-ebv-mononucleosis" data-group="infectious" data-search="ebvومونونوکلئوزعفونی:cd21،cd8وهتروفیلدرس۱۹۹30199ebvmononucleosis.pngebvومونونوکلئوزعفونی:cd21،cd8وهتروفیلعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: EBV و مونونوکلئوز عفونی: CD21، CD8 و هتروفیل">
           <img src="thumb/infectious/30-199-ebv-mononucleosis.jpg" data-fallback="img/infectious/30-199-ebv-mononucleosis.png" data-fit="mid/infectious/30-199-ebv-mononucleosis.webp" data-mid-fallback="img/infectious/30-199-ebv-mononucleosis.png" data-full="img/infectious/30-199-ebv-mononucleosis.png" alt="درس ۱۹۹ — EBV و مونونوکلئوز عفونی: CD21، CD8 و هتروفیل" width="4080" height="3888" loading="lazy" decoding="async">
         </button>
@@ -502,11 +591,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۰</span>
           <span class="sk-item__txt">
             <b>EBV و مونونوکلئوز عفونی: CD21، CD8 و هتروفیل</b>
-            <a href="../infectious/199-ebv-mononucleosis.html">درس ۱۹۹ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/30-199-ebv-mononucleosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/30-199-ebv-mononucleosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایویروسیتنفسی:ازسرماخوردگیتاآنفلوآنزادرس۲۰۴31204viralrespiratoryinfections.pngعفونت‌هایویروسیتنفسی:ازسرماخوردگیتاآنفلوآنزاعفونی">
+      <figure class="sk-item" id="31-204-viral-respiratory-infections" data-group="infectious" data-search="عفونت‌هایویروسیتنفسی:ازسرماخوردگیتاآنفلوآنزادرس۲۰۴31204viralrespiratoryinfections.pngعفونت‌هایویروسیتنفسی:ازسرماخوردگیتاآنفلوآنزاعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های ویروسی تنفسی: از سرماخوردگی تا آنفلوآنزا">
           <img src="thumb/infectious/31-204-viral-respiratory-infections.jpg" data-fallback="img/infectious/31-204-viral-respiratory-infections.png" data-fit="mid/infectious/31-204-viral-respiratory-infections.webp" data-mid-fallback="img/infectious/31-204-viral-respiratory-infections.png" data-full="img/infectious/31-204-viral-respiratory-infections.png" alt="درس ۲۰۴ — عفونت‌های ویروسی تنفسی: از سرماخوردگی تا آنفلوآنزا" width="4080" height="3924" loading="lazy" decoding="async">
         </button>
@@ -514,11 +606,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۱</span>
           <span class="sk-item__txt">
             <b>عفونت‌های ویروسی تنفسی: از سرماخوردگی تا آنفلوآنزا</b>
-            <a href="../infectious/204-viral-respiratory-infections.html">درس ۲۰۴ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/31-204-viral-respiratory-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/31-204-viral-respiratory-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="کووید۱۹درس۲۰۵32205covid19.pngکووید۱۹عفونی">
+      <figure class="sk-item" id="32-205-covid-19" data-group="infectious" data-search="کووید۱۹درس۲۰۵32205covid19.pngکووید۱۹عفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: کووید-۱۹">
           <img src="thumb/infectious/32-205-covid-19.jpg" data-fallback="img/infectious/32-205-covid-19.png" data-fit="mid/infectious/32-205-covid-19.webp" data-mid-fallback="img/infectious/32-205-covid-19.png" data-full="img/infectious/32-205-covid-19.png" alt="درس ۲۰۵ — کووید-۱۹" width="4080" height="3777" loading="lazy" decoding="async">
         </button>
@@ -526,11 +621,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۲</span>
           <span class="sk-item__txt">
             <b>کووید-۱۹</b>
-            <a href="../infectious/205-covid-19.html">درس ۲۰۵ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/32-205-covid-19.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/32-205-covid-19.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آنفلوانزادرس۲۰۶33206influenza.pngآنفلوانزاعفونی">
+      <figure class="sk-item" id="33-206-influenza" data-group="infectious" data-search="آنفلوانزادرس۲۰۶33206influenza.pngآنفلوانزاعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آنفلوانزا">
           <img src="thumb/infectious/33-206-influenza.jpg" data-fallback="img/infectious/33-206-influenza.png" data-fit="mid/infectious/33-206-influenza.webp" data-mid-fallback="img/infectious/33-206-influenza.png" data-full="img/infectious/33-206-influenza.png" alt="درس ۲۰۶ — آنفلوانزا" width="4080" height="3777" loading="lazy" decoding="async">
         </button>
@@ -538,11 +636,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۳</span>
           <span class="sk-item__txt">
             <b>آنفلوانزا</b>
-            <a href="../infectious/206-influenza.html">درس ۲۰۶ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/33-206-influenza.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/33-206-influenza.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="گاستروانتریتویروسی:نوروویروس،روتاویروسومایع‌درمانیدرس۲۰۹34209viralgastroenteritis.pngگاستروانتریتویروسی:نوروویروس،روتاویروسومایع‌درمانیعفونی">
+      <figure class="sk-item" id="34-209-viral-gastroenteritis" data-group="infectious" data-search="گاستروانتریتویروسی:نوروویروس،روتاویروسومایع‌درمانیدرس۲۰۹34209viralgastroenteritis.pngگاستروانتریتویروسی:نوروویروس،روتاویروسومایع‌درمانیعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: گاستروانتریت ویروسی: نوروویروس، روتاویروس و مایع‌درمانی">
           <img src="thumb/infectious/34-209-viral-gastroenteritis.jpg" data-fallback="img/infectious/34-209-viral-gastroenteritis.png" data-fit="mid/infectious/34-209-viral-gastroenteritis.webp" data-mid-fallback="img/infectious/34-209-viral-gastroenteritis.png" data-full="img/infectious/34-209-viral-gastroenteritis.png" alt="درس ۲۰۹ — گاستروانتریت ویروسی: نوروویروس، روتاویروس و مایع‌درمانی" width="4080" height="3903" loading="lazy" decoding="async">
         </button>
@@ -550,11 +651,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۴</span>
           <span class="sk-item__txt">
             <b>گاستروانتریت ویروسی: نوروویروس، روتاویروس و مایع‌درمانی</b>
-            <a href="../infectious/209-viral-gastroenteritis.html">درس ۲۰۹ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/34-209-viral-gastroenteritis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/34-209-viral-gastroenteritis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="سرخک(روبلا):ازلکهٔکوپلیکتاsspeدرس۲۱۱35211measles.pngسرخک(روبلا):ازلکهٔکوپلیکتاsspeعفونی">
+      <figure class="sk-item" id="35-211-measles" data-group="infectious" data-search="سرخک(روبلا):ازلکهٔکوپلیکتاsspeدرس۲۱۱35211measles.pngسرخک(روبلا):ازلکهٔکوپلیکتاsspeعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: سرخک (روبلا): از لکهٔ کوپلیک تا SSPE">
           <img src="thumb/infectious/35-211-measles.jpg" data-fallback="img/infectious/35-211-measles.png" data-fit="mid/infectious/35-211-measles.webp" data-mid-fallback="img/infectious/35-211-measles.png" data-full="img/infectious/35-211-measles.png" alt="درس ۲۱۱ — سرخک (روبلا): از لکهٔ کوپلیک تا SSPE" width="4080" height="3897" loading="lazy" decoding="async">
         </button>
@@ -562,11 +666,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۵</span>
           <span class="sk-item__txt">
             <b>سرخک (روبلا): از لکهٔ کوپلیک تا SSPE</b>
-            <a href="../infectious/211-measles.html">درس ۲۱۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/35-211-measles.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/35-211-measles.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="کاندیدیازیسدرس۲۲۲36222candidiasis.pngکاندیدیازیسعفونی">
+      <figure class="sk-item" id="36-222-candidiasis" data-group="infectious" data-search="کاندیدیازیسدرس۲۲۲36222candidiasis.pngکاندیدیازیسعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: کاندیدیازیس">
           <img src="thumb/infectious/36-222-candidiasis.jpg" data-fallback="img/infectious/36-222-candidiasis.png" data-fit="mid/infectious/36-222-candidiasis.webp" data-mid-fallback="img/infectious/36-222-candidiasis.png" data-full="img/infectious/36-222-candidiasis.png" alt="درس ۲۲۲ — کاندیدیازیس" width="4080" height="3753" loading="lazy" decoding="async">
         </button>
@@ -574,11 +681,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۶</span>
           <span class="sk-item__txt">
             <b>کاندیدیازیس</b>
-            <a href="../infectious/222-candidiasis.html">درس ۲۲۲ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/36-222-candidiasis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/36-222-candidiasis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آسپرژیلوزدرس۲۲۳37223aspergillosis.pngآسپرژیلوزعفونی">
+      <figure class="sk-item" id="37-223-aspergillosis" data-group="infectious" data-search="آسپرژیلوزدرس۲۲۳37223aspergillosis.pngآسپرژیلوزعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آسپرژیلوز">
           <img src="thumb/infectious/37-223-aspergillosis.jpg" data-fallback="img/infectious/37-223-aspergillosis.png" data-fit="mid/infectious/37-223-aspergillosis.webp" data-mid-fallback="img/infectious/37-223-aspergillosis.png" data-full="img/infectious/37-223-aspergillosis.png" alt="درس ۲۲۳ — آسپرژیلوز" width="4080" height="3720" loading="lazy" decoding="async">
         </button>
@@ -586,11 +696,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۷</span>
           <span class="sk-item__txt">
             <b>آسپرژیلوز</b>
-            <a href="../infectious/223-aspergillosis.html">درس ۲۲۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/37-223-aspergillosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/37-223-aspergillosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="موکورمایکوزیس:ازکتواسیدوزتااسکارسیاهدرس۲۲۴38224mucormycosis.pngموکورمایکوزیس:ازکتواسیدوزتااسکارسیاهعفونی">
+      <figure class="sk-item" id="38-224-mucormycosis" data-group="infectious" data-search="موکورمایکوزیس:ازکتواسیدوزتااسکارسیاهدرس۲۲۴38224mucormycosis.pngموکورمایکوزیس:ازکتواسیدوزتااسکارسیاهعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: موکورمایکوزیس: از کتواسیدوز تا اسکار سیاه">
           <img src="thumb/infectious/38-224-mucormycosis.jpg" data-fallback="img/infectious/38-224-mucormycosis.png" data-fit="mid/infectious/38-224-mucormycosis.webp" data-mid-fallback="img/infectious/38-224-mucormycosis.png" data-full="img/infectious/38-224-mucormycosis.png" alt="درس ۲۲۴ — موکورمایکوزیس: از کتواسیدوز تا اسکار سیاه" width="4080" height="3966" loading="lazy" decoding="async">
         </button>
@@ -598,11 +711,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۸</span>
           <span class="sk-item__txt">
             <b>موکورمایکوزیس: از کتواسیدوز تا اسکار سیاه</b>
-            <a href="../infectious/224-mucormycosis.html">درس ۲۲۴ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/38-224-mucormycosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/38-224-mucormycosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="آمیبیازوآمیب‌هایآزادزی:ازاسهالخونیتاpamدرس۲۳۰39230amebiasisfreelivingamebae.pngآمیبیازوآمیب‌هایآزادزی:ازاسهالخونیتاpamعفونی">
+      <figure class="sk-item" id="39-230-amebiasis-free-living-amebae" data-group="infectious" data-search="آمیبیازوآمیب‌هایآزادزی:ازاسهالخونیتاpamدرس۲۳۰39230amebiasisfreelivingamebae.pngآمیبیازوآمیب‌هایآزادزی:ازاسهالخونیتاpamعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: آمیبیاز و آمیب‌های آزادزی: از اسهال خونی تا PAM">
           <img src="thumb/infectious/39-230-amebiasis-free-living-amebae.jpg" data-fallback="img/infectious/39-230-amebiasis-free-living-amebae.png" data-fit="mid/infectious/39-230-amebiasis-free-living-amebae.webp" data-mid-fallback="img/infectious/39-230-amebiasis-free-living-amebae.png" data-full="img/infectious/39-230-amebiasis-free-living-amebae.png" alt="درس ۲۳۰ — آمیبیاز و آمیب‌های آزادزی: از اسهال خونی تا PAM" width="4080" height="3978" loading="lazy" decoding="async">
         </button>
@@ -610,11 +726,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۳۹</span>
           <span class="sk-item__txt">
             <b>آمیبیاز و آمیب‌های آزادزی: از اسهال خونی تا PAM</b>
-            <a href="../infectious/230-amebiasis-free-living-amebae.html">درس ۲۳۰ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/39-230-amebiasis-free-living-amebae.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/39-230-amebiasis-free-living-amebae.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="مالاریادرس۲۳۱40231malaria.pngمالاریاعفونی">
+      <figure class="sk-item" id="40-231-malaria" data-group="infectious" data-search="مالاریادرس۲۳۱40231malaria.pngمالاریاعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: مالاریا">
           <img src="thumb/infectious/40-231-malaria.jpg" data-fallback="img/infectious/40-231-malaria.png" data-fit="mid/infectious/40-231-malaria.webp" data-mid-fallback="img/infectious/40-231-malaria.png" data-full="img/infectious/40-231-malaria.png" alt="درس ۲۳۱ — مالاریا" width="4080" height="3768" loading="lazy" decoding="async">
         </button>
@@ -622,11 +741,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۰</span>
           <span class="sk-item__txt">
             <b>مالاریا</b>
-            <a href="../infectious/231-malaria.html">درس ۲۳۱ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/40-231-malaria.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/40-231-malaria.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="توکسوپلاسموز:ازگربهتاانسفالیتحلقه‌ایدرس۲۳۵41235toxoplasmosis.pngتوکسوپلاسموز:ازگربهتاانسفالیتحلقه‌ایعفونی">
+      <figure class="sk-item" id="41-235-toxoplasmosis" data-group="infectious" data-search="توکسوپلاسموز:ازگربهتاانسفالیتحلقه‌ایدرس۲۳۵41235toxoplasmosis.pngتوکسوپلاسموز:ازگربهتاانسفالیتحلقه‌ایعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: توکسوپلاسموز: از گربه تا انسفالیت حلقه‌ای">
           <img src="thumb/infectious/41-235-toxoplasmosis.jpg" data-fallback="img/infectious/41-235-toxoplasmosis.png" data-fit="mid/infectious/41-235-toxoplasmosis.webp" data-mid-fallback="img/infectious/41-235-toxoplasmosis.png" data-full="img/infectious/41-235-toxoplasmosis.png" alt="درس ۲۳۵ — توکسوپلاسموز: از گربه تا انسفالیت حلقه‌ای" width="4080" height="3867" loading="lazy" decoding="async">
         </button>
@@ -634,11 +756,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۱</span>
           <span class="sk-item__txt">
             <b>توکسوپلاسموز: از گربه تا انسفالیت حلقه‌ای</b>
-            <a href="../infectious/235-toxoplasmosis.html">درس ۲۳۵ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/41-235-toxoplasmosis.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/41-235-toxoplasmosis.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="نماتودهایروده‌ای:آسکاریس،کرمقلاب‌دارواسترونژیلوئیدسدرس۲۳۹42239intestinalnematodes.pngنماتودهایروده‌ای:آسکاریس،کرمقلاب‌دارواسترونژیلوئیدسعفونی">
+      <figure class="sk-item" id="42-239-intestinal-nematodes" data-group="infectious" data-search="نماتودهایروده‌ای:آسکاریس،کرمقلاب‌دارواسترونژیلوئیدسدرس۲۳۹42239intestinalnematodes.pngنماتودهایروده‌ای:آسکاریس،کرمقلاب‌دارواسترونژیلوئیدسعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: نماتودهای روده‌ای: آسکاریس، کرم قلاب‌دار و استرونژیلوئیدس">
           <img src="thumb/infectious/42-239-intestinal-nematodes.jpg" data-fallback="img/infectious/42-239-intestinal-nematodes.png" data-fit="mid/infectious/42-239-intestinal-nematodes.webp" data-mid-fallback="img/infectious/42-239-intestinal-nematodes.png" data-full="img/infectious/42-239-intestinal-nematodes.png" alt="درس ۲۳۹ — نماتودهای روده‌ای: آسکاریس، کرم قلاب‌دار و استرونژیلوئیدس" width="4080" height="3864" loading="lazy" decoding="async">
         </button>
@@ -646,11 +771,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۲</span>
           <span class="sk-item__txt">
             <b>نماتودهای روده‌ای: آسکاریس، کرم قلاب‌دار و استرونژیلوئیدس</b>
-            <a href="../infectious/239-intestinal-nematodes.html">درس ۲۳۹ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/42-239-intestinal-nematodes.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/42-239-intestinal-nematodes.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="عفونت‌هایسستود:ازکرمنواریتاهیداتیدونوروسیستیسرکوزدرس۲۴۲43242cestodeinfections.pngعفونت‌هایسستود:ازکرمنواریتاهیداتیدونوروسیستیسرکوزعفونی">
+      <figure class="sk-item" id="43-242-cestode-infections" data-group="infectious" data-search="عفونت‌هایسستود:ازکرمنواریتاهیداتیدونوروسیستیسرکوزدرس۲۴۲43242cestodeinfections.pngعفونت‌هایسستود:ازکرمنواریتاهیداتیدونوروسیستیسرکوزعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: عفونت‌های سستود: از کرم نواری تا هیداتید و نوروسیستیسرکوز">
           <img src="thumb/infectious/43-242-cestode-infections.jpg" data-fallback="img/infectious/43-242-cestode-infections.png" data-fit="mid/infectious/43-242-cestode-infections.webp" data-mid-fallback="img/infectious/43-242-cestode-infections.png" data-full="img/infectious/43-242-cestode-infections.png" alt="درس ۲۴۲ — عفونت‌های سستود: از کرم نواری تا هیداتید و نوروسیستیسرکوز" width="4080" height="4077" loading="lazy" decoding="async">
         </button>
@@ -658,11 +786,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۳</span>
           <span class="sk-item__txt">
             <b>عفونت‌های سستود: از کرم نواری تا هیداتید و نوروسیستیسرکوز</b>
-            <a href="../infectious/242-cestode-infections.html">درس ۲۴۲ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/43-242-cestode-infections.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/43-242-cestode-infections.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="سپسیسوشوکسپتیک:ازpampتااحیایهمودینامیکدرس۳۱۵44315sepsissepticshock.pngسپسیسوشوکسپتیک:ازpampتااحیایهمودینامیکعفونی">
+      <figure class="sk-item" id="44-315-sepsis-septic-shock" data-group="infectious" data-search="سپسیسوشوکسپتیک:ازpampتااحیایهمودینامیکدرس۳۱۵44315sepsissepticshock.pngسپسیسوشوکسپتیک:ازpampتااحیایهمودینامیکعفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: سپسیس و شوک سپتیک: از PAMP تا احیای همودینامیک">
           <img src="thumb/infectious/44-315-sepsis-septic-shock.jpg" data-fallback="img/infectious/44-315-sepsis-septic-shock.png" data-fit="mid/infectious/44-315-sepsis-septic-shock.webp" data-mid-fallback="img/infectious/44-315-sepsis-septic-shock.png" data-full="img/infectious/44-315-sepsis-septic-shock.png" alt="درس ۳۱۵ — سپسیس و شوک سپتیک: از PAMP تا احیای همودینامیک" width="4080" height="4056" loading="lazy" decoding="async">
         </button>
@@ -670,11 +801,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۴</span>
           <span class="sk-item__txt">
             <b>سپسیس و شوک سپتیک: از PAMP تا احیای همودینامیک</b>
-            <a href="../infectious/315-sepsis-septic-shock.html">درس ۳۱۵ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/44-315-sepsis-septic-shock.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/44-315-sepsis-septic-shock.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="درمانسل(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳45tb1403treatment.pngدرمانسل(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
+      <figure class="sk-item" id="45-tb-1403-treatment" data-group="infectious" data-search="درمانسل(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳45tb1403treatment.pngدرمانسل(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: درمان سل (مصوبه ۱۴۰۳ کمیته کشوری سل)">
           <img src="thumb/infectious/45-tb-1403-treatment.jpg" data-fallback="img/infectious/45-tb-1403-treatment.png" data-fit="mid/infectious/45-tb-1403-treatment.webp" data-mid-fallback="img/infectious/45-tb-1403-treatment.png" data-full="img/infectious/45-tb-1403-treatment.png" alt="سل ۱۴۰۳ — درمان سل (مصوبه ۱۴۰۳ کمیته کشوری سل)" width="4080" height="3753" loading="lazy" decoding="async">
         </button>
@@ -682,11 +816,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۵</span>
           <span class="sk-item__txt">
             <b>درمان سل (مصوبه ۱۴۰۳ کمیته کشوری سل)</b>
-            <a href="../infectious/tb-1403-treatment.html">سل ۱۴۰۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/45-tb-1403-treatment.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/45-tb-1403-treatment.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="مدیریتعفونتسلنهفته(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳46tb1403latenttb.pngمدیریتعفونتسلنهفته(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
+      <figure class="sk-item" id="46-tb-1403-latent-tb" data-group="infectious" data-search="مدیریتعفونتسلنهفته(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳46tb1403latenttb.pngمدیریتعفونتسلنهفته(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: مدیریت عفونت سل نهفته (مصوبه ۱۴۰۳ کمیته کشوری سل)">
           <img src="thumb/infectious/46-tb-1403-latent-tb.jpg" data-fallback="img/infectious/46-tb-1403-latent-tb.png" data-fit="mid/infectious/46-tb-1403-latent-tb.webp" data-mid-fallback="img/infectious/46-tb-1403-latent-tb.png" data-full="img/infectious/46-tb-1403-latent-tb.png" alt="سل ۱۴۰۳ — مدیریت عفونت سل نهفته (مصوبه ۱۴۰۳ کمیته کشوری سل)" width="4080" height="3756" loading="lazy" decoding="async">
         </button>
@@ -694,11 +831,14 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۶</span>
           <span class="sk-item__txt">
             <b>مدیریت عفونت سل نهفته (مصوبه ۱۴۰۳ کمیته کشوری سل)</b>
-            <a href="../infectious/tb-1403-latent-tb.html">سل ۱۴۰۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/46-tb-1403-latent-tb.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/46-tb-1403-latent-tb.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
-      <figure class="sk-item" data-group="عفونی" data-search="الگوریتم‌هایتشخیصسلریویدریکنگاه(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳47tb1403diagnosisalgorithms.pngالگوریتم‌هایتشخیصسلریویدریکنگاه(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
+      <figure class="sk-item" id="47-tb-1403-diagnosis-algorithms" data-group="infectious" data-search="الگوریتم‌هایتشخیصسلریویدریکنگاه(مصوبه۱۴۰۳کمیتهکشوریسل)سل۱۴۰۳47tb1403diagnosisalgorithms.pngالگوریتم‌هایتشخیصسلریویدریکنگاه(مصوبه۱۴۰۳کمیتهکشوریسل)عفونی">
         <button type="button" class="sk-item__btn" aria-label="بزرگ‌نمایی: الگوریتم‌های تشخیص سل ریوی در یک نگاه (مصوبه ۱۴۰۳ کمیته کشوری سل)">
           <img src="thumb/infectious/47-tb-1403-diagnosis-algorithms.jpg" data-fallback="img/infectious/47-tb-1403-diagnosis-algorithms.png" data-fit="mid/infectious/47-tb-1403-diagnosis-algorithms.webp" data-mid-fallback="img/infectious/47-tb-1403-diagnosis-algorithms.png" data-full="img/infectious/47-tb-1403-diagnosis-algorithms.png" alt="سل ۱۴۰۳ — الگوریتم‌های تشخیص سل ریوی در یک نگاه (مصوبه ۱۴۰۳ کمیته کشوری سل)" width="4080" height="3684" loading="lazy" decoding="async">
         </button>
@@ -706,7 +846,10 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
           <span class="sk-item__no">۴۷</span>
           <span class="sk-item__txt">
             <b>الگوریتم‌های تشخیص سل ریوی در یک نگاه (مصوبه ۱۴۰۳ کمیته کشوری سل)</b>
-            <a href="../infectious/tb-1403-diagnosis-algorithms.html">سل ۱۴۰۳ · درسنامهٔ کامل ↗</a>
+            <span class="sk-item__png">
+              <a href="img/infectious/47-tb-1403-diagnosis-algorithms.png" target="_blank" rel="noopener" type="image/png">PNG اصلی ↗</a>
+              <code>img/infectious/47-tb-1403-diagnosis-algorithms.png</code>
+            </span>
           </span>
         </figcaption>
       </figure>
@@ -718,16 +861,12 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
     <button type="button" class="sk-lb__btn" data-sk-close aria-label="بستن (Esc)">✕ بستن</button>
     <span class="sk-lb__ttl" data-sk-title></span>
     <span class="sk-lb__sp"></span>
-    <button type="button" class="sk-lb__btn" data-sk-out aria-label="کوچک‌تر">−</button>
-    <span class="sk-lb__zoom" data-sk-zoom>۱۰۰٪</span>
-    <button type="button" class="sk-lb__btn" data-sk-in aria-label="بزرگ‌تر">+</button>
-    <button type="button" class="sk-lb__btn" data-sk-reset>اندازهٔ صفحه</button>
     <button type="button" class="sk-lb__btn" data-sk-prev aria-label="تصویر قبلی">‹</button>
     <button type="button" class="sk-lb__btn" data-sk-next aria-label="تصویر بعدی">›</button>
-    <a class="sk-lb__btn" data-sk-link href="#" target="_blank" rel="noopener">فایل اصلی ↗</a>
+    <a class="sk-lb__btn" data-sk-link href="#" target="_blank" rel="noopener">PNG اصلی ↗</a>
   </div>
   <div class="sk-lb__stage" data-sk-stage><img data-sk-img alt=""></div>
-  <p class="sk-lb__hint">چرخ ماوس یا + و − برای زوم · کشیدن تصویر برای جابه‌جایی · کلیدهای ← → برای تصویر بعد/قبل · Esc برای بستن</p>
+  <p class="sk-lb__hint">بزرگ‌نمایی با پینچ دو انگشت (یا چرخ ماوس/دوبار-ضربه) · تک‌انگشتی برای جابه‌جایی وقتی زوم شده · ← → تصویر قبل/بعد · Esc بستن</p>
 </div>
 
 
@@ -757,8 +896,6 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
       if (fb && img.src.indexOf(fb) === -1) img.src = fb;
     });
   }
-  [].slice.call(d.querySelectorAll('img[data-fallback]')).forEach(guard);
-
   function guardMid(node) {
     if (node.__midGuarded) return;
     node.__midGuarded = true;
@@ -767,9 +904,11 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
       if (fb && node.src.indexOf(fb) === -1) node.src = fb;
     });
   }
+  [].slice.call(d.querySelectorAll('img[data-fallback]')).forEach(guard);
 
-  var items = [].slice.call(gallery.querySelectorAll('.sk-item'));
-  var single = !d.querySelector('[data-sk-gallery]');
+  /* برگهٔ آرشیو برای هر درس یک گالری دارد، پس قلم‌ها از کل سند جمع می‌شوند */
+  var items = [].slice.call(d.querySelectorAll('.sk-item'));
+  var listMode = Boolean(d.querySelector('[data-sk-section]'));
   var chips = [].slice.call(d.querySelectorAll('[data-sk-filter]'));
   var search = d.querySelector('[data-sk-search]');
   var countEl = d.querySelector('[data-sk-count]');
@@ -780,7 +919,6 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
   }
 
   function apply() {
-    if (single) { if (countEl) countEl.textContent = '۱ تصویر'; return; }
     var q = state.q.trim().toLowerCase();
     var shown = 0;
     items.forEach(function (it) {
@@ -790,6 +928,13 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
       it.hidden = !ok;
       if (ok) shown++;
     });
+    /* در حالت فهرست، سرتیتر هر درس اگر هیچ کارتی از آن نمانده پنهان می‌شود */
+    if (listMode) {
+      [].slice.call(d.querySelectorAll('[data-sk-section]')).forEach(function (sec) {
+        var any = [].slice.call(sec.querySelectorAll('.sk-item')).some(function (it) { return !it.hidden; });
+        sec.hidden = !any;
+      });
+    }
     if (countEl) countEl.textContent = faNum(shown) + ' تصویر';
   }
 
@@ -805,36 +950,53 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
   }
   apply();
 
-  /* ---------- لایت‌باکس ---------- */
-  /* صفحهٔ آرشیو (index) لایت‌باکس ندارد و فقط کارت دارد؛ در آن حالت
-     اسکریپت باید همین‌جا تمام شود، نه اینکه روی null خطا بدهد. */
+  /* ---------- لایت‌باکس (روی خود PNG؛ بدون هیچ صفحهٔ واسطه) ---------- */
   var lb = d.querySelector('[data-sk-lb]');
   if (!lb) return;
   var stage = lb.querySelector('[data-sk-stage]');
   var im = lb.querySelector('[data-sk-img]');
   var ttl = lb.querySelector('[data-sk-title]');
-  var zoomEl = lb.querySelector('[data-sk-zoom]');
   var prevBtn = lb.querySelector('[data-sk-prev]');
   var nextBtn = lb.querySelector('[data-sk-next]');
   var linkEl = lb.querySelector('[data-sk-link]');
   var idx = -1, zoom = 1, px = 0, py = 0, drag = null;
+  /* حالت پایه: تصویر در اندازهٔ «جا شدن در صفحه» است و پینچ از همان بزرگ می‌کند.
+     هیچ دکمهٔ زومی وجود ندارد — فقط پینچ دو انگشت، دوبار-ضربه و چرخ ماوس. */
+  var MIN = 1, MAX = 8;
+  var pointers = {};
+  var pinch = null;
+  var lastTap = 0;
 
   function visible() {
     return items.filter(function (i) { return !i.hidden; });
   }
-  function setZoom(z) {
-    zoom = Math.min(8, Math.max(0.5, z));
-    /* نسخهٔ اصلی (۴۰۸۰px) فقط وقتی لازم است بارگذاری می‌شود که کاربر زوم کند */
-    if (zoom > 1.02 && im.getAttribute('data-loaded') !== '1') {
-      im.setAttribute('data-loaded', '1');
-      guardMid(im);
-      im.src = im.getAttribute('data-full');
-    }
-    im.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')';
-    im.classList.toggle('is-fit', Math.abs(zoom - 1) < 0.01 && !px && !py);
-    if (zoomEl) zoomEl.textContent = Math.round(zoom * 100) + '٪';
+  function clampPan() {
+    if (zoom <= 1.01) { px = 0; py = 0; return; }
+    var ir = im.getBoundingClientRect();
+    var baseW = ir.width / zoom, baseH = ir.height / zoom;
+    var maxX = Math.max(0, (baseW * zoom - stage.clientWidth) / 2);
+    var maxY = Math.max(0, (baseH * zoom - stage.clientHeight) / 2);
+    px = Math.min(maxX, Math.max(-maxX, px));
+    py = Math.min(maxY, Math.max(-maxY, py));
   }
-  function reset() { px = 0; py = 0; setZoom(1); }
+  function paint() {
+    im.style.transform = 'translate(' + px + 'px,' + py + 'px) scale(' + zoom + ')';
+  }
+  function setZoom(z, cx, cy) {
+    var prev = zoom;
+    zoom = Math.min(MAX, Math.max(MIN, z));
+    /* زوم حول نقطهٔ بین دو انگشت (یا نشانگر ماوس) */
+    if (cx != null && cy != null && prev !== zoom) {
+      var r = stage.getBoundingClientRect();
+      var ox = cx - r.left - r.width / 2;
+      var oy = cy - r.top - r.height / 2;
+      px = (px - ox) * (zoom / prev) + ox;
+      py = (py - oy) * (zoom / prev) + oy;
+    }
+    clampPan();
+    paint();
+  }
+  function reset() { px = 0; py = 0; zoom = 1; paint(); }
 
   function show(i) {
     var list = visible();
@@ -842,23 +1004,21 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
     idx = (i + list.length) % list.length;
     var it = list[idx];
     var img = it.querySelector('img');
-    var a = it.querySelector('.sk-item__txt a');
     var t = it.querySelector('.sk-item__txt b');
-    im.setAttribute('data-full', img.getAttribute('data-full') || img.src);
-    im.setAttribute('data-fit', img.getAttribute('data-fit') || im.getAttribute('data-full'));
-    im.setAttribute('data-loaded', '0');
+    var full = img.getAttribute('data-full') || img.src;
+    im.setAttribute('data-full', full);
+    im.setAttribute('data-mid', img.getAttribute('data-fit') || full);
     guardMid(im);
-    im.src = im.getAttribute('data-fit');
+    im.src = im.getAttribute('data-mid');
     im.alt = img.alt || '';
     if (ttl) {
       var b = t ? t.textContent.replace(/\s*—\s*\d+\/\d+\s*$/, '') : '';
       ttl.textContent = b + (list.length > 1 ? ' — ' + faNum(idx + 1) + ' از ' + faNum(list.length) : '');
     }
-    if (linkEl) { linkEl.href = a ? a.href : '#'; }
+    if (linkEl) { linkEl.href = full; }
     if (prevBtn) prevBtn.hidden = prevBtn.disabled = list.length < 2;
     if (nextBtn) nextBtn.hidden = nextBtn.disabled = list.length < 2;
     reset();
-    stage.scrollTop = 0; stage.scrollLeft = 0;
   }
 
   function open(i) {
@@ -871,6 +1031,7 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
     lb.removeAttribute('open');
     lb.setAttribute('aria-hidden', 'true');
     d.documentElement.style.overflow = '';
+    pointers = {}; pinch = null; drag = null;
     im.removeAttribute('src');
     var opener = items[idx];
     if (opener) opener.querySelector('.sk-item__btn').focus({ preventScroll: true });
@@ -881,56 +1042,108 @@ body.sk{--sk-h:var(--h);--sk-c:var(--c);--sk-a:var(--a)}
       open(visible().indexOf(it));
     });
   });
-  if (single) {
-    [].slice.call(d.querySelectorAll('[data-sk-open]')).forEach(function (b) {
-      b.addEventListener('click', function () { open(0); });
-    });
-  }
 
   lb.addEventListener('click', function (e) {
     if (e.target === lb || e.target === stage) { close(); return; }
     if (e.target.closest('[data-sk-close]')) { close(); return; }
     if (e.target.closest('[data-sk-prev]')) { show(idx - 1); return; }
     if (e.target.closest('[data-sk-next]')) { show(idx + 1); return; }
-    if (e.target.closest('[data-sk-in]')) { setZoom(zoom * 1.5); return; }
-    if (e.target.closest('[data-sk-out]')) { setZoom(zoom / 1.5); return; }
-    if (e.target.closest('[data-sk-reset]')) { reset(); return; }
   });
 
-  /* چرخ ماوس = زوم، با نگه‌داشتن نقطهٔ زیر نشانگر */
-  stage.addEventListener('wheel', function (e) {
-    e.preventDefault();
-    setZoom(zoom * (e.deltaY < 0 ? 1.12 : 1 / 1.12));
+  /* ---------- پینچ دو انگشت (Pinch to Zoom) ---------- */
+  function dist() {
+    var ids = Object.keys(pointers);
+    if (ids.length < 2) return 0;
+    var a = pointers[ids[0]], b = pointers[ids[1]];
+    return Math.hypot(a.x - b.x, a.y - b.y);
+  }
+  function center() {
+    var ids = Object.keys(pointers);
+    var a = pointers[ids[0]], b = pointers[ids[1]];
+    return { x: (a.x + b.x) / 2, y: (a.y + b.y) / 2 };
+  }
+
+  stage.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    try { stage.setPointerCapture(e.pointerId); } catch (err) { /* ignore */ }
+    if (Object.keys(pointers).length === 2) {
+      drag = null;
+      var c = center();
+      pinch = { startDist: Math.max(1, dist()), startZoom: zoom };
+      im.classList.remove('is-drag');
+      e.preventDefault();
+      return;
+    }
+    if (Object.keys(pointers).length === 1) {
+      if (e.pointerType === 'mouse') {
+        var now = Date.now();
+        if (now - lastTap < 300) {
+          /* دوبار-کلیک ماوس = زوم/بازگشت — همان رفتار لمسی */
+          setZoom(zoom > 1.01 ? 1 : 2.5, e.clientX, e.clientY);
+          lastTap = 0;
+          e.preventDefault();
+          return;
+        }
+        lastTap = now;
+      }
+      if (zoom > 1.01) {
+        drag = { x: e.clientX, y: e.clientY, px: px, py: py };
+        im.classList.add('is-drag');
+      }
+    }
   }, { passive: false });
 
-  /* کشیدن تصویر بزرگ‌شده */
-  stage.addEventListener('pointerdown', function (e) {
-    if (e.target !== im || zoom <= 1.01) return;
-    drag = { x: e.clientX, y: e.clientY, px: px, py: py };
-    stage.classList.add('is-drag');
-    stage.setPointerCapture(e.pointerId);
-  });
   stage.addEventListener('pointermove', function (e) {
-    if (!drag) return;
-    px = drag.px + (e.clientX - drag.x);
-    py = drag.py + (e.clientY - drag.y);
-    setZoom(zoom);
-  });
-  stage.addEventListener('pointerup', function () {
-    drag = null;
-    stage.classList.remove('is-drag');
+    if (!(e.pointerId in pointers)) return;
+    pointers[e.pointerId] = { x: e.clientX, y: e.clientY };
+    if (pinch) {
+      var c = center();
+      var factor = Math.max(1, dist()) / pinch.startDist;
+      setZoom(pinch.startZoom * factor, c.x, c.y);
+      e.preventDefault();
+      return;
+    }
+    if (drag) {
+      px = drag.px + (e.clientX - drag.x);
+      py = drag.py + (e.clientY - drag.y);
+      clampPan();
+      paint();
+      e.preventDefault();
+    }
+  }, { passive: false });
+
+  function endPointer(e) {
+    delete pointers[e.pointerId];
+    if (pinch && Object.keys(pointers).length < 2) pinch = null;
+    if (Object.keys(pointers).length === 0) drag = null;
+    im.classList.toggle('is-drag', Boolean(drag));
+    if (zoom < 1.02) reset();
+  }
+  stage.addEventListener('pointerup', endPointer);
+  stage.addEventListener('pointercancel', endPointer);
+  stage.addEventListener('lostpointercapture', function (e) {
+    delete pointers[e.pointerId];
+    if (pinch && Object.keys(pointers).length < 2) pinch = null;
   });
 
-  /* دو-ضربه برای بزرگ‌نمایی، کلیدهای جهت و Esc */
-  im.addEventListener('dblclick', function () { zoom > 1.01 ? reset() : setZoom(2.2); });
+  /* چرخ ماوس/ترک‌پد = زوم، با نگه‌داشتن نقطهٔ زیر نشانگر (روی دسکتاپ) */
+  stage.addEventListener('wheel', function (e) {
+    e.preventDefault();
+    var delta = e.ctrlKey ? e.deltaY * 2 : e.deltaY;
+    setZoom(zoom * (delta < 0 ? 1.12 : 1 / 1.12), e.clientX, e.clientY);
+  }, { passive: false });
+
+  /* دو-ضربه = زوم/بازگشت (میان‌بر لمسی و ماوس) */
+  im.addEventListener('dblclick', function (e) {
+    setZoom(zoom > 1.01 ? 1 : 2.5, e.clientX, e.clientY);
+  });
+
   d.addEventListener('keydown', function (e) {
     if (!lb.hasAttribute('open')) return;
     if (e.key === 'Escape') { close(); }
     else if (e.key === 'ArrowRight') { show(idx - 1); }
     else if (e.key === 'ArrowLeft') { show(idx + 1); }
-    else if (e.key === '+' || e.key === '=') { setZoom(zoom * 1.25); }
-    else if (e.key === '-') { setZoom(zoom / 1.25); }
-    else if (e.key === '0') { reset(); }
     else { return; }
     e.preventDefault();
   });

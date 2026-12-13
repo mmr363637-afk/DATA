@@ -1,13 +1,13 @@
 {
  "version": 1,
  "schema": "med-library/1",
- "updatedAt": "2026-11-12",
+ "updatedAt": "2026-12-13",
  "basePath": "",
  "index": "index.html",
  "counts": {
-  "subjects": 14,
-  "lessons": 320,
-  "minutes": 22451
+  "subjects": 16,
+  "lessons": 380,
+  "minutes": 27640
  },
  "subjects": [
   {
@@ -209,6 +209,34 @@
    "page": "subject/neuro.html",
    "count": 14,
    "minutes": 939
+  },
+  {
+   "key": "gi",
+   "name": "گوارش و کبد",
+   "nameEn": "Gastroenterology",
+   "icon": "🥣",
+   "hue": 38,
+   "chroma": 78,
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ],
+   "page": "subject/gi.html",
+   "count": 44,
+   "minutes": 3848
+  },
+  {
+   "key": "endo",
+   "name": "غدد",
+   "nameEn": "Endocrinology",
+   "icon": "🧬",
+   "hue": 270,
+   "chroma": 66,
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ],
+   "page": "subject/endo.html",
+   "count": 16,
+   "minutes": 1341
   }
  ],
  "lessons": [
@@ -5324,6 +5352,966 @@
    "source": "درسنامهٔ نورولوژی — Clinical Neurology, 11th edition (2021)، McGraw Hill · پیوست",
    "appSubjectKeys": [
     "neurology-aminoff"
+   ]
+  },
+  {
+   "id": "gi/29-sedation-endoscopy-prep",
+   "subject": "gi",
+   "title": "آماده‌سازی و تسکین در اقدامات گوارشی",
+   "path": "gi/29-sedation-endoscopy-prep.html",
+   "sections": 12,
+   "words": 5185,
+   "minutes": 85,
+   "flashcards": 51,
+   "tables": 14,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil 2022 — فصل ۲۹ · راهنمای ASGE 2023",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/31-approach-abdominal-pain",
+   "subject": "gi",
+   "title": "رویکرد به درد شکم",
+   "path": "gi/31-approach-abdominal-pain.html",
+   "sections": 15,
+   "words": 9557,
+   "minutes": 70,
+   "flashcards": 51,
+   "tables": 15,
+   "mcq": 16,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials 2022 — فصل ۳۱",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/33-malabsorption",
+   "subject": "gi",
+   "title": "سوءجذب",
+   "path": "gi/33-malabsorption.html",
+   "sections": 20,
+   "words": 10666,
+   "minutes": 80,
+   "flashcards": 65,
+   "tables": 24,
+   "mcq": 19,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials 2022 — فصل ۳۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/36-esophageal-disorders",
+   "subject": "gi",
+   "title": "اختلالات مری",
+   "path": "gi/36-esophageal-disorders.html",
+   "sections": 17,
+   "words": 12438,
+   "minutes": 90,
+   "flashcards": 51,
+   "tables": 21,
+   "mcq": 15,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials 2022 — فصل ۳۶",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/38-inflammatory-bowel-disease",
+   "subject": "gi",
+   "title": "بیماری التهابی روده",
+   "path": "gi/38-inflammatory-bowel-disease.html",
+   "sections": 21,
+   "words": 12076,
+   "minutes": 100,
+   "flashcards": 91,
+   "tables": 39,
+   "mcq": 21,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials 2022 — فصل ۳۸",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/39-diseases-of-the-pancreas",
+   "subject": "gi",
+   "title": "بیماری‌های پانکراس",
+   "path": "gi/39-diseases-of-the-pancreas.html",
+   "sections": 23,
+   "words": 14404,
+   "minutes": 100,
+   "flashcards": 90,
+   "tables": 51,
+   "mcq": 21,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials 2022 — فصل ۳۹",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/43-acute-liver-failure",
+   "subject": "gi",
+   "title": "نارسایی حاد کبد",
+   "path": "gi/43-acute-liver-failure.html",
+   "sections": 23,
+   "words": 15148,
+   "minutes": 100,
+   "flashcards": 106,
+   "tables": 26,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials of Medicine, 10th Edition (2022)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/44-cirrhosis",
+   "subject": "gi",
+   "title": "سیروز کبد و عوارض آن",
+   "path": "gi/44-cirrhosis.html",
+   "sections": 25,
+   "words": 13096,
+   "minutes": 110,
+   "flashcards": 143,
+   "tables": 42,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials of Medicine, 10th Edition (2022)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/45-gallbladder-biliary-tract",
+   "subject": "gi",
+   "title": "اختلالات کیسهٔ صفرا و مجاری صفراوی",
+   "path": "gi/45-gallbladder-biliary-tract.html",
+   "sections": 23,
+   "words": 10323,
+   "minutes": 100,
+   "flashcards": 82,
+   "tables": 34,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials of Medicine, 10th Edition (2022)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/48-nausea-vomiting-motility",
+   "subject": "gi",
+   "title": "تهوع، استفراغ، سوءهاضمه و اختلالات حرکتی",
+   "path": "gi/48-nausea-vomiting-motility.html",
+   "sections": 12,
+   "words": 5292,
+   "minutes": 80,
+   "flashcards": 50,
+   "tables": 13,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۴۸ · Cecil 2022 — فصل ۳۱",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/49-diarrhea-constipation",
+   "subject": "gi",
+   "title": "اسهال و یبوست",
+   "path": "gi/49-diarrhea-constipation.html",
+   "sections": 16,
+   "words": 12315,
+   "minutes": 95,
+   "flashcards": 51,
+   "tables": 9,
+   "mcq": 15,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۴۹",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/50-unintentional-weight-loss",
+   "subject": "gi",
+   "title": "کاهش وزن غیرارادی",
+   "path": "gi/50-unintentional-weight-loss.html",
+   "sections": 10,
+   "words": 5464,
+   "minutes": 70,
+   "flashcards": 65,
+   "tables": 8,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۵۰ · Cecil 2022 — فصل ۳۱",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/51-gastrointestinal-bleeding",
+   "subject": "gi",
+   "title": "خونریزی گوارشی",
+   "path": "gi/51-gastrointestinal-bleeding.html",
+   "sections": 23,
+   "words": 11098,
+   "minutes": 95,
+   "flashcards": 79,
+   "tables": 28,
+   "mcq": 21,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 22nd Edition (2025)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/52-jaundice",
+   "subject": "gi",
+   "title": "یرقان: رویکرد بالینی",
+   "path": "gi/52-jaundice.html",
+   "sections": 21,
+   "words": 12906,
+   "minutes": 95,
+   "flashcards": 104,
+   "tables": 32,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/53-ascites",
+   "subject": "gi",
+   "title": "اتساع شکم و آسیت",
+   "path": "gi/53-ascites.html",
+   "sections": 10,
+   "words": 5602,
+   "minutes": 85,
+   "flashcards": 82,
+   "tables": 13,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۵۳ · Cecil 2022 — فصل ۴۴",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/58-gi-cancers",
+   "subject": "gi",
+   "title": "سرطان‌های گوارشی",
+   "path": "gi/58-gi-cancers.html",
+   "sections": 14,
+   "words": 9306,
+   "minutes": 110,
+   "flashcards": 97,
+   "tables": 19,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil Essentials of Medicine, 10th Edition (2022)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/335-peptic-ulcer-disease",
+   "subject": "gi",
+   "title": "بیماری زخم پپتیک و اختلالات مرتبط",
+   "path": "gi/335-peptic-ulcer-disease.html",
+   "sections": 18,
+   "words": 13475,
+   "minutes": 95,
+   "flashcards": 73,
+   "tables": 28,
+   "mcq": 22,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison 21e — فصل ۳۳۵",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/336-disorders-of-absorption",
+   "subject": "gi",
+   "title": "اختلالات جذب: از انتروسیت تا سندرم رودهٔ کوتاه",
+   "path": "gi/336-disorders-of-absorption.html",
+   "sections": 13,
+   "words": 6660,
+   "minutes": 86,
+   "flashcards": 86,
+   "tables": 15,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۳۶ · Cecil 2022 — فصل ۳۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/337-infectious-diarrhea-colitis",
+   "subject": "gi",
+   "title": "اسهال عفونی و کولیت: از مسافر تا کولیت پس از آنتی‌بیوتیک",
+   "path": "gi/337-infectious-diarrhea-colitis.html",
+   "sections": 11,
+   "words": 6290,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil 2022 — فصل‌های ۳۷ و ۳۸ (زمینهٔ IBD و کولیت) · هریسون ۲۰۲۵ — فصل ۴۹ (اسهال حاد و مزمن)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/338-irritable-bowel-syndrome",
+   "subject": "gi",
+   "title": "سندرم رودهٔ تحریک‌پذیر",
+   "path": "gi/338-irritable-bowel-syndrome.html",
+   "sections": 19,
+   "words": 11657,
+   "minutes": 85,
+   "flashcards": 82,
+   "tables": 31,
+   "mcq": 21,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۳۸",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/339-341-diverticulitis-obstruction",
+   "subject": "gi",
+   "title": "دیورتیکولیت، ایسکمی و انسداد روده",
+   "path": "gi/339-341-diverticulitis-obstruction.html",
+   "sections": 13,
+   "words": 6356,
+   "minutes": 92,
+   "flashcards": 90,
+   "tables": 13,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل‌های ۳۳۹ تا ۳۴۱ · Cecil 2022 — فصل ۳۸",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/339-anorectal-disorders",
+   "subject": "gi",
+   "title": "بیماری‌های آنورکتال: هموروئید، شقاق، آبسه و فیستول",
+   "path": "gi/339-anorectal-disorders.html",
+   "sections": 11,
+   "words": 5783,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۳۹ (بیماری دیورتیکولار و اختلالات شایع آنورکتال) · سیسیل ۲۰۲۲ — فصل ۵۸ (بخش سرطان مقعد برای افتراق)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/340-mesenteric-ischemia",
+   "subject": "gi",
+   "title": "ایسکمی مزانتریک: از آنژین روده تا رودهٔ گانگرنی",
+   "path": "gi/340-mesenteric-ischemia.html",
+   "sections": 11,
+   "words": 6253,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 10,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۰ (نارسایی عروقی مزانتر) و فصل ۳۳۸ (بخش انکولوژی و کولیت ایسکمیک) · سیسیل ۲۰۲۲ — فصل ۴۴",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/342-appendicitis-peritonitis",
+   "subject": "gi",
+   "title": "آپاندیسیت حاد و پریتونیت",
+   "path": "gi/342-appendicitis-peritonitis.html",
+   "sections": 11,
+   "words": 5806,
+   "minutes": 78,
+   "flashcards": 79,
+   "tables": 11,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۲ · Cecil 2022 — فصل ۳۱",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/343-nutrition-requirements-assessment",
+   "subject": "gi",
+   "title": "نیازهای تغذیه‌ای و ارزیابی رژیم غذایی",
+   "path": "gi/343-nutrition-requirements-assessment.html",
+   "sections": 11,
+   "words": 6165,
+   "minutes": 68,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/344-cirrhosis-complications-transplant",
+   "subject": "gi",
+   "title": "سیروز: جبران‌زدایی، فشار خون پورت و پیوند کبد",
+   "path": "gi/344-cirrhosis-complications-transplant.html",
+   "sections": 11,
+   "words": 5500,
+   "minutes": 76,
+   "flashcards": 80,
+   "tables": 8,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Cecil 2022 — فصل ۴۴ · هریسون ۲۰۲۵ — فصل ۳۴۷ و ۳۴۸",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/344-vitamins-trace-minerals",
+   "subject": "gi",
+   "title": "کمبود و افزایش ویتامین‌ها و مواد معدنی",
+   "path": "gi/344-vitamins-trace-minerals.html",
+   "sections": 11,
+   "words": 5835,
+   "minutes": 88,
+   "flashcards": 81,
+   "tables": 12,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل‌های ۳۴۳–۳۴۵ · Cecil 2022 — فصل ۳۳ (سوءجذب، برای بخش جذب ریزمغذی‌ها)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/346-enteral-parenteral-nutrition",
+   "subject": "gi",
+   "title": "تغذیهٔ روده‌ای و وریدی و سندرم تغذیهٔ دوباره",
+   "path": "gi/346-enteral-parenteral-nutrition.html",
+   "sections": 11,
+   "words": 5967,
+   "minutes": 74,
+   "flashcards": 80,
+   "tables": 8,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۶ · هریسون فصل ۳۴۳ (مبانی نیاز) · Cecil 2022 — فصل ۳۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/346-parasitic-helminthic-gi-infections",
+   "subject": "gi",
+   "title": "عفونت‌های انگلی و کرمی دستگاه گوارش",
+   "path": "gi/346-parasitic-helminthic-gi-infections.html",
+   "sections": 11,
+   "words": 5879,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۴۹ (اسهال و سوءجذب: انگل‌ها) و فصل ۳۳۶ (سوءجذب: استرونژیلوئیدس) · سیسیل ۲۰۲۲ — فصل ۳۳ و ۳۹",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/347-approach-to-the-patient-with-liver-disease",
+   "subject": "gi",
+   "title": "رویکرد به بیمار با بیماری کبدی",
+   "path": "gi/347-approach-to-the-patient-with-liver-disease.html",
+   "sections": 24,
+   "words": 11161,
+   "minutes": 100,
+   "flashcards": 101,
+   "tables": 27,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/347-liver-in-systemic-disease",
+   "subject": "gi",
+   "title": "کبد در بیماری سیستمیک: احتقان، شوک، بارداری و انفیلتراسیون",
+   "path": "gi/347-liver-in-systemic-disease.html",
+   "sections": 11,
+   "words": 6010,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۷ (جدول علل و افتراق) و فصل ۳۵۰ (تشخیص‌های افتراقی هپاتیت حاد) · سیسیل ۲۰۲۲ — فصل ۴۳ (نارسایی حاد کبد: علل و تظاهر)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/348-liver-function-tests-fibrosis",
+   "subject": "gi",
+   "title": "تست‌های عملکرد کبد و سنجش غیرتهاجمی فیبروز",
+   "path": "gi/348-liver-function-tests-fibrosis.html",
+   "sections": 11,
+   "words": 5833,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۸ (ارزیابی عملکرد کبد) · هریسون ۲۰۲۵ — فصل ۳۴۷ (بیوپسی و تصویربرداری)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/349-the-hyperbilirubinemias",
+   "subject": "gi",
+   "title": "هیپربیلی‌روبینمی‌ها",
+   "path": "gi/349-the-hyperbilirubinemias.html",
+   "sections": 21,
+   "words": 10227,
+   "minutes": 95,
+   "flashcards": 96,
+   "tables": 21,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/350-acute-viral-hepatitis",
+   "subject": "gi",
+   "title": "هپاتیت ویروسی حاد",
+   "path": "gi/350-acute-viral-hepatitis.html",
+   "sections": 22,
+   "words": 14711,
+   "minutes": 105,
+   "flashcards": 109,
+   "tables": 34,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/351-drug-induced-liver-injury",
+   "subject": "gi",
+   "title": "آسیب کبدی دارویی و سموم",
+   "path": "gi/351-drug-induced-liver-injury.html",
+   "sections": 21,
+   "words": 12954,
+   "minutes": 100,
+   "flashcards": 106,
+   "tables": 36,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/352-chronic-hepatitis",
+   "subject": "gi",
+   "title": "هپاتیت مزمن",
+   "path": "gi/352-chronic-hepatitis.html",
+   "sections": 16,
+   "words": 9038,
+   "minutes": 95,
+   "flashcards": 95,
+   "tables": 20,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · Harrison's Principles of Internal Medicine, 21st Edition",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/352-hepatitis-treatment",
+   "subject": "gi",
+   "title": "درمان هپاتیت ویروسی مزمن",
+   "path": "gi/352-hepatitis-treatment.html",
+   "sections": 14,
+   "words": 7302,
+   "minutes": 90,
+   "flashcards": 78,
+   "tables": 20,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۵۲ (بخش درمان) · راهنمای WHO 2024",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/353-noncirrhotic-ascites",
+   "subject": "gi",
+   "title": "آسیت غیرسیروتیک: شیلوس، پانکراسی، صفاقی و قلبی",
+   "path": "gi/353-noncirrhotic-ascites.html",
+   "sections": 13,
+   "words": 6243,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 11,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۵۳ (تورم شکم و آسیت) و فصل ۵۲ · سیسیل ۲۰۲۲ — فصل ۴۴ (آسیت و پرفشاری پورت)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/354-hepatitis-postexposure-prophylaxis",
+   "subject": "gi",
+   "title": "پیشگیری پس از تماس و واکسیناسیون هپاتیت",
+   "path": "gi/354-hepatitis-postexposure-prophylaxis.html",
+   "sections": 12,
+   "words": 6059,
+   "minutes": 78,
+   "flashcards": 80,
+   "tables": 10,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۵۰ (هپاتیت ویروسی حاد: بخش پیشگیری) · سیسیل ۲۰۲۲ — فصل ۴۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/355-antithrombotics-gi-bleeding",
+   "subject": "gi",
+   "title": "ضدانعقاد و ضدپلاکت در خونریزی گوارشی",
+   "path": "gi/355-antithrombotics-gi-bleeding.html",
+   "sections": 11,
+   "words": 5984,
+   "minutes": 80,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۵۱ (خونریزی گوارشی) · سیسیل ۲۰۲۲ — فصل ۳۳ · راهنماهای ACG-CAG (۲۰۲۱) و ESGE دربارهٔ مدیریت پری‌اندوسکوپیک ضدانعقاد",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/356-acute-cholangitis",
+   "subject": "gi",
+   "title": "کولانژیت حاد صفراوی: از کولیک تا شوک سپتیک",
+   "path": "gi/356-acute-cholangitis.html",
+   "sections": 11,
+   "words": 5363,
+   "minutes": 78,
+   "flashcards": 80,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · سیسیل ۲۰۲۲ — فصل ۴۵ (اختلالات کیسه و مجاری صفراوی) · هریسون ۲۰۲۵ — فصل ۵۲ و ۳۴۹ (زردی و هیپربیلیروبینمی)",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/constipation-fecal-incontinence",
+   "subject": "gi",
+   "title": "یبوست و بی‌اختیاری مدفوع",
+   "path": "gi/constipation-fecal-incontinence.html",
+   "sections": 10,
+   "words": 5008,
+   "minutes": 85,
+   "flashcards": 49,
+   "tables": 9,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۵۱ · Cecil 2022 — فصل ۳۳",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/pbc-psc",
+   "subject": "gi",
+   "title": "بیماری‌های کلستاتیک مزمن: PBC و PSC",
+   "path": "gi/pbc-psc.html",
+   "sections": 14,
+   "words": 6654,
+   "minutes": 95,
+   "flashcards": 73,
+   "tables": 20,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۴۷ و ۳۴۹ · Cecil 2022 — فصل ۴۴",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "gi/wilson-hemochromatosis",
+   "subject": "gi",
+   "title": "بیماری ویلسون و هموکروماتوز",
+   "path": "gi/wilson-hemochromatosis.html",
+   "sections": 11,
+   "words": 5453,
+   "minutes": 80,
+   "flashcards": 48,
+   "tables": 11,
+   "mcq": 20,
+   "source": "درسنامهٔ گوارش و کبد — Cecil Essentials of Medicine 2022 + Harrison's Principles of Internal Medicine, 22nd ed. 2025 · هریسون ۲۰۲۵ — فصل ۳۵۵ · Cecil 2022 — فصل ۴۴",
+   "appSubjectKeys": [
+    "gastroenterology-harrison"
+   ]
+  },
+  {
+   "id": "endo/64-hypothalamic-pituitary-axis",
+   "subject": "endo",
+   "title": "محور هیپوتالاموس-هیپوفیز",
+   "path": "endo/64-hypothalamic-pituitary-axis.html",
+   "sections": 15,
+   "words": 5610,
+   "minutes": 90,
+   "flashcards": 8,
+   "tables": 6,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 64 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/66-adrenal-gland",
+   "subject": "endo",
+   "title": "غدهٔ آدرنال",
+   "path": "endo/66-adrenal-gland.html",
+   "sections": 17,
+   "words": 6043,
+   "minutes": 95,
+   "flashcards": 8,
+   "tables": 6,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 66 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/67-male-reproductive-endocrinology",
+   "subject": "endo",
+   "title": "غدد تناسلی مرد",
+   "path": "endo/67-male-reproductive-endocrinology.html",
+   "sections": 12,
+   "words": 3730,
+   "minutes": 70,
+   "flashcards": 8,
+   "tables": 3,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 67 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/69-obesity",
+   "subject": "endo",
+   "title": "چاقی",
+   "path": "endo/69-obesity.html",
+   "sections": 14,
+   "words": 5269,
+   "minutes": 80,
+   "flashcards": 8,
+   "tables": 6,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 69 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/71-lipid-disorders",
+   "subject": "endo",
+   "title": "اختلالات متابولیسم لیپید",
+   "path": "endo/71-lipid-disorders.html",
+   "sections": 13,
+   "words": 5515,
+   "minutes": 85,
+   "flashcards": 8,
+   "tables": 6,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 71 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/76-metabolic-bone-disease",
+   "subject": "endo",
+   "title": "بیماری‌های متابولیک استخوان",
+   "path": "endo/76-metabolic-bone-disease.html",
+   "sections": 13,
+   "words": 4384,
+   "minutes": 80,
+   "flashcards": 8,
+   "tables": 4,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 76 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/77-osteoporosis",
+   "subject": "endo",
+   "title": "پوکی استخوان",
+   "path": "endo/77-osteoporosis.html",
+   "sections": 13,
+   "words": 4970,
+   "minutes": 85,
+   "flashcards": 8,
+   "tables": 4,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 77 — Cecil 10e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/394-thyroid-physiology-and-testing",
+   "subject": "endo",
+   "title": "فیزیولوژی غدهٔ تیروئید و آزمون‌های عملکرد تیروئید",
+   "path": "endo/394-thyroid-physiology-and-testing.html",
+   "sections": 17,
+   "words": 6480,
+   "minutes": 74,
+   "flashcards": 8,
+   "tables": 2,
+   "mcq": 16,
+   "source": "درسنامهٔ غدد · فصل 394 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/395-hypothyroidism",
+   "subject": "endo",
+   "title": "کم‌کاری تیروئید",
+   "path": "endo/395-hypothyroidism.html",
+   "sections": 13,
+   "words": 4441,
+   "minutes": 68,
+   "flashcards": 8,
+   "tables": 2,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 395 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/396-thyrotoxicosis",
+   "subject": "endo",
+   "title": "پرکاری تیروئید و سایر علل تیروتوکسیکوز",
+   "path": "endo/396-thyrotoxicosis.html",
+   "sections": 15,
+   "words": 6167,
+   "minutes": 92,
+   "flashcards": 8,
+   "tables": 2,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 396 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/397-thyroid-nodules-and-cancer",
+   "subject": "endo",
+   "title": "بیماری گره‌ای تیروئید و سرطان تیروئید",
+   "path": "endo/397-thyroid-nodules-and-cancer.html",
+   "sections": 13,
+   "words": 4676,
+   "minutes": 96,
+   "flashcards": 8,
+   "tables": 3,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 397 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/415-diabetes-diagnosis-classification",
+   "subject": "endo",
+   "title": "دیابت ملیتوس: تشخیص، طبقه‌بندی و پاتوفیزیولوژی",
+   "path": "endo/415-diabetes-diagnosis-classification.html",
+   "sections": 17,
+   "words": 7127,
+   "minutes": 88,
+   "flashcards": 8,
+   "tables": 3,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 415 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/416-diabetes-management",
+   "subject": "endo",
+   "title": "دیابت ملیتوس: مدیریت و درمان‌ها",
+   "path": "endo/416-diabetes-management.html",
+   "sections": 15,
+   "words": 5665,
+   "minutes": 96,
+   "flashcards": 8,
+   "tables": 6,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 416 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/417-diabetes-complications",
+   "subject": "endo",
+   "title": "عوارض دیابت ملیتوس",
+   "path": "endo/417-diabetes-complications.html",
+   "sections": 15,
+   "words": 6222,
+   "minutes": 94,
+   "flashcards": 8,
+   "tables": 4,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 417 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/418-hypoglycemia",
+   "subject": "endo",
+   "title": "هیپوگلیسمی",
+   "path": "endo/418-hypoglycemia.html",
+   "sections": 14,
+   "words": 4881,
+   "minutes": 76,
+   "flashcards": 8,
+   "tables": 2,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 418 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
+   ]
+  },
+  {
+   "id": "endo/420-metabolic-syndrome",
+   "subject": "endo",
+   "title": "سندروم متابولیک",
+   "path": "endo/420-metabolic-syndrome.html",
+   "sections": 15,
+   "words": 5192,
+   "minutes": 72,
+   "flashcards": 8,
+   "tables": 3,
+   "mcq": 15,
+   "source": "درسنامهٔ غدد · فصل 420 — Harrison 22e",
+   "appSubjectKeys": [
+    "endocrinology-harrison"
    ]
   }
  ],

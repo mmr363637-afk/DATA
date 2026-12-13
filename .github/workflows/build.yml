@@ -59,6 +59,29 @@ jobs:
         if: steps.gate.outputs.should_build == 'true'
         run: python3 build/qb_build.py
 
+      # ---- خانواده‌های پیش‌ساخته (چشم/ارتوپدی/عفونی/اورولوژی/ENT/نورو/گوارش/غدد) ----
+      # صفحه‌هایشان از قبل هست؛ این مرحله آمارشان را در manifest/گزارش هم‌خط می‌کند.
+      - name: هم‌خط‌سازی خانواده‌های پیش‌ساخته
+        if: steps.gate.outputs.should_build == 'true'
+        run: python3 build/sync_family.py
+
+      - name: پورتال + داشبورد درس‌ها
+        if: steps.gate.outputs.should_build == 'true'
+        run: python3 build/medx_build.py --portal-only
+
+      # نوارهای اسکچ‌نوت/آزمایشگاه و صفحه‌های خودشان (بعد از پورتال، چون
+      # medx_build صفحهٔ خانه را از نو می‌سازد) — هر دو idempotent.
+      - name: اسکچ‌نوت‌ها (PNG + مشتق + صفحه‌ها) و آزمایشگاه‌ها
+        if: steps.gate.outputs.should_build == 'true'
+        run: |
+          python3 build/build_sketch_library.py
+          python3 build/build_labs.py
+
+      # اعتبار نویسنده/نوار بازگشت و راه‌های برگشت درسنامه‌های پیش‌ساخته
+      - name: اتصال درسنامه‌های پیش‌ساخته به لایهٔ کتابخانه
+        if: steps.gate.outputs.should_build == 'true'
+        run: python3 build/inject_marks_credit.py
+
       - name: انتشار خروجی روی GitHub Pages (پوشهٔ docs/)
         if: steps.gate.outputs.should_build == 'true'
         run: |

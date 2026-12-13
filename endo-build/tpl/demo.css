@@ -1,0 +1,100 @@
+/* ══════════════════════════════════════════════════════════════════════════
+   لایهٔ نمایشی «تصویر/نمودار علمی» — درون هر درسنامه (خودبسنده، بدون CDN)
+   همهٔ رنگ‌ها از توکن‌های خود تم می‌آیند تا با هویت DATA یکی بماند.
+   ══════════════════════════════════════════════════════════════════════════ */
+.sec__body figure.demo{margin:1.15em 0;border:1px solid var(--line);border-radius:var(--r-md);
+  background:linear-gradient(180deg,#fff,var(--surface-2));box-shadow:var(--sh-1);overflow:hidden}
+.sec__body figure.demo>svg{display:block;width:100%;height:auto;background:#fff}
+.sec__body figure.demo>figcaption{padding:9px 12px 11px;font-size:.78em;line-height:1.85;color:var(--ink-3);
+  border-top:1px solid var(--line);background:var(--surface-2)}
+.sec__body figure.demo>figcaption b{color:var(--ink);font-weight:800}
+.sec__body figure.demo>figcaption .demo-src{display:block;font-size:.9em;opacity:.85;margin-top:2px}
+.sec__body .demo-zoom{cursor:zoom-in}
+.sec__body figure.demo figcaption a{color:var(--b-700)}
+
+/* ── اطلس تصویری: کارت‌های تصویر با زیرنویس سه‌لایه و اعتبارنامه ─────────── */
+.sec__body .atlas-grid{margin:0}
+.sec__body .atlas-strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,288px),1fr));gap:14px}
+.sec__body figure.atlas{margin:0;display:flex;flex-direction:column;border:1px solid var(--line);
+  border-radius:var(--r-md);overflow:hidden;background:#fff;box-shadow:var(--sh-1)}
+.sec__body figure.atlas .atlas__frame{background:var(--surface-2);display:flex;align-items:center;
+  justify-content:center;aspect-ratio:4/3;overflow:hidden}
+.sec__body figure.atlas img{display:block;width:100%;height:100%;object-fit:contain;cursor:zoom-in}
+.sec__body figure.atlas figcaption{padding:10px 12px 12px;font-size:.76em;line-height:1.9;color:var(--ink-2);
+  border-top:1px solid var(--line);flex:1}
+.sec__body figure.atlas figcaption b{color:var(--b-800);font-weight:800}
+.sec__body figure.atlas figcaption .lic{display:block;margin-top:6px;padding-top:6px;
+  border-top:1px dashed var(--line);font-size:.9em;color:var(--ink-3);line-height:1.75}
+.sec__body figure.atlas figcaption .lic a{color:var(--b-700);text-decoration:none;border-bottom:1px dotted var(--b-400)}
+@media (max-width:560px){
+  .sec__body .atlas-strip{grid-template-columns:1fr}
+  .sec__body figure.atlas .atlas__frame{aspect-ratio:16/10}
+}
+@media print{
+  .sec__body .atlas-strip{grid-template-columns:1fr 1fr;gap:8px}
+  .sec__body figure.atlas{break-inside:avoid;box-shadow:none}
+  .sec__body figure.atlas .atlas__frame{aspect-ratio:auto;min-height:170px}
+}
+
+/* نمودارهای ورودی آزمایش (کنترل‌های واقعی) */
+.sec__body .labtool{margin:1.15em 0;padding:14px 15px;border:1px solid var(--line);border-radius:var(--r-md);
+  background:linear-gradient(180deg,#fff,var(--b-50));box-shadow:var(--sh-1)}
+.sec__body .labtool h4{margin:0 0 10px;font-size:.95em;color:var(--b-800);display:flex;gap:7px;align-items:center}
+.sec__body .labtool .labrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:9px}
+.sec__body .labtool label{display:flex;flex-direction:column;gap:4px;font-size:.78em;color:var(--ink-2);font-weight:700}
+.sec__body .labtool input,.sec__body .labtool select{font:inherit;font-size:.92em;padding:7px 9px;border:1px solid var(--line);
+  border-radius:var(--r-sm);background:#fff;color:var(--ink);width:100%}
+.sec__body .labtool .labout{margin-top:11px;padding:10px 12px;border-radius:var(--r-sm);font-size:.85em;line-height:1.9;
+  background:#fff;border:1px dashed var(--line);min-height:2.6em}
+.sec__body .labtool .labout b{color:var(--ink)}
+.sec__body .labtool .labout .bad{color:var(--s-danger);font-weight:800}
+.sec__body .labtool .labout .good{color:var(--s-ok);font-weight:800}
+.sec__body .labtool .labout .warn{color:var(--s-warn);font-weight:800}
+.sec__body .labtool .btn{margin-top:9px}
+
+/* کیس چندمرحله‌ای */
+.sec__body .caseq{margin:1.15em 0;border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden;background:#fff}
+.sec__body .caseq__head{padding:11px 13px;background:var(--b-50);border-bottom:1px solid var(--line);
+  display:flex;gap:8px;align-items:center;font-weight:800;color:var(--b-800);font-size:.9em}
+.sec__body .caseq__body{padding:12px 13px}
+.sec__body .caseq__step{border-inline-start:3px solid var(--b-300);padding:2px 0 2px 11px;margin:0 0 11px;
+  padding-inline-start:11px;padding-left:0}
+.sec__body .caseq__step[data-open="1"]{border-inline-start-color:var(--b-500)}
+.sec__body .caseq__step>p{margin:.35em 0}
+.sec__body .caseq__ask{font-weight:800;color:var(--ink)}
+.sec__body .caseq__opts{display:flex;flex-direction:column;gap:6px;margin:8px 0 0}
+.sec__body .caseq__opt{text-align:start;font:inherit;font-size:.9em;padding:8px 11px;border:1px solid var(--line);
+  border-radius:var(--r-sm);background:#fff;color:var(--ink);cursor:pointer;transition:.15s;display:flex;gap:8px}
+.sec__body .caseq__opt:hover{border-color:var(--b-400);background:var(--b-50)}
+.sec__body .caseq__opt[data-ok="1"]{border-color:var(--s-ok-line);background:var(--s-ok-bg);color:var(--s-ok);font-weight:800}
+.sec__body .caseq__opt[data-no="1"]{border-color:var(--s-danger-line);background:var(--s-danger-bg);color:var(--s-danger)}
+.sec__body .caseq__opt:disabled{cursor:default;opacity:1}
+.sec__body .caseq__fb{margin:9px 0 0;padding:9px 11px;border-radius:var(--r-sm);font-size:.86em;line-height:1.9;
+  background:var(--b-50);border:1px solid var(--b-100)}
+.sec__body .caseq__fb b{color:var(--b-800)}
+
+/* معیارهای تشخیصی (کارت‌های شرط) */
+.sec__body .crit{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:9px;margin:1em 0}
+.sec__body .crit>div{padding:10px 12px;border-radius:var(--r-sm);border:1px solid var(--line);background:var(--surface-2);font-size:.86em;line-height:1.85}
+.sec__body .crit>div b{display:block;color:var(--b-800);margin-bottom:3px;font-size:.95em}
+
+/* جدول مقایسه با ستون برجسته */
+.sec__body .table-wrap.cmp table thead th{position:sticky;top:0;background:var(--b-50);z-index:1}
+.sec__body .table-wrap table td.hi{background:var(--b-50);font-weight:700}
+
+/* چک‌لیست تعاملی مرور نکات مهم */
+.sec__body .kcheck{margin:1em 0;padding:11px 13px;border:1px solid var(--line);border-radius:var(--r-md);background:#fff}
+.sec__body .kcheck label{display:flex;gap:9px;align-items:flex-start;padding:5px 0;font-size:.88em;line-height:1.85;cursor:pointer}
+.sec__body .kcheck input{margin-top:.35em;accent-color:hsl(var(--h) var(--c) 45%);flex:0 0 auto;width:15px;height:15px}
+.sec__body .kcheck input:checked+span{color:var(--ink-3);text-decoration:line-through}
+
+/* صفحهٔ شناسنامه */
+.sec__body .identity-list{display:grid;grid-template-columns:minmax(120px,auto) 1fr;gap:6px 14px;font-size:.86em;line-height:1.9;margin:0}
+.sec__body .identity-list dt{font-weight:800;color:var(--b-800)}
+.sec__body .identity-list dd{margin:0;color:var(--ink-2)}
+
+@media print{.sec__body .labtool,.sec__body .caseq__opts{display:none}}
+
+/* بزرگ‌نمایی: تصویر در کادر دید بماند */
+#demo-zoom [data-zoom-host] img{max-width:100%;max-height:74vh;width:auto;height:auto;object-fit:contain;display:block;margin:0 auto}
+#demo-zoom [data-zoom-host] svg{max-width:100%;max-height:74vh;height:auto}
