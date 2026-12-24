@@ -710,6 +710,7 @@ def lesson_shell(subject: dict, lesson: dict, sections: list[dict], base: str,
         {human_minutes(lesson['minutes'])} مطالعهٔ برآوردی؛ می‌توانی بخش‌ها را علامت بزنی، هایلایت کنی و آزمون پایان درس را بدهی.</p>
       <div class="lesson-hero__actions">
         <a class="btn btn--brand" href="#reader-content" data-continue>{ico('play', 15)} شروع مطالعه</a>
+        <button class="btn btn--ghost" type="button" data-tts-play="start" title="گوش دادن به درسنامه با صدای گوشی">{ico('volume', 15)} گوش دادن به درس</button>
         <button class="btn btn--ghost" type="button" data-toggle-done aria-pressed="false">{ico('check', 15)}<span data-done-label>علامت‌گذاری به‌عنوان خوانده‌شده</span></button>
         <button class="btn btn--ghost" type="button" data-star-lesson="{escape(lesson['id'])}" aria-pressed="false" title="ستاره‌دار کردن این درسنامه">{ico('star', 15)}</button>
       </div>
@@ -742,7 +743,8 @@ def lesson_shell(subject: dict, lesson: dict, sections: list[dict], base: str,
 
 <script src="{base}assets/theme/medx-core.js{ASSET_V}" defer></script>
 <script src="{base}assets/theme/medx-reader.js{ASSET_V}" defer></script>
-<script src="{base}assets/theme/medx-exam.js{ASSET_V}" defer></script>"""
+<script src="{base}assets/theme/medx-exam.js{ASSET_V}" defer></script>
+<script src="{base}assets/theme/medx-tts.js?v=1" defer></script>"""
 
     desc = (f"{title} — درسنامهٔ {subject['name']} برای بورد و دستیاری؛ "
             f"{human_minutes(lesson['minutes'])} مطالعه، {fa(lesson.get('flashcards', 0))} فلش‌کارت.")
@@ -755,5 +757,6 @@ def lesson_shell(subject: dict, lesson: dict, sections: list[dict], base: str,
               f'"isPartOf":{{"@type":"CollectionPage","name":"{BRAND}"}}}}</script>')
 
     head_html = head(f"{title} | {subject['name']} — {BRAND}", desc, base, subject,
-                     extra_css=("medx-content.css", "medx-reader.css")) + "\n" + jsonld
+                     extra_css=("medx-content.css", "medx-reader.css")) + "\n" + jsonld + \
+        f'\n<link rel="stylesheet" href="{base}assets/theme/medx-tts.css?v=1">'
     return head_html, body

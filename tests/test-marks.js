@@ -552,8 +552,10 @@ async function testNeurology() {
   console.log("\n[۱۰] content/neurology/cerebrovascular-diseases.html — خودبسنده با موتور درون‌خطی + نوار پیوند");
   const file = path.join(ROOT, "content/neurology/cerebrovascular-diseases.html");
   const html = fs.readFileSync(file, "utf8");
-  ok(!/<script[^>]+src=/.test(html), "هیچ اسکریپت بیرونی ندارد (خودبسنده)");
-  ok(!/<link[^>]+stylesheet/.test(html), "هیچ CSS بیرونی ندارد (خودبسنده)");
+  /* لایهٔ TTS (medx-tts) یک افزودهٔ اختیاری و مشترک روی همهٔ درسنامه‌هاست؛
+     خودبسنده بودن موتور درون‌خطی صفحه را فقط نسبت به بقیهٔ ارجاع‌ها می‌سنجیم. */
+  ok(!/<script[^>]+src=(?![^>]*medx-tts)/.test(html), "هیچ اسکریپت بیرونی جز لایهٔ TTS ندارد (خودبسنده)");
+  ok(!/<link[^>]+stylesheet(?![^>]*medx-tts)/.test(html), "هیچ CSS بیرونی جز لایهٔ TTS ندارد (خودبسنده)");
   for (const eng of ["medx-core.js", "medx-reader.js", "medx-exam.js"]) {
     ok(html.includes(fs.readFileSync(path.join(ROOT, "assets/theme", eng), "utf8")),
       "موتور " + eng + " عیناً درون صفحه هست");

@@ -59,6 +59,11 @@ jobs:
         if: steps.gate.outputs.should_build == 'true'
         run: python3 build/qb_build.py
 
+      # لایهٔ «گوش دادن به درسنامه» (TTS با صدای گوشی) — idempotent
+      - name: افزودن گوش دادن صوتی (TTS) به درسنامه‌ها
+        if: steps.gate.outputs.should_build == 'true'
+        run: python3 build/inject_tts.py --root content
+
       - name: انتشار خروجی روی GitHub Pages (پوشهٔ docs/)
         if: steps.gate.outputs.should_build == 'true'
         run: |

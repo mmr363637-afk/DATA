@@ -33,7 +33,7 @@ CONTENT = os.path.join(ROOT, "content")
 DOCS = os.path.join(ROOT, "docs")
 ASSETS = os.path.join(ROOT, "assets")
 THEME_FILES = ("medx-core.css", "medx-content.css", "medx-reader.css", "medx-core.js",
-               "medx-reader.js", "medx-exam.js")
+               "medx-reader.js", "medx-exam.js", "medx-tts.css", "medx-tts.js")
 # پوستهٔ کتابخانه و موتور بانک سؤال: صفحه‌های qbank این‌ها را مستقیم از
 # ../assets/theme/ می‌خوانند، پس باید همیشه با assets/ همگام باشند (اختیاری =
 # اگر فایل نباشد خطا نمی‌دهیم).
