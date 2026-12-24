@@ -1,0 +1,269 @@
+/* ==========================================================================
+   MedX TTS — استایل «گوش دادن به درسنامه»
+   دکمهٔ شناور + نوار پخش پایینی (موبایل‌محور، RTL، safe-area) + هایلایت
+   واحدِ در حال خوانده‌شدن. متغیرها از پوستهٔ درس (--b-*) می‌آیند و روی
+   صفحه‌های پیش‌ساخته که این متغیرها را ندارند، fallback دارند.
+   ========================================================================== */
+
+.tts-root {
+  --tts-ink: #16213a;
+  --tts-brand: var(--b-600, #26324f);
+  --tts-accent: var(--b-500, #2f4fbf);
+  font-family: inherit;
+  color: var(--tts-ink);
+  z-index: 9990;
+}
+.tts-root * { box-sizing: border-box; }
+
+/* ---------------------------------------------------------- هایلایت متن */
+.tts-active {
+  background: color-mix(in srgb, var(--tts-accent, #2f4fbf) 13%, transparent) !important;
+  box-shadow: inset 3px 0 0 var(--tts-accent, #2f4fbf) !important;
+  border-radius: 8px;
+  transition: background .35s ease, box-shadow .35s ease;
+}
+html[dir="rtl"] .tts-active { box-shadow: inset -3px 0 0 var(--tts-accent, #2f4fbf) !important; }
+tr.tts-active { box-shadow: inset 0 0 0 2px var(--tts-accent, #2f4fbf) !important; }
+
+/* ---------------------------------------------------------- دکمهٔ شناور */
+.tts-fab {
+  position: fixed;
+  inset-inline-end: 14px;
+  bottom: calc(14px + env(safe-area-inset-bottom, 0px));
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 16px 10px 13px;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--tts-brand), var(--tts-accent));
+  color: #fff;
+  font: inherit;
+  font-weight: 800;
+  font-size: 14.5px;
+  line-height: 1.25;
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(15, 25, 55, .35), 0 2px 6px rgba(15, 25, 55, .25);
+  transition: transform .15s ease, box-shadow .15s ease, opacity .2s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.tts-fab:hover { transform: translateY(-1px); }
+.tts-fab:active { transform: translateY(0) scale(.98); }
+.tts-fab:focus-visible { outline: 3px solid color-mix(in srgb, var(--tts-accent) 55%, #fff); outline-offset: 2px; }
+.tts-fab__tx { display: flex; flex-direction: column; align-items: flex-start; text-align: right; }
+.tts-fab__tx small { font-weight: 500; font-size: 11px; opacity: .82; }
+.tts-fab[hidden], .tts-bar[hidden], .tts-selbtn[hidden], .tts-toast[hidden] { display: none !important; }
+
+/* اکولایزر هنگام پخش */
+.tts-fab__eq { display: none; align-items: flex-end; gap: 2.5px; height: 16px; }
+.tts-fab__eq i { width: 3.5px; border-radius: 2px; background: #fff; height: 6px; }
+.tts-fab.is-speaking .tts-fab__eq { display: inline-flex; }
+.tts-fab.is-speaking .tts-fab__eq i { animation: tts-eq 1s ease-in-out infinite; }
+.tts-fab.is-speaking .tts-fab__eq i:nth-child(2) { animation-delay: .22s; }
+.tts-fab.is-speaking .tts-fab__eq i:nth-child(3) { animation-delay: .44s; }
+@keyframes tts-eq { 0%, 100% { height: 5px; } 50% { height: 16px; } }
+@media (prefers-reduced-motion: reduce) {
+  .tts-fab.is-speaking .tts-fab__eq i { animation: none; height: 12px; }
+  .tts-active { transition: none; }
+}
+
+/* ------------------------------------------------------------- نوار پخش */
+.tts-bar {
+  position: fixed;
+  inset-inline: 12px;
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  margin-inline: auto;
+  max-width: 740px;
+  width: min(740px, calc(100vw - 24px));
+  background: rgba(255, 255, 255, .93);
+  -webkit-backdrop-filter: blur(14px) saturate(1.4);
+  backdrop-filter: blur(14px) saturate(1.4);
+  border: 1px solid rgba(22, 33, 58, .1);
+  border-radius: 20px;
+  box-shadow: 0 18px 44px rgba(15, 25, 55, .28), 0 3px 10px rgba(15, 25, 55, .14);
+  padding: 12px 16px 12px;
+  animation: tts-up .22s ease both;
+}
+@keyframes tts-up { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .tts-bar { animation: none; } }
+
+.tts-bar__head { display: flex; align-items: center; gap: 9px; }
+.tts-bar__ic {
+  flex: 0 0 auto;
+  width: 34px; height: 34px;
+  display: grid; place-items: center;
+  border-radius: 11px;
+  background: color-mix(in srgb, var(--tts-accent) 14%, transparent);
+  color: var(--tts-accent);
+}
+.tts-bar__titles { display: flex; flex-direction: column; min-width: 0; flex: 1; }
+.tts-title {
+  font-size: 15px; font-weight: 800;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.tts-sec-now {
+  font-size: 12px; color: #5b6a87;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.tts-now {
+  margin: 9px 0 0;
+  font-size: 13px; line-height: 1.9; color: #33415e;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+  overflow: hidden;
+  min-height: 2.6em;
+}
+
+.tts-progress {
+  margin-top: 10px;
+  height: 22px;
+  display: flex; align-items: center;
+  cursor: pointer;
+  border-radius: 999px;
+  position: relative;
+}
+.tts-progress::before {
+  content: "";
+  width: 100%; height: 7px; border-radius: 999px;
+  background: rgba(22, 33, 58, .12);
+}
+.tts-progress__fill {
+  position: absolute;
+  inset-inline-start: 0; top: 50%;
+  transform: translateY(-50%);
+  height: 7px; border-radius: 999px;
+  background: linear-gradient(90deg, var(--tts-accent), var(--tts-brand));
+  width: 0%;
+  transition: width .3s ease;
+  pointer-events: none;
+}
+.tts-progress:focus-visible { outline: 3px solid color-mix(in srgb, var(--tts-accent) 55%, #fff); outline-offset: 2px; }
+
+.tts-meta {
+  display: flex; justify-content: space-between; gap: 10px;
+  font-size: 11.5px; color: #71809d; margin-top: 1px;
+}
+
+.tts-controls {
+  display: flex; align-items: center; justify-content: center;
+  gap: 8px; margin-top: 9px; flex-wrap: wrap;
+}
+.tts-btn {
+  min-width: 44px; height: 44px;
+  padding: 0 10px;
+  display: inline-grid; place-items: center;
+  border: 1px solid rgba(22, 33, 58, .12);
+  border-radius: 14px;
+  background: #fff;
+  color: var(--tts-ink);
+  font: inherit; font-weight: 800; font-size: 14px;
+  cursor: pointer;
+  transition: background .15s ease, transform .12s ease, color .15s ease;
+  -webkit-tap-highlight-color: transparent;
+}
+.tts-btn:hover { background: color-mix(in srgb, var(--tts-accent) 9%, #fff); }
+.tts-btn:active { transform: scale(.95); }
+.tts-btn:focus-visible { outline: 3px solid color-mix(in srgb, var(--tts-accent) 55%, #fff); outline-offset: 2px; }
+.tts-btn.is-on {
+  background: var(--tts-accent); color: #fff; border-color: transparent;
+}
+.tts-main {
+  min-width: 58px; height: 52px; border-radius: 18px;
+  background: linear-gradient(135deg, var(--tts-brand), var(--tts-accent));
+  color: #fff; border-color: transparent;
+  box-shadow: 0 8px 20px color-mix(in srgb, var(--tts-accent) 45%, transparent);
+}
+.tts-main:hover { background: linear-gradient(135deg, var(--tts-brand), var(--tts-accent)); filter: brightness(1.07); }
+.tts-rate { min-width: 52px; }
+.tts-close { margin-inline-start: 2px; }
+
+.tts-bar__row2 {
+  display: flex; align-items: center; gap: 10px;
+  margin-top: 9px; flex-wrap: wrap;
+}
+.tts-voice-lab { font-size: 12.5px; font-weight: 700; color: #41506e; display: inline-flex; gap: 7px; align-items: center; }
+.tts-voice-lab[hidden] { display: none !important; }
+.tts-voice-select {
+  font: inherit; font-size: 12.5px; font-weight: 600;
+  max-width: 240px; padding: 7px 10px;
+  border: 1px solid rgba(22, 33, 58, .18); border-radius: 10px;
+  background: #fff; color: var(--tts-ink);
+}
+.tts-sleep-lab { font-size: 12px; font-weight: 700; color: var(--tts-accent); }
+.tts-nofa-hint, .tts-nosupport-hint {
+  margin: 10px 0 0;
+  font-size: 12px; line-height: 1.9;
+  background: #fff4e0; color: #7a5510;
+  border: 1px solid #f2d9a4;
+  border-radius: 12px; padding: 8px 12px;
+}
+.tts-nosupport-hint { background: #fdecec; color: #8c2b2b; border-color: #f3c2c2; }
+
+/* -------------------------------------------------- دکمهٔ متن انتخاب‌شده */
+.tts-selbtn {
+  position: fixed;
+  z-index: 9991;
+  display: inline-flex; align-items: center; gap: 7px;
+  padding: 9px 14px;
+  border: 0; border-radius: 999px;
+  background: var(--tts-brand); color: #fff;
+  font: inherit; font-size: 13px; font-weight: 800;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(15, 25, 55, .35);
+  -webkit-tap-highlight-color: transparent;
+}
+.tts-selbtn svg { width: 16px; height: 16px; }
+
+/* --------------------------------------------------------------- Toast */
+.tts-toast {
+  position: fixed;
+  inset-inline: 0;
+  bottom: calc(118px + env(safe-area-inset-bottom, 0px));
+  margin-inline: auto;
+  width: fit-content; max-width: calc(100vw - 32px);
+  z-index: 9992;
+  background: #16213a; color: #fff;
+  font-size: 13.5px; font-weight: 700;
+  padding: 10px 18px; border-radius: 999px;
+  box-shadow: 0 12px 30px rgba(15, 25, 55, .35);
+  animation: tts-up .18s ease both;
+  text-align: center;
+}
+@media (prefers-reduced-motion: reduce) { .tts-toast { animation: none; } }
+
+/* ------------------------------------------- دکمهٔ «از این بخش» در هر بخش */
+.tts-sec-btn { color: var(--tts-accent, #2f4fbf); }
+.tts-sec-btn.is-on { color: #fff; background: var(--tts-accent, #2f4fbf); }
+.tts-h-btn {
+  display: inline-grid; place-items: center;
+  width: 30px; height: 30px;
+  margin-inline-start: 10px;
+  vertical-align: middle;
+  border: 1px solid rgba(22, 33, 58, .15);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--tts-accent, #2f4fbf);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.tts-h-btn svg { width: 16px; height: 16px; }
+.tts-h-btn:hover { background: color-mix(in srgb, var(--tts-accent, #2f4fbf) 10%, #fff); }
+
+/* دکمهٔ Hero در پوستهٔ medx (data-tts-play) */
+[data-tts-play].is-on { outline: 2px solid currentColor; outline-offset: 2px; }
+
+/* صفحه‌های کوچک: FAB جمع‌وجورتر، نوار تمام‌عرض */
+@media (max-width: 560px) {
+  .tts-fab { padding: 11px 14px; }
+  .tts-fab__tx small { display: none; }
+  .tts-bar { inset-inline: 8px; width: calc(100vw - 16px); border-radius: 18px; padding: 11px 13px 11px; }
+  .tts-now { font-size: 12.5px; }
+  .tts-btn { min-width: 42px; height: 42px; }
+  .tts-main { min-width: 56px; height: 50px; }
+  .tts-voice-select { max-width: 46vw; }
+  .tts-toast { bottom: calc(148px + env(safe-area-inset-bottom, 0px)); }
+}
+
+@media print {
+  .tts-root, .tts-fab, .tts-bar, .tts-selbtn, .tts-h-btn, .tts-sec-btn { display: none !important; }
+  .tts-active { background: none !important; box-shadow: none !important; }
+}

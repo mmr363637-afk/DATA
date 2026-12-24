@@ -205,6 +205,7 @@ UI_ICONS = {
     "lines": '<path d="M4 7h16M4 12h16M4 17h10"/>',
     "reset": '<path d="M4.5 12a7.5 7.5 0 1 0 2.6-5.7"/><path d="M4.5 4.5V10H10"/>',
     "play": '<path d="M7 4.8v14.4L20 12Z"/>',
+    "volume": '<path d="M4 10v4h3.5L12 18.5v-13L7.5 10H4Z"/><path d="M15.5 9a4.6 4.6 0 0 1 0 6"/><path d="M18 6.8a8 8 0 0 1 0 10.4"/>',
     "flag": '<path d="M6 21V4"/><path d="M6 4.8h10.5l-1.8 3.6 1.8 3.6H6"/>',
     "wrong": '<path d="m6 6 12 12M18 6 6 18"/>',
     "info": '<circle cx="12" cy="12" r="8.6"/><path d="M12 11v5.5"/><circle cx="12" cy="7.9" r="1.1"/>',
