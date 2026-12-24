@@ -11,6 +11,7 @@ body.dark{--ink:#e4eef4;--muted:#a4b8c6;--paper:#0a1721;--card:#102532;--line:#2
 .ml-credit b{color:var(--ink-2,#334155);font-weight:800}
 .ml-credit__src{display:block;font-size:.72rem;color:var(--ink-3,#94a3b8)}
 .ml-credit__note{display:block;font-size:.68rem;opacity:.85}</style>
+<link rel="stylesheet" href="../assets/theme/medx-tts.css?v=1">
 </head><body data-marks-key="ent/26-8-10-to-8-12-adenoids-tonsils-hearing" data-marks-scope="main" data-marks-roots=".content-section:not(#flashcards)" data-marks-label="نشانه‌ها">
 <header class="top"><div class="brand"><div class="mark">ENT</div><div><b>درسنامهٔ گوش، حلق و بینی</b><small>Handbook of Otolaryngology · Second Edition</small></div></div><button id="mobile-toc" class="iconbtn mobile-toc" aria-label="فهرست">☰</button><div class="top-actions"><input id="search" type="search" placeholder="جست‌وجو در درسنامه…" aria-label="جست‌وجو"><button id="font-minus" class="iconbtn" title="کوچک‌تر">A−</button><button id="font-plus" class="iconbtn" title="بزرگ‌تر">A+</button><button id="theme-toggle" class="iconbtn" title="تغییر نمایش">◐</button><button id="print" class="iconbtn" title="چاپ">⎙</button></div></header>
 <div class="progress-wrap"><div id="progress-fill" class="progress-fill"></div></div>
@@ -79,4 +80,5 @@ renderQuiz();$('#reset-quiz')?.addEventListener('click',()=>{state.answers={};sa
 $('#print')?.addEventListener('click',()=>window.print());$$('.toc a').forEach(a=>a.addEventListener('click',()=>$('.side')?.classList.remove('open')));renderProgress();updateScore();
 })();
 </script><script src="../assets/theme/marks-lite.js" defer></script>
+<script src="../assets/theme/medx-tts.js?v=1" defer></script>
 </body></html>

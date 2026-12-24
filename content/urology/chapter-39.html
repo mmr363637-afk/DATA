@@ -101,6 +101,7 @@ th.sortable{cursor:pointer}th.sortable:after{content:' ⇅';opacity:.45;font-siz
 .ml-credit b{color:var(--ink-2,#334155);font-weight:800}
 .ml-credit__src{display:block;font-size:.72rem;color:var(--ink-3,#94a3b8)}
 .ml-credit__note{display:block;font-size:.68rem;opacity:.85}</style>
+<link rel="stylesheet" href="../assets/theme/medx-tts.css?v=1">
 </head>
 <body data-lesson-id="urology/chapter-39" data-chapter="39" data-marks-key="urology/chapter-39" data-marks-scope="main" data-marks-roots=".sec-body" data-marks-label="نشانه‌ها">
 <header class="top"><div class="top-in"><a class="brand" href="../subject/urology.html"><span class="brand-mark"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 4c3.3 0 5.5 3.1 5.5 7.4 0 4.6-2.5 8.4-6 8.4-2.2 0-3.6-1.6-3.6-4 0-1.9.9-3.2.9-5.2 0-1.5-.6-2.6-.6-3.8 0-1.6 1.4-2.8 3.8-2.8Z"/><path d="M9.8 12.2H6.5v7.5"/></svg></span><span>اورولوژی عمومی<small>فصل ۳۹ · سرطان بیضه</small></span></a><span class="grow"></span>
@@ -349,4 +350,5 @@ const mark=(q,i,ch)=>{const bs=$$('.choice',q),ans=Number(q.dataset.ans);bs.forE
 qs.forEach((q,i)=>{$$('.choice',q).forEach((b,j)=>b.addEventListener('click',()=>{const a=get().quiz;if(a[i]!==undefined)return;a[i]=j;S=set({quiz:a});mark(q,i,j);paintScore()}));if(S.quiz[i]!==undefined)mark(q,i,Number(S.quiz[i]))});
 if(sc){$('[data-rq]',sc).addEventListener('click',()=>{S=set({quiz:{}});qs.forEach(q=>{$$('.choice',q).forEach(b=>{b.disabled=false;b.classList.remove('good','bad')});$('.fb',q).hidden=true});paintScore()});paintScore()}
 paint();})();</script><script src="../assets/theme/marks-lite.js" defer></script>
+<script src="../assets/theme/medx-tts.js?v=1" defer></script>
 </body></html>
