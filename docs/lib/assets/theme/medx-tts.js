@@ -61,44 +61,26 @@
     return out;
   }
 
-  function splitLongPiece(piece, maxLen, out) {
-    var words = piece.split(/\s+/).filter(Boolean), cur = '';
-    words.forEach(function (w) {
-      if (cur && (cur + ' ' + w).length > maxLen) { out.push(cur); cur = w; }
-      else cur = cur ? cur + ' ' + w : w;
-      while (cur.length > maxLen) { out.push(cur.slice(0, maxLen)); cur = cur.slice(maxLen); }
-    });
-    if (cur) out.push(cur);
-    return out;
-  }
-
-  /* تبدیل متن یک واحد به قطعه‌های حداکثر maxLen کاراکتری (مرز جمله/بند) */
+  /* تبدیل متن یک واحد به قطعه‌های حداکثر maxLen کاراکتری.
+     بسته‌بندی کامل روی مرز کلمه — نه وسط کلمه بریده می‌شود و نه قطعهٔ
+     ریزِ یک‌کلمه‌ای می‌ماند: هر قطعه تا حد امکان پُر است تا تعداد مرز
+     پی‌درپی موتور گفتار (منبع لگِ «بین هر کلمه» در موبایل) کم شود. */
   function chunkText(text, maxLen) {
     maxLen = maxLen || 170;
-    var sentences = splitSentences(cleanForSpeech(text));
+    var words = cleanForSpeech(text).split(/\s+/).filter(Boolean);
     var chunks = [], cur = '';
-    function flush() { if (cur.trim()) chunks.push(cur.trim()); cur = ''; }
-    sentences.forEach(function (sent) {
-      if (sent.length > maxLen) {
-        flush();
-        var pieces = sent.split(/([،؛:])/).reduce(function (acc, p, i, arr) {
-          if (i % 2 === 0 && p) acc.push(p + (arr[i + 1] || ''));
-          return acc;
-        }, []);
-        pieces.forEach(function (piece) {
-          if (piece.length > maxLen) { splitLongPiece(piece, maxLen, chunks); return; }
-          if (!cur) cur = piece;
-          else if ((cur + ' ' + piece).length <= maxLen) cur += ' ' + piece;
-          else { flush(); cur = piece; }
-        });
-        return;
+    for (var i = 0; i < words.length; i++) {
+      var w = words[i];
+      if (!cur) cur = w;
+      else if (cur.length + 1 + w.length <= maxLen) cur += ' ' + w;
+      else { chunks.push(cur); cur = w; }
+      while (cur.length > maxLen) { /* فقط برای کلمهٔ غیرعادی بلند — آخرین راه */
+        chunks.push(cur.slice(0, maxLen));
+        cur = cur.slice(maxLen);
       }
-      if (!cur) cur = sent;
-      else if ((cur + ' ' + sent).length <= maxLen) cur += ' ' + sent;
-      else { flush(); cur = sent; }
-    });
-    flush();
-    return chunks.filter(Boolean);
+    }
+    if (cur) chunks.push(cur);
+    return chunks;
   }
 
   function countWords(text) {
@@ -128,13 +110,19 @@
     else if (/nuance|mary/i.test(name)) s += 5;
     return s;
   }
+  function isFaVoice(v) {
+    if (!v) return false;
+    var lang = String(v.lang || '').replace(/_/g, '-');
+    return /^fa(-|$)/i.test(lang) || /^(fas|per)$/i.test(lang) ||
+           /persian|farsi/i.test(String(v.name || ''));
+  }
   function hasFaVoice(voices) {
-    return (voices || []).some(function (v) { return /^fa\b/i.test(v.lang || ''); });
+    return (voices || []).some(isFaVoice);
   }
   function pickVoice(voices, savedName) {
     voices = voices || [];
     if (!voices.length) return null;
-    var fa = voices.filter(function (v) { return /^fa\b/i.test(v.lang || ''); });
+    var fa = voices.filter(isFaVoice);
     var pool = fa.length ? fa : voices;
     var best = null, bestScore = -Infinity;
     pool.forEach(function (v) {
@@ -186,6 +174,7 @@
     nextSec: '<svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M15.6 5H18v14h-2.4zM4 5.8v12.4L14.5 12z"/></svg>',
     speak: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10v4h4l5 4.5v-13L8 10H4Z" fill="currentColor" stroke="none"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/><path d="M19 6a8.5 8.5 0 0 1 0 12"/></svg>',
     close: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+    chev: '<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9.5l6 6 6-6"/></svg>',
     moon: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a6.8 6.8 0 0 0 9.5 9.5Z"/></svg>',
     target: '<svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/></svg>'
   };
@@ -207,7 +196,8 @@
   try {
     var saved = JSON.parse(win.localStorage.getItem(LS_KEY) || '{}');
     if (saved && typeof saved === 'object') {
-      if (saved.rate) settings.rate = saved.rate;
+      var r = parseFloat(saved.rate);
+      if (r && r >= 0.5 && r <= 3) settings.rate = r;
       if (typeof saved.voiceName === 'string') settings.voiceName = saved.voiceName;
       if (typeof saved.follow === 'boolean') settings.follow = saved.follow;
       if (saved.sleepMins) settings.sleepMins = saved.sleepMins;
@@ -363,9 +353,38 @@
     mode: 'lesson', savedIdx: 0,
     voice: null, voices: [], keepAlive: null,
     sleepTimer: null, sleepLeft: 0, wakeLock: null,
-    activeEl: null, lastUnitEl: null
+    activeEl: null, lastUnitEl: null,
+    okCount: 0, lastEvent: 0
   };
 
+  function effMaxLen() {
+    /* هدف: هر قطعه حدود ۱۲ ثانیه گفتار در هر سرعت — زیر سقف ≈۱۵ ثانیهٔ
+       کروم اندروید که وسط قطعه قطع می‌کند؛ در عین حال کمترین تعداد مرز
+       بین قطعه‌ها (هر مرز در موبایل لگ کوتاهی می‌سازد). */
+    var rate = parseFloat(settings.rate) || 1;
+    return Math.max(90, Math.min(320, Math.round(MAX_CHUNK * Math.max(0.6, Math.min(2.4, rate)))));
+  }
+  function chunksFromUnits() {
+    var out = [];
+    var max = effMaxLen();
+    state.units.forEach(function (u) {
+      chunkText(u.text, max).forEach(function (txt, ci, arr) {
+        out.push({
+          text: u.isHeading && !/[.!؟?:]$/.test(txt) ? txt + '.' : txt,
+          el: u.el, secIdx: u.secIdx, secTitle: u.secTitle,
+          isFirstOfUnit: ci === 0, isLastOfUnit: ci === arr.length - 1
+        });
+      });
+    });
+    return out;
+  }
+  function rebuildChunks() {
+    if (!state.units.length) return;
+    var prev = state.idx;
+    state.chunks = chunksFromUnits();
+    state.idx = Math.min(prev, Math.max(0, state.chunks.length - 1));
+    syncProgress();
+  }
   function ensureUnits() {
     if (!root || !root.isConnected) root = contentRoot();
     if (!root) return;
@@ -373,16 +392,7 @@
     var built = buildUnits();
     state.units = built.units;
     state.sections = built.sections;
-    state.chunks = [];
-    state.units.forEach(function (u, ui) {
-      chunkText(u.text, MAX_CHUNK).forEach(function (txt, ci, arr) {
-        state.chunks.push({
-          text: u.isHeading && !/[.!؟?؛Z]$/.test(txt) ? txt + '۔' : txt,
-          el: u.el, secIdx: u.secIdx, secTitle: u.secTitle,
-          isFirstOfUnit: ci === 0, isLastOfUnit: ci === arr.length - 1
-        });
-      });
-    });
+    state.chunks = chunksFromUnits();
   }
 
   function totalWords() {
@@ -401,7 +411,7 @@
     var sel = $('.tts-voice-select');
     if (!sel) return;
     sel.innerHTML = '';
-    var fa = state.voices.filter(function (v) { return /^fa\b/i.test(v.lang || ''); })
+    var fa = state.voices.filter(isFaVoice)
       .sort(function (a, b) { return scoreVoice(b, '') - scoreVoice(a, ''); });
     var others = state.voices.filter(function (v) { return !/^fa\b/i.test(v.lang || ''); });
     function addOpt(v, label) {
@@ -427,7 +437,10 @@
   function updateFaHint() {
     var hint = $('.tts-nofa-hint');
     if (!hint) return;
-    hint.hidden = !(supported && state.voices.length && !hasFaVoice(state.voices));
+    /* اگر پخش چند قطعه موفق بوده، موتور عملاً دارد درست می‌خواند؛
+       هشدارِ «صدای فارسی پیدا نشد» در این حالت فقط اشتباه و مزاحم است. */
+    var engineWorks = state.okCount >= 3;
+    hint.hidden = !(supported && state.voices.length && !hasFaVoice(state.voices) && !engineWorks);
   }
 
   /* -------------------------------------------------------------- رابط */
@@ -446,9 +459,10 @@
         '<div class="tts-bar__head">' +
           '<span class="tts-bar__ic" aria-hidden="true">' + ICON.speak + '</span>' +
           '<span class="tts-bar__titles"><b class="tts-title"></b><small class="tts-sec-now"></small></span>' +
+          '<button type="button" class="tts-btn tts-expand" aria-label="نمایش کنترل‌های بیشتر" aria-expanded="false" title="کنترل و متن بیشتر">' + ICON.chev + '</button>' +
           '<button type="button" class="tts-btn tts-close" aria-label="بستن و توقف">' + ICON.close + '</button>' +
         '</div>' +
-        '<p class="tts-now" aria-hidden="true"></p>' +
+        '<p class="tts-now"></p>' +
         '<div class="tts-progress" role="slider" tabindex="0" aria-label="جایگاه در درسنامه" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">' +
           '<span class="tts-progress__fill"></span>' +
         '</div>' +
@@ -500,6 +514,8 @@
       if (!state.playing) startFrom(state.idx || 0);
     });
     $('.tts-close', wrap).addEventListener('click', function () { stopAll(true); closeBar(); });
+    ui.expandBtn = $('.tts-expand', wrap);
+    ui.expandBtn.addEventListener('click', function () { toggleFold(); });
     ui.mainBtn.addEventListener('click', togglePlay);
     $('.tts-stop', wrap).addEventListener('click', function () { stopAll(false); });
     $('.tts-next-sec', wrap).addEventListener('click', function () { jumpSection(1); });
@@ -602,10 +618,21 @@
   }
   function announce(msg) { if (ui.live) ui.live.textContent = msg; }
 
+  function setFold(open) {
+    if (!ui.bar) return;
+    ui.bar.classList.toggle('is-open', !!open);
+    if (ui.expandBtn) {
+      ui.expandBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      ui.expandBtn.setAttribute('aria-label', open ? 'بستن کنترل‌های بیشتر' : 'نمایش کنترل‌های بیشتر');
+    }
+  }
+  function toggleFold() { setFold(!(ui.bar && ui.bar.classList.contains('is-open'))); }
   function openBar() {
     ui.bar.hidden = false;
     ui.fab.hidden = true;
     ui.fab.setAttribute('aria-expanded', 'true');
+    /* بدون موتور گفتار، هشدار باید دیده شود → نوار را باز نگه دار */
+    if (!supported) setFold(true);
     checkSupportHints();
   }
   function closeBar() {
@@ -655,6 +682,7 @@
     if (!ui.fill) return;
     var pct = total ? Math.round((state.idx / total) * 100) : 0;
     ui.fill.style.width = pct + '%';
+    if (ui.bar) ui.bar.style.setProperty('--tts-pct', pct + '%');
     ui.progress.setAttribute('aria-valuenow', String(pct));
     var ch = state.chunks[state.idx];
     ui.pos.textContent = total
@@ -668,12 +696,22 @@
       ui.now.textContent = ch.text;
     }
   }
+  function inView(el) {
+    try {
+      var r = el.getBoundingClientRect();
+      var vh = win.innerHeight || doc.documentElement.clientHeight || 0;
+      if (!vh) return true;
+      return r.top >= 48 && r.bottom <= vh - 48;
+    } catch (e) { return false; }
+  }
   function highlight(el, scroll) {
     if (state.activeEl && state.activeEl !== el) state.activeEl.classList.remove('tts-active');
     state.activeEl = el;
     if (el) {
       el.classList.add('tts-active');
-      if (scroll && settings.follow && el.scrollIntoView) {
+      /* فقط وقتی بخشِ فعال از دید خارج است بپر — وگرنه صفحه هنگام
+         خواندن از دست کاربر می‌پرد و نمی‌گذارد درس را ببیند. */
+      if (scroll && settings.follow && el.scrollIntoView && !inView(el)) {
         var reduced = win.matchMedia && win.matchMedia('(prefers-reduced-motion: reduce)').matches;
         try { el.scrollIntoView({ block: 'center', behavior: reduced ? 'auto' : 'smooth' }); } catch (e) { el.scrollIntoView(); }
       }
@@ -693,11 +731,15 @@
     u.pitch = 1;
     u.onstart = function () {
       if (myGen !== state.gen) return;
+      state.lastEvent = Date.now();
       highlight(ch.el, ch.isFirstOfUnit);
       syncProgress();
     };
     u.onend = function () {
       if (myGen !== state.gen || !state.playing || state.paused) return;
+      state.lastEvent = Date.now();
+      state.okCount++;
+      updateFaHint();
       state.idx++;
       if (state.idx >= state.chunks.length) { finishAll(); return; }
       var nx = state.chunks[state.idx];
@@ -706,6 +748,7 @@
     };
     u.onerror = function (ev) {
       if (myGen !== state.gen) return;
+      state.lastEvent = Date.now();
       var err = ev && ev.error;
       if (err === 'interrupted' || err === 'canceled') return;
       state.idx++;
@@ -719,6 +762,7 @@
 
   function startFrom(idx) {
     ensureUnits();
+    refreshVoices(); /* فهرست صداها در موبایل دیر پر می‌شود — همین‌جا دوباره */
     if (!state.chunks.length) { toast('متنی برای خواندن پیدا نشد.'); return; }
     if (state.mode === 'selection') exitSelectionMode(false);
     state.idx = Math.min(Math.max(0, idx || 0), state.chunks.length - 1);
@@ -849,8 +893,14 @@
     stopKeepAlive();
     state.keepAlive = setInterval(function () {
       if (!state.playing || state.paused || !synth) return;
-      if (synth.speaking && !synth.pending) { try { synth.resume(); } catch (e) {} }
-    }, 8000);
+      /* فقط وقتی موتور واقعاً مکث کرده یا بیش از ~۱۶ ثانیه رویدادی نیامده
+         (باگ توقف ≈۱۵ ثانیه‌ای کروم اندروید) resume می‌زنیم؛ دست‌زدن
+         مداوم به موتورِ سالم خودش منبع لگ و وقفه است. */
+      if (synth.paused) { try { synth.resume(); } catch (e) {} return; }
+      if (synth.speaking && !synth.pending && Date.now() - state.lastEvent > 16000) {
+        try { synth.resume(); } catch (e) {}
+      }
+    }, 5000);
   }
   function stopKeepAlive() {
     if (state.keepAlive) { clearInterval(state.keepAlive); state.keepAlive = null; }
@@ -862,6 +912,7 @@
     settings.rate = RATES[i];
     persistSettings(); syncRateBtn(); updateFabSub();
     toast('سرعت خواندن: ' + faNum(String(settings.rate).replace(/0$/, '')) + ' برابر');
+    rebuildChunks();
     if (state.playing && !state.paused) restartCurrent();
     else syncProgress();
   }
@@ -1024,7 +1075,7 @@
     playSection: function (t) { this.playFrom(t); },
     nextSection: function () { ensureUnits(); jumpSection(1); },
     prevSection: function () { ensureUnits(); jumpSection(-1); },
-    setRate: function (r) { settings.rate = r; persistSettings(); syncRateBtn(); if (state.playing && !state.paused) restartCurrent(); },
+    setRate: function (r) { var v = parseFloat(r); if (v && v >= 0.5 && v <= 3) settings.rate = v; persistSettings(); syncRateBtn(); rebuildChunks(); if (state.playing && !state.paused) restartCurrent(); },
     getState: function () {
       return {
         playing: state.playing, paused: state.paused, idx: state.idx,

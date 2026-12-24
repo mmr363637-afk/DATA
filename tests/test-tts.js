@@ -115,6 +115,16 @@ function testHelpers() {
   const v = H.pickVoice(voices, "");
   ok(v && /^fa/.test(v.lang), "صدای فارسی انتخاب می‌شود: " + (v && v.name));
   ok(H.hasFaVoice(voices) === true && H.hasFaVoice([{ lang: "en-US", name: "A" }]) === false, "hasFaVoice درست است");
+  ok(H.hasFaVoice([{ lang: "fa_IR", name: "Samsung" }]) === true, "lang با زیرخط fa_IR هم تشخیص داده می‌شود");
+  ok(H.hasFaVoice([{ lang: "fas", name: "X" }]) === true && H.hasFaVoice([{ lang: "", name: "Persian Female" }]) === true,
+     "fas و نام Persian هم کافی‌اند (رفع هشدار اشتباه «صدای فارسی پیدا نشد»)");
+
+  const lessonHtml0 = fs.readFileSync(path.join(ROOT, "content/cardio/acute-and-chronic-myocarditis.html"), "utf8");
+  const lessonText0 = (lessonHtml0.match(/<main[^>]*id="reader-content"[\s\S]*?<\/main>/) || [""])[0]
+    .replace(/<[^>]+>/g, " ").replace(/\s+/g, " ");
+  const realChunks = H.chunkText(H.cleanForSpeech(lessonText0), 170);
+  ok(realChunks.length > 100 && realChunks.slice(0, -1).every(c => c.length > 100),
+     `قطعه‌های درس واقعی پُرند و ریز نیستند (${realChunks.length} قطعه)`);
 }
 
 /* ====================== ۱) درسنامهٔ قلب ====================== */
@@ -140,6 +150,13 @@ async function testCardioLesson() {
   click(win, doc.querySelector(".tts-fab"));
   await sleep(30);
   ok(doc.querySelector(".tts-bar").hidden === false, "نوار پخش باز شد");
+  ok(!doc.querySelector(".tts-bar").classList.contains("is-open"), "نوار در حالت جمع است — صفحهٔ درس دیده می‌شود");
+  ok(!!doc.querySelector(".tts-expand"), "دکمهٔ بازکردن کنترل‌های بیشتر (▾) هست");
+  click(win, doc.querySelector(".tts-expand"));
+  ok(doc.querySelector(".tts-bar").classList.contains("is-open"), "دکمهٔ ▾ نوار را باز کرد");
+  click(win, doc.querySelector(".tts-expand"));
+  ok(!doc.querySelector(".tts-bar").classList.contains("is-open"), "دوباره جمع شد");
+  ok(doc.querySelector(".tts-nofa-hint").hidden === true, "هشدار «صدای فارسی پیدا نشد» نمایش داده نمی‌شود");
   let st = win.MedXTTS.getState();
   ok(st.playing === true, "پخش شروع شد");
   ok(st.chunks > 50 && st.sections === secs, `چیدمان: ${st.chunks} قطعه، ${st.sections} بخش`);
