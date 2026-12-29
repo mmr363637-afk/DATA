@@ -334,7 +334,7 @@
   display: flex;
   gap: 32px;
   align-items: center;
-  padding: 28px 0 20px;
+  padding: 16px 0 18px;
   position: relative;
 }
 .hero-txt { flex: 1; min-width: 0; }
@@ -351,12 +351,14 @@
 }
 .hero-txt p { margin: 0 0 20px; line-height: 1.9; color: var(--ink-1); }
 .hero-art {
-  flex: 0 0 380px;
-  max-width: 380px;
+  flex: 0 0 320px;
+  max-width: 320px;
   position: relative;
 }
 .hero-art img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 1080;
   border-radius: var(--r-xl);
   box-shadow: var(--shadow-pop), 0 0 80px -20px var(--teal-glow);
   border: 1px solid var(--line-glow);
@@ -408,6 +410,8 @@
 
 .hero-heart-img {
   width: 100%;
+  height: auto;
+  aspect-ratio: 900 / 1080;
   border-radius: var(--r-xl);
   box-shadow: var(--shadow-pop), 0 0 80px -20px var(--teal-glow);
   border: 1px solid var(--line-glow);
