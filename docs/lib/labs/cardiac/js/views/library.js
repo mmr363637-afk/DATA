@@ -23,6 +23,30 @@ export function mount(root, ctx) {
   let cat = _qs.get('cat') || 'all';
   let q = _qs.get('q') ? decodeURIComponent(_qs.get('q')) : '';
 
+  /* رسم تنبل نوارها: سنتز و رسم هر کارت فقط نزدیک دیده‌شدن (روانی اسکرول در موبایل) */
+  const pendingStrips = new Set();
+  let searchTimer = null;
+  const stripObserver = ('IntersectionObserver' in window) ? new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      if (!en.isIntersecting) continue;
+      const cvEl = en.target;
+      stripObserver.unobserve(cvEl);
+      pendingStrips.delete(cvEl);
+      const job = cvEl.__stripJob;
+      if (job) drawStrip(cvEl, renderECG(job.args), job.opts);
+    }
+  }, { rootMargin: '400px 0px' }) : null;
+  function queueStrip(cvEl, args, opts) {
+    if (!stripObserver) { drawStrip(cvEl, renderECG(args), opts); return; }
+    cvEl.__stripJob = { args, opts };
+    pendingStrips.add(cvEl);
+    stripObserver.observe(cvEl);
+  }
+  function clearPendingStrips() {
+    if (stripObserver) for (const cvEl of pendingStrips) stripObserver.unobserve(cvEl);
+    pendingStrips.clear();
+  }
+
   const grid = h('div.grid.g3', { style: 'margin-top:4px' });
   const filters = h('div.row', { style: 'margin-bottom:14px' });
 
@@ -48,13 +72,22 @@ export function mount(root, ctx) {
       h('div.spacer'),
       h('input', {
         placeholder: 'جست‌وجو…', value: q,
-        style: 'width:220px',
-        oninput: (e) => { q = e.target.value; render(); },
+        style: 'width:min(220px,100%)',
+        oninput: (e) => {
+          q = e.target.value;
+          clearTimeout(searchTimer);
+          searchTimer = setTimeout(renderGrid, 160);
+        },
       }));
   }
 
   function render() {
     renderFilters();
+    renderGrid();
+  }
+
+  function renderGrid() {
+    clearPendingStrips();
     clear(grid);
     const list = PATTERNS.filter((p) => (cat === 'all' || p.cat === cat)
       && (!q || (p.fa + p.en + p.desc).toLowerCase().includes(q.toLowerCase())));
@@ -63,7 +96,6 @@ export function mount(root, ctx) {
       return;
     }
     for (const p of list) {
-      const res = renderECG({ rhythm: p.rhythm, rate: p.rate, morph: p.morph, duration: 3800, sampleRate: 250, baselineWander: 0.02 });
       const lead = BEST_LEAD[p.id] || 'II';
       const cv = h('canvas', { style: 'width:100%;height:82px;display:block;border-radius:8px' });
       const card = h('section.panel', { style: 'cursor:pointer' },
@@ -77,7 +109,7 @@ export function mount(root, ctx) {
             h('span.chip', {}, 'سطح ' + faNum(p.level || 1)))));
       card.addEventListener('click', () => openDetail(p));
       grid.appendChild(card);
-      requestAnimationFrame(() => drawStrip(cv, res, { lead, t0: 250, t1: 3300, height: 82 }));
+      queueStrip(cv, { rhythm: p.rhythm, rate: p.rate, morph: p.morph, duration: 3800, sampleRate: 250, baselineWander: 0.02 }, { lead, t0: 250, t1: 3300, height: 82 });
     }
   }
 
@@ -154,5 +186,11 @@ export function mount(root, ctx) {
   }
 
   render();
-  return {};
+  return {
+    destroy() {
+      clearTimeout(searchTimer);
+      clearPendingStrips();
+      if (stripObserver) stripObserver.disconnect();
+    },
+  };
 }

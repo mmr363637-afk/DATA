@@ -84,7 +84,17 @@ export function slider({ label, min, max, step = 1, value, unit = '', onInput, f
     inp.style.setProperty('--pct', pct + '%');
     val.textContent = (format ? format(+inp.value) : inp.value) + (unit ? ' ' + unit : '');
   };
-  inp.addEventListener('input', () => { paint(); onInput?.(+inp.value); });
+  let pendingVal = null, rafPending = 0;
+  inp.addEventListener('input', () => {
+    paint();
+    pendingVal = +inp.value;
+    if (rafPending) return;
+    rafPending = requestAnimationFrame(() => {
+      rafPending = 0;
+      const v = pendingVal; pendingVal = null;
+      if (v != null) onInput?.(v);
+    });
+  });
   paint();
   const el = h('label.field', {}, h('div.lbl', {}, h('span', {}, label), val), inp);
   el.setValue = (v) => { inp.value = v; paint(); };
@@ -120,11 +130,13 @@ export function toast(msg, ms = 2200) {
 }
 
 export function modal(...content) {
-  const back = h('div.modal-back', { onclick: (e) => { if (e.target === back) back.remove(); } },
+  let esc;
+  const close = () => { back.remove(); document.removeEventListener('keydown', esc); };
+  const back = h('div.modal-back', { onclick: (e) => { if (e.target === back) close(); } },
     h('div.modal', {}, h('div.panel-body', {}, ...content,
       h('div.row', { style: { justifyContent: 'flex-end', marginTop: '14px' } },
-        h('button.btn.ghost', { onclick: () => back.remove() }, 'بستن')))));
-  const esc = (e) => { if (e.key === 'Escape') { back.remove(); document.removeEventListener('keydown', esc); } };
+        h('button.btn.ghost', { onclick: () => close() }, 'بستن')))));
+  esc = (e) => { if (e.key === 'Escape') close(); };
   document.addEventListener('keydown', esc);
   document.body.appendChild(back);
   return back;

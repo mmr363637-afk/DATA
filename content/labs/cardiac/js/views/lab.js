@@ -59,6 +59,7 @@ export function mount(root) {
   let paper = null;
   let overlay = null;
   let raf = 0;
+  let rafOn = false;
   let lastTs = 0;
   let dirty = true;
   let hex = null;
@@ -141,7 +142,10 @@ export function mount(root) {
     buildRuler();
   }
 
-  const schedule = () => { dirty = true; };
+  const schedule = () => {
+    dirty = true;
+    if (!rafOn) { rafOn = true; raf = requestAnimationFrame(frame); }
+  };
 
   /* -------------------------------------------------------- paper overlay */
   function drawOverlay() {
@@ -372,9 +376,9 @@ export function mount(root) {
 
   /* ----------------------------------------------------------- animation */
   function frame(ts) {
+    if (!dirty && !STATE.playing) { rafOn = false; return; }
     raf = requestAnimationFrame(frame);
     if (dirty) { dirty = false; rebuild(); lastTs = ts; return; }
-    if (!STATE.playing) return;
     const dt = lastTs ? Math.min(80, ts - lastTs) : 16;
     lastTs = ts;
     const pageDur = 10600;
@@ -393,13 +397,14 @@ export function mount(root) {
     });
   }
 
+  rafOn = true;
   raf = requestAnimationFrame(frame);
 
   /* ------------------------------------------------------------ toolbar */
   function buildToolbar() {
     clear(toolbar);
     const playBtn = h('button.btn.sm.primary', {
-      onclick: () => { STATE.playing = !STATE.playing; lastTs = 0; buildToolbar(); },
+      onclick: () => { STATE.playing = !STATE.playing; lastTs = 0; schedule(); buildToolbar(); },
     }, h('span', { html: icon(STATE.playing ? 'pause' : 'play', 14) }), STATE.playing ? 'توقف' : 'پخش');
     toolbar.append(
       playBtn,
@@ -636,31 +641,43 @@ export function mount(root) {
   buildToolbar();
   buildControls();
   rebuild();
-  window.addEventListener('resize', () => { paper.draw({ cursorMs: null }); drawOverlay(); });
+  /* تغییر اندازه فقط با ResizeObserver پوشش داده می‌شود (شنوندهٔ window حذف شد؛ نشت می‌کرد) */
   const resizeObs = new ResizeObserver(() => { if (!STATE.playing) { paper.draw({ cursorMs: null }); drawOverlay(); } });
   resizeObs.observe(canvasWrap);
 
   // click / drag on the paper moves the playhead
   let scrubbing = false;
+  let scrubRaf = 0, scrubT = null;
+  const applyCursor = (t) => { STATE.cursorMs = t; paper.draw({ cursorMs: null }); drawOverlay(); paintReadout(); updateVec(); };
   cv.addEventListener('pointerdown', (e) => {
     scrubbing = true;
+    try { cv.setPointerCapture(e.pointerId); } catch { /* مرورگر قدیمی */ }
     const hit = paper.hitTest(e);
-    if (hit) { STATE.cursorMs = hit.t; paper.draw({ cursorMs: null }); drawOverlay(); paintReadout(); updateVec(); }
+    if (hit) applyCursor(hit.t);
   });
   cv.addEventListener('pointermove', (e) => {
     if (!scrubbing) return;
     const hit = paper.hitTest(e);
-    if (hit) { STATE.cursorMs = hit.t; paper.draw({ cursorMs: null }); drawOverlay(); paintReadout(); updateVec(); }
+    if (!hit) return;
+    scrubT = hit.t;
+    if (scrubRaf) return;
+    scrubRaf = requestAnimationFrame(() => {
+      scrubRaf = 0;
+      if (scrubT != null) { applyCursor(scrubT); scrubT = null; }
+    });
   });
-  window.addEventListener('pointerup', () => { scrubbing = false; });
+  const onPointerUp = () => { scrubbing = false; };
+  window.addEventListener('pointerup', onPointerUp);
 
   return {
     destroy() {
       cancelAnimationFrame(raf);
+      rafOn = false;
+      cancelAnimationFrame(scrubRaf);
       timers.forEach(clearTimeout);
       resizeObs.disconnect();
       paper.destroy();
-      window.removeEventListener('resize', () => {});
+      window.removeEventListener('pointerup', onPointerUp);
     },
   };
 }

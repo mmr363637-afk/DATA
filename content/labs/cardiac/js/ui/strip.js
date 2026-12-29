@@ -3,12 +3,31 @@
  * Used for pattern cards, case thumbnails and comparison views.
  * ==========================================================================*/
 
+/* ثبت آخرین رسم هر کانوس برای بازرسم در ری‌سایز/چرخش (یک شنوندهٔ سراسری + debounce).
+   کانوس‌های جداشده از DOM در اولین گذر حذف می‌شوند تا نشتی ایجاد نشود. */
+const stripRegistry = new Map();
+let stripResizeTimer = 0;
+function scheduleStripRedraw() {
+  clearTimeout(stripResizeTimer);
+  stripResizeTimer = setTimeout(() => {
+    for (const [cv, entry] of stripRegistry) {
+      if (!cv.isConnected) { stripRegistry.delete(cv); continue; }
+      try { drawStrip(cv, entry.res, entry.opts); } catch { /* کانوس برداشته شده */ }
+    }
+  }, 180);
+}
+if (typeof window !== 'undefined') {
+  window.addEventListener('resize', scheduleStripRedraw);
+  window.addEventListener('orientationchange', scheduleStripRedraw);
+}
+
 /** Draw one lead of a render result into a canvas, filling the given time span. */
 export function drawStrip(canvas, res, {
   lead = 'II', t0 = 0, t1 = 3000, mmPerMv = 10, speed = 25,
   grid = true, color = '#35f5d0', label = true, bg = '#0b1219', marks = false,
   paper = 'dark',            // 'dark' | 'light' — رنگ شبکه و برچسب برای چاپ
 } = {}) {
+  stripRegistry.set(canvas, { res, opts: { lead, t0, t1, mmPerMv, speed, grid, color, label, bg, marks, paper } });
   const dpr = Math.min(2, window.devicePixelRatio || 1);
   const W = canvas.clientWidth || canvas.width;
   const H = canvas.clientHeight || canvas.height;

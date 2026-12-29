@@ -481,7 +481,9 @@ export function mount(root) {
   if (typeof window !== 'undefined') window.__ausc = audio;
   buildSiteMap(); buildList(); buildInfo(); buildControls();
   requestAnimationFrame(() => drawPCG());
-  window.addEventListener('resize', () => drawPCG());
+  let rsT = null;
+  const onResize = () => { clearTimeout(rsT); rsT = setTimeout(drawPCG, 150); };
+  window.addEventListener('resize', onResize);
 
-  return { destroy() { cancelAnimationFrame(raf); window.removeEventListener('resize', drawPCG); audio.destroy(); } };
+  return { destroy() { cancelAnimationFrame(raf); clearTimeout(rsT); window.removeEventListener('resize', onResize); audio.destroy(); } };
 }

@@ -465,6 +465,29 @@ export function mount(root) {
 
     /* ---- overview ---- */
     const ov = h('canvas', { style: 'width:100%;height:110px;display:block;border-radius:8px;cursor:crosshair' });
+    /* نمای کلی ۶۰ ثانیه ثابت است: یک‌بار روی کانوس آفلاین رندر و کش می‌شود؛
+       هنگام پخش فقط پنجره جابه‌جا می‌شود (بدون سنتز/رسم مجدد ۳۰هزار نمونه در هر تیک) */
+    let ovCache = null;
+    function paintOverviewBase() {
+      const dpr = Math.min(2, window.devicePixelRatio || 1);
+      const W = ov.clientWidth || ov.width || 0;
+      const H = ov.clientHeight || ov.height || 110;
+      if (!ovCache || ovCache.res !== res || ovCache.W !== W || ovCache.H !== H || ovCache.dpr !== dpr) {
+        const off = document.createElement('canvas');
+        off.width = Math.max(1, Math.round(W * dpr));
+        off.height = Math.max(1, Math.round(H * dpr));
+        /* drawStrip اندازه را از clientWidth می‌خواند؛ روی کانوس آفلاین شبیه‌سازی می‌کنیم */
+        Object.defineProperty(off, 'clientWidth', { value: W, configurable: true });
+        Object.defineProperty(off, 'clientHeight', { value: H, configurable: true });
+        drawStrip(off, res, { lead: 'II', t0: 0, t1: DUR, height: 110, color: '#35f5d0', speed: 25 });
+        ovCache = { cv: off, res, W, H, dpr };
+      }
+      ov.width = ovCache.cv.width;
+      ov.height = ovCache.cv.height;
+      const c = ov.getContext('2d');
+      c.setTransform(1, 0, 0, 1, 0, 0);
+      c.drawImage(ovCache.cv, 0, 0);
+    }
     const detail = h('canvas', { style: 'width:100%;height:190px;display:block;border-radius:8px' });
     const trend = h('canvas', { style: 'width:100%;height:80px;display:block;border-radius:8px' });
 
@@ -481,8 +504,8 @@ export function mount(root) {
     const clock = h('span.mono', { style: 'font-weight:700' }, `${fmtT(view.t0)} – ${fmtT(view.t0 + WIN)}`);
 
     function drawAll() {
-      /* نوار فشردهٔ کل ۶۰ ثانیه */
-      drawStrip(ov, res, { lead: 'II', t0: 0, t1: DUR, height: 110, color: '#35f5d0', speed: 25 });
+      /* نوار فشردهٔ کل ۶۰ ثانیه — کش‌شده؛ فقط پنجره و جزئیات به‌روز می‌شوند */
+      paintOverviewBase();
       /* پنجرهٔ جاری روی نمای فشرده */
       requestAnimationFrame(() => {
         const c = ov.getContext('2d');

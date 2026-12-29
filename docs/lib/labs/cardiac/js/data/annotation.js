@@ -68,7 +68,7 @@ export const ANNOTATION_CATS = [
   {
     id: 'posterior',
     fa: 'نمای خلفی (Posterior)',
-    img: 'assets/heart-back.png',
+    img: 'assets/heart-back.webp',
     desc: 'قلب از پشت: دیواره تحتانی، PDA، و کرونر خلفی. این نمای معادل لیدهای تحتانی (II, III, aVF) است.',
     spots: [
       { id: 'inf_wall', fa: 'دیواره تحتانی', en: 'Inferior Wall', x: 50, y: 45, fn: 'غذای RCA (در ۸۵٪) و PDA؛ انفارکتوس تحتانی.' },

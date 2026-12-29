@@ -349,6 +349,14 @@ body.drawer-open { overflow: hidden; }
   [dir="ltr"] .sidebar { transform: translateX(-105%); }
   [dir="ltr"] .sidebar.open { transform: translateX(0); }
   [dir="ltr"] .mobile-nav a.active::before { transform: translateX(-50%); }
+  /* موبایل: بلور شیشه سبک‌تر تا اسکرول روان بماند */
+  :root { --glass-blur: blur(10px) saturate(120%); }
+  .modal-back { backdrop-filter: blur(6px) saturate(120%); -webkit-backdrop-filter: blur(6px) saturate(120%); }
+  .ob-overlay { backdrop-filter: blur(5px); -webkit-backdrop-filter: blur(5px); }
+  /* لایه‌های محیطی تمام‌صفحه متحرک در موبایل ثابت می‌شوند (حذف repaint دائمی) */
+  body::before, body::after { animation: none !important; }
+  /* اسکراب آزمایشگاه با لمس: اسکرول عمودی با مرورگر، حرکت افقی با کانوس */
+  .ecg-wrap canvas { touch-action: pan-y; }
 }
 
 /* ---- Side-by-side grids (lab, workup, etc.) ---- */
@@ -391,6 +399,9 @@ body.drawer-open { overflow: hidden; }
 /* ---- Card grids ---- */
 .card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px; }
 .g2 > *, .g3 > *, .g4 > *, .g-side > *, .card-grid > * { min-width: 0; }
+/* کارت‌های زیاد در لیست‌های بلند: بیرون از دیدگاه رندر نشوند (اسکرول روان) */
+.pattern-card, .case-card { content-visibility: auto; contain-intrinsic-size: auto 240px; }
+.grid.g3 > .panel { content-visibility: auto; contain-intrinsic-size: auto 252px; }
 
 /* ---- Notes in sidebar ---- */
 .sidebar-foot { margin-top: auto; }
@@ -583,7 +594,7 @@ body.drawer-open { overflow: hidden; }
   /* ورودی‌ها ۱۶px تا iOS هنگام فوکوس زوم نکند */
   .input, .select { font-size: 16px; }
 
-  .btn { min-height: 40px; }
+  .btn { min-height: 40px; white-space: normal; line-height: 1.45; }
   .btn.sm { min-height: 32px; }
   .path-item { min-height: 48px; padding: 13px 12px; }
 

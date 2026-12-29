@@ -44,9 +44,10 @@ function heroArt() {
   return h('div.hero-art', {
     class: 'hero-art',
   }, h('img', {
-    src: 'assets/heart-real.png',
+    src: 'assets/heart-real.webp',
     alt: 'نمای قدامی قلب انسان',
     class: 'hero-heart-img',
+    width: 900, height: 1080, decoding: 'async',
     onerror: (e) => {
       const div = h('div', { class: 'hero-heart-fallback' });
       div.innerHTML = heartSVG({ coronaries: true, labels: false, cls: 'hero-heart' });
