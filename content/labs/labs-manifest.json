@@ -16,7 +16,7 @@
    "source": "CardioLab-Studio-Offline.zip",
    "manifest": "cardiac/manifest.webmanifest",
    "files": 138,
-   "bytes": 22846987,
+   "bytes": 22845760,
    "counts": {
     "patterns": 63,
     "cases": 310,
