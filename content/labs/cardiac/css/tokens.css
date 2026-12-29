@@ -5,7 +5,33 @@
    layered glassmorphism, cardiac-signature glow, tabular clinical numerics.
    ============================================================ */
 
-/* ---- Typography: Vazirmatn fallback to system if unavailable ---- */
+/* ---- Typography: Vazirmatn از assets خود مخزن (همان قرارداد NeuroLab) ---- */
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
+  font-weight: 800; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Black.woff2') format('woff2');
+  font-weight: 900; font-style: normal; font-display: swap;
+}
+
 :root {
   /* ---- Core surfaces: deeper than NeuroLab (#050811) ---- */
   --bg-void: #02060e;        /* deepest — ambient void */
@@ -126,9 +152,10 @@ html, body {
 /* ---- Ambient cardiac field: layered radial gradients + animated pulse ---- */
 body {
   background-image:
-    radial-gradient(900px 600px at 12% -8%, rgba(47, 224, 194, 0.10), transparent 62%),
-    radial-gradient(800px 550px at 92% 4%, rgba(255, 77, 109, 0.07), transparent 60%),
-    radial-gradient(700px 500px at 75% 95%, rgba(167, 139, 250, 0.08), transparent 58%),
+    radial-gradient(900px 600px at 12% -8%, rgba(47, 224, 194, 0.16), transparent 62%),
+    radial-gradient(800px 550px at 92% 4%, rgba(255, 77, 109, 0.11), transparent 60%),
+    radial-gradient(700px 500px at 78% 96%, rgba(167, 139, 250, 0.12), transparent 58%),
+    radial-gradient(600px 420px at 45% 55%, rgba(74, 168, 255, 0.06), transparent 60%),
     linear-gradient(180deg, var(--bg-void) 0%, var(--bg-0) 100%);
   background-attachment: fixed;
   position: relative;
@@ -188,4 +215,27 @@ body::before {
     transition-duration: 0.01ms !important;
   }
   body::before { animation: none; }
+}
+
+/* ---- Cinematic pass: متغیرهای مشترک + میدان ستاره‌ای محیطی ---- */
+:root {
+  --grad-hero-text: linear-gradient(92deg, #ffffff 5%, var(--teal-bright) 52%, var(--azure-bright) 92%);
+  --grad-border-glass: linear-gradient(160deg, rgba(47, 224, 194, 0.32), rgba(120, 160, 220, 0.14) 42%, rgba(255, 77, 109, 0.22));
+  --shadow-glass: 0 24px 60px -28px rgba(0, 0, 0, 0.85), 0 0 44px -18px rgba(47, 224, 194, 0.18);
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(190, 220, 255, 0.16) 1px, transparent 1.4px);
+  background-size: 26px 26px;
+  opacity: 0.32;
+  animation: coStarDrift 26s linear infinite;
+}
+@keyframes coStarDrift {
+  from { background-position: 0 0; }
+  to { background-position: 26px 52px; }
 }

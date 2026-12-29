@@ -18,6 +18,9 @@
   z-index: 1;
 }
 
+html, body { overflow-x: hidden; overflow-x: clip; }
+img, svg, canvas, video { max-width: 100%; }
+
 /* ---- Main area ---- */
 .main {
   grid-area: view;
@@ -46,6 +49,15 @@
   overflow: hidden;
 }
 
+.topbar::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--teal) 30%, var(--crimson) 70%, transparent);
+  opacity: 0.55;
+}
 .topbar .brand {
   display: flex;
   align-items: center;
@@ -112,10 +124,10 @@
   height: calc(100dvh - var(--topbar-h));
   overflow-y: auto;
   overflow-x: hidden;
-  background: var(--glass);
+  background: linear-gradient(180deg, rgba(6, 13, 24, 0.92), rgba(10, 20, 34, 0.78));
   backdrop-filter: var(--glass-blur);
   -webkit-backdrop-filter: var(--glass-blur);
-  border-right: 1px solid var(--line-2);
+  border-inline-end: 1px solid var(--line-2);
   padding: 18px 12px 24px;
   display: flex;
   flex-direction: column;
@@ -164,8 +176,25 @@
   color: var(--ink);
   border-color: var(--line);
 }
+.nav-ico {
+  width: 30px; height: 30px;
+  border-radius: 9px;
+  display: grid; place-items: center;
+  background: rgba(120, 160, 220, 0.08);
+  border: 1px solid var(--line);
+  color: var(--ink-2);
+  flex-shrink: 0;
+  transition: all var(--t-fast) var(--ease);
+}
+.nav-item:hover .nav-ico { color: var(--teal-bright); border-color: var(--line-glow); }
+.nav-item.active .nav-ico {
+  background: var(--grad-teal);
+  border-color: transparent;
+  color: #021018;
+  box-shadow: 0 4px 16px -4px var(--teal-glow);
+}
 .nav-item.active {
-  background: var(--teal-dim);
+  background: linear-gradient(90deg, var(--teal-dim), rgba(47, 224, 194, 0.03) 75%, transparent);
   color: var(--teal-bright);
   border-color: var(--line-glow);
   box-shadow: inset 0 0 0 1px rgba(47,224,194,0.12);
@@ -192,50 +221,134 @@
   z-index: 1;
 }
 
+/* ---- ورود نرم نماها ---- */
+#view > * { animation: coViewIn 0.5s var(--ease-out) both; }
+#view > *:nth-child(2) { animation-delay: 0.06s; }
+#view > *:nth-child(3) { animation-delay: 0.12s; }
+#view > *:nth-child(4) { animation-delay: 0.18s; }
+#view > *:nth-child(5) { animation-delay: 0.24s; }
+#view > *:nth-child(n+6) { animation-delay: 0.3s; }
+@keyframes coViewIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+
 /* ---- Responsive: mobile bottom nav ---- */
 .mobile-nav { display: none; }
+.mobile-menu-btn { display: none; }
+.drawer-backdrop { display: none; }
+body.drawer-open { overflow: hidden; }
 
 @media (max-width: 960px) {
   .app {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
       "topbar"
       "view";
   }
-  .sidebar { display: none; }
-  #view { padding: 20px 16px 90px; }
-  .topbar { padding: 0 14px; gap: 10px; }
+  /* دراور کشویی (الگوی NeuroLab): سایدبار ثابت، بیرون از صفحه تا باز شود */
+  .sidebar {
+    position: fixed;
+    top: 0;
+    inset-inline-start: 0;
+    width: min(84vw, 302px);
+    height: 100dvh;
+    z-index: 320;
+    transform: translateX(105%);
+    transition: transform var(--t-med) var(--ease);
+    box-shadow: var(--shadow-pop);
+    border-inline-end: 1px solid var(--line-glow);
+    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+  }
+  .sidebar.open { transform: translateX(0); }
+  .sidebar .nav-item { min-height: 44px; }
+  .drawer-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 310;
+    background: rgba(2, 6, 14, 0.72);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+  }
+  .drawer-backdrop.open { display: block; }
+  .mobile-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px; height: 38px;
+    flex-shrink: 0;
+    border-radius: 11px;
+    border: 1px solid var(--line-2);
+    background: var(--glass-soft);
+    color: var(--ink);
+    cursor: pointer;
+    touch-action: manipulation;
+  }
+  .mobile-menu-btn:active { border-color: var(--line-glow); color: var(--teal-bright); }
+  #view { padding: 18px 16px calc(94px + env(safe-area-inset-bottom, 0px)); }
+  .topbar { padding: 0 12px; gap: 10px; }
   .brand-text span { display: none; }
+  /* ناوبری پایین: فقط ۴ مقصد اصلی + منو، با برچسب خوانا (الگوی NeuroLab) */
   .mobile-nav {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
     position: fixed;
     bottom: 0; left: 0; right: 0;
-    height: 64px;
+    z-index: 300;
     background: var(--glass-strong);
     backdrop-filter: var(--glass-blur);
     -webkit-backdrop-filter: var(--glass-blur);
     border-top: 1px solid var(--line-2);
-    z-index: 200;
-    overflow-x: auto;
-    overflow-y: hidden;
-    scrollbar-width: none;
+    padding: 6px 6px calc(8px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -10px 34px rgba(0, 0, 0, 0.5);
+    gap: 4px;
   }
-  .mobile-nav::-webkit-scrollbar { display: none; }
-  .mobile-nav a {
+  .mobile-nav a, .mobile-nav button {
     display: flex; flex-direction: column;
     align-items: center; justify-content: center;
-    flex: 1; min-width: 56px;
-    color: var(--ink-3);
-    text-decoration: none;
-    font-size: 10px; font-weight: 600;
     gap: 3px;
-    border: none;
+    min-height: 52px;
+    min-width: 0;
+    padding: 6px 2px;
+    border-radius: 12px;
+    border: 0;
     background: transparent;
+    color: var(--ink-2);
+    font-family: var(--font-sans);
+    font-size: 10.5px; font-weight: 700;
+    text-decoration: none;
     cursor: pointer;
-    transition: color var(--t-fast) var(--ease);
+    position: relative;
+    touch-action: manipulation;
+    transition: color var(--t-fast) var(--ease), background var(--t-fast) var(--ease);
   }
-  .mobile-nav a.active { color: var(--teal-bright); }
-  .mobile-nav a:hover { color: var(--ink-1); }
+  .mobile-nav a svg, .mobile-nav button svg { flex-shrink: 0; }
+  .mobile-nav a span, .mobile-nav button span {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .mobile-nav a.active, .mobile-nav button.is-current-section {
+    color: var(--teal-bright);
+    background: var(--teal-dim);
+  }
+  .mobile-nav a.active::before {
+    content: "";
+    position: absolute;
+    top: -6px;
+    inset-inline-start: 50%;
+    transform: translateX(50%);
+    width: 26px; height: 3px;
+    border-radius: 99px;
+    background: var(--grad-teal);
+    box-shadow: var(--glow-teal);
+  }
+  .mobile-nav button.bnav-menu { color: var(--ink-1); }
+  /* دراور در LTR از چپ باز می‌شود */
+  [dir="ltr"] .sidebar { transform: translateX(-105%); }
+  [dir="ltr"] .sidebar.open { transform: translateX(0); }
+  [dir="ltr"] .mobile-nav a.active::before { transform: translateX(-50%); }
 }
 
 /* ---- Side-by-side grids (lab, workup, etc.) ---- */
@@ -276,7 +389,8 @@
 .kv { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 12.5px; }
 
 /* ---- Card grids ---- */
-.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 16px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 16px; }
+.g2 > *, .g3 > *, .g4 > *, .g-side > *, .card-grid > * { min-width: 0; }
 
 /* ---- Notes in sidebar ---- */
 .sidebar-foot { margin-top: auto; }
@@ -397,7 +511,7 @@
 /* ---- Print: deep clinical-grade print ---- */
 @media print {
   @page { size: A4; margin: 12mm 10mm; }
-  .sidebar, .topbar, .mobile-nav, .ob-overlay, #toast-root, .no-print,
+  .sidebar, .topbar, .mobile-nav, .mobile-menu-btn, .drawer-backdrop, .ob-overlay, #toast-root, .no-print,
   .btn, .segmented, .toolbar, .chip, .seg, .slider, .anno-spot, .mobile-only {
     display: none !important;
   }
@@ -416,6 +530,7 @@
   .panel-head { border-bottom: 1px solid #ccc !important; padding-bottom: 6px !important; }
   .panel-head h2 { color: #000 !important; font-size: 12pt !important; }
   body { background: #fff !important; }
+  body::before, body::after { display: none !important; }
   /* ECG strips: keep crisp */
   canvas { max-width: 100% !important; height: auto !important; }
   /* Annotations: show labels as static text */
@@ -432,102 +547,69 @@
 }
 
 /* ============================================================
-   Mobile redesign — full responsive overhaul (≤ 640px)
+   Mobile details (≤ 640px) — مکمل سیستم دراور/ناوبری ≤960 بالا
    ============================================================ */
 
 @media (max-width: 640px) {
-  /* Sidebar collapses; content takes full width */
-  .sidebar {
-    position: fixed !important;
-    left: -280px !important;
-    top: 0 !important;
-    height: 100vh !important;
-    width: 260px !important;
-    z-index: 200 !important;
-    transition: left 0.3s var(--ease) !important;
+  #view { padding: 14px 10px calc(94px + env(safe-area-inset-bottom, 0px)); }
+  .topbar { padding: 0 10px; gap: 8px; }
+  #page-title {
+    font-size: 15px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  .sidebar.open { left: 0 !important; box-shadow: 0 0 60px rgba(0,0,0,0.5); }
+  .topbar .crumbs { display: none; }
+  .topbar-actions { gap: 6px; min-width: 0; }
+  .topbar-actions .chip { display: none; }
+  .topbar-actions .btn { padding: 7px 10px; font-size: 11.5px; }
+  .brand-mark { width: 32px; height: 32px; }
+  .brand-text strong { font-size: 13px; }
 
-  /* Topbar simplifies */
-  .topbar {
-    padding: 10px 12px !important;
-    gap: 8px !important;
-  }
-  .topbar h1 { font-size: 15px !important; }
-  .topbar .top-actions { gap: 6px; }
+  .panel { padding: 14px; border-radius: 16px; }
+  .panel-head h2, .panel-head h3 { font-size: 14.5px; }
 
-  /* Grid: everything stacks */
-  .g-side { grid-template-columns: 1fr !important; }
-  .g2, .g3, .g4 { grid-template-columns: 1fr !important; }
-  .grid { display: block !important; }
+  /* گریدها تک‌ستونه؛ هیچ .gridای به block تنزل نمی‌کند */
+  .g-side, .g2, .g3, .g4, .grid.g2, .grid.g3, .grid.g4 { grid-template-columns: minmax(0, 1fr) !important; }
 
-  /* Panels full-width with tighter padding */
-  .panel { padding: 14px !important; }
-  .panel-head h2 { font-size: 15px !important; }
-  .panel-body { padding: 12px !important; }
+  /* جدول‌ها: اسکرول افقی کنترل‌شده به‌جای له‌شدن */
+  table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
 
-  /* Hero compact */
-  .hero { padding: 16px !important; }
-  .hero-art { min-height: 180px !important; }
+  .segmented { overflow-x: auto; -webkit-overflow-scrolling: touch; max-width: 100%; }
+  .segmented button { flex-shrink: 0; }
+  .tabs { flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .tabs button { flex-shrink: 0; }
 
-  /* Stats grid compact */
-  .stat .v { font-size: 18px !important; }
-  .stat .k { font-size: 10px !important; }
+  /* ورودی‌ها ۱۶px تا iOS هنگام فوکوس زوم نکند */
+  .input, .select { font-size: 16px; }
 
-  /* Canvas: full width, scrollable height */
-  canvas { width: 100% !important; height: 140px !important; }
+  .btn { min-height: 40px; }
+  .btn.sm { min-height: 32px; }
+  .path-item { min-height: 48px; padding: 13px 12px; }
 
-  /* List items touch-friendly */
-  .path-item { padding: 14px 12px !important; min-height: 48px; }
-  .btn { padding: 12px 16px !important; font-size: 14px !important; }
-  .btn.sm { padding: 8px 12px !important; font-size: 12px !important; }
-
-  /* Annotation spots: larger touch targets */
-  .anno-spot { z-index: 10 !important; }
+  .hero { padding: 14px 2px 26px; }
+  .stat .v { font-size: 24px; }
   .anno-dot { width: 22px !important; height: 22px !important; }
-  .anno-label { font-size: 13px !important; padding: 5px 12px !important; }
+  .anno-label { font-size: 12.5px !important; }
 
-  /* Segmented control scrollable */
-  .segmented { overflow-x: auto !important; -webkit-overflow-scrolling: touch; }
+  .modal { padding: 20px; border-radius: 20px; }
+  .modal-back { padding: 12px; }
 
-  /* Sliders full width */
-  .slider-row { flex-direction: column !important; align-items: stretch !important; gap: 6px !important; }
-
-  /* Hide desktop-only elements */
-  .desktop-only { display: none !important; }
-  .mobile-only { display: block !important; }
-
-  /* Sidebar toggle button visible */
-  .sidebar-toggle { display: inline-flex !important; }
-
-  /* Section headings tighter */
-  h2 { font-size: 17px !important; }
-  h3 { font-size: 15px !important; }
-
-  /* Better touch scrolling */
-  .col { scrollbar-width: thin; }
+  #toast-root {
+    bottom: calc(94px + env(safe-area-inset-bottom, 0px));
+    inset-inline-start: 12px;
+    inset-inline-end: 12px;
+    align-items: stretch;
+  }
+  .toast { text-align: center; }
 }
 
-/* ============================================================
-   Mobile nav: larger touch targets, active indicator
-   ============================================================ */
-@media (max-width: 960px) {
-  .mobile-nav {
-    padding: 6px 4px !important;
-    border-radius: var(--r-md) !important;
-    gap: 2px !important;
+@media (max-width: 400px) {
+  .brand-text strong {
+    font-size: 12px;
+    max-width: 34vw;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
-  .mobile-nav a {
-    flex: 1 1 auto !important;
-    padding: 8px 4px !important;
-    font-size: 11px !important;
-    text-align: center !important;
-    min-width: 0 !important;
-  }
-  .mobile-nav a .ico { font-size: 18px !important; }
-  .mobile-nav a .nav-label { display: none !important; }
-  .mobile-nav a.active {
-    background: var(--teal-dim) !important;
-    border-color: var(--teal) !important;
-  }
+  #view { padding-inline: 8px; }
 }

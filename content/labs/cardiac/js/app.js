@@ -62,7 +62,7 @@ function buildNav() {
       h('span', {}, t('nav.' + st.id) || st.fa)));
     for (const r of items) {
       const a = h('a.nav-item', { href: '#/' + r.id, dataset: { id: r.id } },
-        (() => { const s = h('span'); s.innerHTML = icon(r.ico); return s.firstChild; })(),
+        (() => { const s = h('span.nav-ico'); s.innerHTML = icon(r.ico); return s; })(),
         h('span', {}, t('nav.' + r.id) || r.fa));
       navEl.appendChild(a);
     }
@@ -77,17 +77,32 @@ function markActive(id) {
 
 /* ----------------------------------------------------------- wayfinding */
 /** نوار ناوبری موبایل در زیر (bottom bar) می‌سازد. */
+/* ناوبری پایین موبایل: فقط مقصدهای اصلی + منو (الگوی NeuroLab)؛ بقیه در دراور */
+const MOBILE_PRIMARY = [
+  { id: 'home', label: 'خانه' },
+  { id: 'lab', label: 'آزمایشگاه ECG' },
+  { id: 'library', label: 'الگوها' },
+  { id: 'cases', label: 'کیس‌ها' },
+];
+let mobileMenuBtn = null;
+
 function buildMobileNav() {
   const mn = document.getElementById('mobile-nav');
   if (!mn) return;
   clear(mn);
-  for (const r of ROUTES) {
+  for (const p of MOBILE_PRIMARY) {
+    const r = routeMap.get(p.id);
+    if (!r) continue;
     const a = h('a', { href: '#/' + r.id, dataset: { id: r.id } },
-      (() => { const sp = h('span'); sp.innerHTML = icon(r.ico, 20); return sp.firstChild; })(),
-      h('span', {}, t('nav.' + r.id) || r.fa));
+      (() => { const sp = h('span'); sp.innerHTML = icon(r.ico, 21); return sp.firstChild; })(),
+      h('span', {}, p.label));
     a.dataset.id = r.id;
     mn.appendChild(a);
   }
+  mobileMenuBtn = h('button.bnav-menu', { type: 'button', 'aria-label': 'منو', onclick: () => toggleDrawer() },
+    (() => { const sp = h('span'); sp.innerHTML = icon('menu', 21); return sp.firstChild; })(),
+    h('span', {}, 'منو'));
+  mn.appendChild(mobileMenuBtn);
   markMobileActive();
 }
 function markMobileActive() {
@@ -95,6 +110,37 @@ function markMobileActive() {
   document.querySelectorAll('.mobile-nav a').forEach((a) => {
     a.classList.toggle('active', a.dataset.id === id);
   });
+  if (mobileMenuBtn) {
+    mobileMenuBtn.classList.toggle('is-current-section', !MOBILE_PRIMARY.some((p) => p.id === id));
+  }
+}
+
+/* ----------------------------------------------------------- دراور موبایل */
+const sidebarEl = document.querySelector('.sidebar');
+let backdropEl = null;
+
+function setDrawer(open) {
+  if (sidebarEl) sidebarEl.classList.toggle('open', open);
+  if (backdropEl) backdropEl.classList.toggle('open', open);
+  document.body.classList.toggle('drawer-open', open);
+}
+function toggleDrawer(force) {
+  const open = force !== undefined ? force : !(sidebarEl && sidebarEl.classList.contains('open'));
+  setDrawer(open);
+}
+function initDrawer() {
+  const topbar = document.querySelector('.topbar');
+  if (topbar && !topbar.querySelector('.mobile-menu-btn')) {
+    const btn = h('button.mobile-menu-btn', { type: 'button', 'aria-label': 'باز کردن منو', onclick: () => toggleDrawer() },
+      (() => { const s = h('span'); s.innerHTML = icon('menu', 20); return s.firstChild; })());
+    topbar.prepend(btn);
+  }
+  if (!backdropEl) {
+    backdropEl = h('div.drawer-backdrop', { onclick: () => setDrawer(false) });
+    document.body.appendChild(backdropEl);
+  }
+  if (navEl) navEl.addEventListener('click', (e) => { if (e.target.closest('a')) setDrawer(false); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setDrawer(false); });
 }
 
 /** topbar wayfinding را بر اساس ایستگاه فعلی می‌سازد. */
@@ -125,6 +171,7 @@ async function route(force = false) {
   const id = (location.hash.replace(/^#\/?/, '') || 'home').split('?')[0];
   const r = routeMap.get(id) || ROUTES[0];
   if (currentId === r.id && !force) return;
+  setDrawer(false);
 
   current?.destroy?.();
   current = null;
@@ -163,6 +210,7 @@ window.addEventListener('hashchange', route);
 buildNav();
 buildNav();
 buildMobileNav();
+initDrawer();
 route();
 
 /* expose for debugging in the console */
