@@ -588,8 +588,8 @@ body.drawer-open { overflow: hidden; }
   .brand-mark { width: 32px; height: 32px; }
   .brand-text strong { font-size: 13px; }
 
-  .panel { padding: 14px; border-radius: 16px; }
-  .panel-head h2, .panel-head h3 { font-size: 14.5px; }
+  #view .panel { padding: 14px; border-radius: 16px; }
+  #view .panel-head h2, #view .panel-head h3 { font-size: 14.5px; }
 
   /* گریدها تک‌ستونه؛ هیچ .gridای به block تنزل نمی‌کند */
   .g-side, .g2, .g3, .g4, .grid.g2, .grid.g3, .grid.g4 { grid-template-columns: minmax(0, 1fr) !important; }
@@ -603,23 +603,23 @@ body.drawer-open { overflow: hidden; }
   .tabs button { flex-shrink: 0; }
 
   /* ورودی‌ها ۱۶px تا iOS هنگام فوکوس زوم نکند */
-  .input, .select { font-size: 16px; }
+  #view .input, #view .select { font-size: 16px; }
 
-  .btn { min-height: 40px; white-space: normal; line-height: 1.45; }
+  #view .btn { min-height: 40px; white-space: normal; line-height: 1.45; }
   /* هیرو در موبایل: تک‌ستونه (متن بالا، تصویر قلب زیر آن) */
   .hero { flex-direction: column; gap: 20px; }
-  .hero-art { flex: none; width: 100%; max-width: 300px; margin-inline: auto; }
-  .hero-txt h1 { font-size: 27px; }
+  #view .hero-art { flex: none; width: 100%; max-width: 240px; margin-inline: auto; }
+  #view .hero-txt h1 { font-size: 27px; }
   .btn.sm { min-height: 32px; }
   .path-item { min-height: 48px; padding: 13px 12px; }
 
-  .hero { padding: 14px 2px 26px; }
-  .stat .v { font-size: 24px; }
+  #view .hero { padding: 10px 2px 22px; }
+  #view .stat .v { font-size: 24px; }
   .anno-dot { width: 18px !important; height: 18px !important; }
   .anno-label { font-size: 12.5px !important; position: absolute !important; bottom: calc(100% + 4px); left: 50%; transform: translateX(-50%) !important; max-width: 44vw; white-space: normal !important; text-align: center; }
 
   .modal { padding: 20px; border-radius: 20px; }
-  .modal-back { padding: 12px; }
+  .modal-back.modal-back { padding: 12px; }
 
   #toast-root {
     bottom: calc(94px + env(safe-area-inset-bottom, 0px));
