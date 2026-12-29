@@ -772,6 +772,7 @@ function LabsTab({
                   <div className="flex items-center gap-1.5 flex-wrap">
                     <h4 className="text-[13px] font-extrabold text-slate-800 dark:text-slate-100">{lab.name || info.name}</h4>
                     {lab.scenarios > 0 && <Chip className="!text-[9.5px]">{toFa(lab.scenarios)} سناریو</Chip>}
+                    {lab.counts?.patterns ? <Chip className="!text-[9.5px]">{toFa(lab.counts.patterns)} الگوی ECG</Chip> : null}
                     {lab.counts?.radiographs ? <Chip className="!text-[9.5px]">{toFa(lab.counts.radiographs)} رادیوگرافی</Chip> : null}
                     {lab.counts?.sounds ? <Chip className="!text-[9.5px]">{toFa(lab.counts.sounds)} صدای سمع</Chip> : null}
                     {record.done && <Chip className="!text-[9.5px] !bg-teal-100 !text-teal-700 dark:!bg-teal-900/40 dark:!text-teal-300">✅ تمام شد</Chip>}

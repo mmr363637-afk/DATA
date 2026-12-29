@@ -20,7 +20,7 @@ content/                     ← سایت منتشرشده (خودبسنده)
   <family>/manifest.json        ← شناسنامهٔ هر خانوادهٔ پیش‌ساخته (کتاب + ردیف درس‌ها)
   qbank/                     ← بانک سؤال مستقل: فهرست + ۱۴ بخش + ۱۴ نسخهٔ تک‌فایلی + data/
   sketches/                  ← ۶۷ اسکچ‌نوت + فهرست (build/build_sketch_library.py)
-  labs/                      ← بخش آزمایشگاه: cardiac/ (تک‌فایلی) + pulmolab/ (بستهٔ PWA) + فهرست
+  labs/                      ← بخش آزمایشگاه: cardiac/ + pulmolab/ + neurolab/ (هر سه بستهٔ PWA) + فهرست
   assets/theme/              ← medx-core.css|js، medx-content.css، medx-reader.css|js،
                                medx-exam.js، qbank.css|js، marks-lite.css|js، base/library/viewer
   assets/fonts/              ← وزیرمتن (۵ وزن، محلی)
@@ -593,3 +593,39 @@ python3 build/build_labs.py              # بستهٔ PulmoLab + فهرست + ن
 python3 build/sync_docs.py
 python3 tests/audit-library.py && cd tests && node test-marks.js
 ```
+
+
+## ۱۸. جایگزینی شبیه‌ساز قلب با CardioLab (۲۰۲۶-۱۲)
+
+شبیه‌ساز تک‌فایلی قلب (`wrapper`؛ WebGL + مدل BodyParts3D، ۱۸ سناریو) با بستهٔ چندفایلی
+**CardioLab** (آزمایشگاه مجازی قلب و ECG، Cardiac Observatory) جایگزین شد؛ هر سه ابزار
+بخش آزمایشگاه حالا از یک شکل‌اند (`pwa`).
+
+- **منبع:** فایل آپلودشدهٔ نویسنده با نام `lab` (زیپِ بدون پسوند، پوشهٔ `cardio-lab/`) با نام
+  هم‌خانوادهٔ بقیهٔ منابع به `CardioLab-Studio-Offline.zip` تغییر نام داد. در
+  `build/build_labs.py` مدخل `cardiac` از `wrapper` به `pwa` تبدیل شد: پیشوند
+  `cardio-lab/` بایت‌به‌بایت زیرِ `content/labs/cardiac/` می‌نشیند (۱۳۸ فایل، ۲۶٫۶ مگابایت)
+  و آینهٔ `docs/lib/labs/cardiac/` با همان سازوکار قبلی هم‌گام می‌شود.
+- **حفظ کلید و پوشه:** کلید `cardiac` و نشانی `labs/cardiac/index.html` عمداً نگه داشته
+  شدند تا لینک اپ Planner، نشانک‌ها و پیشرفت مطالعه با کلید `lab:cardiac` نشکند؛ فقط
+  صفحهٔ معرفی/قاب قدیمی حذف شد و خود برنامه مستقیم در همان نشانی سرو می‌شود.
+  فایل منبع قدیمی (`cardiac-simulator (4).html`) و `simulator.html` هر دو آینه پاک شدند.
+- **اصلاح یک‌خطی داخل زیپ:** نمای خلفی آناتومی در `js/data/annotation.js` به فایل
+  ناموجودِ `assets/heart-back-real.jpg` اشاره می‌کرد؛ در خودِ زیپ منبع به
+  `assets/heart-back.png` موجود اصلاح شد تا استخراج بایت‌به‌بایت و `--check` (CRC)
+  همچنان برقرار بمانند و بیلد بعدی اصلاح را برنگرداند.
+- **شمارش‌ها:** CardioLab برخلاف PulmoLab مانیفست داده‌ای ندارد و بانک کیسش (۲۷۸ کیس) در
+  زمان اجرا ساخته می‌شود؛ پس `cardiolab_counts()` در `build_labs.py` ماژول‌های داده را با
+  node وارد می‌کند و شمارش دقیق می‌گیرد (۶۳ الگوی ECG، ۳۱۰ کیس کل، ۲۰ اورژانسی، ۸ صدای
+  سمع، ۱۶ پرسش آزمون، ۳۱ دریل، ۴ کیس تعاملی، ۸ ایستگاه). بدون node، شمارش ایستا از روی
+  آرایه‌های دست‌نویس انجام می‌شود.
+- **یادداشت مجوز:** یادداشت قدیمی BodyParts3D/Anatomography (مخصوص مدل WebGL قبلی) با
+  یادداشت روش CardioLab جایگزین شد: همهٔ نوارها مدل‌محورند و هیچ تصویر/نوار اسکن‌شده‌ای
+  از کتاب‌ها در بسته نیست؛ ارجاع کامل در بخش «درباره» خود برنامه است.
+- **ممیزی و تست:** `tests/audit-library.py` حالا هر سه پوشهٔ `labs/cardiac|pulmolab|neurolab`
+  را `VENDORED_DIRS` می‌شناسد (۴۳۸ فایل HTML، همه با اعتبار نویسنده)؛ گروه تازهٔ [۱۴] در
+  `tests/test-marks.js` کامل‌بودن بسته، شمارش‌ها و نبودِ `simulator.html` را قفل می‌کند.
+- **هماهنگی با اپ Planner:** پچ `integration/planner-patch/` با مانیفست تازه هم‌خط شد —
+  `LAB_INFO.cardiac` با نام/بلرب CardioLab (کلید، آیکون، hue و `appSubjectKeys` همان قبلی)،
+  چیپ تازهٔ «۶۳ الگوی ECG» از `counts.patterns`، و تست‌هایی که بازشدن مستقیم
+  `labs/cardiac/index.html` در قاب و ثبت پیشرفت با همان `lab:cardiac` را تثبیت می‌کنند.

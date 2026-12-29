@@ -1,0 +1,764 @@
+/* ============================================================
+   Cardiac Observatory — Clinical Components
+   Legendary glassmorphism: layered translucency, signature glows,
+   cardiac-pulse animations, depth-layered panels.
+   ============================================================ */
+
+/* ---- Panels: layered glass with hairline glow ---- */
+.panel {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-lg);
+  padding: 20px;
+  box-shadow: var(--shadow-card);
+  position: relative;
+  overflow: hidden;
+}
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: var(--r-lg);
+  background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, transparent 40%);
+  pointer-events: none;
+}
+.panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 14px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line);
+}
+.panel-head h2, .panel-head h3 {
+  margin: 0;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--ink);
+}
+.panel-head .sub {
+  font-size: 12px;
+  color: var(--ink-3);
+  font-family: var(--font-mono);
+}
+.panel-body { position: relative; }
+
+/* ---- Stat cards ---- */
+.stat {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-md);
+  padding: 18px;
+  position: relative;
+  overflow: hidden;
+  transition: border-color var(--t-fast) var(--ease), transform var(--t-fast) var(--ease);
+}
+.stat::after {
+  content: "";
+  position: absolute;
+  top: 0; inset-inline-end: 0;
+  width: 60px; height: 60px;
+  background: radial-gradient(circle, var(--teal-dim), transparent 70%);
+  pointer-events: none;
+}
+.stat:hover { border-color: var(--line-glow); transform: translateY(-2px); }
+.stat .v {
+  font-size: 32px;
+  font-weight: 800;
+  font-family: var(--font-mono);
+  color: var(--teal-bright);
+  line-height: 1;
+  text-shadow: 0 0 24px var(--teal-glow);
+}
+.stat .k {
+  font-size: 12px;
+  color: var(--ink-2);
+  margin-top: 8px;
+  font-weight: 600;
+}
+.stat .d {
+  font-size: 11.5px;
+  color: var(--ink-3);
+  margin-top: 4px;
+  line-height: 1.5;
+}
+
+/* ---- Buttons ---- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-2);
+  background: var(--bg-2);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all var(--t-fast) var(--ease);
+  white-space: nowrap;
+  position: relative;
+  overflow: hidden;
+}
+.btn:hover:not(:disabled) {
+  border-color: var(--line-glow);
+  background: var(--bg-3);
+  box-shadow: 0 0 20px -8px var(--teal-glow);
+}
+.btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+.btn.primary {
+  background: var(--grad-teal);
+  border-color: transparent;
+  color: #021018;
+  box-shadow: 0 6px 24px -8px var(--teal-glow);
+  font-weight: 800;
+}
+.btn.primary:hover:not(:disabled) {
+  filter: brightness(1.12);
+  transform: translateY(-1px);
+  box-shadow: 0 10px 32px -8px var(--teal-glow);
+}
+.btn.ghost {
+  background: transparent;
+  border-color: var(--line);
+  color: var(--ink-2);
+}
+.btn.ghost:hover:not(:disabled) {
+  background: rgba(120,160,220,0.08);
+  color: var(--ink);
+}
+.btn.sm { padding: 5px 11px; font-size: 11.5px; border-radius: 8px; }
+.btn.danger {
+  background: var(--grad-crimson);
+  border-color: transparent;
+  color: #fff;
+  box-shadow: 0 6px 24px -8px var(--crimson-glow);
+}
+
+/* ---- Chips & badges ---- */
+.chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--r-pill);
+  font-size: 11px;
+  font-weight: 700;
+  border: 1px solid var(--line-2);
+  background: rgba(120,160,220,0.08);
+  color: var(--ink-1);
+}
+.chip.ok { background: var(--emerald-dim); border-color: rgba(74,222,128,0.35); color: var(--emerald); }
+.chip.violet { background: var(--violet-dim); border-color: rgba(167,139,250,0.35); color: var(--violet-bright); }
+.chip.amber { background: var(--amber-dim); border-color: rgba(255,179,71,0.4); color: var(--amber); }
+.chip.danger { background: var(--crimson-dim); border-color: rgba(255,77,109,0.4); color: var(--crimson-bright); }
+
+/* ---- Cards (interactive) ---- */
+.card, .pattern-card, .case-card {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-lg);
+  padding: 18px;
+  cursor: pointer;
+  transition: all var(--t-med) var(--ease);
+  position: relative;
+  overflow: hidden;
+}
+.card:hover, .pattern-card:hover, .case-card:hover {
+  border-color: var(--line-glow);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-pop), var(--glow-teal);
+}
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(47,224,194,0.04), transparent 50%);
+  opacity: 0;
+  transition: opacity var(--t-med) var(--ease);
+}
+.card:hover::before { opacity: 1; }
+
+/* ---- Grids ---- */
+.grid { display: grid; gap: 16px; }
+.grid.g2 { grid-template-columns: repeat(2, 1fr); }
+.grid.g3 { grid-template-columns: repeat(3, 1fr); }
+.grid.g4 { grid-template-columns: repeat(4, 1fr); }
+
+@media (max-width: 900px) {
+  .grid.g3, .grid.g4 { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .grid.g2, .grid.g3, .grid.g4 { grid-template-columns: 1fr; }
+}
+
+/* ---- Studio flow (station map) ---- */
+.studio-flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+.station-step {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.station-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 14px;
+  border-radius: var(--r-md);
+  border: 1px solid var(--line-2);
+  background: var(--grad-glass);
+  cursor: pointer;
+  transition: all var(--t-med) var(--ease);
+  min-width: 92px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.station-node:hover { border-color: var(--line-glow); transform: translateY(-2px); box-shadow: var(--glow-teal); }
+.station-node.done { border-color: rgba(74,222,128,0.4); background: linear-gradient(160deg, rgba(74,222,128,0.10), var(--grad-glass)); }
+.station-node.partial { border-color: rgba(255,179,71,0.4); }
+.station-node .station-ico {
+  width: 32px; height: 32px;
+  border-radius: var(--r-sm);
+  display: grid; place-items: center;
+  background: var(--teal-dim);
+  border: 1px solid var(--line-glow);
+}
+.station-node.done .station-ico { background: var(--emerald-dim); border-color: rgba(74,222,128,0.35); }
+.station-node .station-num {
+  font-size: 10px; font-family: var(--font-mono);
+  color: var(--ink-3);
+}
+.station-node .station-fa {
+  font-size: 12.5px; font-weight: 700;
+  color: var(--ink-1);
+}
+.station-node .station-desc {
+  font-size: 10.5px; color: var(--ink-3);
+  line-height: 1.4;
+}
+.station-sep {
+  color: var(--ink-4);
+  font-size: 14px;
+  animation: pulseGlow 2s var(--ease) infinite;
+}
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.4; color: var(--ink-4); }
+  50% { opacity: 1; color: var(--teal); text-shadow: 0 0 12px var(--teal-glow); }
+}
+
+/* ---- Inputs ---- */
+.input, .select {
+  width: 100%;
+  padding: 9px 14px;
+  border-radius: var(--r-sm);
+  border: 1px solid var(--line-2);
+  background: var(--bg-1);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 13.5px;
+  transition: border-color var(--t-fast) var(--ease), box-shadow var(--t-fast) var(--ease);
+}
+.input:focus, .select:focus {
+  outline: none;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px var(--teal-dim);
+}
+.input::placeholder { color: var(--ink-4); }
+
+/* ---- ECG paper: the signature surface ---- */
+.ecg-paper, .paper {
+  background: var(--bg-void);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-md);
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,0.4);
+}
+.ecg-paper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgba(47,224,194,0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47,224,194,0.06) 1px, transparent 1px),
+    linear-gradient(rgba(47,224,194,0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47,224,194,0.12) 1px, transparent 1px);
+  background-size:
+    10px 10px, 10px 10px,
+    50px 50px, 50px 50px;
+  pointer-events: none;
+}
+
+/* ---- Notes ---- */
+.note {
+  border-radius: var(--r-sm);
+  padding: 14px;
+  border: 1px solid var(--line-2);
+  background: var(--bg-1);
+  font-size: 13px;
+  line-height: 1.8;
+}
+.note.ok { border-color: rgba(74,222,128,0.4); background: var(--emerald-dim); }
+.note.warn { border-color: rgba(255,179,71,0.4); background: var(--amber-dim); }
+
+/* ---- Text utilities ---- */
+.muted { color: var(--ink-2); }
+.dim { color: var(--ink-3); }
+.small { font-size: 12.5px; }
+.mono { font-family: var(--font-mono); }
+.center { text-align: center; }
+.right { text-align: right; }
+.row { display: flex; align-items: center; gap: 10px; }
+.col { display: flex; flex-direction: column; gap: 10px; }
+.spacer { flex: 1; }
+
+/* ---- Hero ---- */
+.hero {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 0 20px;
+  position: relative;
+}
+.hero-txt { flex: 1; min-width: 0; }
+.hero-txt h1 {
+  font-size: 34px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0 0 14px;
+  letter-spacing: -0.02em;
+  background: linear-gradient(135deg, var(--ink) 0%, var(--teal-bright) 120%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.hero-txt p { margin: 0 0 20px; line-height: 1.9; color: var(--ink-1); }
+.hero-art {
+  flex: 0 0 380px;
+  max-width: 380px;
+  position: relative;
+}
+.hero-art img {
+  width: 100%;
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-pop), 0 0 80px -20px var(--teal-glow);
+  border: 1px solid var(--line-glow);
+}
+.hero-art::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  border-radius: var(--r-xl);
+  background: radial-gradient(circle at 50% 50%, var(--teal-dim), transparent 65%);
+  z-index: -1;
+  animation: cardiacPulse 4.2s var(--ease) infinite;
+}
+
+@media (max-width: 900px) {
+  .hero { flex-direction: column; gap: 20px; }
+  .hero-art { flex: 0 0 100%; max-width: 100%; }
+  .hero-txt h1 { font-size: 26px; }
+}
+
+/* ---- Page transition ---- */
+.view > * {
+  animation: fadeUp var(--t-slow) var(--ease-out) both;
+}
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ---- Loading shimmer ---- */
+.loading-shimmer {
+  background: linear-gradient(90deg, var(--bg-1) 25%, var(--bg-3) 50%, var(--bg-1) 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.6s infinite;
+  border-radius: var(--r-sm);
+}
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}
+
+/* ============================================================
+   Home view — Cardiac Observatory specific
+   ============================================================ */
+
+.stat-section { margin-top: 20px; }
+.stat-grid { margin-top: 0; }
+.home-lower { margin-top: 20px; }
+
+.hero-heart-img {
+  width: 100%;
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-pop), 0 0 80px -20px var(--teal-glow);
+  border: 1px solid var(--line-glow);
+  display: block;
+}
+.hero-heart-fallback {
+  width: 100%;
+  border-radius: var(--r-xl);
+  border: 1px solid var(--line-glow);
+  box-shadow: var(--shadow-pop), 0 0 80px -20px var(--teal-glow);
+}
+
+.howto-col { gap: 14px; }
+.howto-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.howto-item .chip { flex: 0 0 auto; margin-top: 2px; }
+.howto-t {
+  font-weight: 700;
+  font-size: 13.5px;
+  margin-bottom: 3px;
+  color: var(--ink);
+}
+
+.about-detail-btn { margin-top: 12px; }
+
+/* ---- Onboarding overlay ---- */
+.ob-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 14, 0.82);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 9000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  animation: fadeIn var(--t-med) var(--ease) both;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+.ob-card {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: var(--r-xl);
+  padding: 36px 32px;
+  max-width: 480px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-pop), var(--glow-teal);
+  position: relative;
+  overflow: hidden;
+}
+.ob-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 50% 0%, var(--teal-dim), transparent 65%);
+  pointer-events: none;
+}
+.ob-icon {
+  font-size: 44px;
+  margin-bottom: 14px;
+  position: relative;
+}
+.ob-progress {
+  font-size: 11px;
+  font-family: var(--font-mono);
+  color: var(--ink-3);
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+  position: relative;
+}
+.ob-title {
+  font-size: 22px;
+  font-weight: 800;
+  margin: 0 0 12px;
+  color: var(--ink);
+  position: relative;
+}
+.ob-desc {
+  line-height: 1.8;
+  color: var(--ink-1);
+  margin-bottom: 26px;
+  position: relative;
+}
+.ob-btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  position: relative;
+}
+
+/* ---- Clinical threshold rows ---- */
+.thr-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 8px 12px;
+  border-radius: var(--r-sm);
+  background: var(--bg-1);
+  border: 1px solid var(--line);
+  transition: border-color var(--t-fast) var(--ease);
+}
+.thr-row:hover { border-color: var(--line-glow); }
+.thr-a {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--teal-bright);
+  white-space: nowrap;
+  flex-shrink: 0;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+.thr-b {
+  font-size: 12px;
+  color: var(--ink-2);
+  line-height: 1.6;
+}
+
+/* ============================================================
+   Anatomy — Live Annotation System (interactive overlay)
+   تصویر واقعی قلب + hotspotهای قابل کلیک/هوور با panelهای پویا
+   ============================================================ */
+
+.annotation-stage {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--bg-void);
+}
+
+.annotation-img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  opacity: 0.92;
+  filter: saturate(1.05) contrast(1.05);
+}
+
+/* ---- Live annotation spot ---- */
+.anno-spot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  padding: 0;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 4px;
+  transition: z-index 0s;
+}
+
+.anno-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--teal);
+  border: 2px solid var(--bg-void);
+  box-shadow: 0 0 12px var(--teal-glow), 0 2px 8px rgba(0,0,0,0.5);
+  position: relative;
+  z-index: 2;
+  transition: all var(--t-fast) var(--ease);
+}
+
+.anno-pulse {
+  position: absolute;
+  top: 50%; left: 50%;
+  width: 16px; height: 16px;
+  border-radius: 50%;
+  background: var(--teal);
+  opacity: 0.4;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+  animation: annoPulse 2.4s var(--ease) infinite;
+}
+
+@keyframes annoPulse {
+  0% { transform: translate(-50%, -50%) scale(1); opacity: 0.5; }
+  70% { transform: translate(-50%, -50%) scale(2.5); opacity: 0; }
+  100% { transform: translate(-50%, -50%) scale(2.5); opacity: 0; }
+}
+
+.anno-label {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--ink);
+  background: var(--glass-strong);
+  backdrop-filter: var(--glass-blur);
+  padding: 3px 9px;
+  border-radius: var(--r-pill);
+  border: 1px solid var(--line-2);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(-4px);
+  transition: all var(--t-fast) var(--ease);
+  box-shadow: var(--shadow-sm);
+}
+
+.anno-tip {
+  font-size: 10px;
+  font-family: var(--font-mono);
+  color: var(--ink-3);
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(4px);
+  transition: all var(--t-fast) var(--ease);
+  white-space: nowrap;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* ---- hover state ---- */
+.anno-spot:hover .anno-dot,
+.anno-spot.hover .anno-dot {
+  width: 22px;
+  height: 22px;
+  background: var(--teal-bright);
+  box-shadow: 0 0 24px var(--teal-glow), 0 4px 16px rgba(0,0,0,0.6);
+}
+
+.anno-spot:hover .anno-label,
+.anno-spot.hover .anno-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.anno-spot:hover .anno-tip,
+.anno-spot.hover .anno-tip {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---- active/on state ---- */
+.anno-spot.on .anno-dot {
+  width: 24px;
+  height: 24px;
+  background: var(--crimson-bright);
+  box-shadow: 0 0 32px var(--crimson-glow), 0 4px 16px rgba(0,0,0,0.6);
+}
+
+.anno-spot.on .anno-pulse {
+  background: var(--crimson);
+}
+
+.anno-spot.on .anno-label,
+.anno-spot.on:hover .anno-label {
+  opacity: 1;
+  transform: translateY(0);
+  background: var(--crimson-dim);
+  border-color: var(--crimson);
+  color: var(--crimson-bright);
+}
+
+.anno-spot.on .anno-tip {
+  opacity: 1;
+  transform: translateY(0);
+  color: var(--crimson-bright);
+}
+
+/* ---- reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  .anno-pulse { animation: none; opacity: 0; }
+}
+
+/* ============================================================
+   Anatomy — Quiz mode & enhanced annotation
+   ============================================================ */
+
+.anno-quiz-hint {
+  position: absolute;
+  top: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: rgba(15, 122, 140, 0.92);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  padding: 8px 16px;
+  border-radius: var(--r-pill);
+  font-size: 12px;
+  font-weight: 700;
+  z-index: 20;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.4);
+  white-space: nowrap;
+  pointer-events: none;
+  animation: quizHintPulse 2s var(--ease) infinite;
+}
+
+@keyframes quizHintPulse {
+  0%, 100% { transform: translateX(-50%) scale(1); }
+  50% { transform: translateX(-50%) scale(1.03); }
+}
+
+/* Quiz mode: hide labels by default, show on reveal */
+.photo-stage.annotation-stage.quiz-active .anno-spot:not(.on) .anno-label {
+  opacity: 0 !important;
+}
+
+.photo-stage.annotation-stage.quiz-active .anno-spot.on .anno-label {
+  opacity: 1 !important;
+  transform: translateY(0) !important;
+}
+
+/* Enhanced pulse for quiz active spots */
+.anno-spot.on.quiz-target .anno-dot {
+  background: var(--crimson-bright);
+  box-shadow: 0 0 32px var(--crimson-glow), 0 4px 16px rgba(0,0,0,0.6);
+  animation: dotPulse 1.5s var(--ease) infinite;
+}
+
+@keyframes dotPulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+/* Blood flow animation in circulation diagram */
+.circulation-flow path,
+.circulation-flow circle {
+  animation: flowGlow 3s var(--ease) infinite;
+}
+
+.circulation-flow .flow-artery {
+  stroke-dasharray: 8 4;
+  animation: flowDash 2s linear infinite;
+}
+
+.circulation-flow .flow-vein {
+  stroke-dasharray: 6 3;
+  animation: flowDashVein 2.5s linear infinite;
+}
+
+@keyframes flowDash {
+  to { stroke-dashoffset: -24; }
+}
+
+@keyframes flowDashVein {
+  to { stroke-dashoffset: -18; }
+}
+
+@keyframes flowGlow {
+  0%, 100% { opacity: 0.8; }
+  50% { opacity: 1; }
+}

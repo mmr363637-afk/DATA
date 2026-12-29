@@ -51,7 +51,14 @@ echo "── ۳٫۶) بخش آزمایشگاه تعاملی ──────�
 if [ -f build/build_labs.py ]; then
   python3 build/build_labs.py
 fi
-[ -f docs/lib/labs/cardiac/simulator.html ] || { echo "خطا: شبیه‌ساز قلب در docs/lib/labs ساخته نشد"; exit 1; }
+# بستهٔ CardioLab: همان قرارداد PulmoLab — ۱۳۸ فایل بایت‌به‌بایت از زیپ (پوشهٔ
+# cardio-lab/ ← cardiac/)؛ شبیه‌ساز تک‌فایلی قبلی (simulator.html) جایگزین شده است.
+[ -f docs/lib/labs/cardiac/index.html ] || { echo "خطا: آزمایشگاه قلب در docs/lib/labs ساخته نشد"; exit 1; }
+[ -f docs/lib/labs/cardiac/manifest.webmanifest ] || { echo "خطا: manifest بستهٔ قلب ساخته نشد"; exit 1; }
+[ -f docs/lib/labs/cardiac/sw.js ] || { echo "خطا: service worker بستهٔ قلب ساخته نشد"; exit 1; }
+[ ! -f docs/lib/labs/cardiac/simulator.html ] || { echo "خطا: simulator.html قدیمی هنوز در بستهٔ قلب هست"; exit 1; }
+[ "$(find docs/lib/labs/cardiac -type f | wc -l)" -eq 138 ] || { echo "خطا: بستهٔ قلب ۱۳۸ فایل نیست"; exit 1; }
+grep -q 'labs/cardiac/index.html' docs/lib/index.html || { echo "خطا: نوار آزمایشگاه در صفحهٔ خانه به قلب پیوند نمی‌دهد"; exit 1; }
 # بستهٔ PulmoLab باید کامل و بایت‌به‌بایت از زیپ ریشه بیرون آمده باشد؛ build_labs.py
 # خودش --check دارد و فایل جاافتاده/ناهمسان را با کد خروج ۱ گزارش می‌کند.
 python3 build/build_labs.py --check || { echo "خطا: بستهٔ آزمایشگاه ریه کامل نیست"; exit 1; }
@@ -167,8 +174,8 @@ AUTHOR = 'مهدی محمدرحیمی'
 # سه ابزار بخش «آزمایشگاه تعاملی» خودبسنده‌اند و عمداً دست نمی‌خورند (همان
 # فهرستی که tests/audit-library.py به‌عنوان VENDORED می‌شناسد). اعتبار نویسندهٔ
 # هر سه در صفحهٔ میزبان docs/lib/labs/index.html و در labs-manifest.json آمده است.
-VENDORED = {'docs/lib/labs/cardiac/simulator.html'}
-VENDORED_DIRS = ('docs/lib/labs/pulmolab/', 'docs/lib/labs/neurolab/')
+VENDORED = set()
+VENDORED_DIRS = ('docs/lib/labs/cardiac/', 'docs/lib/labs/pulmolab/', 'docs/lib/labs/neurolab/')
 no_credit, no_mark = [], []
 for f in sorted(pathlib.Path('docs/lib').rglob('*.html')):
     rel = f.as_posix()

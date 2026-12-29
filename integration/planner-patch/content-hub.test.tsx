@@ -49,13 +49,17 @@ const LABS_MANIFEST = {
   labs: [
     {
       key: "cardiac",
-      name: "شبیه‌ساز بالینی قلب",
-      type: "self-contained-html",
+      name: "آزمایشگاه مجازی قلب و ECG",
+      nameEn: "Cardiac Observatory",
+      type: "modular-pwa",
+      theme: { h: 351, c: 68, a: 12 },
       entry: "cardiac/index.html",
-      app: "cardiac/simulator.html",
-      scenarios: 18,
-      source: "cardiac-simulator (4).html",
-      bytes: 4110535,
+      app: "cardiac/index.html",
+      source: "CardioLab-Studio-Offline.zip",
+      manifest: "cardiac/manifest.webmanifest",
+      files: 138,
+      bytes: 27909556,
+      counts: { patterns: 63, cases: 310, bankCases: 278, emergencies: 20, sounds: 8, quizQuestions: 16, drillQuestions: 31, workupCases: 4, stations: 8 },
     },
     {
       key: "pulmolab",
@@ -175,7 +179,7 @@ describe("🎨🧪 اسکچ‌نوت و آزمایشگاه — بارگذاری 
     };
     const normalizedLabs = {
       built: "content/labs",
-      labs: [{ key: "cardiac", name: "شبیه‌ساز بالینی قلب", scenarios: 18, bytes: 4110535, page: "labs/cardiac/index.html", simulator: "labs/cardiac/simulator.html" }],
+      labs: [{ key: "cardiac", name: "آزمایشگاه مجازی قلب و ECG", nameEn: "Cardiac Observatory", type: "modular-pwa", theme: { h: 351, c: 68, a: 12 }, scenarios: 310, source: "CardioLab-Studio-Offline.zip", bytes: 27909556, files: 138, counts: { patterns: 63, cases: 310, sounds: 8 }, page: "labs/cardiac/index.html", simulator: "labs/cardiac/index.html" }],
     };
     localStorage.setItem(SKETCHES_CACHE_KEY, env(normalizedSketches));
     localStorage.setItem(LABS_CACHE_KEY, env(normalizedLabs));
@@ -244,27 +248,22 @@ describe("🎨 تبِ اسکچ‌نوت‌ها — خواننده و ثبتِ ب
   });
 });
 
-describe("🧪 تبِ آزمایشگاه — شبیه‌ساز قلب", () => {
-  it("کارتِ آزمایشگاه با ۱۸ سناریو دیده می‌شود و شبیه‌ساز در قاب باز می‌شود", async () => {
+describe("🧪 تبِ آزمایشگاه — آزمایشگاه قلب", () => {
+  it("کارتِ آزمایشگاه قلب با شمارش‌های CardioLab دیده می‌شود و برنامه مستقیم در قاب باز می‌شود", async () => {
     await openHub("labs");
-    expect(await screen.findByText("شبیه‌ساز بالینی قلب")).toBeTruthy();
-    expect(screen.getByText("۱۸ سناریو")).toBeTruthy();
+    expect(await screen.findByText("آزمایشگاه مجازی قلب و ECG")).toBeTruthy();
+    expect(screen.getByText("۳۱۰ سناریو")).toBeTruthy();
+    expect(screen.getByText("۶۳ الگوی ECG")).toBeTruthy();
 
-    const card = cardOf("شبیه‌ساز بالینی قلب");
+    const card = cardOf("آزمایشگاه مجازی قلب و ECG");
+    // بستهٔ چندفایلی است: entry و app یکی‌اند، پس دکمهٔ جداگانهٔ «معرفی» ندارد
+    // (همان قراردادی که PulmoLab دارد) و simulator.html قدیمی دیگر در کار نیست.
+    expect(card.queryByRole("button", { name: /معرفی/ })).toBeNull();
     fireEvent.click(card.getByRole("button", { name: /اجرای شبیه‌ساز/ }));
-    const frame = await screen.findByRole("dialog", { name: "شبیه‌ساز بالینی قلب" });
-    const iframe = frame.querySelector("iframe");
-    expect(iframe?.getAttribute("src")).toBe(`${DEFAULT_LIBRARY_BASE}labs/cardiac/simulator.html`);
-    await waitFor(() => expect(store?.state.lessonProgress?.["lab:cardiac"]?.visits).toBe(1));
-  });
-
-  it("«ℹ️ معرفی» صفحهٔ معرفیِ سناریوها را جداگانه باز می‌کند", async () => {
-    await openHub("labs");
-    const card = cardOf("شبیه‌ساز بالینی قلب");
-    fireEvent.click(card.getByRole("button", { name: /معرفی/ }));
-    const frame = await screen.findByRole("dialog", { name: /شبیه‌ساز بالینی قلب — معرفی/ });
+    const frame = await screen.findByRole("dialog", { name: "آزمایشگاه مجازی قلب و ECG" });
     const iframe = frame.querySelector("iframe");
     expect(iframe?.getAttribute("src")).toBe(`${DEFAULT_LIBRARY_BASE}labs/cardiac/index.html`);
+    await waitFor(() => expect(store?.state.lessonProgress?.["lab:cardiac"]?.visits).toBe(1));
   });
 
   it("شبیه‌ساز ریه (PulmoLab) مستقیم به labs/pulmolab/index.html وصل می‌شود (بدون 404 روی simulator.html)", async () => {

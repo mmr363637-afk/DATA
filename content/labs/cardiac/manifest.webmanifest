@@ -1,0 +1,52 @@
+{
+  "name": "آزمایشگاه مجازی قلب و ECG",
+  "short_name": "قلب و ECG",
+  "description": "آزمایشگاه مجازی قلب: آناتومی، چرخهٔ قلبی، سیستم هدایت و تولید مدل‌محور نوار ECG در ۱۲ لید.",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./index.html#/home",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#080f18",
+  "theme_color": "#0a1420",
+  "categories": [
+    "medical",
+    "education",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "آزمایشگاه ECG",
+      "url": "./index.html#/lab"
+    },
+    {
+      "name": "کتابخانهٔ الگوها",
+      "url": "./index.html#/library"
+    },
+    {
+      "name": "مرور فاصله‌دار",
+      "url": "./index.html#/review"
+    }
+  ]
+}

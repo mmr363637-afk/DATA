@@ -38,17 +38,19 @@ ROOT_BANKS = [ROOT / "chashm.html", ROOT / "ortho.html", ROOT / "ofuni.html"]
 # ابزارهای خودبسندهٔ بخش «آزمایشگاه تعاملی»: بسته‌هایی که عمداً هیچ‌یک از
 # قلاب‌های کتابخانه (هایلایت/پانویس نویسنده) را ندارند و نباید دست بخورند.
 # نویسنده در صفحهٔ میزبانِ labs/index.html و در labs-manifest.json ذکر شده است.
-#   cardiac/simulator.html  فایل تک‌فایلی شبیه‌ساز قلب (۴٫۱ مگابایت، WebGL)
-#   pulmolab/               بستهٔ چندفایلی PulmoLab Studio (manifest و service
-#                           worker خودش را دارد و بایت‌به‌بایت از زیپ می‌آید)
+#   cardiac/                بستهٔ چندفایلی CardioLab (آزمایشگاه مجازی قلب و
+#                           ECG؛ manifest و service worker خودش را دارد و
+#                           بایت‌به‌بایت از زیپ می‌آید — جایگزین شبیه‌ساز
+#                           تک‌فایلی قبلی شده است)
+#   pulmolab/               بستهٔ چندفایلی PulmoLab Studio (همان قرارداد)
 #   neurolab/               بستهٔ چندفایلی NeuroLab Studio (همان قرارداد؛
 #                           manifest و service worker مستقل، ۱۳۱ فایل)
-VENDORED = {CONTENT / "labs" / "cardiac" / "simulator.html"}
-VENDORED_DIRS = {CONTENT / "labs" / "pulmolab", CONTENT / "labs" / "neurolab"}
+VENDORED_DIRS = {CONTENT / "labs" / "cardiac", CONTENT / "labs" / "pulmolab",
+                 CONTENT / "labs" / "neurolab"}
 
 
 def is_vendored(path: Path) -> bool:
-    return path in VENDORED or any(d in path.parents for d in VENDORED_DIRS)
+    return any(d in path.parents or path == d for d in VENDORED_DIRS)
 
 READER_HOOKS = {
     "marks_sheet": r'id="sheet-marks"',
