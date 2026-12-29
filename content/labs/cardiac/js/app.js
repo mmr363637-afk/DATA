@@ -208,7 +208,6 @@ function navigate(id) { location.hash = '#/' + id; }
 
 window.addEventListener('hashchange', route);
 buildNav();
-buildNav();
 buildMobileNav();
 initDrawer();
 route();
@@ -223,24 +222,4 @@ if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
   });
 }
 
-/* نصب به‌عنوان اپلیکیشن (Chrome/Edge) — نمایش دکمه در نوار کنار */
-let deferredPrompt = null;
-window.addEventListener('beforeinstallprompt', (e) => {
-  e.preventDefault();
-  deferredPrompt = e;
-  const btn = document.createElement('button');
-  btn.className = 'btn sm primary';
-  btn.id = 'pwa-install';
-  btn.textContent = 'نصب برنامه';
-  btn.style.margin = '10px 12px';
-  btn.onclick = async () => {
-    if (!deferredPrompt) return;
-    deferredPrompt.prompt();
-    await deferredPrompt.userChoice;
-    deferredPrompt = null;
-    btn.remove();
-  };
-  const side = document.querySelector('.sidebar');
-  if (side) side.appendChild(btn);
-});
 window.matchMedia('(display-mode: standalone)').addEventListener?.('change', () => {});

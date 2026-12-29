@@ -148,6 +148,7 @@ export function mount(root, ctx) {
     const img = h('img.annotation-img', {
       src: v.img,
       alt: v.fa,
+      decoding: 'async',
       onerror: () => {
         const w = h('div');
         w.innerHTML = heartSVG({ ...toggles, cls: 'atlas' });
