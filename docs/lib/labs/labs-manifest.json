@@ -3,19 +3,31 @@
  "labs": [
   {
    "key": "cardiac",
-   "name": "شبیه‌ساز بالینی قلب",
-   "nameEn": "Cardiac Clinical Simulator",
-   "type": "self-contained-html",
+   "name": "آزمایشگاه مجازی قلب و ECG",
+   "nameEn": "Cardiac Observatory",
+   "type": "modular-pwa",
    "theme": {
     "h": 351,
     "c": 68,
     "a": 12
    },
    "entry": "cardiac/index.html",
-   "app": "cardiac/simulator.html",
-   "source": "cardiac-simulator (4).html",
-   "scenarios": 18,
-   "bytes": 4110535
+   "app": "cardiac/index.html",
+   "source": "CardioLab-Studio-Offline.zip",
+   "manifest": "cardiac/manifest.webmanifest",
+   "files": 138,
+   "bytes": 27909556,
+   "counts": {
+    "patterns": 63,
+    "cases": 310,
+    "bankCases": 278,
+    "emergencies": 20,
+    "sounds": 8,
+    "quizQuestions": 16,
+    "drillQuestions": 31,
+    "workupCases": 4,
+    "stations": 8
+   }
   },
   {
    "key": "pulmolab",

@@ -1,0 +1,10 @@
+{
+  "name": "heart-ecg-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "آزمایشگاه مجازی قلب و ECG — anatomy, physiology, conduction & 12-lead ECG simulation",
+  "scripts": {
+    "test": "bash tests/run-all.sh"
+  }
+}

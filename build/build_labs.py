@@ -4,20 +4,19 @@
 
 این بخش از درس‌نامه‌ها و از بخش اسکچ‌نوت جداست:
   labs/index.html                  برگهٔ آرشیو آزمایشگاه‌ها
-  labs/cardiac/index.html          صفحهٔ شبیه‌ساز قلب + راهنمای سناریوها
-  labs/cardiac/simulator.html      خود شبیه‌ساز (بدون هیچ ویرایشی)
+  labs/cardiac/**                  آزمایشگاه قلب و ECG (بستهٔ چندفایلی، بدون ویرایش)
   labs/pulmolab/**                 آزمایشگاه ریه (بستهٔ چندفایلی، بدون ویرایش)
   labs/neurolab/**                 آزمایشگاه نورولوژی (بستهٔ چندفایلی، بدون ویرایش)
 
 دو شکل ابزار پشتیبانی می‌شود:
   • wrapper — یک فایل HTML خودبسنده که صفحهٔ معرفی و قاب ایزولهٔ آن را همین
-    اسکریپت می‌سازد. منبع شبیه‌ساز قلب فایل تک‌فایلی cardiac-simulator (4).html
-    در ریشهٔ مخزن است (۴٫۱ مگابایت: چهار فونت woff2 داخلی + three.js ۱۵۲ +
-    مدل آناتومیک + ۱۸ سناریوی بالینی).
+    اسکریپت می‌سازد (ابزار فعلی با این شکل در مخزن نیست؛ شبیه‌ساز قدیمی قلب
+    همین شکل را داشت و با CardioLab جایگزین شد).
   • pwa — بستهٔ چندفایلی با manifest و service worker خودش که بایت‌به‌بایت از
     زیپِ ریشه بیرون می‌آید و کارت‌ها مستقیم به خودِ برنامه پیوند می‌خورند
     (بدون قاب، چون تمام‌صفحه و آفلاین است). منابع:
-    PulmoLab-Studio-Offline.zip و NeuroLab-Studio-Offline.zip.
+    CardioLab-Studio-Offline.zip و PulmoLab-Studio-Offline.zip و
+    NeuroLab-Studio-Offline.zip.
 
 اجرا:
     python3 build/build_labs.py                        # ساخت/به‌روزرسانی
@@ -29,6 +28,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+import subprocess
 import sys
 import zipfile
 import zlib
@@ -59,6 +59,20 @@ NEURO_PREFIX = "docs/lib/labs/neurolab/"
 NEURO_DEST = OUT / "neurolab"
 NEURO_MANIFEST = NEURO_DEST / "data" / "manifest.json"
 
+# بستهٔ آفلاین CardioLab (آزمایشگاه مجازی قلب و ECG): زیپِ ریشه فقط پوشهٔ
+# `cardio-lab/` را دارد که عیناً زیرِ `content/labs/cardiac/` می‌نشیند. کلید و
+# پوشه از نام قبلی (`cardiac`) حفظ شده‌اند تا نشانی `labs/cardiac/index.html` و
+# کلید پیشرفت `lab:cardiac` در اپ Planner نشکند؛ فقط شکل ابزار از `wrapper`
+# به `pwa` عوض شده است. تنها اصلاح این بسته نسبت به زیپ خامی که نویسنده تحویل
+# داد، یک خط در خودِ زیپ است: نمای خلفی در js/data/annotation.js به فایل
+# ناموجودِ `assets/heart-back-real.jpg` اشاره می‌کرد و به `assets/heart-back.png`
+# موجود اصلاح شد (وگرنه هر بیلد آن را برمی‌گرداند). بقیهٔ بسته دست‌نخورده است
+# و --check همان را با CRC ثابت نگه می‌دارد.
+CARDIO_ZIP = ROOT / "CardioLab-Studio-Offline.zip"
+CARDIO_PREFIX = "cardio-lab/"
+CARDIO_DEST = OUT / "cardiac"
+CARDIO_MANIFEST = CARDIO_DEST / "manifest.webmanifest"
+
 # آیکون کارت هر ابزار (خطی، هم‌خانواده با بقیهٔ آیکن‌های کتابخانه)
 ART_BRAIN = ('<path d="M12 4.2a3 3 0 0 0-3 3 2.6 2.6 0 0 0-1.6 4.6A3 3 0 0 0 8 17.4a2.8 2.8 0 0 0 4 2.2"/>'
             '<path d="M12 4.2a3 3 0 0 1 3 3 2.6 2.6 0 0 1 1.6 4.6A3 3 0 0 1 16 17.4a2.8 2.8 0 0 1-4 2.2"/>'
@@ -80,40 +94,50 @@ ART_LUNGS = ('<path d="M12 3v8.6"/><path d="M12 10.4 9.9 12.4"/><path d="M12 10.
 LABS = [
     {
         "key": "cardiac",
-        "kind": "wrapper",
-        "src": ROOT / "cardiac-simulator (4).html",
-        "name": "شبیه‌ساز بالینی قلب",
-        "nameEn": "Cardiac Clinical Simulator",
+        "kind": "pwa",
+        "src": CARDIO_ZIP,
+        "prefix": CARDIO_PREFIX,
+        "dest": CARDIO_DEST,
+        "manifestPath": CARDIO_MANIFEST,
+        "name": "آزمایشگاه مجازی قلب و ECG",
+        "nameEn": "Cardiac Observatory",
         "h": 351, "c": 68, "a": 12,
         "art": ART_HEART_ECG,
-        "entry": "cardiac/simulator.html",
+        "entry": "cardiac/index.html",
         "cardHref": "cardiac/index.html",
-        "portalLabel": "شبیه‌ساز قلب — ۱۸ سناریو",
-        "portalBadge": "۱۸",
-        "portalStat": "۱۸ سناریو",
-        "portalBlurb": "قلب تپندهٔ سه‌بعدی با ۱۸ سناریو، ۱۲ لید ECG زنده و همودینامیک",
-        "pageDesc": "شبیه‌ساز بالینی قلب: ۱۸ سناریوی بالینی، مدل سه‌بعدی قلب، ۱۲ لید ECG و همودینامیک تعاملی.",
+        "portalLabel": "CardioLab — آزمایشگاه قلب و ECG",
+        "portalBadge": "۸ ایستگاه",
+        "portalStat": "۶۳ الگوی ECG · ۳۱۰ کیس",
+        "portalBlurb": "آزمایشگاه مجازی قلب و ECG با نوار مدل‌محور ۱۲ لید، ۶۳ الگو، ۳۱۰ کیس و هلتر ۲۴ ساعته",
+        "blurb": "آزمایشگاه مجازی قلب و الکتروفیزیولوژی در هشت ایستگاه: آناتومی تعاملی قلب، "
+                 "چرخهٔ قلبی و سیستم هدایت، تولید مدل‌محور نوار ECG در ۱۲ لید با ۶۳ الگو، "
+                 "مانیتور و خلاصهٔ هلتر ۲۴ ساعته با گزارش چاپی، ۳۱۰ کیس بالینی، کیس تعاملی "
+                 "چندگامی با پیامد، آزمون و تمرین فاصله‌دار و آزمایشگاه سمع قلب — کاملاً آفلاین.",
+        "tags": ["۸ ایستگاه", "۶۳ الگوی ECG", "۳۱۰ کیس", "ECG ۱۲ لید", "هلتر ۲۴ ساعته",
+                 "سمع قلب", "آفلاین"],
         "licenseNote": """<section class="wrap" style="padding-bottom:44px">
   <div class="lb-hl" style="border-color:var(--b-200);background:var(--b-50)">
-    <b>یادداشت منابع و مجوز</b>
-    <span>هندسهٔ آناتومیک قلب در این شبیه‌ساز از مجموعهٔ <b>BodyParts3D</b> نسخهٔ ۴٫۳ (مرکز پایگاه دادهٔ
-      علوم زیستی ژاپن) و داده‌های تصویربرداری <b>Anatomography</b> گرفته شده و تحت مجوز
-      <b>CC BY-SA 2.1 Japan</b> منتشر شده است. ارجاع کامل و شرایط بازنشر داخل خود شبیه‌ساز،
-      در پنجرهٔ «درباره» آمده است. سایر مدل‌ها (الکتروفیزیولوژی، همودینامیک و حلقهٔ بستهٔ بارورفلکس)
-      تجسم آموزشی‌اند و شبیه‌سازی بالینی معتبر یا داده بیمار واقعی نیستند.</span>
+    <b>یادداشت منابع و روش</b>
+    <span>همهٔ نوارهای ECG این آزمایشگاه با مدل فیزیولوژیک خود برنامه (مدل دایپل قلب) تولید
+      می‌شوند؛ هیچ نوار یا تصویر اسکن‌شده‌ای از کتاب‌ها در بسته نیست و متن‌های بالینی
+      بازنویسی آموزشی‌اند. ارجاع‌های علمی کامل (Einthoven، Burger، Durrer، توصیه‌های
+      AHA/ACCF/HRS و هاریسون) در بخش «درباره» خود برنامه آمده است. خروجی‌ها تجسم آموزشی‌اند
+      و جایگزین قضاوت بالینی یا دستگاه ECG واقعی نیستند.</span>
   </div>
 </section>""",
-        "blurb": "قلب تپندهٔ سه‌بعدی با الکتروفیزیولوژی و همودینامیک واقعی: ۱۸ سناریوی بالینی، "
-                 "الکتروکاردیوگرام ۱۲ لید هم‌زمان، جریان خون، صداهای قلب و نمایش فازهای چرخهٔ قلبی.",
         "highlights": [
-            ("۱۸ سناریوی بالینی", "از ریتم سینوسی طبیعی تا فیبریلاسیون دهلیزی، بلوک کامل قلبی، "
-                                  "تنگی/نارسایی دریچه‌ها، HCM، نارسایی قلبی، VT و WPW."),
-            ("مدل قلبی سه‌بعدی", "چهار نمای آناتومیک، اشعهٔ ایکس، میوکارد منقبض‌شونده و جبههٔ "
-                                 "انتشار الکتریکی — همراه با چرخش و زوم."),
-            ("الکتروکاردیوگرام زنده", "۱۲ لید هم‌زمان با سرعت قابل تنظیم و هم‌گام با فازهای "
-                                      "چرخهٔ قلبی؛ بردار الکتریکی قلب هم نمایش داده می‌شود."),
-            ("همودینامیک و صدا", "حجم و فشار حفره‌ها، جریان دریچه‌ها، صداهای S1/S2 و "
-                                 "سوفل‌های هر سناریو با مدل الاستانس متغیر با زمان."),
+            ("مدل دایپل، نه تصویر آماده", "هر نوار از مدل فیزیولوژیک ساخته می‌شود: "
+                                          "تغییر ریتم، محور، الکترود یا سرعت هدایت، همهٔ ۱۲ لید "
+                                          "(و لیدهای خلفی/راست) را سازگار تغییر می‌دهد."),
+            ("۶۳ الگوی ECG", "کتابخانهٔ الگوها با سازوکار، یافته‌ها و مقلدها/دام‌های بالینی؛ "
+                             "مقایسهٔ دو الگو روی یک لید و صفحهٔ افقی بردار قلب."),
+            ("۳۱۰ کیس بالینی", "۱۲ کیس طلایی + ۲۰ کیس اورژانسی دست‌نویس + ۲۷۸ کیس بانک "
+                               "بناشده، به‌علاوهٔ کیس تعاملی چندگامی با پیامد و برگهٔ چاپی."),
+            ("مانیتور و هلتر ۲۴ ساعته", "ثبت ۶۰ ثانیه‌ای با رخدادهای PVC و توقف‌ها، "
+                                       "خلاصهٔ هلتر ۲۴ ساعته و گزارش چاپی A4 با روند ضربان "
+                                       "و جدول رخدادها."),
+            ("آفلاین کامل", "برنامهٔ چندفایلی با manifest و service worker خودش؛ همهٔ "
+                            "محاسبات و ذخیرهٔ پیشرفت روی دستگاه انجام می‌شود و سروری در کار نیست."),
         ],
     },
     {
@@ -361,13 +385,108 @@ def neurolab_counts(dest: Path) -> dict:
     return counts
 
 
+
+def _js_array_entries(text: str, export_name: str) -> int:
+    """شمارش مدخل‌های آرایهٔ `export const NAME = [` (fallback ایستا، بدون اجرای JS)."""
+    i = text.find(f"export const {export_name}")
+    if i < 0:
+        return 0
+    seg = text[i:]
+    end = seg.find("\n];")
+    if end > 0:
+        seg = seg[:end]
+    return len(re.findall(r"(?m)^[ \t]*\{\s*\n[ \t]*id:\s*'", seg))
+
+
+def _cardiolab_sounds(dest: Path) -> int:
+    """شمارش صداهای آزمایشگاه سمع (آرایهٔ SOUNDS صادر نمی‌شود؛ از روی خود فایل)."""
+    try:
+        text = (dest / "js" / "views" / "auscultation.js").read_text(encoding="utf-8")
+    except OSError:
+        return 0
+    i = text.find("const SOUNDS = [")
+    if i < 0:
+        return 0
+    seg = text[i:]
+    end = seg.find("\n];")
+    if end > 0:
+        seg = seg[:end]
+    return len(re.findall(r"(?m)^[ \t]*\{\s*\n[ \t]*id:\s*'", seg))
+
+
+def cardiolab_counts(dest: Path) -> dict:
+    """شمارش‌های واقعی CardioLab از ماژول‌های دادهٔ خودش.
+
+    manifest این بسته (برخلاف PulmoLab) بخش counts ندارد و بانک کیس هم در زمان
+    اجرا از الگوها ساخته می‌شود؛ پس شمارش دقیق با واردکردنِ همان ماژول‌ها انجام
+    می‌شود (با node — همان ابزاری که تست‌های خود بسته با آن اجرا می‌شوند). اگر
+    node در دسترس نباشد، شمارش ایستا از روی آرایه‌های دست‌نویس انجام می‌شود و
+    `cases` فقط کیس‌های دست‌نویس (طلایی + اورژانسی) را می‌شمارد.
+    """
+    raw: dict = {}
+    node = shutil.which("node")
+    if node:
+        script = (
+            "import {pathToFileURL} from 'node:url';\n"
+            "import {join} from 'node:path';\n"
+            "const imp = (p) => import(pathToFileURL(join(process.cwd(), p)).href);\n"
+            "const patterns = await imp('js/data/patterns.js');\n"
+            "const casebank = await imp('js/data/casebank.js');\n"
+            "const cases = await imp('js/data/cases.js');\n"
+            "const emergencies = await imp('js/data/emergencies.js');\n"
+            "const quiz = await imp('js/data/quiz.js');\n"
+            "const drills = await imp('js/data/drills.js');\n"
+            "const workup = await imp('js/data/workup.js');\n"
+            "const studio = await imp('js/data/studio.js');\n"
+            "console.log(JSON.stringify({"
+            "patterns: patterns.PATTERNS.length,"
+            "bankCases: casebank.CASE_BANK.length,"
+            "cases: cases.CASES.length + emergencies.EMERGENCIES.length + casebank.CASE_BANK.length,"
+            "emergencies: emergencies.EMERGENCIES.length,"
+            "quizQuestions: quiz.QUIZ.length,"
+            "drillQuestions: Object.values(drills.drillCounts()).reduce((a, b) => a + b, 0),"
+            "workupCases: workup.WORKUPS.length,"
+            "stations: studio.STATIONS.length}));\n"
+        )
+        try:
+            out = subprocess.run([node, "--input-type=module", "-e", script],
+                                 cwd=dest, capture_output=True, text=True, timeout=60)
+            lines = [ln for ln in out.stdout.strip().splitlines() if ln.strip()]
+            if out.returncode == 0 and lines:
+                raw = json.loads(lines[-1])
+        except (OSError, subprocess.SubprocessError, json.JSONDecodeError):
+            raw = {}
+    if not raw.get("patterns"):
+        def load(rel: str) -> str:
+            try:
+                return (dest / rel).read_text(encoding="utf-8")
+            except OSError:
+                return ""
+
+        golden = _js_array_entries(load("js/data/cases.js"), "CASES")
+        emerg = _js_array_entries(load("js/data/emergencies.js"), "EMERGENCIES")
+        raw = {
+            "patterns": _js_array_entries(load("js/data/patterns.js"), "PATTERNS"),
+            "cases": golden + emerg,
+            "emergencies": emerg,
+            "quizQuestions": _js_array_entries(load("js/data/quiz.js"), "QUIZ"),
+            "workupCases": _js_array_entries(load("js/data/workup.js"), "WORKUPS"),
+            "stations": _js_array_entries(load("js/data/studio.js"), "STATIONS"),
+        }
+    sounds = _cardiolab_sounds(dest)
+    if sounds:
+        raw["sounds"] = sounds
+    order = ["patterns", "cases", "bankCases", "emergencies", "sounds",
+             "quizQuestions", "drillQuestions", "workupCases", "stations"]
+    return {k: int(raw[k]) for k in order if raw.get(k)}
+
 # ── قالب صفحه ─────────────────────────────────────────────────────────────────
 def shell(*, title: str, desc: str, h: int, c: int, a: int, body: str,
           nav_current: str, up: str = "", upn: str = "..", extra_css: str = "") -> str:
     # صفحه‌های این بخش یک پله زیر content/ هستند (labs/index.html و labs/cardiac/index.html)
     nav = [
         (f"{upn}/labs/index.html", "همهٔ آزمایشگاه‌ها", "all"),
-        (f"{upn}/labs/cardiac/index.html", "شبیه‌ساز قلب", "cardiac"),
+        (f"{upn}/labs/cardiac/index.html", "آزمایشگاه قلب", "cardiac"),
         (f"{upn}/labs/pulmolab/index.html", "آزمایشگاه ریه", "pulmolab"),
         (f"{upn}/labs/neurolab/index.html", "آزمایشگاه نورولوژی", "neurolab"),
         (f"{upn}/sketches/index.html", "اسکچ‌نوت", "sk"),
@@ -695,18 +814,29 @@ def lab_line(lab: dict) -> str:
     """یک سطر گزارش برای هر ابزار."""
     if lab.get("kind", "wrapper") == "pwa":
         c = lab.get("counts") or {}
+        parts = []
+        img = c.get('radiographs', c.get('studies', 0))
+        if img:
+            parts.append(f"{fa(img)} تصویر")
+        if c.get('patterns'):
+            parts.append(f"{fa(c['patterns'])} الگوی ECG")
+        sig = c.get('sounds', c.get('eegPatterns', 0))
+        if sig:
+            parts.append(f"{fa(sig)} سیگنال/صدا")
+        if c.get('diseases'):
+            parts.append(f"{fa(c['diseases'])} بیماری")
+        if c.get('cases'):
+            parts.append(f"{fa(c['cases'])} کیس")
+        tail = (" · " + "، ".join(parts)) if parts else ""
         return (f"{lab['name']}: {fa(lab['files'])} فایل · "
-                f"{lab['bytes'] / 1048576:.1f} مگابایت از {lab['src'].name} · "
-                f"{fa(c.get('radiographs', c.get('studies', 0)))} تصویر، "
-                f"{fa(c.get('sounds', c.get('eegPatterns', 0)))} سیگنال/صدا، "
-                f"{fa(c.get('diseases', 0))} بیماری، {fa(c.get('cases', 0))} کیس")
+                f"{lab['bytes'] / 1048576:.1f} مگابایت از {lab['src'].name}{tail}")
     return (f"{lab['name']}: {lab['n']} سناریو · "
             f"{lab['dest'].stat().st_size / 1048576:.1f} مگابایت از {lab['src'].name}")
 
 
 def main() -> int:
     check = "--check" in sys.argv
-    refresh = "--refresh-pulmolab" in sys.argv
+    refresh = "--refresh-pulmolab" in sys.argv or "--refresh" in sys.argv
     labs = []
     problems = []
     for lab in LABS:
@@ -728,6 +858,8 @@ def main() -> int:
             counts = bundle_counts(lab.get("manifestPath", PULMO_MANIFEST))
             if not counts and lab["key"] == "neurolab":
                 counts = neurolab_counts(lab.get("dest", NEURO_DEST))
+            if not counts and lab["key"] == "cardiac":
+                counts = cardiolab_counts(lab.get("dest", CARDIO_DEST))
             if not counts:
                 problems.append(f"{lab['key']}: manifest بسته خوانده نشد "
                                 f"({lab.get('manifestPath', PULMO_MANIFEST).relative_to(ROOT)})")

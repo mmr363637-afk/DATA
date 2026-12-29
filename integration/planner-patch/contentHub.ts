@@ -6,9 +6,10 @@
 //   1. 🎨 «کتابخانهٔ اسکچ‌نوت» — خلاصه‌های تصویریِ دست‌نویس (ارتوپدی و عفونی)
 //      • مانیفست: `sketches/sketch-manifest.json`
 //      • گالری‌ها: `sketches/<set>.html` (با جست‌وجو و زومِ تمام‌صفحه)
-//   2. 🧪 «آزمایشگاهِ تعاملی» — شبیه‌سازهای بالینی (فعلاً قلب)
-//      • مانیفست: `labs/labs-manifest.json`
-//      • صفحهٔ معرفی: `labs/<lab>/index.html` · خودِ شبیه‌ساز: `labs/<lab>/simulator.html`
+//   2. 🧪 «آزمایشگاهِ تعاملی» — شبیه‌سازهای بالینی (قلب، ریه، نورولوژی)
+//      • مانیفست: `labs/labs-manifest.json` (منبع حقیقتِ نام/مسیر/شمارش هر ابزار)
+//      • ابزار چندفایلی: `entry` و `app` یکی‌اند (`labs/<lab>/index.html`)؛
+//        ابزار تک‌فایلی صفحهٔ معرفی جدا دارد. هر دو مسیر از همان مانیفست می‌آیند.
 //
 // همان اصولِ کتابخانهٔ درسنامه‌ها (`lessonLibrary.ts`) این‌جا هم برقرار است و
 // عمداً هیچ‌کدام نقض نمی‌شود:
@@ -51,7 +52,7 @@ const relPath = (value: unknown, max = 400): string => cleanText(value, max).rep
 
 /**
  * مسیرهای داخلِ `labs/labs-manifest.json` در مخزنِ DATA نسبت به پوشهٔ `labs/` نوشته
- * می‌شوند (مثلِ `pulmolab/index.html` یا `cardiac/simulator.html`)، در حالی که پایهٔ
+ * می‌شوند (مثلِ `pulmolab/index.html` یا `cardiac/index.html`)، در حالی که پایهٔ
  * مخزن در اپ `…/DATA/lib/` است؛ پس اگر پیشوندِ `labs/` نداشتند، اضافه می‌شود.
  */
 const labRelPath = (value: unknown, max = 400): string => {
@@ -202,6 +203,7 @@ export function normalizeLabsManifest(raw: unknown): LabsManifest | null {
           ...(toInt(rawCounts.sounds) > 0 ? { sounds: toInt(rawCounts.sounds) } : {}),
           ...(toInt(rawCounts.diseases) > 0 ? { diseases: toInt(rawCounts.diseases) } : {}),
           ...(toInt(rawCounts.cases) > 0 ? { cases: toInt(rawCounts.cases) } : {}),
+          ...(toInt(rawCounts.patterns) > 0 ? { patterns: toInt(rawCounts.patterns) } : {}),
           ...(toInt(rawCounts.pftPatterns) > 0 ? { pftPatterns: toInt(rawCounts.pftPatterns) } : {}),
           ...(toInt(rawCounts.examModalities) > 0 ? { examModalities: toInt(rawCounts.examModalities) } : {}),
         }
@@ -452,13 +454,13 @@ export const SKETCH_SET_INFO: Record<string, HubSubjectInfo> = {
 
 export const LAB_INFO: Record<string, HubSubjectInfo> = {
   cardiac: {
-    name: "شبیه‌ساز بالینی قلب",
-    nameEn: "Cardiac Clinical Simulator",
+    name: "آزمایشگاه مجازی قلب و ECG",
+    nameEn: "Cardiac Observatory",
     icon: "🫀",
     hue: 351,
     chroma: 68,
     appSubjectKeys: ["cardiology-nematpour", "internal-cecil"],
-    blurb: "۱۸ سناریوی بالینیِ تعاملی: از شرح‌حال و معاینه تا تصمیم درمانی — با بازخوردِ مرحله‌به‌مرحله.",
+    blurb: "آزمایشگاه مجازی قلب در هشت ایستگاه: آناتومی تعاملی، الکتروکاردیوگرام مدل‌محور ۱۲ لید با ۶۳ الگو، ۳۱۰ کیس بالینی، مانیتور و هلتر ۲۴ ساعته و آزمایشگاه سمع قلب.",
   },
   pulmolab: {
     name: "آزمایشگاه تعاملی ریه",

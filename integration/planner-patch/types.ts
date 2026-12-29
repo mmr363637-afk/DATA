@@ -1074,6 +1074,8 @@ export interface LabCounts {
   sounds?: number;
   diseases?: number;
   cases?: number;
+  /** شمارش الگوهای ECG (CardioLab) */
+  patterns?: number;
   pftPatterns?: number;
   examModalities?: number;
 }

@@ -755,6 +755,122 @@ print(bad)`;
   }
 }
 
+/* ====== ۱۴) بستهٔ آزمایشگاه قلب (CardioLab): جایگزین شبیه‌ساز تک‌فایلی، دست‌نخورده و نسبی ====== */
+async function testCardioLab() {
+  console.log("\n[۱۴] content/labs/cardiac — بستهٔ چندفایلی CardioLab آفلاین (بدون ویرایش)");
+  const dir = path.join(ROOT, "content/labs/cardiac");
+  ok(fs.existsSync(path.join(dir, "index.html")), "صفحهٔ ورود برنامه هست");
+  ok(!fs.existsSync(path.join(dir, "simulator.html")), "شبیه‌ساز تک‌فایلی قبلی (simulator.html) دیگر نیست");
+  ok(!fs.existsSync(path.join(ROOT, "cardiac-simulator (4).html")), "فایل منبع شبیه‌ساز قدیمی در ریشه نیست");
+  const html = fs.readFileSync(path.join(dir, "index.html"), "utf8");
+  const refs = [...html.matchAll(/(?:href|src)="([^"]+)"/g)].map(m => m[1])
+    .filter(u => !/^(data:|#|https?:|mailto:)/.test(u));
+  ok(refs.length >= 1 && refs.every(u => !u.startsWith("/")),
+    "همهٔ ارجاع‌های صفحه نسبی‌اند (زیر هر مسیر پایه کار می‌کند)");
+  for (const r of refs) ok(fs.existsSync(path.join(dir, r.split("?")[0])), "ارجاع موجود است: " + r);
+
+  const appjs = fs.readFileSync(path.join(dir, "js/app.js"), "utf8");
+  ok(/serviceWorker\.register\('sw\.js'\)/.test(appjs) && fs.existsSync(path.join(dir, "sw.js")),
+    "service worker نسبی ثبت می‌شود (js/app.js → sw.js)");
+  const sw = fs.readFileSync(path.join(dir, "sw.js"), "utf8");
+  const cached = [...sw.matchAll(/"\.\/([^"]+)"/g)].map(m => m[1]);
+  const notOnDisk = cached.filter(f => !fs.existsSync(path.join(dir, f)));
+  ok(cached.length >= 50 && notOnDisk.length === 0,
+    "همهٔ " + cached.length + " فایل precache شدهٔ service worker روی دیسک هستند");
+
+  // ماژول‌های ES: هر import باید فایل موجود و با پسوند .js داشته باشد
+  let importCount = 0, badImports = [];
+  (function walk(d) {
+    for (const e of fs.readdirSync(d, { withFileTypes: true })) {
+      const p = path.join(d, e.name);
+      if (e.isDirectory()) walk(p);
+      else if (e.name.endsWith(".js")) {
+        const t = fs.readFileSync(p, "utf8");
+        for (const m of t.matchAll(/(?:import|export)[^;]*?from\s+['"](\.{1,2}\/[^'"]+)['"]/g)) {
+          importCount++;
+          if (!m[1].endsWith(".js") || !fs.existsSync(path.normalize(path.join(path.dirname(p), m[1]))))
+            badImports.push(e.name + " → " + m[1]);
+        }
+      }
+    }
+  })(dir);
+  ok(importCount >= 40 && badImports.length === 0,
+    "همهٔ " + importCount + " import ماژول ES موجود و پسونددارند" + (badImports.length ? " — مشکل: " + badImports.slice(0, 3).join(", ") : ""));
+
+  const labsMan = JSON.parse(fs.readFileSync(path.join(ROOT, "content/labs/labs-manifest.json"), "utf8"));
+  const row = labsMan.labs.find(l => l.key === "cardiac");
+  ok(!!row, "ردیف cardiac در labs-manifest.json هست");
+  ok(row.type === "modular-pwa" && row.entry === "cardiac/index.html" && row.app === "cardiac/index.html",
+    "نوع (modular-pwa) و نشانی ورود/برنامه درست است");
+  ok(row.source === "CardioLab-Studio-Offline.zip", "منبع بسته درست ثبت شده");
+  ok(row.files === 138 && row.bytes > 20e6,
+    "بسته کامل بیرون آمده: " + row.files + " فایل، " + Math.round(row.bytes / 1048576) + " مگابایت");
+
+  // شمارش‌های کتابخانه باید از خود داده‌های بسته آمده باشند (نه عدد دستی)
+  const { pathToFileURL } = require("url");
+  const imp = (p) => import(pathToFileURL(path.join(dir, p)).href);
+  const patternsMod = await imp("js/data/patterns.js");
+  const bankMod = await imp("js/data/casebank.js");
+  const casesMod = await imp("js/data/cases.js");
+  const emergMod = await imp("js/data/emergencies.js");
+  const quizMod = await imp("js/data/quiz.js");
+  const drillsMod = await imp("js/data/drills.js");
+  const workupMod = await imp("js/data/workup.js");
+  const studioMod = await imp("js/data/studio.js");
+  ok(row.counts.patterns === patternsMod.PATTERNS.length,
+    "شمارش الگوها با patterns.js یکی است (" + patternsMod.PATTERNS.length + ")");
+  ok(row.counts.bankCases === bankMod.CASE_BANK.length,
+    "شمارش بانک کیس بناشده با casebank.js یکی است (" + bankMod.CASE_BANK.length + ")");
+  ok(row.counts.cases === casesMod.CASES.length + emergMod.EMERGENCIES.length + bankMod.CASE_BANK.length,
+    "شمارش کل کیس‌ها با داده‌ها یکی است (" + row.counts.cases + ")");
+  ok(row.counts.emergencies === emergMod.EMERGENCIES.length,
+    "شمارش کیس‌های اورژانسی با داده یکی است (" + emergMod.EMERGENCIES.length + ")");
+  ok(row.counts.quizQuestions === quizMod.QUIZ.length,
+    "شمارش پرسش‌های آزمون با داده یکی است (" + quizMod.QUIZ.length + ")");
+  const drillTotal = Object.values(drillsMod.drillCounts()).reduce((a, b) => a + b, 0);
+  ok(row.counts.drillQuestions === drillTotal,
+    "شمارش دریل‌ها با داده یکی است (" + drillTotal + ")");
+  ok(row.counts.workupCases === workupMod.WORKUPS.length,
+    "شمارش کیس‌های تعاملی با داده یکی است (" + workupMod.WORKUPS.length + ")");
+  ok(row.counts.stations === studioMod.STATIONS.length,
+    "شمارش ایستگاه‌ها با داده یکی است (" + studioMod.STATIONS.length + ")");
+  const ausc = fs.readFileSync(path.join(dir, "js/views/auscultation.js"), "utf8");
+  const s0 = ausc.indexOf("const SOUNDS = [");
+  const seg = ausc.slice(s0, ausc.indexOf("\n];", s0));
+  const nSounds = (seg.match(/\n\s+\{\n\s+id:/g) || []).length;
+  ok(row.counts.sounds === nSounds && nSounds > 0,
+    "شمارش صداهای سمع با نمای سمع یکی است (" + nSounds + ")");
+
+  // همهٔ ارجاع‌های تصویری دادهٔ آناتومی باید موجود باشند (رگرسیون نمای خلفی)
+  const anno = fs.readFileSync(path.join(dir, "js/data/annotation.js"), "utf8");
+  const assetRefs = [...new Set([...anno.matchAll(/assets\/[A-Za-z0-9_./-]+/g)].map(m => m[0]))];
+  ok(assetRefs.length >= 3 && assetRefs.every(r => fs.existsSync(path.join(dir, r))),
+    "همهٔ ارجاع‌های تصویری annotation.js روی دیسک هستند: " + assetRefs.join("، "));
+
+  const idx = fs.readFileSync(path.join(ROOT, "content/labs/index.html"), "utf8");
+  ok(/href="cardiac\/index\.html"/.test(idx), "کارت آزمایشگاه قلب در فهرست آزمایشگاه‌ها هست");
+  ok(/href="\.\.\/labs\/cardiac\/index\.html"/.test(idx), "نوار ناوبری بخش به آزمایشگاه قلب پیوند می‌دهد");
+  const portal = fs.readFileSync(path.join(ROOT, "content/index.html"), "utf8");
+  ok(/آزمایشگاه تعاملی<\/h2>/.test(portal) && /labs\/cardiac\/index\.html/.test(portal),
+    "نوار «آزمایشگاه تعاملی» در صفحهٔ خانه به آزمایشگاه قلب پیوند می‌دهد");
+
+  // بایت‌به‌بایت بودن با زیپ منبع (اگر زیپ در دسترس باشد)
+  const zip = path.join(ROOT, "CardioLab-Studio-Offline.zip");
+  if (fs.existsSync(zip)) {
+    const { execFileSync } = require("child_process");
+    const py = `import zipfile,sys,pathlib
+z=zipfile.ZipFile(sys.argv[1]); pre='cardio-lab/'
+bad=0
+for i in z.infolist():
+    if not i.filename.startswith(pre) or i.filename.endswith('/'): continue
+    d=pathlib.Path(sys.argv[2])/i.filename[len(pre):]
+    if not d.exists() or d.stat().st_size!=i.file_size: bad+=1
+print(bad)`;
+    const bad = parseInt(execFileSync("python3", ["-c", py, zip, dir]).toString().trim(), 10);
+    ok(bad === 0, "همهٔ فایل‌ها با زیپ منبع هم‌اندازه‌اند (ناهمسان: " + bad + ")");
+  }
+}
+
 (async () => {
   await testFullReaderUnchanged();
   await testInfectious();
@@ -769,6 +885,7 @@ print(bad)`;
   await testNeuroQbank();
   testPulmoLab();
   testNeuroLab();
+  await testCardioLab();
   await testExamBank();
   console.log("\n" + (failures ? "✗ " + failures + " مورد ناموفق" : "✓ همهٔ راستی‌آزمایی‌ها پاس شدند"));
   process.exit(failures ? 1 : 0);

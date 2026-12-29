@@ -1,0 +1,191 @@
+/* ============================================================
+   Cardiac Observatory — Design Token System
+   «آزمایشگاه موقت قلب» — طراحی بالینی-ذرّه‌ای، سطح افسانه‌ای
+   Beyond NeuroLab's Deep Neural Observatory: deeper ambient field,
+   layered glassmorphism, cardiac-signature glow, tabular clinical numerics.
+   ============================================================ */
+
+/* ---- Typography: Vazirmatn fallback to system if unavailable ---- */
+:root {
+  /* ---- Core surfaces: deeper than NeuroLab (#050811) ---- */
+  --bg-void: #02060e;        /* deepest — ambient void */
+  --bg-0: #040912;           /* app canvas */
+  --bg-1: #081019;           /* surface level 1 */
+  --bg-2: #0c1623;           /* surface level 2 */
+  --bg-3: #111d2e;           /* surface level 3 */
+  --bg-4: #182640;           /* raised surface */
+
+  /* ---- Glass: layered translucency ---- */
+  --glass: rgba(10, 20, 34, 0.72);
+  --glass-strong: rgba(6, 13, 24, 0.92);
+  --glass-soft: rgba(14, 26, 44, 0.55);
+  --glass-blur: blur(20px) saturate(140%);
+
+  /* ---- Hairline borders ---- */
+  --line: rgba(120, 160, 220, 0.10);
+  --line-2: rgba(120, 160, 220, 0.18);
+  --line-3: rgba(120, 160, 220, 0.28);
+  --line-glow: rgba(45, 220, 195, 0.30);
+
+  /* ---- Ink hierarchy ---- */
+  --ink: #f2f7ff;
+  --ink-1: #d8e4f6;
+  --ink-2: #9fb3d0;
+  --ink-3: #6b809e;
+  --ink-4: #48586f;
+
+  /* ---- Cardiac signature accents ---- */
+  --teal: #2fe0c2;           /* primary — cardiac rhythm */
+  --teal-bright: #5cf5d8;
+  --teal-dim: rgba(47, 224, 194, 0.14);
+  --teal-glow: rgba(47, 224, 194, 0.35);
+
+  --crimson: #ff4d6d;        /* oxygenated / arterial / STEMI alert */
+  --crimson-bright: #ff7a96;
+  --crimson-dim: rgba(255, 77, 109, 0.16);
+  --crimson-glow: rgba(255, 77, 109, 0.32);
+
+  --azure: #4aa8ff;          /* deoxygenated / venous / informational */
+  --azure-bright: #7cc2ff;
+  --azure-dim: rgba(74, 168, 255, 0.14);
+
+  --violet: #a78bfa;         /* conduction / neural / special */
+  --violet-bright: #c4b5fd;
+  --violet-dim: rgba(167, 139, 250, 0.14);
+
+  --amber: #ffb347;          /* warning / caution */
+  --amber-dim: rgba(255, 179, 71, 0.14);
+
+  --emerald: #4ade80;        /* correct / safe */
+  --emerald-dim: rgba(74, 222, 128, 0.14);
+
+  /* ---- Signature gradients ---- */
+  --grad-teal: linear-gradient(135deg, #2fe0c2 0%, #4aa8ff 100%);
+  --grad-crimson: linear-gradient(135deg, #ff4d6d 0%, #a78bfa 100%);
+  --grad-amber: linear-gradient(135deg, #ffb347 0%, #ff4d6d 100%);
+  --grad-glass: linear-gradient(160deg, rgba(18, 30, 50, 0.85), rgba(8, 16, 28, 0.92));
+
+  /* ---- Glow shadows ---- */
+  --glow-teal: 0 0 32px rgba(47, 224, 194, 0.22), 0 0 60px rgba(47, 224, 194, 0.08);
+  --glow-crimson: 0 0 32px rgba(255, 77, 109, 0.25), 0 0 60px rgba(255, 77, 109, 0.10);
+  --glow-violet: 0 0 32px rgba(167, 139, 250, 0.22), 0 0 60px rgba(167, 139, 250, 0.08);
+  --shadow-card: 0 20px 60px -28px rgba(0, 0, 0, 0.85), 0 8px 24px -16px rgba(0, 0, 0, 0.6);
+  --shadow-pop: 0 40px 100px -40px rgba(0, 0, 0, 0.95), 0 16px 40px -24px rgba(0, 0, 0, 0.7);
+
+  /* ---- Radii ---- */
+  --r-xs: 6px;
+  --r-sm: 10px;
+  --r-md: 14px;
+  --r-lg: 20px;
+  --r-xl: 28px;
+  --r-pill: 999px;
+
+  /* ---- Layout metrics ---- */
+  --topbar-h: 60px;
+  --sidebar-w: 244px;
+  --maxw: 1600px;
+
+  /* ---- Typography ---- */
+  --font-sans: 'Vazirmatn', 'IRANSansX', 'Segoe UI', Tahoma, system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace;
+
+  /* ---- Motion ---- */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-fast: 150ms;
+  --t-med: 280ms;
+  --t-slow: 520ms;
+}
+
+/* ---- Simulation mode: amber-crimson cockpit signal ---- */
+body[data-mode="sim"] {
+  --teal: #ffb347;
+  --teal-bright: #fcd34d;
+  --teal-dim: rgba(255, 179, 71, 0.16);
+  --teal-glow: rgba(255, 179, 71, 0.32);
+  --line-glow: rgba(255, 179, 71, 0.30);
+}
+
+/* ---- Global reset ---- */
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body {
+  margin: 0; padding: 0;
+  height: 100%;
+  background: var(--bg-0);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* ---- Ambient cardiac field: layered radial gradients + animated pulse ---- */
+body {
+  background-image:
+    radial-gradient(900px 600px at 12% -8%, rgba(47, 224, 194, 0.10), transparent 62%),
+    radial-gradient(800px 550px at 92% 4%, rgba(255, 77, 109, 0.07), transparent 60%),
+    radial-gradient(700px 500px at 75% 95%, rgba(167, 139, 250, 0.08), transparent 58%),
+    linear-gradient(180deg, var(--bg-void) 0%, var(--bg-0) 100%);
+  background-attachment: fixed;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(47, 224, 194, 0.03), transparent 40%);
+  animation: cardiacPulse 4.2s var(--ease) infinite;
+}
+
+@keyframes cardiacPulse {
+  0%, 100% { opacity: 0.4; transform: scale(1); }
+  30% { opacity: 0.9; transform: scale(1.08); }
+  60% { opacity: 0.5; transform: scale(0.97); }
+}
+
+/* ---- Tabular clinical numerics ---- */
+.mono, .num, code, kbd, [data-num] {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* ---- Focus ---- */
+:focus-visible {
+  outline: 2px solid var(--teal);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* ---- Scrollbars ---- */
+::-webkit-scrollbar { width: 8px; height: 8px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+  background: rgba(120, 160, 220, 0.18);
+  border-radius: 99px;
+  border: 2px solid transparent;
+  background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover { background: rgba(120, 160, 220, 0.35); background-clip: padding-box; }
+
+/* ---- Selection ---- */
+::selection { background: var(--teal-dim); color: var(--teal-bright); }
+
+/* ---- Reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  body::before { animation: none; }
+}
