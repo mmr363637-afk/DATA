@@ -137,7 +137,11 @@ function initDrawer() {
   }
   if (!backdropEl) {
     backdropEl = h('div.drawer-backdrop', { onclick: () => setDrawer(false) });
-    document.body.appendChild(backdropEl);
+    /* داخل .app و پیش از سایدبار: .app stacking context با z-index=1 دارد و
+       backdrop در body (z=310) روی کل app از جمله سایدبار می‌نشست */
+    const appEl = document.querySelector('.app');
+    if (appEl && sidebarEl) appEl.insertBefore(backdropEl, sidebarEl);
+    else document.body.appendChild(backdropEl);
   }
   if (navEl) navEl.addEventListener('click', (e) => { if (e.target.closest('a')) setDrawer(false); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setDrawer(false); });
@@ -160,7 +164,7 @@ function paintWayfinding(station) {
   // language toggle
   const cur = getLang();
   const other = cur === 'fa' ? 'en' : 'fa';
-  actionsEl.append(h('button.btn.sm.ghost', {
+  actionsEl.append(h('button.btn.sm.ghost.lang-btn', {
     title: 'تغییر زبان',
     onclick: () => { setLang(other); buildNav(); route(true); },
   }, LANGS[other] + ' 🌐'));
