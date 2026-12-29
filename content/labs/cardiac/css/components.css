@@ -762,3 +762,203 @@
   0%, 100% { opacity: 0.8; }
   50% { opacity: 1; }
 }
+
+/* ============================================================
+   Cinematic pass — زبان بصری NeuroLab روی هویت قلبی:
+   پنل شیشه‌ای با حاشیهٔ گرادیانی، درخشش، برق روی دکمه‌ها،
+   نوار ECG متحرک در هیرو، جدول سینمایی و کامپوننت‌های جامانده
+   از app.css قدیمی (modal-back / field / heart-stage / legend).
+   ============================================================ */
+
+/* پنل‌ها: حاشیهٔ گرادیانی + سایهٔ شیشه‌ای */
+.panel {
+  background:
+    linear-gradient(165deg, rgba(20, 34, 58, 0.88), rgba(8, 16, 28, 0.94)) padding-box,
+    var(--grad-border-glass) border-box;
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-glass);
+}
+.card, .pattern-card, .case-card, .ob-card {
+  background:
+    linear-gradient(165deg, rgba(20, 34, 58, 0.88), rgba(8, 16, 28, 0.94)) padding-box,
+    var(--grad-border-glass) border-box;
+  border: 1px solid transparent;
+}
+.card:hover, .pattern-card:hover, .case-card:hover {
+  transform: translateY(-3px) scale(1.012);
+}
+
+/* اعداد بزرگ: گرادیان متنی + هاله */
+.stat .v {
+  background: linear-gradient(135deg, var(--teal-bright), var(--azure-bright));
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 20px var(--teal-glow));
+}
+
+/* دکمهٔ اصلی: برق عبوری هنگام هاور + فشردگی هنگام لمس */
+.btn { -webkit-tap-highlight-color: transparent; }
+.btn.primary, .btn.danger { position: relative; overflow: hidden; }
+.btn:active:not(:disabled) { transform: scale(0.97); }
+.btn.primary {
+  background: linear-gradient(135deg, var(--teal) 0%, var(--azure) 100%);
+  box-shadow: 0 8px 28px -8px var(--teal-glow), 0 0 22px -6px var(--teal-glow);
+}
+.btn.primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.38) 50%, transparent 68%);
+  transform: translateX(-130%);
+  transition: transform 0.65s var(--ease);
+  pointer-events: none;
+}
+.btn.primary:hover:not(:disabled)::after { transform: translateX(130%); }
+.btn.danger::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 32%, rgba(255, 255, 255, 0.30) 50%, transparent 68%);
+  transform: translateX(-130%);
+  transition: transform 0.65s var(--ease);
+  pointer-events: none;
+}
+.btn.danger:hover:not(:disabled)::after { transform: translateX(130%); }
+
+/* چیپ‌ها: هایلایت داخلی شیشه‌ای */
+.chip { box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.07), 0 2px 10px -6px rgba(0, 0, 0, 0.6); }
+
+/* ورودی‌ها: حلقهٔ فوکوس درخشان‌تر */
+.input:focus, .select:focus {
+  box-shadow: 0 0 0 3px var(--teal-dim), 0 0 26px -6px var(--teal-glow);
+}
+input[type="range"], input[type="checkbox"], input[type="radio"] { accent-color: var(--teal); }
+
+/* کاغذ ECG: هالهٔ داخلی/بیرونی ملایم */
+.ecg-paper, .paper {
+  box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.4), 0 0 46px -20px var(--teal-glow);
+}
+
+/* هیرو: تیتر گرادیانی قوی‌تر + نوار ECG متحرک پایین هیرو */
+.hero-txt h1 { background: var(--grad-hero-text); -webkit-background-clip: text; background-clip: text; }
+.hero::after {
+  content: "";
+  position: absolute;
+  inset-inline: 0;
+  bottom: -8px;
+  height: 36px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='36' viewBox='0 0 240 36'%3E%3Cpolyline points='0,20 34,20 44,7 56,31 66,20 112,20 122,7 134,31 144,20 192,20 202,7 214,31 224,20 240,20' fill='none' stroke='%232fe0c2' stroke-width='2' stroke-linejoin='round' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x left center / 240px 36px;
+  opacity: 0.45;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent);
+  animation: coEcgScroll 3.4s linear infinite;
+}
+@keyframes coEcgScroll { to { background-position-x: -240px; } }
+.hero-art img, .hero-heart-img { animation: coFloat 7s ease-in-out infinite; }
+.hero-art:hover img, .hero-heart-img:hover { animation-play-state: paused; }
+@keyframes coFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}
+
+/* نقشهٔ استودیو: آیکن‌های رنگی چرخه‌ای + واکنش هاور */
+.station-node .station-ico { transition: transform var(--t-fast) var(--ease), background var(--t-fast) var(--ease); }
+.station-node:hover .station-ico { transform: scale(1.14) rotate(-4deg); }
+.studio-flow .station-step:nth-child(4n+2) .station-ico { background: var(--azure-dim); border-color: rgba(74, 168, 255, 0.4); }
+.studio-flow .station-step:nth-child(4n+3) .station-ico { background: var(--violet-dim); border-color: rgba(167, 139, 250, 0.4); }
+.studio-flow .station-step:nth-child(4n) .station-ico { background: var(--crimson-dim); border-color: rgba(255, 77, 109, 0.4); }
+
+/* کنترل‌های سگمنت و تب‌ها: گرادیان ملایم حالت فعال */
+.segmented button.on {
+  background: linear-gradient(135deg, var(--teal-dim), var(--azure-dim));
+  color: var(--teal-bright);
+  box-shadow: inset 0 0 0 1px rgba(47, 224, 194, 0.18), 0 0 16px -8px var(--teal-glow);
+}
+.tabs button.on {
+  background: linear-gradient(135deg, var(--teal-dim), var(--azure-dim));
+  box-shadow: 0 4px 18px -8px var(--teal-glow);
+}
+
+/* جدول‌ها: سینمایی و خوانا (در موبایل در layout اسکرول می‌خورد) */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  font-size: 13px;
+}
+th, td {
+  padding: 9px 12px;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+  vertical-align: middle;
+}
+th {
+  background: linear-gradient(180deg, rgba(47, 224, 194, 0.14), rgba(74, 168, 255, 0.07));
+  color: var(--ink-1);
+  font-weight: 800;
+  font-size: 12px;
+  white-space: nowrap;
+}
+tbody tr { transition: background var(--t-fast) var(--ease); }
+tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.018); }
+tbody tr:hover { background: rgba(47, 224, 194, 0.06); }
+
+/* ---- کامپوننت‌های جامانده از app.css قدیمی (با توکن‌های فعلی) ---- */
+.modal-back {
+  position: fixed;
+  inset: 0;
+  background: rgba(2, 6, 14, 0.78);
+  backdrop-filter: blur(10px) saturate(140%);
+  -webkit-backdrop-filter: blur(10px) saturate(140%);
+  z-index: 9600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  animation: coViewIn 0.25s var(--ease-out) both;
+}
+.modal-back .modal {
+  max-height: calc(100dvh - 36px);
+  overflow-y: auto;
+}
+label.field { display: block; margin-bottom: 13px; }
+label.field > .lbl {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--ink-2);
+  margin-bottom: 6px;
+}
+label.field .val {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--teal-bright);
+  direction: ltr;
+}
+.heart-stage { position: relative; width: 100%; }
+.heart-stage svg { width: 100%; height: auto; display: block; }
+.heart-stage svg [data-part] { cursor: pointer; transition: filter 0.18s, opacity 0.18s; }
+.heart-stage svg [data-part]:hover { filter: brightness(1.18) drop-shadow(0 0 10px rgba(47, 224, 194, 0.55)); }
+.heart-stage svg .hl { filter: brightness(1.35) drop-shadow(0 0 14px rgba(47, 224, 194, 0.9)); }
+.heart-stage svg .dimmed { opacity: 0.22; }
+.heart-stage .bodymap .elec { cursor: grab; }
+.legend {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--ink-2);
+}
+.legend i {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 3px;
+  margin-inline-end: 6px;
+  box-shadow: 0 0 10px -2px rgba(0, 0, 0, 0.55);
+}
