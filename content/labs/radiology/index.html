@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#06b6d4">
+  <meta name="description" content="آزمایشگاه جامع رادیولوژی پزشکی (RadioLab Studio) — آناتومی رادیولوژیک، مدالیتی‌ها، کارگاه تعاملی X-Ray، CT چندسطحی، MRI چندسکانسی، شبیه‌ساز و بانک ۱۰۰۰ کیس واقعی">
+  <title>آزمایشگاه جامع رادیولوژی پزشکی | RadioLab Studio</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/tokens.css?v=3.2">
+  <link rel="stylesheet" href="css/layout.css?v=3.2">
+  <link rel="stylesheet" href="css/components.css?v=3.2">
+  <link rel="stylesheet" href="css/morph.css?v=3.2">
+</head>
+<body data-mode="learning">
+  <div class="app-shell">
+    <!-- Topbar Cockpit -->
+    <header class="topbar" role="banner">
+      <div class="topbar-brand">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="باز کردن منوی آزمایشگاه" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+            <rect x="3.5" y="3.5" width="17" height="17" rx="4" stroke="#06b6d4" stroke-width="1.8"/>
+            <circle cx="12" cy="12" r="4.5" stroke="#34d399" stroke-width="1.7"/>
+            <path d="M12 5v14M5 12h14" stroke="#38bdf8" stroke-width="1.2" stroke-dasharray="2 2"/>
+          </svg>
+        </div>
+        <div class="brand-title">
+          <strong>RadioLab Studio</strong>
+          <span>آزمایشگاه جامع رادیولوژی پزشکی</span>
+        </div>
+      </div>
+
+      <button class="topbar-search" id="globalSearchTrigger" type="button" aria-label="جستجوی یکپارچه در کل آزمایشگاه">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span class="search-placeholder">جستجوی ساختار آناتومیک، مدالیتی، علامت رادیولوژیک یا کیس...</span>
+        <kbd>Ctrl K</kbd>
+      </button>
+
+      <div class="topbar-controls">
+        <div class="mode-switch" role="group" aria-label="انتخاب حالت آموزش یا آزمون">
+          <button class="mode-btn active" type="button" data-mode-val="learning" title="نمایش برچسب‌های آناتومی و راهنماها">آموزش</button>
+          <button class="mode-btn" type="button" data-mode-val="exam" title="مخفی‌سازی برچسب‌ها برای خودارزیابی OSCE">آزمون OSCE</button>
+        </div>
+        <div class="stat-pill hide-sm" id="topbarProgressPill" title="پیشرفت در بانک کیس‌ها">
+          <span class="dot"></span><span class="mono">0/1000</span>
+        </div>
+        <button class="icon-btn" id="openAttribBtn" type="button" title="منابع علمی و اعتبار تصاویر">📜</button>
+        <button class="icon-btn" id="themeToggleBtn" type="button" title="تغییر تم تاریک / روشن">☀️</button>
+      </div>
+    </header>
+
+    <div class="workspace-body">
+      <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+      <aside class="sidebar" id="sidebarNav" aria-label="ناوبری آزمایشگاه رادیولوژی">
+        <div class="nav-section-label">بخش‌های اصلی</div>
+        <button class="nav-item active" type="button" data-route="home">
+          <span class="nav-icon">🏠</span><span>نمای کلی</span>
+        </button>
+        <button class="nav-item" type="button" data-route="anatomy">
+          <span class="nav-icon">🧭</span><span>A. آناتومی رادیولوژی</span><span class="nav-badge">8</span>
+        </button>
+        <button class="nav-item" type="button" data-route="modalities">
+          <span class="nav-icon">⚛️</span><span>B. مدالیتی‌ها</span><span class="nav-badge">5</span>
+        </button>
+
+        <div class="nav-section-label">کارگاه‌های تعاملی PACS</div>
+        <button class="nav-item" type="button" data-route="xray">
+          <span class="nav-icon">🩻</span><span>C. کارگاه X-Ray</span>
+        </button>
+        <button class="nav-item" type="button" data-route="ct">
+          <span class="nav-icon">🖥️</span><span>D. کارگاه CT اسکن</span><span class="nav-badge">105</span>
+        </button>
+        <button class="nav-item" type="button" data-route="mri">
+          <span class="nav-icon">🧲</span><span>E. کارگاه MRI</span>
+        </button>
+        <button class="nav-item" type="button" data-route="simulator">
+          <span class="nav-icon">🎛️</span><span>F. شبیه‌ساز</span>
+        </button>
+        <button class="nav-item" type="button" data-route="ultrasound">
+          <span class="nav-icon">📡</span><span>I. سونوگرافی 2D</span><span class="nav-badge" id="navUsBadge">346</span>
+        </button>
+
+        <div class="nav-section-label">ارزیابی و کیس‌های بالینی</div>
+        <button class="nav-item" type="button" data-route="cases">
+          <span class="nav-icon">📋</span><span>G. بانک کیس‌ها</span><span class="nav-badge" id="navCasesBadge">1000</span>
+        </button>
+        <button class="nav-item" type="button" data-route="survival">
+          <span class="nav-icon">📚</span><span>H. آکادمی و درس‌نامه‌ها</span><span class="nav-badge">31</span>
+        </button>
+
+        <div class="sidebar-footer">
+          <div style="font-size:11px;color:var(--text-2);line-height:1.5">
+            تمام تصاویر بالینی از آرشیوهای آزاد معتبر پزشکی گردآوری و راستی‌آزمایی شده‌اند.
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-content" id="mainContent" role="main">
+        <div class="card"><p>در حال بارگذاری ایستگاه کاری PACS و بانک ۱۰۰۰ کیس رادیولوژی...</p></div>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav class="bottom-nav" aria-label="ناوبری سریع موبایل">
+      <button type="button" class="bottom-nav-btn active" data-route="home"><span class="ico">🏠</span><span>خانه</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="anatomy"><span class="ico">🧭</span><span>آناتومی</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="modalities"><span class="ico">⚛️</span><span>مدالیتی</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="xray"><span class="ico">🩻</span><span>X-Ray</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="ct"><span class="ico">🖥️</span><span>CT</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="mri"><span class="ico">🧲</span><span>MRI</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="simulator"><span class="ico">🎛️</span><span>شبیه‌ساز</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="cases"><span class="ico">📋</span><span>کیس‌ها</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="survival"><span class="ico">📚</span><span>درس‌نامه</span></button>
+      <button type="button" class="bottom-nav-btn" data-route="ultrasound"><span class="ico">📡</span><span>سونو 2D</span></button>
+    </nav>
+  </div>
+
+  <!-- Global Search Modal -->
+  <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-label="جستجوی یکپارچه">
+    <div class="modal-card">
+      <div class="modal-head">
+        <input type="search" id="globalSearchInput" placeholder="جستجو در ساختارهای آناتومی و ۱۰۰۰ کیس بالینی..." style="flex:1;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--bg-2)" />
+        <button type="button" class="btn sm" id="closeSearchModal">بستن</button>
+      </div>
+      <div class="modal-body" id="globalSearchResults" style="display:flex;flex-direction:column;gap:4px"></div>
+    </div>
+  </div>
+
+  <!-- Attribution Modal -->
+  <div class="modal-backdrop" id="attribModal" role="dialog" aria-modal="true" aria-label="منابع علمی و اعتبار تصاویر">
+    <div class="modal-card">
+      <div class="modal-head">
+        <strong style="font-size:15px">📜 منابع علمی و اصالت تصاویر (ATTRIBUTION)</strong>
+        <button type="button" class="btn sm" id="closeAttribModal">بستن</button>
+      </div>
+      <div class="modal-body" id="attribModalBody"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js?v=3.2"></script>
+</body>
+</html>

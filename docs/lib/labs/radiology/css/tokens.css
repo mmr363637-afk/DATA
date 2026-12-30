@@ -1,0 +1,109 @@
+/* RadioLab Studio — PACS Observatory Design Tokens */
+
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Vazirmatn';
+  src: url('../../../assets/fonts/Vazirmatn-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --bg-0: #050914;
+  --bg-1: #091122;
+  --bg-2: #0f1930;
+  --bg-3: #172542;
+  --bg-glass: rgba(10, 18, 36, 0.86);
+  --bg-glass-strong: rgba(6, 11, 24, 0.96);
+
+  --border: rgba(148, 179, 224, 0.14);
+  --border-strong: rgba(148, 179, 224, 0.28);
+  --border-accent: rgba(6, 182, 212, 0.5);
+
+  --text-0: #f3f7ff;
+  --text-1: #c5d4ec;
+  --text-2: #8aa0c2;
+  --text-3: #5b7194;
+
+  --accent: #06b6d4;
+  --accent-soft: rgba(6, 182, 212, 0.14);
+  --accent-2: #10b981;
+  --accent-2-soft: rgba(16, 185, 129, 0.14);
+  --accent-3: #818cf8;
+  --accent-3-soft: rgba(129, 140, 248, 0.14);
+  --warn: #f59e0b;
+  --warn-soft: rgba(245, 158, 11, 0.14);
+  --danger: #f43f5e;
+  --danger-soft: rgba(244, 63, 94, 0.14);
+
+  --font-sans: 'Vazirmatn', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', 'Cascadia Mono', Consolas, monospace;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+
+  --shadow-card: 0 12px 34px -10px rgba(0, 0, 0, 0.55);
+  --shadow-glow: 0 0 28px rgba(6, 182, 212, 0.18);
+
+  --topbar-h: 60px;
+  --sidebar-w: 236px;
+  --bottom-nav-h: 62px;
+}
+
+[data-theme="light"] {
+  --bg-0: #f1f5fb;
+  --bg-1: #ffffff;
+  --bg-2: #e7eef8;
+  --bg-3: #dae4f3;
+  --bg-glass: rgba(255, 255, 255, 0.9);
+  --bg-glass-strong: rgba(255, 255, 255, 0.97);
+
+  --border: rgba(15, 35, 70, 0.11);
+  --border-strong: rgba(15, 35, 70, 0.22);
+  --border-accent: rgba(8, 145, 178, 0.45);
+
+  --text-0: #0c172c;
+  --text-1: #283a58;
+  --text-2: #526584;
+  --text-3: #788ba8;
+
+  --accent: #0891b2;
+  --accent-soft: rgba(8, 145, 178, 0.12);
+  --accent-2: #059669;
+  --accent-2-soft: rgba(5, 150, 105, 0.12);
+  --accent-3: #4f46e5;
+  --accent-3-soft: rgba(79, 70, 229, 0.12);
+
+  --shadow-card: 0 10px 26px -12px rgba(15, 35, 70, 0.18);
+  --shadow-glow: 0 0 24px rgba(8, 145, 178, 0.14);
+}

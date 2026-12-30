@@ -1,0 +1,77 @@
+{
+  "total": 1000,
+  "uniqueImages": 1000,
+  "cleanOsceCount": 951,
+  "bakedAnnotationCount": 0,
+  "shards": [
+    {
+      "file": "data/cases-1.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-2.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-3.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-4.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-5.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-6.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-7.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-8.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-9.json",
+      "count": 100
+    },
+    {
+      "file": "data/cases-10.json",
+      "count": 100
+    }
+  ],
+  "regions": {
+    "قفسه سینه": 178,
+    "مغز و اعصاب": 149,
+    "ستون فقرات": 69,
+    "اسکلتی-عضلانی": 141,
+    "شکم و لگن": 157,
+    "عروقی و قلب": 61,
+    "اطفال": 38,
+    "فلوروسکوپی": 48,
+    "پستان": 48,
+    "پزشکی هسته‌ای": 36,
+    "سونوگرافی و زنان": 40,
+    "سر و گردن و گوش‌حلق‌بینی": 35
+  },
+  "modalities": {
+    "X-Ray": 280,
+    "CT": 402,
+    "MRI": 123,
+    "Angiography": 6,
+    "Fluoroscopy": 53,
+    "Mammography": 17,
+    "Ultrasound": 86,
+    "Nuclear": 33
+  },
+  "difficulties": {
+    "آسان": 108,
+    "متوسط": 699,
+    "دشوار": 193
+  }
+}
