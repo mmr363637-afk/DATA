@@ -7,6 +7,7 @@
   labs/cardiac/**                  آزمایشگاه قلب و ECG (بستهٔ چندفایلی، بدون ویرایش)
   labs/pulmolab/**                 آزمایشگاه ریه (بستهٔ چندفایلی، بدون ویرایش)
   labs/neurolab/**                 آزمایشگاه نورولوژی (بستهٔ چندفایلی، بدون ویرایش)
+  labs/radiology/**                آزمایشگاه رادیولوژی (RadioLab Studio، پنج زیپ)
 
 دو شکل ابزار پشتیبانی می‌شود:
   • wrapper — یک فایل HTML خودبسنده که صفحهٔ معرفی و قاب ایزولهٔ آن را همین
@@ -16,7 +17,7 @@
     زیپِ ریشه بیرون می‌آید و کارت‌ها مستقیم به خودِ برنامه پیوند می‌خورند
     (بدون قاب، چون تمام‌صفحه و آفلاین است). منابع:
     CardioLab-Studio-Offline.zip و PulmoLab-Studio-Offline.zip و
-    NeuroLab-Studio-Offline.zip.
+    NeuroLab-Studio-Offline.zip و پنج زیپ RadioLab Studio.
 
 اجرا:
     python3 build/build_labs.py                        # ساخت/به‌روزرسانی
@@ -73,6 +74,24 @@ CARDIO_PREFIX = "cardio-lab/"
 CARDIO_DEST = OUT / "cardiac"
 CARDIO_MANIFEST = CARDIO_DEST / "manifest.webmanifest"
 
+# بستهٔ آفلاین RadioLab Studio v3.2: هستهٔ برنامه/داده/تصاویر در یک زیپ و
+# ۳۴۶ سینه‌لوپ سونوگرافی در چهار زیپ دیگر قرار دارند. همهٔ این پنج زیپ
+# دقیقاً زیرِ `labs/radiology/` می‌نشینند و باید با هم استخراج شوند.
+RADIO_ZIPS = [
+    ROOT / "01_RadioLab_Core_App_Data_and_Images.zip",
+    ROOT / "02_Ultrasound_Cine_Part1_of_4.zip",
+    ROOT / "03_Ultrasound_Cine_Part2_of_4.zip",
+    ROOT / "04_Ultrasound_Cine_Part3_of_4.zip",
+    ROOT / "05_Ultrasound_Cine_Part4_of_4.zip",
+]
+RADIO_PREFIX = "labs/radiology/"
+RADIO_DEST = OUT / "radiology"
+RADIO_MANIFEST = RADIO_DEST / "manifest.webmanifest"
+RADIO_BUNDLES = [
+    {"zip": path, "prefix": RADIO_PREFIX, "dest": RADIO_DEST}
+    for path in RADIO_ZIPS
+]
+
 # آیکون کارت هر ابزار (خطی، هم‌خانواده با بقیهٔ آیکن‌های کتابخانه)
 ART_BRAIN = ('<path d="M12 4.2a3 3 0 0 0-3 3 2.6 2.6 0 0 0-1.6 4.6A3 3 0 0 0 8 17.4a2.8 2.8 0 0 0 4 2.2"/>'
             '<path d="M12 4.2a3 3 0 0 1 3 3 2.6 2.6 0 0 1 1.6 4.6A3 3 0 0 1 16 17.4a2.8 2.8 0 0 1-4 2.2"/>'
@@ -87,6 +106,9 @@ ART_LUNGS = ('<path d="M12 3v8.6"/><path d="M12 10.4 9.9 12.4"/><path d="M12 10.
              '1.4 4.9 1.6.9 3.7.1 4.7-1.5.9-1.4 1.4-3.1 1.5-4.9"/>'
              '<path d="M12 8.4c.5-1.5 1.5-2.4 2.9-2.4 1.9 0 3 1.5 3.3 3.6.3 2 1 3.3 1.6 5 .7 2 .2 4-1.4 '
              '4.9-1.6.9-3.7.1-4.7-1.5-.9-1.4-1.4-3.1-1.5-4.9"/>')
+ART_RADIOLOGY = ('<rect x="4" y="4" width="16" height="16" rx="3"/>'
+                 '<circle cx="12" cy="12" r="3.6"/>'
+                 '<path d="M12 6v2M12 16v2M6 12h2M16 12h2"/>')
 
 # هر ابزار: `kind` شکل آن است (wrapper/pwa)، `entry` نشانی خودِ برنامه،
 # `cardHref` نشانی‌ای که کارت فهرست به آن پیوند می‌خورد، و `portal*` متن‌هایی
@@ -144,6 +166,8 @@ LABS = [
         "key": "pulmolab",
         "kind": "pwa",
         "src": PULMO_ZIP,
+        # RadioLab برای ارجاع مشترک، شناسنامهٔ داده را هم می‌خواهد.
+        "keep": ["data/ATTRIBUTION.json"],
         "name": "آزمایشگاه تعاملی ریه",
         "nameEn": "PulmoLab Studio",
         "h": 197, "c": 74, "a": 172,
@@ -185,6 +209,7 @@ LABS = [
         "key": "neurolab",
         "kind": "pwa",
         "src": NEURO_ZIP,
+        "keep": ["data/ATTRIBUTION.json"],
         "prefix": NEURO_PREFIX,
         "dest": NEURO_DEST,
         "manifestPath": NEURO_MANIFEST,
@@ -225,6 +250,47 @@ LABS = [
       تک‌تک تصاویر در فایل <b>media/neuroimaging/ATTRIBUTION.json</b> داخل خود بسته ثبت شده است.
       سایر بخش‌ها (EEG، لوکالیزاسیون، کیس‌ها و آزمون) شبیه‌سازی و تجسم آموزشی‌اند
       و جایگزین قضاوت بالینی یا داده بیمار واقعی نیستند.</span>
+  </div>
+</section>""",
+    },
+    {
+        "key": "radiology",
+        "kind": "pwa",
+        "src": RADIO_ZIPS[0],
+        "bundles": RADIO_BUNDLES,
+        "prefix": RADIO_PREFIX,
+        "dest": RADIO_DEST,
+        "manifestPath": RADIO_MANIFEST,
+        "keep": ["README_DEPLOY.txt"],
+        "sourceLabel": "RadioLab Studio v3.2 · ۵ ZIP",
+        "name": "آزمایشگاه جامع رادیولوژی",
+        "nameEn": "RadioLab Studio",
+        "h": 190, "c": 88, "a": 172,
+        "art": ART_RADIOLOGY,
+        "entry": "radiology/index.html",
+        "cardHref": "radiology/index.html",
+        "portalLabel": "RadioLab — آزمایشگاه رادیولوژی",
+        "portalBadge": "۷ بخش",
+        "portalStat": "۱۰۰۰ کیس · ۳۴۶ سینه‌لوپ",
+        "portalBlurb": "آزمایشگاه جامع RadioLab با ۱۰۰۰ کیس رادیولوژی، ۳۴۶ سینه‌لوپ سونوگرافی و کارگاه‌های PACS",
+        "blurb": "استودیوی دانشگاهی آموزش رادیولوژی و تصویربرداری پزشکی در هفت بخش یکپارچه: "
+                 "آناتومی رادیولوژی ۸ سیستم (۱۹ نما و ۱۱۴ ساختار) با لایه‌های تفکیکی، "
+                 "مدالیتی‌های تصویربرداری و راهنمای درخواست آزمون، کارگاه تعاملی X-Ray با "
+                 "محاسبه‌گر خودکار CTR، اسکرولر چندسطحی CT با ۱۰۵ برش واقعی، مقایسهٔ "
+                 "سکانس‌های MRI، شبیه‌ساز kVp/mAs/SID/Grid و منحنی‌های T1/T2، و بانک "
+                 "۱۰۰۰ کیس بالینی غیرتکراری در ۱۲ زیرتخصص با روش تشخیص و استدلال بالینی، "
+                 "همراه با ۳۴۶ سینه‌لوپ واقعی سونوگرافی.",
+        "tags": ["۷ بخش", "۱۰۰۰ کیس یکتا", "۱۲ زیرتخصص", "۱۰۵ اسلایس CT",
+                 "۸ سیستم آناتومی", "۳۴۶ سینه‌لوپ سونوگرافی", "MRI چندسکانسی",
+                 "شبیه‌ساز فیزیک", "آفلاین"],
+        "licenseNote": """<section class="wrap" style="padding-bottom:44px">
+  <div class="lb-hl" style="border-color:var(--b-200);background:var(--b-50)">
+    <b>یادداشت منابع و اصالت تصاویر</b>
+    <span>تمامی تصاویر و برش‌های بالینی این آزمایشگاه از منابع معتبر با مجوز باز
+      (Wikimedia Commons CC0/CC-BY/PD، بانک ارتوپدی و مجموعه تصاویر مشترک PulmoLab و NeuroLab)
+      با ثبت شناسنامه در فایل <b>data/ATTRIBUTION.json</b> گردآوری شده‌اند. شناسنامهٔ
+      کلیپ‌های سونوگرافی نیز در <b>data/ultrasound_cases.json</b> ثبت شده است. بخش
+      شبیه‌ساز فیزیک، تجسم آموزشی است و جایگزین قضاوت بالینی نمی‌شود.</span>
   </div>
 </section>""",
     },
@@ -335,6 +401,70 @@ def pulmo_status() -> dict:
     return bundle_status({"zip": PULMO_ZIP, "prefix": PULMO_PREFIX, "dest": PULMO_DEST})
 
 
+def lab_bundles(lab: dict) -> list[dict]:
+    """همهٔ زیپ‌های یک ابزار؛ RadioLab پنج زیپ و بقیه فقط یک زیپ دارند."""
+    if lab.get("bundles"):
+        return lab["bundles"]
+    return [{
+        "zip": lab["src"],
+        "prefix": lab.get("prefix", PULMO_PREFIX),
+        "dest": lab.get("dest", PULMO_DEST),
+    }]
+
+
+def lab_status(lab: dict) -> dict:
+    """وضعیت روی دیسک برای یک یا چند زیپ، بدون نوشتن فایل."""
+    bundles = lab_bundles(lab)
+    if len(bundles) == 1:
+        status = bundle_status(bundles[0])
+        keep = set(lab.get("keep", []))
+        if keep:
+            status["extra"] = [name for name in status["extra"] if name not in keep]
+        return status
+
+    # چند زیپ می‌توانند زیر یک پوشه باشند. برخلاف فراخوانی مستقل
+    # bundle_status، فایل‌های زیپ دیگر را «اضافی» حساب نمی‌کنیم.
+    expected: set[Path] = set()
+    roots: list[Path] = []
+    missing, differing, duplicates = [], [], []
+    total_bytes = 0
+    for bundle in bundles:
+        zip_path, prefix, dest_root = bundle["zip"], bundle["prefix"], bundle["dest"]
+        if dest_root not in roots:
+            roots.append(dest_root)
+        if not zip_path.exists():
+            return {"zip": False, "files": 0, "bytes": 0,
+                    "missing": [zip_path.name], "differing": [], "extra": [],
+                    "duplicates": []}
+        for info in bundle_entries(bundle):
+            rel = info.filename[len(prefix):]
+            dest = dest_root / rel
+            if dest in expected:
+                duplicates.append(f"{zip_path.name}:{rel}")
+            expected.add(dest)
+            total_bytes += info.file_size
+            if not dest.exists():
+                missing.append(f"{zip_path.name}:{rel}")
+            elif (dest.stat().st_size != info.file_size
+                  or zlib.crc32(dest.read_bytes()) != info.CRC):
+                differing.append(f"{zip_path.name}:{rel}")
+
+    extra: list[str] = []
+    for root in roots:
+        root_expected = {p for p in expected if p == root or root in p.parents}
+        if root.is_dir():
+            extra.extend(
+                str(f.relative_to(root)) for f in root.rglob("*")
+                if f.is_file() and f not in root_expected
+            )
+    keep = set(lab.get("keep", []))
+    if keep:
+        extra = [name for name in extra if name not in keep]
+    return {"zip": True, "files": len(expected), "bytes": total_bytes,
+            "missing": missing, "differing": differing, "extra": sorted(extra),
+            "duplicates": duplicates}
+
+
 def bundle_counts(manifest_path: Path) -> dict:
     if not manifest_path.exists():
         return {}
@@ -384,6 +514,37 @@ def neurolab_counts(dest: Path) -> dict:
     }
     return counts
 
+
+def radiolab_counts(dest: Path) -> dict:
+    """آمار RadioLab را از داده‌های خود بسته می‌خواند، نه از متن کارت."""
+    d = dest / "data"
+
+    def load(name, default):
+        try:
+            return json.loads((d / name).read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            return default
+
+    cases = load("cases-index.json", {})
+    anatomy = load("anatomy.json", [])
+    studies = load("studies.json", {})
+    ultrasound = load("ultrasound_cases.json", {})
+    attribution = load("ATTRIBUTION.json", {})
+    courses = load("textbook_courses.json", [])
+    ct_stacks = studies.get("ctLab", {}).get("stacks", [])
+    ct_slices = sum(len(stack.get("slices") or []) for stack in ct_stacks)
+    case_list = cases.get("shards") or []
+    case_total = cases.get("total") or sum(shard.get("count", 0) for shard in case_list)
+    ultrasound_cases = ultrasound.get("cases") or []
+    return {
+        "cases": case_total,
+        "images": attribution.get("summary", {}).get("totalAvailableImages", 0),
+        "anatomySystems": len(anatomy),
+        "ctSlices": ct_slices,
+        "stations": 7,
+        "ultrasoundCases": ultrasound.get("totalCases") or len(ultrasound_cases),
+        "lessons": sum(len(course.get("chapters") or []) for course in courses),
+    }
 
 
 def _js_array_entries(text: str, export_name: str) -> int:
@@ -489,6 +650,7 @@ def shell(*, title: str, desc: str, h: int, c: int, a: int, body: str,
         (f"{upn}/labs/cardiac/index.html", "آزمایشگاه قلب", "cardiac"),
         (f"{upn}/labs/pulmolab/index.html", "آزمایشگاه ریه", "pulmolab"),
         (f"{upn}/labs/neurolab/index.html", "آزمایشگاه نورولوژی", "neurolab"),
+        (f"{upn}/labs/radiology/index.html", "آزمایشگاه رادیولوژی", "radiology"),
         (f"{upn}/sketches/index.html", "اسکچ‌نوت", "sk"),
         (f"{upn}/index.html", "درس‌نامه‌ها", "lib"),
     ]
@@ -810,12 +972,16 @@ def patch_portal(labs: list[dict]) -> bool:
     return False
 
 
+def source_label(lab: dict) -> str:
+    return lab.get("sourceLabel") or lab["src"].name
+
+
 def lab_line(lab: dict) -> str:
     """یک سطر گزارش برای هر ابزار."""
     if lab.get("kind", "wrapper") == "pwa":
         c = lab.get("counts") or {}
         parts = []
-        img = c.get('radiographs', c.get('studies', 0))
+        img = c.get('radiographs', c.get('studies', c.get('images', 0)))
         if img:
             parts.append(f"{fa(img)} تصویر")
         if c.get('patterns'):
@@ -827,9 +993,11 @@ def lab_line(lab: dict) -> str:
             parts.append(f"{fa(c['diseases'])} بیماری")
         if c.get('cases'):
             parts.append(f"{fa(c['cases'])} کیس")
+        if c.get('ultrasoundCases'):
+            parts.append(f"{fa(c['ultrasoundCases'])} سینه‌لوپ سونوگرافی")
         tail = (" · " + "، ".join(parts)) if parts else ""
         return (f"{lab['name']}: {fa(lab['files'])} فایل · "
-                f"{lab['bytes'] / 1048576:.1f} مگابایت از {lab['src'].name}{tail}")
+                f"{lab['bytes'] / 1048576:.1f} مگابایت از {source_label(lab)}{tail}")
     return (f"{lab['name']}: {lab['n']} سناریو · "
             f"{lab['dest'].stat().st_size / 1048576:.1f} مگابایت از {lab['src'].name}")
 
@@ -841,25 +1009,33 @@ def main() -> int:
     problems = []
     for lab in LABS:
         src = lab["src"]
-        if not src.exists():
-            problems.append(f"فایل منبع نیست: {src.name}")
-            continue
         kind = lab.get("kind", "wrapper")
+        source_paths = ([bundle["zip"] for bundle in lab_bundles(lab)]
+                        if kind == "pwa" else [src])
+        missing_sources = [path for path in source_paths if not path.exists()]
+        if missing_sources:
+            problems.append("فایل منبع نیست: " + "، ".join(path.name for path in missing_sources))
+            continue
 
         if kind == "pwa":
-            bundle = {"zip": lab["src"], "prefix": lab.get("prefix", PULMO_PREFIX),
-                      "dest": lab.get("dest", PULMO_DEST)}
+            bundles = lab_bundles(lab)
             if not check or refresh:
-                extract_bundle(bundle, refresh)
-            st = bundle_status(bundle)
+                for bundle in bundles:
+                    extract_bundle(bundle, refresh)
+            st = lab_status(lab)
             if st["missing"] or st["differing"]:
                 problems.append(f"{lab['key']}: {len(st['missing'])} فایل جاافتاده و "
-                                f"{len(st['differing'])} فایل ناهمسان با {src.name}")
+                                f"{len(st['differing'])} فایل ناهمسان با {source_label(lab)}")
+            if st.get("duplicates"):
+                problems.append(f"{lab['key']}: مسیر تکراری در زیپ‌های منبع: "
+                                + "، ".join(st["duplicates"][:4]))
             counts = bundle_counts(lab.get("manifestPath", PULMO_MANIFEST))
             if not counts and lab["key"] == "neurolab":
                 counts = neurolab_counts(lab.get("dest", NEURO_DEST))
             if not counts and lab["key"] == "cardiac":
                 counts = cardiolab_counts(lab.get("dest", CARDIO_DEST))
+            if not counts and lab["key"] == "radiology":
+                counts = radiolab_counts(lab.get("dest", RADIO_DEST))
             if not counts:
                 problems.append(f"{lab['key']}: manifest بسته خوانده نشد "
                                 f"({lab.get('manifestPath', PULMO_MANIFEST).relative_to(ROOT)})")
@@ -917,8 +1093,10 @@ def main() -> int:
             "key": l["key"], "name": l["name"], "nameEn": l["nameEn"],
             "type": "modular-pwa" if l.get("kind") == "pwa" else "self-contained-html",
             "theme": {"h": l["h"], "c": l["c"], "a": l["a"]},
-            "entry": l["cardHref"], "app": l["entry"], "source": l["src"].name,
+            "entry": l["cardHref"], "app": l["entry"], "source": source_label(l),
         }
+        if l.get("bundles"):
+            row["sources"] = [bundle["zip"].name for bundle in l["bundles"]]
         if l.get("kind") == "pwa":
             row.update({
                 "manifest": str(l.get("manifestPath", PULMO_MANIFEST).relative_to(OUT)),

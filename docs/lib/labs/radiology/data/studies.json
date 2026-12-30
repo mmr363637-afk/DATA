@@ -1,0 +1,854 @@
+{
+  "xrayLab": {
+    "categories": [
+      {
+        "key": "chest",
+        "label": "قفسه سینه (PA / AP / Lat)"
+      },
+      {
+        "key": "bone",
+        "label": "استخوان و ستون فقرات"
+      },
+      {
+        "key": "abdomen",
+        "label": "شکم و اورژانس‌های GI"
+      }
+    ],
+    "items": [
+      {
+        "id": "xr-chest-pa",
+        "cat": "chest",
+        "title": "قفسه سینه نرمال (PA ایستاده)",
+        "view": "PA Erect",
+        "src": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+        "compareSrc": "../pulmolab/media/cxr/cxr_normal_ap.jpg",
+        "compareLabel": "مقایسه PA با AP",
+        "findings": [
+          "نای در خط وسط؛ کارینا شفاف",
+          "CTR < 0.50 (استاندارد ارزیابی اندازه قلب)",
+          "زاویه‌های کوستوفرنیک تیز و شفاف",
+          "حباب گازی معده زیر همی‌دیافراگم چپ"
+        ],
+        "pearl": "نمای PA با فاصله ۱۸۰ سانتی‌متری (۶ فوت) و دم عمیق انجام می‌شود تا بزرگنمایی قلب حداقل باشد."
+      },
+      {
+        "id": "xr-chest-ap",
+        "cat": "chest",
+        "title": "قفسه سینه نرمال (AP پرتابل)",
+        "view": "AP Supine/Sitting",
+        "src": "../pulmolab/media/cxr/cxr_normal_ap.jpg",
+        "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+        "compareLabel": "مقایسه با PA",
+        "findings": [
+          "اسکاپولاها روی ریه قرار می‌گیرند",
+          "بزرگنمایی کاذب قلب (~۱۵–۲۰٪) به دلیل نزدیکی قلب به دتکتور",
+          "افزایش قطر مدیاستن فوقانی در وضعیت خوابیده"
+        ],
+        "pearl": "هرگز بر اساس CXR AP پرتابل به‌تنهایی تشخیص کاردیومگالی قطعی ندهید!"
+      },
+      {
+        "id": "xr-chest-lat",
+        "cat": "chest",
+        "title": "قفسه سینه نمای لترال نرمال",
+        "view": "Lateral",
+        "src": "../pulmolab/media/cxr/cxr_normal_lat.jpg",
+        "findings": [
+          "فضای رتروسترنال شفاف",
+          "شفافیت پیش‌رونده مهره‌های توراسیک رو به پایین (عدم وجود Spine Sign)",
+          "سینوس کوستوفرنیک خلفی تیز"
+        ],
+        "pearl": "کمترین حجم افیوژن پلورال (۵۰ سی‌سی) نخست در زاویه کوستوفرنیک خلفی در نمای لترال دیده می‌شود."
+      },
+      {
+        "id": "xr-ptx",
+        "cat": "chest",
+        "title": "پنوموتوراکس (خط پلورال و فقدان علائم عروقی)",
+        "view": "PA",
+        "src": "../pulmolab/media/cxr/cxr_pneumothorax.jpg",
+        "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+        "compareLabel": "مقایسه با نرمال",
+        "findings": [
+          "خط سفید ظریف پلورال احشایی (Visceral Pleural Line)",
+          "فقدان کامل خطوط برونکوواسکولار در محیط آن",
+          "افزایش شفافیت فضای پلورال محیطی"
+        ],
+        "pearl": "در پنوموتوراکس فشاری (Tension)، مدیاستن به سمت مقابل هل داده شده و همی‌دیافراگم صاف می‌شود — دکمپرشن فوری پیش از تکرار عکس!"
+      },
+      {
+        "id": "xr-effusion",
+        "cat": "chest",
+        "title": "افیوژن پلورال (علامت منیسک)",
+        "view": "PA",
+        "src": "../pulmolab/media/cxr/cxr_pleural_effusion.jpg",
+        "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+        "compareLabel": "مقایسه با نرمال",
+        "findings": [
+          "کدورت هموژن قاعده ریه با حاشیه فوقانی مقعر (Meniscus Sign)",
+          "محو شدن زاویه کوستوفرنیک و همی‌دیافراگم هم‌طرف"
+        ],
+        "pearl": "اگر تمام همی‌توراکس سفید شود، به جابه‌جایی نای دقت کنید: فشار به سمت مقابل = افیوژن عظیم؛ کشش به همان سمت = کلاپس کامل ریه!"
+      },
+      {
+        "id": "xr-colles",
+        "cat": "bone",
+        "title": "شکستگی کالیس (Colles Fracture)",
+        "view": "Wrist AP + Lat",
+        "src": "media/msk/msk_035_colles_fracture_of_radius.webp",
+        "findings": [
+          "شکستگی متافیز دیستال رادیوس با آنگولاسیون و جابه‌جایی خلفی (Dorsal)",
+          "نمای چنگال شام (Dinner-fork deformity) در نمای لترال"
+        ],
+        "pearl": "شایع‌ترین شکستگی ساعد در سالمندان استئوپروتیک پس از سقوط روی دست باز (FOOSH)."
+      },
+      {
+        "id": "xr-shoulder-disl",
+        "cat": "bone",
+        "title": "دررفتگی قدامی شانه (Anterior Dislocation)",
+        "view": "AP Shoulder",
+        "src": "media/msk/msk_041_dislocated_shoulder_x_ray_03.webp",
+        "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+        "compareLabel": "مقایسه با شانه نرمال",
+        "findings": [
+          "خروج سر هومروس از حفره گلنوئید به موقعیت ساب‌کوراکوئید",
+          "عدم هم‌پوشانی هلالی نرمال گلنوهومرال"
+        ],
+        "pearl": "بیش از ۹۵٪ دررفتگی‌های شانه قدامی هستند؛ همیشه برای آسیب Hill-Sachs و Bankart بررسی کنید."
+      },
+      {
+        "id": "xr-bamboo",
+        "cat": "bone",
+        "title": "ستون فقرات بامبویی (اسپوندیلیت آنکیلوزان)",
+        "view": "Lumbar AP",
+        "src": "media/spine/spine_023_bamboo_spine_ankylosing_spondylitis.webp",
+        "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+        "compareLabel": "مقایسه با کمر نرمال",
+        "findings": [
+          "سیندسموفیت‌های عمودی متقارن و ظریف متصل‌کننده مهره‌ها",
+          "کلسیفیکاسیون لیگامان بین‌خاری (Dagger Sign)",
+          "فیوژن مفاصل ساکروایلیاک"
+        ],
+        "pearl": "به دلیل خشکی شدید ستون فقرات، حتی ترومای خفیف می‌تواند شکستگی ناپایدار Chalk-stick ایجاد کند."
+      },
+      {
+        "id": "xr-pneumoperit",
+        "cat": "abdomen",
+        "title": "پنوموپریتوئن — هوای آزاد زیر دیافراگم",
+        "view": "CXR Erect + CT",
+        "src": "media/abdomen/abdomen_025_chest_x_ray_showing_presence_of_free_air_under_left_di.webp",
+        "findings": [
+          "هلال سیاه هوای آزاد زیر همی‌دیافراگم",
+          "تایید پرفوراسیون احشای توخالی (زخم معده/دئودنوم یا دیورتیکول)"
+        ],
+        "pearl": "حساس‌ترین نمای رادیوگرافیک برای هوای آزاد، CXR ایستاده یا نمای لترال دکوبیتوس چپ است (نه KUB خوابیده!)."
+      },
+      {
+        "id": "xr-sbo",
+        "cat": "abdomen",
+        "title": "انسداد روده باریک (SBO — سطوح هوا-مایع)",
+        "view": "Abdomen Erect",
+        "src": "media/abdomen/abdomen_026_upright_x_ray_demonstrating_small_bowel_obstruction.webp",
+        "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+        "compareLabel": "مقایسه با KUB نرمال",
+        "findings": [
+          "قوس‌های متسع مرکزی روده باریک (> ۳ سانتی‌متر)",
+          "چین‌های کامل Valvulae Conniventes از یک دیواره تا دیواره مقابل",
+          "سطوح متعدد هوا-مایع پله‌ای (Step-ladder Air-Fluid Levels)"
+        ],
+        "pearl": "قانون ۳–۶–۹: حداکثر قطر نرمال روده باریک ۳cm، کولون ۶cm و سکوم ۹cm است."
+      },
+      {
+        "id": "xr-volvulus",
+        "cat": "abdomen",
+        "title": "ولولوس سیگموئید (علامت دانه قهوه)",
+        "view": "Abdomen AP",
+        "src": "media/abdomen/abdomen_030_sigmoidvolvulus.webp",
+        "findings": [
+          "قوس بسیار متسع فاقد هاوسترا که از لگن به سمت ربع فوقانی راست صعود کرده",
+          "علامت کلاسیک دانه قهوه (Coffee Bean Sign) با خط مرکزی هم‌گرا"
+        ],
+        "pearl": "پیچ‌خوردگی سیگموئید دور مزانتر؛ خطر ایسکمی و گانگرن در صورت تاخیر در دکمپرشن اندوسکوپیک."
+      },
+      {
+        "id": "xr-rigler",
+        "cat": "abdomen",
+        "title": "علامت ریگلر (Double-Wall Sign در پنوموپریتوئن)",
+        "view": "Abdomen Supine",
+        "src": "media/abdomen/abdomen_047_double_wall_sign.webp",
+        "findings": [
+          "دیده شدن واضح هر دو سطح داخلی و خارجی دیواره روده"
+        ],
+        "pearl": "در رادیوگرافی خوابیده که هوا زیر دیافراگم نمی‌رود، علامت ریگلر کلید تشخیص پرفوراسیون است!"
+      }
+    ]
+  },
+  "ctLab": {
+    "stacks": [
+      {
+        "id": "ct_thorax_ax",
+        "title": "CT توراکس آکسیال (۲۸ اسلایس HRCT)",
+        "plane": "Axial Thorax",
+        "preset": "lung",
+        "slices": [
+          {
+            "src": "media/ct_thorax/slice_01.webp",
+            "label": "Axial Thorax · اسلایس 1/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_02.webp",
+            "label": "Axial Thorax · اسلایس 2/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_03.webp",
+            "label": "Axial Thorax · اسلایس 3/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_04.webp",
+            "label": "Axial Thorax · اسلایس 4/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_05.webp",
+            "label": "Axial Thorax · اسلایس 5/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_06.webp",
+            "label": "Axial Thorax · اسلایس 6/28 — اپکس ریه، ترقوه و عروق ساب‌کلاوین"
+          },
+          {
+            "src": "media/ct_thorax/slice_07.webp",
+            "label": "Axial Thorax · اسلایس 7/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_08.webp",
+            "label": "Axial Thorax · اسلایس 8/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_09.webp",
+            "label": "Axial Thorax · اسلایس 9/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_10.webp",
+            "label": "Axial Thorax · اسلایس 10/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_11.webp",
+            "label": "Axial Thorax · اسلایس 11/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_12.webp",
+            "label": "Axial Thorax · اسلایس 12/28 — قوس آئورت، پنجره آئورتوپولمونری و تراشه"
+          },
+          {
+            "src": "media/ct_thorax/slice_13.webp",
+            "label": "Axial Thorax · اسلایس 13/28 — کارینا، برونش‌های اصلی و ناف ریه‌ها"
+          },
+          {
+            "src": "media/ct_thorax/slice_14.webp",
+            "label": "Axial Thorax · اسلایس 14/28 — کارینا، برونش‌های اصلی و ناف ریه‌ها"
+          },
+          {
+            "src": "media/ct_thorax/slice_15.webp",
+            "label": "Axial Thorax · اسلایس 15/28 — کارینا، برونش‌های اصلی و ناف ریه‌ها"
+          },
+          {
+            "src": "media/ct_thorax/slice_16.webp",
+            "label": "Axial Thorax · اسلایس 16/28 — کارینا، برونش‌های اصلی و ناف ریه‌ها"
+          },
+          {
+            "src": "media/ct_thorax/slice_17.webp",
+            "label": "Axial Thorax · اسلایس 17/28 — کارینا، برونش‌های اصلی و ناف ریه‌ها"
+          },
+          {
+            "src": "media/ct_thorax/slice_18.webp",
+            "label": "Axial Thorax · اسلایس 18/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_19.webp",
+            "label": "Axial Thorax · اسلایس 19/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_20.webp",
+            "label": "Axial Thorax · اسلایس 20/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_21.webp",
+            "label": "Axial Thorax · اسلایس 21/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_22.webp",
+            "label": "Axial Thorax · اسلایس 22/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_23.webp",
+            "label": "Axial Thorax · اسلایس 23/28 — حفره‌های قلبی (LA, LV, RA, RV) و شریان‌های سگمنتال"
+          },
+          {
+            "src": "media/ct_thorax/slice_24.webp",
+            "label": "Axial Thorax · اسلایس 24/28 — قاعده ریه‌ها، همی‌دیافراگم‌ها و بخش فوقانی کبد/طحال"
+          },
+          {
+            "src": "media/ct_thorax/slice_25.webp",
+            "label": "Axial Thorax · اسلایس 25/28 — قاعده ریه‌ها، همی‌دیافراگم‌ها و بخش فوقانی کبد/طحال"
+          },
+          {
+            "src": "media/ct_thorax/slice_26.webp",
+            "label": "Axial Thorax · اسلایس 26/28 — قاعده ریه‌ها، همی‌دیافراگم‌ها و بخش فوقانی کبد/طحال"
+          },
+          {
+            "src": "media/ct_thorax/slice_27.webp",
+            "label": "Axial Thorax · اسلایس 27/28 — قاعده ریه‌ها، همی‌دیافراگم‌ها و بخش فوقانی کبد/طحال"
+          },
+          {
+            "src": "media/ct_thorax/slice_28.webp",
+            "label": "Axial Thorax · اسلایس 28/28 — قاعده ریه‌ها، همی‌دیافراگم‌ها و بخش فوقانی کبد/طحال"
+          }
+        ]
+      },
+      {
+        "id": "ct_abdomen_ax",
+        "title": "CT شکم و لگن آکسیال (۲۶ اسلایس)",
+        "plane": "Axial Abdomen",
+        "preset": "abdomen",
+        "slices": [
+          {
+            "src": "media/ct_abdomen_ax/slice_01.webp",
+            "label": "Axial Abdomen · اسلایس 1/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_02.webp",
+            "label": "Axial Abdomen · اسلایس 2/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_03.webp",
+            "label": "Axial Abdomen · اسلایس 3/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_04.webp",
+            "label": "Axial Abdomen · اسلایس 4/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_05.webp",
+            "label": "Axial Abdomen · اسلایس 5/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_06.webp",
+            "label": "Axial Abdomen · اسلایس 6/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_07.webp",
+            "label": "Axial Abdomen · اسلایس 7/26 — شکم فوقانی: کبد، طحال، فوندوس معده و قله آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_08.webp",
+            "label": "Axial Abdomen · اسلایس 8/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_09.webp",
+            "label": "Axial Abdomen · اسلایس 9/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_10.webp",
+            "label": "Axial Abdomen · اسلایس 10/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_11.webp",
+            "label": "Axial Abdomen · اسلایس 11/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_12.webp",
+            "label": "Axial Abdomen · اسلایس 12/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_13.webp",
+            "label": "Axial Abdomen · اسلایس 13/26 — سطح ناف کلیه‌ها، پانکراس، ورید پورتال و IVC"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_14.webp",
+            "label": "Axial Abdomen · اسلایس 14/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_15.webp",
+            "label": "Axial Abdomen · اسلایس 15/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_16.webp",
+            "label": "Axial Abdomen · اسلایس 16/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_17.webp",
+            "label": "Axial Abdomen · اسلایس 17/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_18.webp",
+            "label": "Axial Abdomen · اسلایس 18/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_19.webp",
+            "label": "Axial Abdomen · اسلایس 19/26 — شکم تحتانی: قوس‌های روده، حالب‌ها، عضلات پسواس و بیفورکاسیون آئورت"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_20.webp",
+            "label": "Axial Abdomen · اسلایس 20/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_21.webp",
+            "label": "Axial Abdomen · اسلایس 21/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_22.webp",
+            "label": "Axial Abdomen · اسلایس 22/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_23.webp",
+            "label": "Axial Abdomen · اسلایس 23/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_24.webp",
+            "label": "Axial Abdomen · اسلایس 24/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_25.webp",
+            "label": "Axial Abdomen · اسلایس 25/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          },
+          {
+            "src": "media/ct_abdomen_ax/slice_26.webp",
+            "label": "Axial Abdomen · اسلایس 26/26 — حفره لگن: مثانه، رکتوم، عروق ایلیاک و استخوان لگن"
+          }
+        ]
+      },
+      {
+        "id": "ct_abdomen_cor",
+        "title": "CT کرونال شکم و لگن (۱۷ اسلایس)",
+        "plane": "Coronal Abdomen",
+        "preset": "abdomen",
+        "slices": [
+          {
+            "src": "media/ct_abdomen_cor/slice_01.webp",
+            "label": "Coronal Abdomen · اسلایس 1/17 — صفحه قدامی: لوب چپ کبد، معده، کولون عرضی و مثانه"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_02.webp",
+            "label": "Coronal Abdomen · اسلایس 2/17 — صفحه قدامی: لوب چپ کبد، معده، کولون عرضی و مثانه"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_03.webp",
+            "label": "Coronal Abdomen · اسلایس 3/17 — صفحه قدامی: لوب چپ کبد، معده، کولون عرضی و مثانه"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_04.webp",
+            "label": "Coronal Abdomen · اسلایس 4/17 — صفحه قدامی: لوب چپ کبد، معده، کولون عرضی و مثانه"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_05.webp",
+            "label": "Coronal Abdomen · اسلایس 5/17 — صفحه قدامی: لوب چپ کبد، معده، کولون عرضی و مثانه"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_06.webp",
+            "label": "Coronal Abdomen · اسلایس 6/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_07.webp",
+            "label": "Coronal Abdomen · اسلایس 7/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_08.webp",
+            "label": "Coronal Abdomen · اسلایس 8/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_09.webp",
+            "label": "Coronal Abdomen · اسلایس 9/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_10.webp",
+            "label": "Coronal Abdomen · اسلایس 10/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_11.webp",
+            "label": "Coronal Abdomen · اسلایس 11/17 — صفحه میانی: ناف کبد، کلیه‌ها، پسواس، آئورت و ایلیاک"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_12.webp",
+            "label": "Coronal Abdomen · اسلایس 12/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_13.webp",
+            "label": "Coronal Abdomen · اسلایس 13/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_14.webp",
+            "label": "Coronal Abdomen · اسلایس 14/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_15.webp",
+            "label": "Coronal Abdomen · اسلایس 15/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_16.webp",
+            "label": "Coronal Abdomen · اسلایس 16/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          },
+          {
+            "src": "media/ct_abdomen_cor/slice_17.webp",
+            "label": "Coronal Abdomen · اسلایس 17/17 — صفحه خلفی: مهره‌های کمری، طحال خلفی و استخوان‌های ساکروم"
+          }
+        ]
+      },
+      {
+        "id": "ct_abdomen_sag",
+        "title": "CT ساژیتال شکم و لگن (۱۵ اسلایس)",
+        "plane": "Sagittal Abdomen",
+        "preset": "abdomen",
+        "slices": [
+          {
+            "src": "media/ct_abdomen_sag/slice_01.webp",
+            "label": "Sagittal Abdomen · اسلایس 1/15 — مقطع پاراساژیتال راست: کبد، کلیه راست و کیسه صفرا"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_02.webp",
+            "label": "Sagittal Abdomen · اسلایس 2/15 — مقطع پاراساژیتال راست: کبد، کلیه راست و کیسه صفرا"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_03.webp",
+            "label": "Sagittal Abdomen · اسلایس 3/15 — مقطع پاراساژیتال راست: کبد، کلیه راست و کیسه صفرا"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_04.webp",
+            "label": "Sagittal Abdomen · اسلایس 4/15 — مقطع پاراساژیتال راست: کبد، کلیه راست و کیسه صفرا"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_05.webp",
+            "label": "Sagittal Abdomen · اسلایس 5/15 — مقطع پاراساژیتال راست: کبد، کلیه راست و کیسه صفرا"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_06.webp",
+            "label": "Sagittal Abdomen · اسلایس 6/15 — خط وسط (Midline): استرنوم، آئورت، تنه سلیاک، SMA و ستون فقرات"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_07.webp",
+            "label": "Sagittal Abdomen · اسلایس 7/15 — خط وسط (Midline): استرنوم، آئورت، تنه سلیاک، SMA و ستون فقرات"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_08.webp",
+            "label": "Sagittal Abdomen · اسلایس 8/15 — خط وسط (Midline): استرنوم، آئورت، تنه سلیاک، SMA و ستون فقرات"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_09.webp",
+            "label": "Sagittal Abdomen · اسلایس 9/15 — خط وسط (Midline): استرنوم، آئورت، تنه سلیاک، SMA و ستون فقرات"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_10.webp",
+            "label": "Sagittal Abdomen · اسلایس 10/15 — خط وسط (Midline): استرنوم، آئورت، تنه سلیاک، SMA و ستون فقرات"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_11.webp",
+            "label": "Sagittal Abdomen · اسلایس 11/15 — مقطع پاراساژیتال چپ: طحال، معده و کلیه چپ"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_12.webp",
+            "label": "Sagittal Abdomen · اسلایس 12/15 — مقطع پاراساژیتال چپ: طحال، معده و کلیه چپ"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_13.webp",
+            "label": "Sagittal Abdomen · اسلایس 13/15 — مقطع پاراساژیتال چپ: طحال، معده و کلیه چپ"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_14.webp",
+            "label": "Sagittal Abdomen · اسلایس 14/15 — مقطع پاراساژیتال چپ: طحال، معده و کلیه چپ"
+          },
+          {
+            "src": "media/ct_abdomen_sag/slice_15.webp",
+            "label": "Sagittal Abdomen · اسلایس 15/15 — مقطع پاراساژیتال چپ: طحال، معده و کلیه چپ"
+          }
+        ]
+      },
+      {
+        "id": "ct_brain_ax",
+        "title": "NCCT مغز آکسیال (۱۹ اسلایس)",
+        "plane": "Axial Brain",
+        "preset": "brain",
+        "slices": [
+          {
+            "src": "media/ct_brain_ax/slice_01.webp",
+            "label": "Axial Brain · اسلایس 1/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_02.webp",
+            "label": "Axial Brain · اسلایس 2/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_03.webp",
+            "label": "Axial Brain · اسلایس 3/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_04.webp",
+            "label": "Axial Brain · اسلایس 4/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_05.webp",
+            "label": "Axial Brain · اسلایس 5/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_06.webp",
+            "label": "Axial Brain · اسلایس 6/19 — قاعده جمجمه، سینوس‌های اسفنوئید/ماستوئید و مخچه"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_07.webp",
+            "label": "Axial Brain · اسلایس 7/19 — عقده‌های قاعده‌ای، تالاموس، بطن سوم و شاخ‌های بطن جانبی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_08.webp",
+            "label": "Axial Brain · اسلایس 8/19 — عقده‌های قاعده‌ای، تالاموس، بطن سوم و شاخ‌های بطن جانبی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_09.webp",
+            "label": "Axial Brain · اسلایس 9/19 — عقده‌های قاعده‌ای، تالاموس، بطن سوم و شاخ‌های بطن جانبی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_10.webp",
+            "label": "Axial Brain · اسلایس 10/19 — عقده‌های قاعده‌ای، تالاموس، بطن سوم و شاخ‌های بطن جانبی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_11.webp",
+            "label": "Axial Brain · اسلایس 11/19 — عقده‌های قاعده‌ای، تالاموس، بطن سوم و شاخ‌های بطن جانبی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_12.webp",
+            "label": "Axial Brain · اسلایس 12/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_13.webp",
+            "label": "Axial Brain · اسلایس 13/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_14.webp",
+            "label": "Axial Brain · اسلایس 14/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_15.webp",
+            "label": "Axial Brain · اسلایس 15/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_16.webp",
+            "label": "Axial Brain · اسلایس 16/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_17.webp",
+            "label": "Axial Brain · اسلایس 17/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_18.webp",
+            "label": "Axial Brain · اسلایس 18/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          },
+          {
+            "src": "media/ct_brain_ax/slice_19.webp",
+            "label": "Axial Brain · اسلایس 19/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
+          }
+        ]
+      }
+    ],
+    "pathologyCases": [
+      {
+        "id": "ct-p-pe",
+        "title": "آمبولی ریه در CTPA (شاخه‌های اصلی)",
+        "protocol": "CTPA (شریانی)",
+        "preset": "mediastinum",
+        "src": "media/thorax_ct/thorax_ct_020_embolie_ct.webp",
+        "compareSrc": "media/ct_thorax/slice_13.webp",
+        "compareLabel": "مقایسه با توراکس نرمال",
+        "finding": "ترومبوز تاریک (Filling Defect) داخل شاخه‌های شریان ریوی روشن پر از کنتراست."
+      },
+      {
+        "id": "ct-p-bronch",
+        "title": "برونشکتازی دوطرفه (Signet-Ring Sign)",
+        "protocol": "HRCT ریه",
+        "preset": "lung",
+        "src": "media/thorax_ct/thorax_ct_013_massive_bronchiektasen_ct_lf_axial_001.webp",
+        "compareSrc": "media/ct_thorax/slice_13.webp",
+        "compareLabel": "مقایسه با نرمال",
+        "finding": "گشادشدگی غیرطبیعی برونش‌ها (قطر برونش بزرگ‌تر از شریان همراه = علامت حلقه نگین)."
+      },
+      {
+        "id": "ct-p-app",
+        "title": "آپاندیسیت حاد در CT شکم",
+        "protocol": "CT Abdomen",
+        "preset": "abdomen",
+        "src": "media/abdomen/abdomen_033_subhepatische_appendicitis_45m_ct_coronar_001.webp",
+        "compareSrc": "media/ct_abdomen_cor/slice_08.webp",
+        "compareLabel": "مقایسه با نرمال",
+        "finding": "آپاندیس متسع (> ۶mm)، ضخیم‌شدن دیواره و استرندینگ چربی پری‌آپاندیکولار (Fat Stranding)."
+      },
+      {
+        "id": "ct-p-stone",
+        "title": "سنگ حالب و هیدرونفروز در NCCT",
+        "protocol": "Low-dose NCCT",
+        "preset": "abdomen",
+        "src": "media/abdomen/abdomen_038_midureterstonehydro.webp",
+        "finding": "نقطه سفید کلسیفیه (> +400 HU) در مسیر حالب همراه با اتساع پیلوکالیسیال کلیه."
+      },
+      {
+        "id": "ct-p-spleen",
+        "title": "پارگی طحال در ترومای شکم (هموپریتوئن)",
+        "protocol": "CECT Venous",
+        "preset": "abdomen",
+        "src": "media/abdomen/abdomen_040_ct_spleen_rupture.webp",
+        "compareSrc": "media/ct_abdomen_ax/slice_04.webp",
+        "compareLabel": "مقایسه با طحال نرمال",
+        "finding": "ناپیوستگی پارانشیم طحال با هماتوم زیرکپسولی و خون آزاد اطراف کبد و طحال."
+      },
+      {
+        "id": "ct-p-pancreas",
+        "title": "پانکراتیت حاد اگزوداتیو در CECT",
+        "protocol": "CECT Pancreas",
+        "preset": "abdomen",
+        "src": "media/abdomen/abdomen_005_pankreatitis_exsudativ_ct_axial.webp",
+        "finding": "تورم پانکراس، التهاب چربی اطراف پانکراس و تجمع مایع پارارنال قدامی."
+      },
+      {
+        "id": "ct-p-edh",
+        "title": "هماتوم اپیدورال حاد (عدسی محدب‌الطرفین)",
+        "protocol": "NCCT Brain",
+        "preset": "subdural",
+        "src": "../neurolab/media/neuroimaging/neuro_ct_epidural.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_ct_head.jpg",
+        "compareLabel": "مقایسه با NCCT نرمال",
+        "finding": "تجمع خون سفید حاد عدسی‌شکل (Biconvex) محدود به خطوط سوچور همراه با اثر توده‌ای."
+      },
+      {
+        "id": "ct-p-sdh",
+        "title": "هماتوم ساب‌دورال (هلالی‌شکل عبوری از سوچور)",
+        "protocol": "NCCT Brain",
+        "preset": "subdural",
+        "src": "../neurolab/media/neuroimaging/neuro_ct_subdural.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_ct_head.jpg",
+        "compareLabel": "مقایسه با NCCT نرمال",
+        "finding": "تجمع هلالی (Crescentic) که از خطوط سوچور عبور می‌کند اما از خط وسط (فالس) نمی‌گذرد."
+      }
+    ]
+  },
+  "mriLab": {
+    "tissueMatrix": [
+      {
+        "tissue": "مایع مغزی-نخاعی (CSF) / ادم خالص",
+        "t1": "تیره (Hypointense)",
+        "t2": "سفید (Hyperintense)",
+        "flair": "تیره (سرکوب‌شده!)",
+        "dwi": "تیره",
+        "adc": "سفید (انتشار آزاد)"
+      },
+      {
+        "tissue": "چربی (Subcutaneous / Marrow)",
+        "t1": "سفید (Hyperintense)",
+        "t2": "نسبتاً سفید",
+        "flair": "سفید (بدون سرکوب چربی)",
+        "dwi": "تیره",
+        "adc": "تیره"
+      },
+      {
+        "tissue": "ماده خاکستری (Cortex)",
+        "t1": "خاکستری تیره",
+        "t2": "خاکستری روشن‌تر",
+        "flair": "خاکستری روشن",
+        "dwi": "ایزواینتنس",
+        "adc": "ایزواینتنس"
+      },
+      {
+        "tissue": "ماده سفید (White Matter)",
+        "t1": "روشن‌تر از قشر",
+        "t2": "تیره‌تر از قشر",
+        "flair": "تیره‌تر از قشر",
+        "dwi": "ایزواینتنس",
+        "adc": "ایزواینتنس"
+      },
+      {
+        "tissue": "سکته ایسکمیک حاد (< ۶ ساعت)",
+        "t1": "نرمال/کمی تیره",
+        "t2": "معمولاً هنوز نرمال!",
+        "flair": "ممکن است نرمال باشد",
+        "dwi": "سفید درخشان!",
+        "adc": "سیاه (محدودیت واقعی)"
+      },
+      {
+        "tissue": "پلاک MS / گلیوز / ادم وازوژنیک",
+        "t1": "تیره (Black Hole)",
+        "t2": "سفید",
+        "flair": "سفید واضح کنار بطن",
+        "dwi": "ایزو تا کمی روشن",
+        "adc": "سفید (بدون محدودیت)"
+      },
+      {
+        "tissue": "استخوان کورتیکال / کلسیفیکاسیون / هوا",
+        "t1": "سیاه مطلق (Void)",
+        "t2": "سیاه مطلق (Void)",
+        "flair": "سیاه مطلق",
+        "dwi": "سیاه",
+        "adc": "سیاه"
+      }
+    ],
+    "studies": [
+      {
+        "id": "mri-norm-t2",
+        "seq": "T2",
+        "title": "MRI T2 آکسیال نرمال مغز",
+        "src": "../neurolab/media/neuroimaging/neuro_normal_mri_t2_ax.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_ct_head.jpg",
+        "compareLabel": "مقایسه با NCCT",
+        "finding": "CSF داخل بطن‌ها و شیارها سفید (هایپراینتنس)؛ ماده سفید تیره‌تر از قشر خاکستری."
+      },
+      {
+        "id": "mri-norm-t1",
+        "seq": "T1",
+        "title": "MRI T1 ساژیتال نرمال مغز",
+        "src": "../neurolab/media/neuroimaging/neuro_normal_mri_t1_sag.jpg",
+        "finding": "چربی ساب‌کوتان و مغز استخوان سفید؛ CSF سیاه؛ بهترین نما برای آناتومی خط وسط (جسم پینه‌ای و هیپوفیز)."
+      },
+      {
+        "id": "mri-dwi-stroke",
+        "seq": "DWI",
+        "title": "سکته ایسکمیک حاد MCA (DWI vs ADC)",
+        "src": "../neurolab/media/neuroimaging/neuro_dwi_acute_stroke.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_adc_acute_stroke.jpg",
+        "compareLabel": "مقایسه DWI با نقشه ADC",
+        "finding": "ناحیه پرنور درخشان در DWI که در نقشه ADC هم‌زمان تیره (سیاه) است ← تایید قطعی محدودیت انتشار حاد (Acute Infarct)."
+      },
+      {
+        "id": "mri-ms-flair",
+        "seq": "FLAIR",
+        "title": "پلاک‌های MS اطراف بطنی در سکانس FLAIR",
+        "src": "../neurolab/media/neuroimaging/neuro_mri_ms_flair.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_mri_t2_ax.jpg",
+        "compareLabel": "مقایسه با T2 نرمال",
+        "finding": "با سرکوب سیگنال CSF داخل بطن‌ها (سیاه)، پلاک‌های سفید دمیلینیزان اطراف بطن (Dawson Fingers) وضوح فوق‌العاده پیدا می‌کنند."
+      },
+      {
+        "id": "mri-gbm",
+        "seq": "T1+C",
+        "title": "گلیوبلاستوما مولتی‌فرم (T1+C در برابر T2)",
+        "src": "../neurolab/media/neuroimaging/neuro_mri_gbm_t1c.jpg",
+        "compareSrc": "../neurolab/media/neuroimaging/neuro_mri_gbm_t2.jpg",
+        "compareLabel": "مقایسه T1+C با T2",
+        "finding": "ضایعه با نکروز مرکزی، تقویت حلقه‌ای ضخیم و نامنظم با گادولینیوم و ادم وازوژنیک وسیع اطراف."
+      },
+      {
+        "id": "mri-meningioma",
+        "seq": "T1+C / T2",
+        "title": "مننژیوما (Dural Tail & Extra-axial)",
+        "src": "media/mri_sequences/mri_sequences_026_brain_mri_0053_00.webp",
+        "finding": "توده خارج‌محوری (Extra-axial) با پایه پهن روی سخت‌شامه و علامت Dural Tail."
+      },
+      {
+        "id": "mri-pituitary",
+        "seq": "T1+C",
+        "title": "ماکروآدنوم هیپوفیز با فشار بر کیاسمای بینایی",
+        "src": "media/mri_sequences/mri_sequences_030_acromegaly_pituitary_macroadenoma.webp",
+        "finding": "توده سلا تورسیکا با گسترش سوپراسلار و نمای آدم‌برفی (Figure-of-8) که همی‌آنوپی بای‌ترمپورال می‌دهد."
+      },
+      {
+        "id": "mri-spine-disc",
+        "seq": "T2",
+        "title": "فتق دیسک کمری در MRI T2 ساژیتال",
+        "src": "../neurolab/media/neuroimaging/neuro_spine_lumbar_disc.jpg",
+        "compareSrc": "media/spine/spine_025_lumbar_mri_t2_tse_rst_sagittal_06.webp",
+        "compareLabel": "مقایسه با ستون فقرات نرمال",
+        "finding": "کاهش سیگنال دیسک دژنره (سیاه شدن) همراه با بیرون‌زدگی خلفی به درون ستون روشن CSF ساک تکال."
+      }
+    ]
+  }
+}
