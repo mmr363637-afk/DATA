@@ -130,7 +130,7 @@ def extract(path: str, pages: set[int] | None = None, drop_headers=True):
         page = doc[idx]
         pw, ph = page.rect.width, page.rect.height
         top, bottom = ph * HEADER_RATIO, ph * (1 - FOOTER_RATIO)
-        mid = pw / 2
+        mid = _column_split(items_bbox(blocks), pw)
         items = []
         for b in blocks:
             x0, y0, x1, y1 = b["bbox"]
@@ -165,6 +165,27 @@ def extract(path: str, pages: set[int] | None = None, drop_headers=True):
                     lines.append("\n" + txt + "\n")
         result.append((idx + 1, "".join(lines).strip()))
     return result
+
+
+def items_bbox(blocks):
+    return [(b["bbox"][0], b["bbox"][2]) for b in blocks if b.get("lines")]
+
+
+def _column_split(boxes, pw: float) -> float:
+    """مرز ستون‌ها را از توزیع x0 بلوک‌ها پیدا می‌کند (نه از وسط کاغذ).
+
+    در بسیاری از صفحه‌ها ستون دوم از وسط کاغذ کمی چپ‌تر شروع می‌شود؛ اگر مرز
+    را وسط بگذاریم، بلوک‌های ستون راست به ستون چپ می‌چسبند و ترتیب می‌خورد.
+    """
+    xs = sorted(x0 for x0, x1 in boxes if (x1 - x0) < 0.7 * pw)
+    if len(xs) < 4:
+        return pw / 2
+    best_gap, best_mid = 0.0, pw / 2
+    for a, b in zip(xs, xs[1:]):
+        gap = b - a
+        if gap > best_gap and 0.15 * pw < (a + b) / 2 < 0.85 * pw:
+            best_gap, best_mid = gap, (a + b) / 2
+    return best_mid if best_gap > 0.12 * pw else pw / 2
 
 
 def _col_order(items, mid):
