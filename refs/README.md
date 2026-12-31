@@ -107,6 +107,33 @@ refs/
 
 ---
 
+## ۴٫۵) کتاب بزرگ (مثل هریسون): فصل‌به‌فصل
+
+کل کتاب ۶۰۰ مگابایتی نه لازم است و نه قابل آپلود (GitHub هر فایل بیش از
+۱۰۰ مگابایت را رد می‌کند). فقط همان فصلی را بده که ترجمه می‌شود:
+
+```bash
+pip install pypdf
+python3 build/split_pdf.py "harrison.pdf" --info     # تعداد صفحه، عنوان، حجم
+python3 build/split_pdf.py "harrison.pdf" --list     # فهرست فصل‌ها + شمارهٔ صفحه
+python3 build/split_pdf.py "harrison.pdf" --chapter 286 \
+    --out refs/harrison-asthma-2025/source.en.pdf
+# یا با بازهٔ صفحه:
+python3 build/split_pdf.py "harrison.pdf" --from 1980 --to 1995 \
+    --out refs/harrison-asthma-2025/source.en.pdf
+```
+
+بعد همان مسیر معمول: `meta.json` + `source.fa.md` + `python3 build/refs_build.py`.
+اسکریپت هر صفحه را با نشانگر «— صفحهٔ N —» جدا می‌کند تا ارجاع به کتاب
+قابل ردیابی بماند.
+
+**اگر PDF لایهٔ متنی ندارد (اسکن است):** عکس همان صفحه‌ها را در `media/` بگذار و
+متن را در `source.en.md` تایپ کن (یا متن را از من بخواه؛ من عکس صفحه را می‌خوانم).
+
+**آپلود با ورک‌فلوی مخزن:** `Actions → Download File from URL` — لینک باید
+**مستقیم به فایل** باشد (نه صفحهٔ دانلود). ورک‌فلوی اصلاح‌شده اگر HTML بیاید،
+به‌جای کامیت خطا می‌دهد.
+
 ## ۵) اجرا
 
 ```bash

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T14:07:16Z",
+ "generatedAt": "2026-12-31T14:16:53Z",
  "problems": [],
  "refs": [
   {
@@ -33,6 +33,35 @@
    "media_missing": [],
    "media_external": [],
    "terms": 6
+  },
+  {
+   "slug": "_example-pdf",
+   "path": "refs/_example-pdf.html",
+   "title_fa": "نمونهٔ ورودی PDF — آسم (۳ صفحه)",
+   "title_en": "PDF intake sample — Asthma (3 pages)",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "pulmo",
+   "source": {
+    "book": "نمونهٔ آموزشی (PDF تألیفی)",
+    "edition": "۱",
+    "year": 2026
+   },
+   "source_line": "نمونهٔ PDF (۳ صفحه) — برای دیدن مسیر برش فصل",
+   "summary_fa": "این نمونه نشان می‌دهد ورودیِ PDF چطور به صفحهٔ دوزبانه تبدیل می‌شود: هر صفحه با نشانگر «— صفحهٔ N —» جدا می‌شود تا ارجاع به کتاب قابل ردیابی بماند. متن این سه صفحه تألیفی است و فقط برای دیدن خط لوله است؛ فصل واقعی هریسون را می‌توانید با build/split_pdf.py برش بزنید و همین‌جا بگذارید.",
+   "format": "pdf",
+   "source_file": "source.en.pdf",
+   "translation_file": "source.fa.md",
+   "pairs": 3,
+   "words_en": 49,
+   "words_fa": 68,
+   "figures": 0,
+   "coverage": 100,
+   "missing": 0,
+   "media": [],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 2
   }
  ]
 }

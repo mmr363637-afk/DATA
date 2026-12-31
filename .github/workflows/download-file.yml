@@ -26,7 +26,25 @@ jobs:
       - name: Download file
         run: |
           mkdir -p "$(dirname "$FILE_PATH")"
-          curl -fL --retry 3 "$FILE_URL" -o "$FILE_PATH"
+          # ۱) نوع محتوا را قبل از دانلود کامل ببین (بعضی لینک‌ها صفحهٔ واسط‌اند)
+          ct=$(curl -fsSL -o /dev/null -w '%{content_type}' --max-time 30 "$FILE_URL" || true)
+          echo "content-type: $ct"
+          # ۲) دانلود با سقف ۹۹ مگابایت (سقف هر فایل در GitHub = ۱۰۰ مگابایت)
+          curl -fL --retry 3 --max-filesize 99000000 "$FILE_URL" -o "$FILE_PATH"
+          ls -lh "$FILE_PATH"
+          # ۳) نگهبان: اگر قرار بود PDF باشد ولی HTML آمد، همان صفحهٔ دانلود است
+          #    (این اتفاق با لینک‌های ربات تلگرام زیاد می‌افتد). کامیت نکن.
+          if [[ "$FILE_PATH" == *.pdf ]] && ! file "$FILE_PATH" | grep -qi 'PDF'; then
+            echo "::error::محتوای دانلودشده PDF نیست: $(file -b "$FILE_PATH")"
+            echo "::notice::لینک باید مستقیم به فایل باشد (content-type: application/pdf)، نه صفحهٔ دانلود."
+            head -c 400 "$FILE_PATH" || true
+            exit 1
+          fi
+          if file "$FILE_PATH" | grep -qi 'HTML'; then
+            echo "::error::فایل دانلودشده HTML است، نه فایل اصلی."
+            head -c 400 "$FILE_PATH" || true
+            exit 1
+          fi
         env:
           FILE_URL: ${{ inputs.url }}
           FILE_PATH: ${{ inputs.path }}
