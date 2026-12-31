@@ -27,7 +27,7 @@ google_drive/
 # مراجع با حقوق نشرِ محدود (Harrison و مانند آن): متن اصلی و ترجمه‌اش
 # در مخزن عمومی منتشر نمی‌شود؛ فقط در فضای کاری/پیش‌نمایش محلی می‌ماند.
 refs/harrison-*/
-content/refs/harrison-*.html
+content/refs/harrison-*
 content/refs/media/harrison-*/
 docs/lib/refs/harrison-*.html
 docs/lib/refs/media/harrison-*/
