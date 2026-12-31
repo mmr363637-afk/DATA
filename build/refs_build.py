@@ -279,6 +279,16 @@ def parse_md(text: str, media: Media | None) -> list[dict]:
             i += 1
             continue
 
+        # نشانگر صفحهٔ کتاب:  <!--page:3686-->  → «— صفحهٔ ۳۶۸۶ —»
+        mpg = re.fullmatch(r"<!--\s*page\s*:\s*(\d+)\s*-->", s)
+        if mpg:
+            n_page = int(mpg.group(1))
+            # html باید ناتهی بماند تا در فیلتر انتهایی parse_md حذف نشود
+            blocks.append({"kind": "page", "page": n_page,
+                           "html": f'<p class="rf-pagemark">— صفحهٔ {fa_num(n_page)} —</p>'})
+            i += 1
+            continue
+
         if re.fullmatch(r"(?:-{3,}|\*{3,}|_{3,})", s):
             blocks.append({"kind": "hr", "html": "<hr>"})
             i += 1
