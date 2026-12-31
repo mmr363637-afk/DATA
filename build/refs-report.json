@@ -1,0 +1,43 @@
+{
+ "generatedAt": "2026-12-31T23:47:48Z",
+ "problems": [],
+ "refs": [
+  {
+   "slug": "harrison-ch028",
+   "path": "refs/harrison-ch028.html",
+   "title_fa": "اختلالات راه رفتن، عدم تعادل و زمین‌خوردن (Gait Disorders, Imbalance, and Falls)",
+   "title_en": "Gait Disorders, Imbalance, and Falls",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "28",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 3: Nervous System Dysfunction",
+    "pages": "177-181",
+    "year": "2025",
+    "authors": "Jessica M. Baker, Gerald Pankratz"
+   },
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۲۸ · ص ۱۷۷-۱۸۱",
+   "summary_fa": "فصل ۲۸ هریسون: اختلالات راه رفتن، عدم تعادل و زمین‌خوردن. شیوع و بار بیماری؛ آناتومی و فیزیولوژی راه رفتن و کنترل وضعیتی؛ اختلالات راه رفتن: محتاطانه، سخت‌پا (اسپاستیک)، پارکینسونیسم و فریزینگ گام، فرونتال، آتاکسی مخچه‌ای (جدول ۲۸-۲)، آتاکسی حسی، عصبی-عضلانی، سمی-متابولیک و کارکردی (جدول ۲۸-۱)؛ برخورد با بیمار با اختلال آهسته‌پیشروندهٔ راه رفتن؛ اختلالات تعادل: تعریف و سبب‌شناسی (جدول ۲۸-۳)، دهلیزی، حسی-جسمی و سطح بالاتر؛ زمین‌خوردن: بار بیماری، عوامل خطر، ارزیابی (آزمون TUG، شرح‌حال، معاینه، الگوهای زمین‌خوردن) و درمان چندوجهی.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 83,
+   "words_en": 4997,
+   "words_fa": 5124,
+   "figures": 3,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch028/table-28-1.png",
+    "media/harrison-ch028/table-28-2.png",
+    "media/harrison-ch028/table-28-3.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 20
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "slug": "_example-pdf",
+ "title_fa": "نمونهٔ ورودی PDF — آسم (۳ صفحه)",
+ "title_en": "PDF intake sample — Asthma (3 pages)",
+ "kind": "chapter",
+ "subject": "pulmo",
+ "rights": "licensed",
+ "example": true,
+ "summary_fa": "این نمونه نشان می‌دهد ورودیِ PDF چطور به صفحهٔ دوزبانه تبدیل می‌شود: هر صفحه با نشانگر «— صفحهٔ N —» جدا می‌شود تا ارجاع به کتاب قابل ردیابی بماند. متن این سه صفحه تألیفی است و فقط برای دیدن خط لوله است؛ فصل واقعی هریسون را می‌توانید با build/split_pdf.py برش بزنید و همین‌جا بگذارید.",
+ "source": {
+  "book": "نمونهٔ آموزشی (PDF تألیفی)",
+  "edition": "۱",
+  "year": 2026
+ },
+ "source_text": "نمونهٔ PDF (۳ صفحه) — برای دیدن مسیر برش فصل",
+ "terms": [
+  {
+   "en": "silent chest",
+   "fa": "قفسهٔ سینهٔ ساکت"
+  },
+  {
+   "en": "bronchodilator therapy",
+   "fa": "درمان گشادکنندهٔ برونش"
+  }
+ ]
+}

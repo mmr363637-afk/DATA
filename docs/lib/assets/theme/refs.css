@@ -1,0 +1,297 @@
+/* ==========================================================================
+   refs.css — خوانندهٔ دوزبانهٔ متن مرجع (فارسی + انگلیسی)
+   صفحهٔ «مراجع»: متن کامل منبع، ترجمهٔ فارسیِ بند‌به‌بند و تصویرهای خودِ منبع.
+   وابسته به توکن‌های base.css / medx-core.css است؛ هیچ فونت یا آیکون بیرونی ندارد.
+   ========================================================================== */
+
+.rf-page { background: var(--bg); }
+
+/* ---------- ۱. هیرو ---------- */
+.rf-hero {
+  position: relative; overflow: hidden;
+  padding-block: clamp(24px, 4vw, 46px) clamp(18px, 3vw, 30px);
+  background:
+    radial-gradient(900px 320px at 90% -25%, hsl(var(--h) var(--c) 90%) 0%, transparent 62%),
+    radial-gradient(700px 300px at 4% -10%, hsl(var(--a) calc(var(--c) * .7) 93%) 0%, transparent 60%),
+    linear-gradient(180deg, var(--b-50), var(--bg));
+  border-bottom: 1px solid var(--line);
+}
+.rf-hero__kicker {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  font-size: var(--fs-xs); font-weight: 800; color: var(--b-700);
+  letter-spacing: .02em; margin-bottom: 10px;
+}
+.rf-hero h1 {
+  margin: 0 0 6px; font-size: clamp(1.45rem, 4.4vw, 2.35rem); font-weight: 900;
+  line-height: 1.5; letter-spacing: -.01em; color: var(--b-900); text-wrap: balance;
+}
+.rf-hero__en {
+  margin: 0 0 14px; font-family: ui-serif, Georgia, "Times New Roman", serif;
+  direction: ltr; text-align: left; color: var(--ink-2);
+  font-size: clamp(.95rem, 2.2vw, 1.12rem); line-height: 1.55;
+}
+.rf-hero__lede { margin: 0 0 16px; max-width: 72ch; color: var(--ink-2); font-size: var(--fs-md); line-height: 1.9; }
+.rf-pills { display: flex; flex-wrap: wrap; gap: 7px; }
+.rf-pills .pill { font-size: .72rem; }
+.rf-hero__stats { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 16px; }
+.rf-stat {
+  background: hsl(0 0% 100% / .82); border: 1px solid var(--line);
+  border-radius: var(--r-md); padding: 8px 14px; min-width: 84px; box-shadow: var(--sh-1);
+}
+.rf-stat b { display: block; font-size: 1.15rem; font-weight: 900; color: var(--b-700); line-height: 1.35; }
+.rf-stat span { font-size: .7rem; color: var(--ink-3); font-weight: 700; }
+
+/* ---------- ۲. نوار ابزار خواندن ---------- */
+.rf-toolbar {
+  position: sticky; top: 0; z-index: 50;
+  background: hsl(0 0% 100% / .93); backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+.rf-toolbar__in {
+  display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
+  padding-block: 9px;
+}
+.rf-seg {
+  display: inline-flex; padding: 3px; gap: 2px;
+  background: var(--surface-3, #f1f3f8); border: 1px solid var(--line); border-radius: 11px;
+}
+.rf-seg button {
+  font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer;
+  border: 0; background: transparent; color: var(--ink-3);
+  padding: 6px 12px; border-radius: 8px; line-height: 1.4;
+}
+.rf-seg button[aria-pressed="true"] {
+  background: var(--surface, #fff); color: var(--b-700); box-shadow: var(--sh-1);
+}
+.rf-seg button:hover { color: var(--b-700); }
+.rf-toolbar__spacer { flex: 1 1 auto; }
+.rf-tool {
+  font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer;
+  display: inline-flex; align-items: center; gap: 6px;
+  border: 1px solid var(--line); background: var(--surface, #fff); color: var(--ink-2);
+  padding: 7px 11px; border-radius: 10px;
+}
+.rf-tool:hover { border-color: var(--b-300); color: var(--b-700); }
+.rf-tool__k { font-size: .68rem; color: var(--ink-4); font-weight: 700; }
+
+/* ---------- ۳. بدنهٔ دوزبانه ---------- */
+.rf-main { padding-block: clamp(18px, 3vw, 34px) 80px; }
+.rf-doc {
+  --rf-fs: 1rem;
+  display: grid; gap: clamp(18px, 3vw, 30px);
+}
+.rf-doc[data-zoom="sm"] { --rf-fs: .94rem; }
+.rf-doc[data-zoom="lg"] { --rf-fs: 1.1rem; }
+
+.rf-sec { scroll-margin-top: 130px; }
+.rf-sec + .rf-sec { border-top: 1px dashed var(--line); padding-top: clamp(16px, 2.4vw, 26px); }
+
+.rf-head {
+  display: grid; gap: 2px; margin-bottom: 12px;
+  padding-inline-start: 12px; border-inline-start: 4px solid var(--b-400);
+}
+.rf-head h2, .rf-head h3, .rf-head h4 {
+  margin: 0; font-size: clamp(1.05rem, 2.6vw, 1.3rem); font-weight: 900;
+  color: var(--b-900); line-height: 1.6;
+}
+.rf-head h3 { font-size: clamp(.99rem, 2.28vw, 1.14rem); color: var(--ink); }
+.rf-head h4 { font-size: .95rem; color: var(--ink-2); }
+.rf-head__en {
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  direction: ltr; text-align: left; color: var(--ink-3);
+  font-size: .84rem; line-height: 1.5; margin: 0;
+}
+
+/* جفتِ بند: EN کنار FA */
+.rf-pair {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+  margin-bottom: 12px; align-items: start;
+}
+.rf-doc[data-mode="fa"] .rf-pair,
+.rf-doc[data-mode="en"] .rf-pair { grid-template-columns: 1fr; }
+
+.rf-cell {
+  position: relative; background: var(--surface, #fff);
+  border: 1px solid var(--line); border-radius: var(--r-md);
+  padding: 13px 15px 14px; box-shadow: var(--sh-1);
+  font-size: var(--rf-fs); line-height: 1.95;
+}
+.rf-cell__tag {
+  display: inline-block; font-size: .62rem; font-weight: 900; letter-spacing: .06em;
+  padding: 1px 7px; border-radius: var(--r-full, 999px); margin-bottom: 8px;
+  background: var(--surface-3, #f1f3f8); color: var(--ink-3); text-transform: uppercase;
+}
+.rf-cell--en {
+  font-family: ui-serif, Georgia, "Times New Roman", serif;
+  direction: ltr; text-align: left; color: var(--ink); line-height: 1.72;
+  background: #fdfdfb;
+}
+.rf-cell--en .rf-cell__tag { background: hsl(210 40% 95%); color: hsl(210 35% 38%); }
+.rf-cell--fa { background: linear-gradient(180deg, #fff, var(--b-50)); }
+.rf-cell--fa .rf-cell__tag { background: var(--b-100); color: var(--b-700); }
+
+.rf-cell p { margin: 0 0 .7em; }
+.rf-cell p:last-child { margin-bottom: 0; }
+.rf-cell ul, .rf-cell ol { margin: 0 0 .7em; padding-inline-start: 1.35em; }
+.rf-cell li { margin-bottom: .35em; }
+.rf-cell li:last-child { margin-bottom: 0; }
+.rf-cell strong, .rf-cell b { font-weight: 800; }
+.rf-cell em, .rf-cell i { font-style: italic; }
+.rf-cell code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: .88em; background: var(--surface-3, #f1f3f8); border-radius: 5px; padding: 1px 5px;
+}
+.rf-cell sup, .rf-cell sub { font-size: .72em; }
+.rf-cell a { color: var(--b-700); text-decoration: underline; text-underline-offset: 2px; }
+.rf-cell blockquote {
+  margin: 0 0 .7em; padding: 6px 12px; border-inline-start: 3px solid var(--b-300);
+  background: var(--b-50); border-radius: 0 8px 8px 0; color: var(--ink-2);
+}
+.rf-cell blockquote:last-child { margin-bottom: 0; }
+
+/* ترجمهٔ نیامده */
+.rf-cell.is-missing {
+  border-style: dashed; border-color: var(--s-warn-line, hsl(38 92% 82%));
+  background: var(--s-warn-bg, hsl(38 92% 96%)); color: hsl(32 70% 32%);
+}
+.rf-cell.is-missing .rf-cell__tag { background: hsl(38 90% 88%); color: hsl(32 80% 28%); }
+
+/* جدول داخل بند */
+.rf-table-wrap { overflow-x: auto; margin: 0 0 .7em; border: 1px solid var(--line); border-radius: 10px; }
+.rf-table-wrap:last-child { margin-bottom: 0; }
+.rf-cell table { width: 100%; border-collapse: collapse; font-size: .9em; }
+.rf-cell th, .rf-cell td { padding: 7px 10px; border-bottom: 1px solid var(--line-soft, #eef1f6); text-align: start; vertical-align: top; }
+.rf-cell thead th { background: var(--surface-3, #f1f3f8); font-weight: 800; }
+.rf-cell tbody tr:last-child td { border-bottom: 0; }
+
+/* تصویر منبع */
+.rf-fig { margin: 4px 0 14px; }
+.rf-fig figure {
+  margin: 0; background: var(--surface, #fff); border: 1px solid var(--line);
+  border-radius: var(--r-md); padding: 10px; box-shadow: var(--sh-1);
+}
+.rf-fig img {
+  display: block; width: 100%; height: auto; max-height: 74vh;
+  object-fit: contain; border-radius: 8px; background: #0b1020;
+}
+.rf-fig figcaption {
+  margin-top: 8px; font-size: .8rem; color: var(--ink-2); line-height: 1.8;
+}
+.rf-fig figcaption .en {
+  display: block; direction: ltr; text-align: left;
+  font-family: ui-serif, Georgia, "Times New Roman", serif; color: var(--ink-3); margin-top: 2px;
+}
+.rf-fig .rf-zoom {
+  position: absolute; inset: auto auto 0 0;
+}
+
+/* پیوند «بزرگ‌نمایی» ساده: با کلیک، تصویر در جای خود بزرگ می‌شود */
+.rf-fig img { cursor: zoom-in; }
+.rf-fig.is-zoom img { max-height: none; cursor: zoom-out; }
+
+/* ---------- ۴. اصطلاح‌نامه ---------- */
+.rf-terms { margin-top: clamp(22px, 3.4vw, 38px); }
+.rf-terms h2 {
+  font-size: var(--fs-lg); font-weight: 900; margin: 0 0 12px;
+  display: flex; align-items: center; gap: 9px; color: var(--ink);
+}
+.rf-terms h2::before {
+  content: ""; width: 5px; height: 20px; border-radius: 3px;
+  background: linear-gradient(180deg, var(--b-400), var(--b-600));
+}
+.rf-terms table {
+  width: 100%; border-collapse: collapse; background: var(--surface, #fff);
+  border: 1px solid var(--line); border-radius: var(--r-md); overflow: hidden; font-size: .9rem;
+}
+.rf-terms th, .rf-terms td { padding: 9px 12px; border-bottom: 1px solid var(--line-soft, #eef1f6); text-align: start; }
+.rf-terms thead th { background: var(--b-50); color: var(--b-700); font-weight: 800; }
+.rf-terms td.en { direction: ltr; text-align: left; font-family: ui-serif, Georgia, serif; color: var(--ink-2); }
+.rf-terms tr:last-child td { border-bottom: 0; }
+
+/* ---------- ۵. یادداشت‌ها ---------- */
+.rf-note {
+  margin-top: clamp(20px, 3vw, 32px); padding: 13px 16px;
+  border: 1px solid var(--line); border-inline-start: 4px solid var(--b-400);
+  border-radius: var(--r-sm); background: var(--surface, #fff); color: var(--ink-2);
+  font-size: var(--fs-sm); line-height: 1.9;
+}
+.rf-note b { color: var(--ink); }
+.rf-note--warn { border-inline-start-color: var(--s-warn, hsl(32 88% 42%)); background: var(--s-warn-bg, hsl(38 92% 96%)); }
+
+/* ---------- ۶. برگهٔ آرشیو ---------- */
+.rf-cards { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); }
+.rf-card {
+  display: flex; flex-direction: column; gap: 8px;
+  padding: 15px; border-radius: var(--r-lg); background: var(--surface, #fff);
+  border: 1px solid var(--line); box-shadow: var(--sh-1); color: inherit; text-decoration: none;
+  transition: transform .16s, box-shadow .16s, border-color .16s;
+}
+.rf-card:hover { transform: translateY(-2px); box-shadow: var(--sh-2); border-color: var(--b-200); text-decoration: none; }
+.rf-card__top { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.rf-card__kind {
+  font-size: .66rem; font-weight: 900; padding: 2px 8px; border-radius: var(--r-full, 999px);
+  background: var(--b-100); color: var(--b-700);
+}
+.rf-card h3 { margin: 0; font-size: .98rem; font-weight: 800; line-height: 1.7; color: var(--ink); }
+.rf-card__en {
+  margin: 0; direction: ltr; text-align: left; font-family: ui-serif, Georgia, serif;
+  font-size: .8rem; color: var(--ink-3); line-height: 1.5;
+}
+.rf-card__meta { display: flex; flex-wrap: wrap; gap: 8px; font-size: .7rem; color: var(--ink-3); font-weight: 700; }
+.rf-card__src { font-size: .72rem; color: var(--ink-2); line-height: 1.7; }
+.rf-card__go { margin-top: auto; font-size: .8rem; font-weight: 800; color: var(--b-700); }
+.rf-empty { text-align: center; color: var(--ink-3); font-weight: 700; padding: 40px 0; }
+
+/* ---------- ۷. ریسپانسیو ---------- */
+@media (max-width: 900px) {
+  .rf-pair { grid-template-columns: 1fr; gap: 9px; }
+  .rf-cell--en { order: 2; }
+  .rf-cell--fa { order: 1; }
+}
+@media (max-width: 560px) {
+  .rf-cell { padding: 11px 12px 12px; }
+  .rf-toolbar__in { gap: 7px; }
+  .rf-seg button { padding: 6px 9px; font-size: .74rem; }
+  .rf-tool__k { display: none; }
+}
+
+/* ---------- ۸. چاپ ---------- */
+@media print {
+  .rf-toolbar, .mx-top, .mx-foot, .mx-appbtn, .rf-fig .rf-zoom { display: none !important; }
+  .rf-hero { background: none; border: 0; padding-block: 0 12px; }
+  .rf-pair { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .rf-cell { box-shadow: none; border-color: #ccc; break-inside: avoid; }
+  .rf-fig img { max-height: 9cm; }
+  body { background: #fff; }
+}
+
+/* ---------- ۹. حالت تاریک خودکار (اگر مرورگر بخواهد) ---------- */
+@media (prefers-color-scheme: dark) {
+  .rf-page { background: #0d1117; }
+  .rf-hero { background: none; }
+  .rf-hero h1 { color: #e8ecf5; }
+  .rf-hero__en, .rf-hero__lede { color: #b6bfd2; }
+  .rf-cell, .rf-card, .rf-note, .rf-fig figure, .rf-stat { background: #161b26; color: #dbe2f0; border-color: #263043; }
+  .rf-cell--fa { background: linear-gradient(180deg, #161b26, #131a2a); }
+  .rf-cell--en { background: #12161f; color: #e6ecf7; }
+  .rf-toolbar { background: #0d1117ee; border-color: #263043; }
+  .rf-seg { background: #161b26; border-color: #263043; }
+  .rf-seg button[aria-pressed="true"] { background: #222a3a; color: #cfe0ff; }
+}
+
+/* ---------- ۱۰. زیرنویس تصویر، سرتیتر بی‌ترجمه، نشانگر صفحه ---------- */
+.rf-cap__fa { display: block; }
+.rf-cap__fa.is-missing { color: hsl(32 70% 32%); font-size: .82rem; font-style: italic; }
+.rf-cap__en {
+  display: block; direction: ltr; text-align: left; margin-top: 2px;
+  font-family: ui-serif, Georgia, "Times New Roman", serif; color: var(--ink-3); font-size: .8rem;
+}
+.rf-head__fa.is-missing { color: hsl(32 70% 32%); font-size: 1rem; }
+.rf-pagebreak { display: flex; align-items: center; gap: 10px; margin: 10px 0 6px; }
+.rf-pagebreak::before, .rf-pagebreak::after { content: ""; flex: 1 1 auto; height: 1px; background: var(--line); }
+.rf-pagemark {
+  margin: 0; text-align: center; font-size: .7rem; font-weight: 800;
+  color: var(--ink-4); letter-spacing: .06em; white-space: nowrap;
+}
+.rf-hr { border: 0; border-top: 1px dashed var(--line); margin: 12px 0; }
+.rf-fig-missing { color: hsl(32 70% 32%); font-size: .85rem; }

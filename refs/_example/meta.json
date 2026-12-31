@@ -1,0 +1,25 @@
+{
+ "slug": "example-asthma-exacerbation",
+ "title_fa": "تشدید حاد آسم — ارزیابی بالینی و درمان خط اول",
+ "title_en": "Acute Asthma Exacerbation — Bedside Assessment and First-Line Treatment",
+ "kind": "note",
+ "subject": "pulmo",
+ "rights": "licensed",
+ "example": true,
+ "summary_fa": "نمونهٔ کاملِ خط لولهٔ «مراجع»: متن انگلیسیِ منبع دست‌نخورده، ترجمهٔ فارسیِ بند‌به‌بند و تصویر خودِ منبع. متن انگلیسی این نمونه تألیفی است و تصویر آن (رادیوگرافی طبیعی قفسهٔ سینه) از Wikimedia Commons با مجوز CC0 است تا بتوانید خروجی را بدون هیچ محدودیتی ببینید.",
+ "source": {
+  "book": "نمونهٔ آموزشی — متن تألیفی",
+  "edition": "۱",
+  "year": 2026,
+  "note": "برای مرجع واقعی: نام کتاب، ویراست، سال و شمارهٔ فصل را در همین بخش بگذارید."
+ },
+ "source_text": "نمونهٔ آموزشی (متن تألیفی) · تصویر: Mikael Häggström، Wikimedia Commons، CC0",
+ "terms": [
+  {"en": "exacerbation", "fa": "تشدید / حمله"},
+  {"en": "expiratory airflow limitation", "fa": "محدودیت جریان بازدمی"},
+  {"en": "short-acting beta-2 agonist (SABA)", "fa": "آگونیست بتا-۲ کوتاه‌اثر"},
+  {"en": "peak expiratory flow (PEF)", "fa": "حداکثر جریان بازدمی"},
+  {"en": "silent chest", "fa": "قفسهٔ سینهٔ ساکت"},
+  {"en": "ipratropium bromide", "fa": "ایپراتروپیوم بروماید"}
+ ]
+}

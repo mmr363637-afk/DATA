@@ -6,7 +6,9 @@
   "scripts": {
     "test": "node test-marks.js && node test-sketches.mjs && node test-tts.js",
     "audit": "python3 audit-library.py",
-    "audit:sketches": "python3 check-sketch-refs.py"
+    "audit:sketches": "python3 check-sketch-refs.py",
+    "refs": "python3 check-refs.py",
+    "refs:example": "python3 check-refs.py --include-example"
   },
   "devDependencies": {
     "jsdom": "^31.0.0"

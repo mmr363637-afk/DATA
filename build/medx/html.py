@@ -93,6 +93,7 @@ def topbar(base: str, sub: str = "درسنامه‌های بورد و دستیا
         nav = f"""<nav class="mx-top__nav" aria-label="ناوبری اصلی">
       <a href="{base}index.html#subjects">درس‌ها</a>
       <a href="{base}qbank/index.html">بانک سؤال</a>
+      <a href="{base}refs/index.html">مراجع</a>
       <a href="{base}index.html#progress">پیشرفت من</a>
       <a href="{APP_URL}" target="_blank" rel="noopener">اپلیکیشن ↗</a>
     </nav>"""
