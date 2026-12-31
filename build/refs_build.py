@@ -1071,6 +1071,9 @@ def render_index(entries: list[dict], subject: dict, base: str = "../") -> str:
     <h1>مراجعِ دوزبانه</h1>
     <p class="rf-hero__lede">هر مرجع با متن اصلی انگلیسیِ دست‌نخورده و ترجمهٔ فارسیِ بند‌به‌بند،
       همراه تصویرهای خودِ منبع. اصطلاحات پزشکی در متن فارسی حفظ می‌شوند.</p>
+    <p class="rf-hero__note" style="margin:14px 0 0;padding:10px 14px;border-radius:12px;background:rgba(46,58,95,.06);font-size:.82rem;line-height:1.9">
+      فصل‌های هریسون متن پروانه‌دار (licensed) هستند و به‌عمد از مخزن git بیرون نگه داشته می‌شوند؛
+      بنابراین فقط در ساخت محلی دیده می‌شوند و در نسخهٔ منتشرشدهٔ سایت وجود ندارند.</p>
     <div class="rf-hero__stats">
       <div class="rf-stat"><b>{fa_num(len(entries))}</b><span>مرجع</span></div>
       <div class="rf-stat"><b>{fa_num(total_pairs)}</b><span>بند دوزبانه</span></div>
