@@ -21,7 +21,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 MIME = {".woff2": "font/woff2", ".woff": "font/woff", ".ttf": "font/ttf",
-        ".css": "text/css", ".js": "text/javascript"}
+        ".css": "text/css", ".js": "text/javascript",
+        ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg",
+        ".webp": "image/webp", ".gif": "image/gif", ".svg": "image/svg+xml"}
+IMG_MAX = 16 * 1024 * 1024      # تصویرهای بزرگ‌تر از این جاسازی نمی‌شوند
 
 
 def _data_uri(path: Path) -> str:
@@ -63,10 +66,30 @@ def inline(src: Path, out: Path) -> tuple[int, int]:
         return f"<script>\n{p.read_text(encoding='utf-8')}\n</script>"
 
     html = re.sub(r'<script[^>]*src="([^"]+)"[^>]*>\s*</script>', sub_script, html)
+
+    # تصویرهای محلی هم جاسازی شوند تا فایل تنها هم کامل نمایش داده شود
+    n_img = 0
+
+    def sub_img(m: re.Match) -> str:
+        nonlocal n_img
+        attr, val = m.group(1), m.group(2)
+        if val.startswith(("data:", "http:", "https:", "//")):
+            return m.group(0)
+        rel = val.split("?")[0].split("#")[0]
+        q = (base / rel).resolve()
+        if not q.exists() or q.suffix.lower() not in (".png", ".jpg", ".jpeg", ".webp", ".gif", ".svg"):
+            return m.group(0)
+        if q.stat().st_size > IMG_MAX:
+            return m.group(0)
+        n_img += 1
+        return f'{attr}="{_data_uri(q)}"'
+
+    html = re.sub(r'(src|href)="((?!data:)[^"]+\.(?:png|jpe?g|webp|gif|svg))(?:\?[^"]*)?"',
+                  lambda m: sub_img(m), html)
     # لینک‌های preload/manifest بیرونی در نسخهٔ تک‌فایلی لازم نیست
     html = re.sub(r'<link[^>]*rel="(?:preload|manifest)"[^>]*>', "", html)
     out.write_text(html, encoding="utf-8")
-    return n_css, n_js
+    return n_css, n_js, n_img
 
 
 def main(argv=None) -> int:
@@ -80,9 +103,9 @@ def main(argv=None) -> int:
     if not src.exists():
         sys.exit(f"پیدا نشد: {src}")
     out = Path(a.out) if a.out else src.with_name(src.stem + "-standalone.html")
-    css, js = inline(src, out)
+    css, js, img = inline(src, out)
     print(f"✓ {out.relative_to(ROOT) if out.is_relative_to(ROOT) else out} "
-          f"({css} CSS، {js} JS جاسازی شد، {out.stat().st_size // 1024} KB)")
+          f"({css} CSS، {js} JS، {img} تصویر جاسازی شد، {out.stat().st_size // 1024} KB)")
     return 0
 
 

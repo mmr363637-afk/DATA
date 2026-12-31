@@ -30,8 +30,8 @@ except ImportError:  # pragma: no cover
         sys.exit("PyMuPDF لازم است:  pip install pymupdf --break-system-packages")
 
 
-HEADER_RATIO = 0.055      # نوار بالای صفحه
-FOOTER_RATIO = 0.055      # نوار پایین صفحه
+HEADER_RATIO = 0.0        # سرصفحه با الگو حذف می‌شود، نه با مختصات
+FOOTER_RATIO = 0.02       # فقط نوار بسیار باریک پایین
 CAPTION_RE = re.compile(r"^(FIGURE|TABLE|BOX|FIG\.)\s*[0-9A-Z]")
 BOLD = 1 << 4             # پرچم «سیاه» در PyMuPDF
 
