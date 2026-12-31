@@ -2,9 +2,9 @@
 // Sharded Loader, Spoiler-Free Sidebar, Stepwise Hint, Identification Method & Clinical Reasoning,
 // Structured Reporting, 7-Day Internship Track, Leitner SRS Queue, Clean OSCE Mode, and Synced 2-Case Compare.
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
-import { store } from '../core/state.js?v=3.2';
-import { runWithViewMorph } from '../core/morph-engine.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
+import { store } from '../core/state.js?v=4.0';
+import { runWithViewMorph } from '../core/morph-engine.js?v=4.0';
 
 function buildCaseReasoningSteps(c) {
   const mods = ['X-Ray (رادیوگرافی ساده)', 'CT اسکن (توموگرافی کامپیوتری)', 'MRI (رزونانس مغناطیسی)', 'سونوگرافی / پزشکی هسته‌ای'];
@@ -15,25 +15,37 @@ function buildCaseReasoningSteps(c) {
     'آرتیفکت حرکتی خالص بدون اهمیت پاتولوژیک بالینی',
     'کلسیفیکاسیون فیزیولوژیک قدیمی بدون ارتباط با شکایت حاد بیمار',
   ];
-  const step1Opts = [trueFinding, ...altFindings];
+  const step1Raw = [trueFinding, ...altFindings];
+  let seed = 0;
+  for (let i = 0; i < (c.id || '').length; i++) seed = (seed * 31 + c.id.charCodeAt(i)) >>> 0;
+  const rot = (arr, targetIdx) => {
+    const out = arr.slice(1);
+    const ans = arr[0];
+    out.splice(targetIdx, 0, ans);
+    return out;
+  };
+  const s1Ans = seed % 4;
+  const step1Opts = rot(step1Raw, s1Ans);
 
   const diffList = Array.isArray(c.differentials) ? c.differentials.filter(Boolean) : [];
   const step3True = c.structuredReport?.impression
     ? `تایید گزارش ساختارمند (${c.structuredReport.impression}) و همبستگی با معاینه و درمان هدفمند`
     : `ثبت تشخیص «${c.options[c.answer]}» و آغاز مدیریت بالینی متناسب با سناریو`;
-  const step3Opts = [
+  const step3Raw = [
     step3True,
     'ترخیص فوری بیمار بدون ثبت گزارش رادیولوژی یا پیگیری بالینی',
     'تکرار بدون اندیکاسیون تصویربرداری با همان پروتکل پیشین پیش از هر ارزیابی',
     diffList[0] ? `درمان کورکورانه بر اساس تشخیص ردشده «${diffList[0]}»` : 'نادیده گرفتن یافته‌های بحرانی و عدم اطلاع‌رسانی به تیم درمان',
   ];
+  const s3Ans = (seed + 2) % 4;
+  const step3Opts = rot(step3Raw, s3Ans);
 
   return [
     {
       title: 'گام ۱: الگوشناسی و نشانه رادیولوژیک',
       prompt: `بر اساس ${c.modality} ناحیه ${c.region} (${mods[trueModIdx]})، مهم‌ترین یافته یا سرنخ کلیدی تصویر کدام است؟`,
       options: step1Opts,
-      answer: 0,
+      answer: s1Ans,
       rationale: c.identificationMethod?.[0] || c.hint || trueFinding,
     },
     {
@@ -47,7 +59,7 @@ function buildCaseReasoningSteps(c) {
       title: 'گام ۳: گزارش ساختارمند و اقدام بالینی',
       prompt: 'پس از تثبیت تشخیص، صحیح‌ترین جمع‌بندی گزارش و گام بالینی بعدی چیست؟',
       options: step3Opts,
-      answer: 0,
+      answer: s3Ans,
       rationale: c.structuredReport?.impression || c.teachingPoints?.[0] || c.explanation || '',
     },
   ];
@@ -72,6 +84,8 @@ export function renderCasesView(container, ctx) {
   let diffFilter = 'ALL';
   let dayFilter = 'ALL';
   let statusFilter = 'ALL'; // 'ALL' | 'mistakes' | 'bookmarks' | 'unsolved' | 'srs'
+  let flowStage = 'quiz'; // 'explore' | 'quiz' | 'repetition'
+  let morningMode = false;
   let query = '';
   let activeCaseId = cases[0]?.id || '';
   let hintShownMap = {}; // { [caseId]: boolean }
@@ -156,7 +170,7 @@ export function renderCasesView(container, ctx) {
 
     const solvedInfo = activeCase ? store.state.solvedCases[activeCase.id] : null;
     const isBookmarked = activeCase ? store.state.bookmarks.includes(activeCase.id) : false;
-    const isRevealed = activeCase ? Boolean(revealedMap[activeCase.id] || solvedInfo) : false;
+    const isRevealed = activeCase ? Boolean(flowStage === 'explore' || revealedMap[activeCase.id] || solvedInfo) : false;
     const isHintShown = activeCase ? Boolean(hintShownMap[activeCase.id]) : false;
     const activeSteps = activeCase ? buildCaseReasoningSteps(activeCase) : [];
     const stProg = activeCase ? (stepProgressMap[activeCase.id] || { step: isRevealed ? 2 : 0, picks: {} }) : { step: 0, picks: {} };
@@ -187,7 +201,15 @@ export function renderCasesView(container, ctx) {
           <button type="button" class="chip ${statusFilter === 'srs' ? 'active' : ''}" data-st="srs">🧠 مرور SRS آماده (${dueSrsCount})</button>
           <button type="button" class="chip ${statusFilter === 'mistakes' ? 'active' : ''}" data-st="mistakes">❌ نیاز به مرور (${store.state.mistakes.length})</button>
           <button type="button" class="chip ${statusFilter === 'bookmarks' ? 'active' : ''}" data-st="bookmarks">⭐ نشان‌شده (${store.state.bookmarks.length})</button>
-          <span class="badge emerald" style="margin-right:auto">${filtered.length} نتیجه منطبق</span>
+          <button type="button" class="btn sm ${morningMode ? 'primary' : ''}" id="cbMorningBtn" style="margin-right:auto">🖥️ ارائه مورنینگ</button>
+          <span class="badge emerald">${filtered.length} نتیجه منطبق</span>
+        </div>
+
+        <div style="display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:8px;padding:6px 10px;border-radius:10px;background:var(--bg-2);border:1px solid var(--border)" id="cbFlowBar">
+          <span style="font-size:11px;font-weight:800;color:var(--text-2)">چرخه یادگیری:</span>
+          <button type="button" class="chip ${flowStage === 'explore' ? 'active' : ''}" data-flow="explore" style="font-size:11px;padding:3px 9px">1️⃣ Explore (مشاهده آزاد)</button>
+          <button type="button" class="chip ${flowStage === 'quiz' ? 'active' : ''}" data-flow="quiz" style="font-size:11px;padding:3px 9px">2️⃣ Quiz (آزمون مرحله‌ای)</button>
+          <button type="button" class="chip ${flowStage === 'repetition' ? 'active' : ''}" data-flow="repetition" style="font-size:11px;padding:3px 9px">3️⃣ Repetition (تکرار خطاها/SRS)</button>
         </div>
 
         <div style="font-size:11.5px;color:var(--text-2);font-weight:700;margin-bottom:4px">📅 مسیر ۷ روزه اینترنی:</div>
@@ -201,8 +223,8 @@ export function renderCasesView(container, ctx) {
       ${!activeCase ? `
         <div class="card"><p>کیسی با فیلترهای انتخابی یافت نشد. فیلترها را بازنشانی کنید.</p></div>
       ` : `
-        <div class="workstation-sidebar-grid">
-          <div class="card" style="padding:10px;max-height:76vh;overflow-y:auto">
+        <div class="workstation-sidebar-grid" style="${morningMode ? 'grid-template-columns:1fr' : ''}">
+          <div class="card" style="padding:10px;max-height:76vh;overflow-y:auto;${morningMode ? 'display:none' : ''}">
             <div style="font-size:12px;font-weight:800;margin-bottom:8px;color:var(--text-2)">فهرست کیس‌ها (${activeIdx + 1} / ${filtered.length}) — عناوین تا زمان پاسخ مخفی‌اند</div>
             <div style="display:flex;flex-direction:column;gap:5px" id="cbCaseList">
               ${filtered.slice(0, 150).map((c, idx) => {
@@ -253,6 +275,11 @@ export function renderCasesView(container, ctx) {
               <div class="callout" style="margin-bottom:10px">
                 <strong>🏥 سناریوی بالینی:</strong>
                 <p style="margin:4px 0 0">${activeCase.scenario}</p>
+                ${(activeCase.labContext && activeCase.labContext.length) ? `
+                  <div class="lab-chips-row" style="margin-top:8px;margin-bottom:0">
+                    ${activeCase.labContext.map((lc) => `<span class="lab-chip ${lc.status || ''}">${lc.label}: <span class="mono">${lc.value}</span></span>`).join('')}
+                  </div>
+                ` : ''}
               </div>
 
               <!-- 3-Step Clinical Reasoning Stepper (Multi-step Diagnostic Flow) -->
@@ -383,14 +410,39 @@ export function renderCasesView(container, ctx) {
     if (activeCase) {
       createPacsViewport(body.querySelector('#cbPacsHost'), {
         src: activeCase.image,
+        stack: activeCase.stack || null,
+        compareSrc: activeCase.compareSrc || '',
+        compareLabel: activeCase.compareLabel || 'نمای نرمال مرجع',
         preset: activeCase.modality === 'CT' && activeCase.region === 'قفسه سینه' ? 'lung' : 'standard',
         hudTopLeft: `${activeCase.modality} · ${activeCase.region}`,
-        hudTopRight: activeCase.id,
+        hudTopRight: activeCase.stack ? `${activeCase.stack.length}-Slice Stack` : activeCase.id,
         hudBottomLeft: isRevealed ? activeCase.title : 'حالت مطالعه / تشخیص تصویر',
       });
     }
 
-    body.querySelector('#cbSearchInput').addEventListener('input', (e) => { query = e.target.value; renderBrowser(body); });
+    body.querySelector('#cbMorningBtn')?.addEventListener('click', () => {
+      morningMode = !morningMode;
+      renderBrowser(body);
+    });
+    body.querySelector('#cbFlowBar')?.addEventListener('click', (e) => {
+      const b = e.target.closest('[data-flow]');
+      if (!b) return;
+      flowStage = b.dataset.flow;
+      if (flowStage === 'repetition') statusFilter = 'mistakes';
+      else if (statusFilter === 'mistakes') statusFilter = 'ALL';
+      renderBrowser(body);
+    });
+
+    body.querySelector('#cbSearchInput').addEventListener('input', (e) => {
+      const pos = e.target.selectionStart ?? e.target.value.length;
+      query = e.target.value;
+      renderBrowser(body);
+      const nextInp = body.querySelector('#cbSearchInput');
+      if (nextInp) {
+        nextInp.focus();
+        try { nextInp.setSelectionRange(pos, pos); } catch { /* ignore */ }
+      }
+    });
     body.querySelector('#cbRegionSel').addEventListener('change', (e) => { regionFilter = e.target.value; renderBrowser(body); });
     body.querySelector('#cbModSel').addEventListener('change', (e) => { modFilter = e.target.value; renderBrowser(body); });
     body.querySelector('#cbDiffSel').addEventListener('change', (e) => { diffFilter = e.target.value; renderBrowser(body); });

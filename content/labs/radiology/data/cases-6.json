@@ -44,7 +44,12 @@
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)",
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-065",
@@ -185,7 +190,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-068",
@@ -937,7 +947,9 @@
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)",
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-053",
@@ -984,7 +996,9 @@
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)",
       "سیرنگومیلی (Syringomyelia)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-055",
@@ -1031,7 +1045,9 @@
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)",
       "آبسه اپیدورال نخاع کمری همراه با سندرم دم اسب (Spinal Epidural Abscess)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-060",
@@ -1078,7 +1094,9 @@
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-064",
@@ -1125,7 +1143,9 @@
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)",
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-065",
@@ -1172,7 +1192,9 @@
       "بیماری باستروپ — بوسیدن زوائد خاری (Baastrup's / Kissing Spine)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-066",
@@ -1219,7 +1241,9 @@
       "بیماری باستروپ — بوسیدن زوائد خاری (Baastrup's / Kissing Spine)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-067",
@@ -1266,7 +1290,9 @@
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)",
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-ent-hn",
@@ -2208,7 +2234,9 @@
       "شکستگی-دررفتگی گالئاتزی (Galeazzi)",
       "شکستگی بنت (Bennett's Fracture — قاعده متاکارپ اول)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-060",
@@ -2254,7 +2282,9 @@
       "پاتولوژی مغز در CT/MRI (تومور، ایسکمی، آبسه، فتق یا الکترود DBS)",
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-msk-065",
@@ -2486,7 +2516,12 @@
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-msk-073",
@@ -2578,7 +2613,9 @@
       "روش‌های تشخیصی: رسوب ماده در مغز زرد چربی‌دار",
       "شکستگی-دررفتگی مونتژیا (Monteggia)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-081",
@@ -2624,7 +2661,9 @@
       "بیماری فرایبرگ (Freiberg's — AVN سر متاتارس دوم)",
       "سارکوم یوئینگ (Ewing Sarcoma — Onion-Skin)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-085",
@@ -2670,7 +2709,9 @@
       "ضایعات منیسک: برداشتن بخش پاره با آرتروسکوپ",
       "شکستگی-دررفتگی گالئاتزی (Galeazzi)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-092",
@@ -2716,7 +2757,9 @@
       "شکستگی مزونوو (Maisonneuve Fracture)",
       "روش‌های تشخیصی: رسوب ماده در مغز زرد چربی‌دار"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-093",
@@ -2762,7 +2805,9 @@
       "نوروفیبروماتوز: اصلاح کامل با درمان راشیتیسم",
       "درد جلوی پا (متاتارسالژی): استئونکروز سر متاتارس دوم"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-095",
@@ -2808,7 +2853,9 @@
       "درد پاشنه و فاشئیت پلانتار: خار علت درد نیست؛ کاهش وزن، ضدالتهاب و Heel Pad",
       "میلوم متعدد (Punched-Out Lytic Lesions)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-096",
@@ -2854,7 +2901,9 @@
       "استئونکروز سر استخوان ران: خشک‌کردن مفصل ران",
       "دررفتگی مکرر شانه: نقص خلفی‌خارجی سر بازو عامل اصلی است و باید سر بازو با "
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-097",
@@ -2900,7 +2949,9 @@
       "پاتولوژی و ترومای اسکلتی-عضلانی و مفاصل (شانه، آرنج، مچ پا، دیواره سینه، بافت نرم)",
       "پارگی بسته و خودبه‌خود تاندون‌ها: بستن انگشت به انگشت مجاور و آغاز فوری حرکت هر دو مفصل"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-099",
@@ -2947,7 +2998,9 @@
       "تصویربرداری تخصصی اسکلتی-عضلانی (تروما، آرتریت، آرتروپلاستی، MRI/CT)",
       "نقرس: پروبنسید"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-101",
@@ -2994,7 +3047,9 @@
       "دررفتگی مکرر شانه: نقص خلفی‌خارجی سر بازو عامل اصلی است و باید سر بازو با ",
       "شکستگی کالیس (Colles Fracture — دیستال رادیوس)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-104",
@@ -3041,7 +3096,9 @@
       "پاتولوژی و ترومای اسکلتی-عضلانی و مفاصل (شانه، آرنج، مچ پا، دیواره سینه، بافت نرم)",
       "روش‌های تشخیصی: رسوب ماده در مغز زرد چربی‌دار"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3088,7 +3145,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3135,7 +3199,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3182,7 +3253,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3229,7 +3307,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3275,7 +3360,9 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3322,7 +3409,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3369,7 +3463,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3416,7 +3517,9 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3463,7 +3566,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3510,7 +3620,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3557,7 +3674,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3604,7 +3728,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3651,7 +3782,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3698,7 +3836,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3745,7 +3890,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3792,7 +3944,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3839,7 +3998,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3933,7 +4099,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3980,7 +4153,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -4027,7 +4207,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -4166,7 +4353,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-abdomen-057",
@@ -4213,7 +4407,9 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "آسیب و پارگی طحال در تروما (Splenic Laceration)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-058",
@@ -4260,7 +4456,9 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-pediatric-043",
@@ -4307,7 +4505,12 @@
       "پاتولوژی تخصصی تصویربرداری کودکان و نوزادان",
       "راشیتیسم کودکان در رادیوگرافی مچ دست و استخوان (Rickets)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-044",
@@ -4495,7 +4698,12 @@
       "بیماری لگ-کالوه-پرتس (Legg-Calvé-Perthes — AVN سر فمور کودک)",
       "فتق مادرزادی دیافراگم (CDH / Bochdalek)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-050",

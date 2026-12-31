@@ -1,5 +1,5 @@
-// RadioLab Studio Service Worker v3.2 (Offline-first shell + On-demand Full Offline Precache)
-const CACHE = 'radiolab-studio-v3.2';
+// RadioLab Studio Service Worker v4.1 (Offline-first shell + On-demand Full Offline Precache)
+const CACHE = 'radiolab-studio-v4.1';
 const CORE = [
   './',
   './index.html',
@@ -12,6 +12,7 @@ const CORE = [
   './js/core/state.js',
   './js/core/pacs-engine.js',
   './js/core/morph-engine.js',
+  './js/core/dicom-parser.js',
   './js/views/home-view.js',
   './js/views/anatomy-view.js',
   './js/views/modalities-view.js',
@@ -46,6 +47,7 @@ const CORE = [
   './data/cases-8.json',
   './data/cases-9.json',
   './data/cases-10.json',
+  './data/cases-11.json',
 ];
 
 self.addEventListener('install', (e) => {

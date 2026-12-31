@@ -1,0 +1,2856 @@
+[
+  {
+    "id": "rad-pacs4-001",
+    "title": "فیبروآدنوم کلسیفیه پستان (کلسیفیکاسیون پاپ‌کورنی - نمای CC)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "آسان",
+    "topic": "فیبروآدنوم کلسیفیه پستان",
+    "image": "media/pacs_expansion/pacs_002_calcificaciones_en_pop_corn_cc_02.webp",
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با ماموگرافی نرمال",
+    "labContext": [
+      "Screening BI-RADS 2",
+      "No palpable mass"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۵۴ ساله جهت ماموگرافی غربالگری مراجعه کرده و توده خوش‌خیم با کلسیفیکاسیون درشت در نمای CC مشاهده می‌شود.",
+    "question": "کدام ویژگی کلسیفیکاسیون در این نمای ماموگرافی نشانه کلاسیک خوش‌خیمی (BI-RADS 2) است؟",
+    "hint": "توده با چگالی بالا و کلسیفیکاسیون درشت پاپ‌کورنی (Popcorn-like)",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "توده با چگالی بالا و کلسیفیکاسیون درشت پاپ‌کورنی (Popcorn-like)",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "کلسیفیکاسیون‌های درشت پاپ‌کورنی (>2-3mm) اختصاصی فیبروآدنوم دژنره و کاملاً خوش‌خیم هستند. توده خوش‌خیم کلسیفیه BI-RADS 2 (فیبروآدنوم در حال اینولوشن).",
+    "findings": [
+      "توده با چگالی بالا و کلسیفیکاسیون درشت پاپ‌کورنی (Popcorn-like)",
+      "عدم وجود اعوجاج معماری یا کشیدگی پوستی"
+    ],
+    "explanation": "توده خوش‌خیم کلسیفیه BI-RADS 2 (فیبروآدنوم در حال اینولوشن). — کلسیفیکاسیون‌های درشت پاپ‌کورنی (>2-3mm) اختصاصی فیبروآدنوم دژنره و کاملاً خوش‌خیم هستند.",
+    "teachingPoints": [
+      "کلسیفیکاسیون‌های درشت پاپ‌کورنی (>2-3mm) اختصاصی فیبروآدنوم دژنره و کاملاً خوش‌خیم هستند."
+    ],
+    "differentials": [
+      "کارسینوم داکتال درجای (DCIS)",
+      "نکروز چربی",
+      "پاپیلومای اینتراداکتال"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "توده با چگالی بالا و کلسیفیکاسیون درشت پاپ‌کورنی (Popcorn-like)؛ عدم وجود اعوجاج معماری یا کشیدگی پوستی",
+      "impression": "توده خوش‌خیم کلسیفیه BI-RADS 2 (فیبروآدنوم در حال اینولوشن)."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "میکروکلسیفیکاسیون خطی و منشعب ریز (Linear branching)",
+      "کلسیفیکاسیون درشت و شبیه پاپ‌کورن (Popcorn-like) در فیبروآدنوم دژنره",
+      "کلسیفیکاسیون پلئومورفیک خوشه‌ای نامنظم",
+      "تراکم نامتقارن با اعوجاج پارانشیمی شدید"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-002",
+    "title": "فیبروآدنوم کلسیفیه پستان (کلسیفیکاسیون پاپ‌کورنی - نمای MLO)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "آسان",
+    "topic": "فیبروآدنوم کلسیفیه پستان",
+    "image": "media/pacs_expansion/pacs_003_calcificaciones_en_pop_corn_oml_01.webp",
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "Stable >3 yrs",
+      "BI-RADS 2"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "نمای MLO ماموگرافی از بیمار ۵۴ ساله بدون سابقه خانوادگی کانسر پستان و با توده بدون تغییر طی ۳ سال.",
+    "question": "ارزیابی و طبقه‌بندی مناسب BI-RADS برای این کلسیفیکاسیون درشت در نمای MLO کدام است؟",
+    "hint": "کلسیفیکاسیون ماکرو و همگرای پاپ‌کورنی در نمای MLO",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "کلسیفیکاسیون ماکرو و همگرای پاپ‌کورنی در نمای MLO",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تایید همزمان نمای CC و MLO برای اطمینان از محل و ثبات ضایعه الزامی است. یافته خوش‌خیم تیپیک BI-RADS 2؛ نیاز به بیوپسی ندارد.",
+    "findings": [
+      "کلسیفیکاسیون ماکرو و همگرای پاپ‌کورنی در نمای MLO",
+      "حفظ خط پکتورال و حاشیه صاف توده"
+    ],
+    "explanation": "یافته خوش‌خیم تیپیک BI-RADS 2؛ نیاز به بیوپسی ندارد. — تایید همزمان نمای CC و MLO برای اطمینان از محل و ثبات ضایعه الزامی است.",
+    "teachingPoints": [
+      "تایید همزمان نمای CC و MLO برای اطمینان از محل و ثبات ضایعه الزامی است."
+    ],
+    "differentials": [
+      "کیست روغنی (Oil cyst)",
+      "DCIS با گرید بالا",
+      "کارسینوم موسینوس"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "کلسیفیکاسیون ماکرو و همگرای پاپ‌کورنی در نمای MLO؛ حفظ خط پکتورال و حاشیه صاف توده",
+      "impression": "یافته خوش‌خیم تیپیک BI-RADS 2؛ نیاز به بیوپسی ندارد."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "BI-RADS 5 (کارسینوم مهاجم قطعی)",
+      "BI-RADS 2 (یافته قطعاً خوش‌خیم — فیبروآدنوم کلسیفیه؛ غربالگری روتین)",
+      "BI-RADS 0 (غیرقابل تفسیر)",
+      "BI-RADS 4C (نیازمند بیوپسی استرئوتکتیک فوری)"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-003",
+    "title": "ضایعه پوستی خوش‌خیم پستان در نمای کرانیوکودال (CC)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "متوسط",
+    "topic": "ضایعه پوستی خوش‌خیم پستان در نمای کرانیوکودال",
+    "image": "media/pacs_expansion/pacs_004_lesion_cutanea_cc.webp",
+    "compareSrc": "media/pacs_expansion/pacs_043_mammo_4view_standard.webp",
+    "compareLabel": "مقایسه با نمای استاندارد",
+    "labContext": [
+      "Skin marker recommended",
+      "Asymptomatic"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۴۸ ساله جهت ماموگرافی غربالگری دوطرفه؛ روی پوست خال/ضایعه سطحی دارد که در نمای CC سایه می‌اندازد.",
+    "question": "چگونه ضایعه پوستی را از توده داخل پارانشیم پستان افتراق می‌دهیم؟",
+    "hint": "سایه گرد با حاشیه بسیار تیز و هاله هوا (Air rim) پیرامون ضایعه سطحی",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "سایه گرد با حاشیه بسیار تیز و هاله هوا (Air rim) پیرامون ضایعه سطحی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "هوای به‌دام‌افتاده در چین‌های دور خال پوستی یک حلقه رادیولوسنت واضح در ماموگرافی ایجاد می‌کند. ضایعه سطحی پوستی با حاشیه تیز و حباب هوای محیطی؛ نیازمند تایید مماسی با مارکر.",
+    "findings": [
+      "سایه گرد با حاشیه بسیار تیز و هاله هوا (Air rim) پیرامون ضایعه سطحی",
+      "نمایش دوطرفه نمای CC برای مقایسه تقارن"
+    ],
+    "explanation": "ضایعه سطحی پوستی با حاشیه تیز و حباب هوای محیطی؛ نیازمند تایید مماسی با مارکر. — هوای به‌دام‌افتاده در چین‌های دور خال پوستی یک حلقه رادیولوسنت واضح در ماموگرافی ایجاد می‌کند.",
+    "teachingPoints": [
+      "هوای به‌دام‌افتاده در چین‌های دور خال پوستی یک حلقه رادیولوسنت واضح در ماموگرافی ایجاد می‌کند."
+    ],
+    "differentials": [
+      "توده اینتراپارانشیمال پستان",
+      "لنف‌ادنوپاتی اینتراماماری",
+      "آرتیفکت حرکتی"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "سایه گرد با حاشیه بسیار تیز و هاله هوا (Air rim) پیرامون ضایعه سطحی؛ نمایش دوطرفه نمای CC برای مقایسه تقارن",
+      "impression": "ضایعه سطحی پوستی با حاشیه تیز و حباب هوای محیطی؛ نیازمند تایید مماسی با مارکر."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "تایید با نمای مماسی (Tangential view) و نشانگر سربی سطح پوست",
+      "انجام فوری PET/CT کل بدن",
+      "تجویز آنتی‌بیوتیک وسیع‌الطیف",
+      "ماموگرافی فشرده‌سازی نقطه‌ای بدون مارکر"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-004",
+    "title": "ضایعه پوستی سطحی در نمای MLO دوطرفه پستان",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "متوسط",
+    "topic": "ضایعه پوستی سطحی در نمای MLO دوطرفه پستان",
+    "image": "media/pacs_expansion/pacs_005_lesion_cutanea_oml.webp",
+    "compareSrc": "media/pacs_expansion/pacs_043_mammo_4view_standard.webp",
+    "compareLabel": "مقایسه با نمای ۴تایی",
+    "labContext": [
+      "Skin mole marker",
+      "BI-RADS 2"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "نمای MLO دوطرفه همان بیمار با شک به ندول سطحی در مجاورت پوست.",
+    "question": "کدام نشانه در نمای MLO به نفع منشأ پوستی ضایعه است؟",
+    "hint": "نمای MLO دوطرفه با قرارگیری سطحی ضایعه",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "نمای MLO دوطرفه با قرارگیری سطحی ضایعه",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تکنولوژیست پیش از ماموگرافی باید خال‌های برجسته پوستی را با مارکر رادیواپک علامت بگذارد. سایه ضایعه سطحی پوستی؛ در صورت شک بالینی با نمای Tangential ثابت می‌شود.",
+    "findings": [
+      "نمای MLO دوطرفه با قرارگیری سطحی ضایعه",
+      "عدم وجود کشیدگی ترابکولار پارانشیمی"
+    ],
+    "explanation": "سایه ضایعه سطحی پوستی؛ در صورت شک بالینی با نمای Tangential ثابت می‌شود. — تکنولوژیست پیش از ماموگرافی باید خال‌های برجسته پوستی را با مارکر رادیواپک علامت بگذارد.",
+    "teachingPoints": [
+      "تکنولوژیست پیش از ماموگرافی باید خال‌های برجسته پوستی را با مارکر رادیواپک علامت بگذارد."
+    ],
+    "differentials": [
+      "فیبروآدنوم",
+      "کیست ساده",
+      "کارسینوم التهابی"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "نمای MLO دوطرفه با قرارگیری سطحی ضایعه؛ عدم وجود کشیدگی ترابکولار پارانشیمی",
+      "impression": "سایه ضایعه سطحی پوستی؛ در صورت شک بالینی با نمای Tangential ثابت می‌شود."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "کشیدگی شدید نیپل به داخل (Nipple retraction)",
+      "ضخیم‌شدن منتشر پوست و ترابکول‌ها (Peau d'orange)",
+      "حاشیه بسیار تیز و حباب هوا در حاشیه ضایعه در سطح پوست",
+      "کلسیم‌سازی منشعب خطی در عمق پارانشیم"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-005",
+    "title": "ماموگرافی طبیعی با بافت چربی غلبه (BI-RADS A)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "آسان",
+    "topic": "ماموگرافی طبیعی با بافت چربی غلبه",
+    "image": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareSrc": "media/pacs_expansion/pacs_007_mammogram_showing_small_lesion.webp",
+    "compareLabel": "مقایسه با توده مشکوک",
+    "labContext": [
+      "ACR Density A",
+      "BI-RADS 1"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۶۵ ساله بدون علائم بالینی جهت ماموگرافی سالیانه مراجعه کرده است.",
+    "question": "کدام توصیف برای تراکم پستان در این ماموگرافی صحیح‌تر است؟",
+    "hint": "رادیولوسنسی یکنواخت بافت چربی پستان",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "رادیولوسنسی یکنواخت بافت چربی پستان",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در پستان‌های ACR Type A حساسیت ماموگرافی برای کشف کارسینوم بیش از ۹۵٪ است. ماموگرافی طبیعی در پستان چربی (ACR A, BI-RADS 1).",
+    "findings": [
+      "رادیولوسنسی یکنواخت بافت چربی پستان",
+      "عدم وجود توده اسپیکوله یا میکروکلسیفیکاسیون خوشه‌ای"
+    ],
+    "explanation": "ماموگرافی طبیعی در پستان چربی (ACR A, BI-RADS 1). — در پستان‌های ACR Type A حساسیت ماموگرافی برای کشف کارسینوم بیش از ۹۵٪ است.",
+    "teachingPoints": [
+      "در پستان‌های ACR Type A حساسیت ماموگرافی برای کشف کارسینوم بیش از ۹۵٪ است."
+    ],
+    "differentials": [
+      "پستان متراکم هتروژن (ACR C)",
+      "کیست‌های متعدد",
+      "آدنوز اسکلروزان"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "رادیولوسنسی یکنواخت بافت چربی پستان؛ عدم وجود توده اسپیکوله یا میکروکلسیفیکاسیون خوشه‌ای",
+      "impression": "ماموگرافی طبیعی در پستان چربی (ACR A, BI-RADS 1)."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "بافت بسیار متراکم (ACR Type D) که توده‌های کوچک را مخفی می‌کند",
+      "کلسیفیکاسیون پراکنده بدخیم دوطرفه",
+      "کارسینوم التهابی منتشر پستان",
+      "بافت عمدتاً چربی (ACR Type A — Almost entirely fatty) با حساسیت بالای تشخیص توده"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-006",
+    "title": "ضایعه کانونی کوچک در ماموگرافی غربالگری (BI-RADS 4)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "متوسط",
+    "topic": "ضایعه کانونی کوچک در ماموگرافی غربالگری",
+    "image": "media/pacs_expansion/pacs_007_mammogram_showing_small_lesion.webp",
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "Diagnostic workup",
+      "Targeted US"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۵۷ ساله با یافته جدید کانونی کوچک و مشکوک در نمای ماموگرافی.",
+    "question": "مناسب‌ترین اقدام بعدی پس از مشاهده ضایعه جدید کانونی در ماموگرافی غربالگری چیست؟",
+    "hint": "ندول کوچک با تراکم بالاتر از چربی اطراف",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "ندول کوچک با تراکم بالاتر از چربی اطراف",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "هر یافته جدید غربالگری (BI-RADS 0) نیازمند ارزیابی تشخیصی تکمیلی است. ضایعه کانونی پستان نیازمند سونوگرافی هدفمند و طبقه‌بندی دقیق BI-RADS است.",
+    "findings": [
+      "ندول کوچک با تراکم بالاتر از چربی اطراف",
+      "لزوم بررسی سونوگرافیک برای افتراق کیست ساده از توده توپر"
+    ],
+    "explanation": "ضایعه کانونی پستان نیازمند سونوگرافی هدفمند و طبقه‌بندی دقیق BI-RADS است. — هر یافته جدید غربالگری (BI-RADS 0) نیازمند ارزیابی تشخیصی تکمیلی است.",
+    "teachingPoints": [
+      "هر یافته جدید غربالگری (BI-RADS 0) نیازمند ارزیابی تشخیصی تکمیلی است."
+    ],
+    "differentials": [
+      "کیست ساده پستان",
+      "کارسینوم مهاجم کوچک",
+      "فیبروآدنوم"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "ندول کوچک با تراکم بالاتر از چربی اطراف؛ لزوم بررسی سونوگرافیک برای افتراق کیست ساده از توده توپر",
+      "impression": "ضایعه کانونی پستان نیازمند سونوگرافی هدفمند و طبقه‌بندی دقیق BI-RADS است."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "شروع شیمی‌درمانی نئوادجوانت بدون پاتولوژی",
+      "اطمینان‌بخشی و پیگیری ۳ سال بعد",
+      "ارزیابی تکمیلی با سونوگرافی هدفمند پستان و ماموگرافی Spot Compression و در صورت تایید بیوپسی Core-Needle",
+      "ماستکتومی رادیکال بدون بیوپسی"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-007",
+    "title": "ارزیابی کامل ماموگرافی ۴ نمایی (RCC, LCC, RMLO, LMLO)",
+    "region": "پستان",
+    "modality": "Mammography",
+    "difficulty": "آسان",
+    "topic": "ارزیابی کامل ماموگرافی ۴ نمایی",
+    "image": "media/pacs_expansion/pacs_043_mammo_4view_standard.webp",
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه تک‌نما",
+    "labContext": [
+      "Standard 4-view",
+      "Quality check"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "ماموگرافی استاندارد ۴ نمایی غربالگری دوطرفه برای بررسی تقارن پستان‌ها.",
+    "question": "در ارزیابی کیفیت فنی نمای MLO، کدام شاخص تاییدکننده پوشش مناسب بافت خلفی پستان است؟",
+    "hint": "چیدمان استاندارد آینه‌ای (Mirror-image) دوطرفه CC و MLO",
+    "identificationMethod": [
+      "بررسی سیستماتیک Mammography در ناحیه پستان.",
+      "چیدمان استاندارد آینه‌ای (Mirror-image) دوطرفه CC و MLO",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "قانون طلایی ماموگرافی مقایسه قرینه دو پستان (چپ با راست) در هر دو نمای CC و MLO است. ماموگرافی ۴ نمایی با پوشش استاندارد جهت مقایسه تقارن دوطرفه.",
+    "findings": [
+      "چیدمان استاندارد آینه‌ای (Mirror-image) دوطرفه CC و MLO",
+      "مقایسه تقارن پارانشیم چپ و راست"
+    ],
+    "explanation": "ماموگرافی ۴ نمایی با پوشش استاندارد جهت مقایسه تقارن دوطرفه. — قانون طلایی ماموگرافی مقایسه قرینه دو پستان (چپ با راست) در هر دو نمای CC و MLO است.",
+    "teachingPoints": [
+      "قانون طلایی ماموگرافی مقایسه قرینه دو پستان (چپ با راست) در هر دو نمای CC و MLO است."
+    ],
+    "differentials": [
+      "عدم تقارن کانونی (Focal Asymmetry)",
+      "کشیدگی معماری (Architectural Distortion)",
+      "توده با حاشیه نامشخص"
+    ],
+    "structuredReport": {
+      "technique": "Mammography استاندارد پستان",
+      "findings": "چیدمان استاندارد آینه‌ای (Mirror-image) دوطرفه CC و MLO؛ مقایسه تقارن پارانشیم چپ و راست",
+      "impression": "ماموگرافی ۴ نمایی با پوشش استاندارد جهت مقایسه تقارن دوطرفه."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "دیده شدن دنده‌های شکمی در لبه پایینی نمای CC",
+      "بریده شدن ربع فوقانی خارجی و عدم مشاهده عضله پکتورال",
+      "دیده شدن عضله پکتورال ماژور تا سطح خط نوک پستان (PNL) و چین اینفراماماری باز",
+      "چسبیدن دو نیپل به یکدیگر در مرکز تصویر"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-008",
+    "title": "MRI ساژیتال T2 ستون فقرات کمری — برش پاراساژیتال جانبی",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 ستون فقرات کمری — برش پاراساژیتال جانبی",
+    "image": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با برش خط وسط",
+    "labContext": [
+      "Radiculopathy",
+      "L5/S1 exam"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۳۸ ساله با درد انتشاری به پای راست (سیاتالژی) تحت MRI T2 ساژیتال قرار گرفته است.",
+    "question": "در برش‌های پاراساژیتال جانبی ستون فقرات کمری (T2)، کدام ساختار آناتومیک بیشترین ارزش تشخیصی را دارد؟",
+    "hint": "مشاهده فورامن‌های بین‌مهره‌ای جانبی با سیگنال بالای چربی اطراف ریشه عصبی",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "مشاهده فورامن‌های بین‌مهره‌ای جانبی با سیگنال بالای چربی اطراف ریشه عصبی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "کاهش چربی سفید اطراف ریشه عصبی درون فورامن نشانه تنگی فورامینال یا فتق دیسک است. ارزیابی تنگی فورامینال و فتق دیسک جانبی (Far-lateral) در برش‌های کناری MRI T2.",
+    "findings": [
+      "مشاهده فورامن‌های بین‌مهره‌ای جانبی با سیگنال بالای چربی اطراف ریشه عصبی",
+      "کم‌سیگنال بودن دیسک‌های دژنره در سکانس T2"
+    ],
+    "explanation": "ارزیابی تنگی فورامینال و فتق دیسک جانبی (Far-lateral) در برش‌های کناری MRI T2. — کاهش چربی سفید اطراف ریشه عصبی درون فورامن نشانه تنگی فورامینال یا فتق دیسک است.",
+    "teachingPoints": [
+      "کاهش چربی سفید اطراف ریشه عصبی درون فورامن نشانه تنگی فورامینال یا فتق دیسک است."
+    ],
+    "differentials": [
+      "تنگی فورامینال",
+      "فتق دیسک فارلترال",
+      "نورینوم ریشه عصبی"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "مشاهده فورامن‌های بین‌مهره‌ای جانبی با سیگنال بالای چربی اطراف ریشه عصبی؛ کم‌سیگنال بودن دیسک‌های دژنره در سکانس T2",
+      "impression": "ارزیابی تنگی فورامینال و فتق دیسک جانبی (Far-lateral) در برش‌های کناری MRI T2."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "فورامن‌های بین‌مهره‌ای و ریشه‌های عصبی خروجی در احاطه چربی سفید اپیدورال",
+      "بطن‌های طرفی مغز",
+      "مفاصل کوستوکندرال قفسه سینه",
+      "کانال مرکزی نخاعی و مخروط انتهایی (Conus Medullaris)"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-009",
+    "title": "MRI ساژیتال T2 کمر — ارزیابی مفاصل فاست و فورامن‌های عصبی",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 کمر — ارزیابی مفاصل فاست و فورامن‌های عصبی",
+    "image": "media/pacs_expansion/pacs_010_lumbar_mri_t2_tse_rst_sagittal_02.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با برش میدساژیتال",
+    "labContext": [
+      "Chronic LBP",
+      "Neurogenic claudication"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۴۵ ساله با کمردرد مزمن و لنگش نوروژنیک.",
+    "question": "علت روشن بودن مایع نخاعی (CSF) و هسته دیسک سالم در این تصویر چیست؟",
+    "hint": "هایپرینتنسیتی CSF و چربی زیرجلدی در سکانس T2 TSE",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "هایپرینتنسیتی CSF و چربی زیرجلدی در سکانس T2 TSE",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تاریک شدن هسته پولپوزوس دیسک در T2 نشانه دژنراسیون و از دست رفتن آب دیسک است. سکانس T2 ساژیتال کمری مناسب ارزیابی هیدراتاسیون دیسک و ریشه‌های عصبی.",
+    "findings": [
+      "هایپرینتنسیتی CSF و چربی زیرجلدی در سکانس T2 TSE",
+      "کم‌سیگنال شدن دیسک تحتانی (Desiccation)"
+    ],
+    "explanation": "سکانس T2 ساژیتال کمری مناسب ارزیابی هیدراتاسیون دیسک و ریشه‌های عصبی. — تاریک شدن هسته پولپوزوس دیسک در T2 نشانه دژنراسیون و از دست رفتن آب دیسک است.",
+    "teachingPoints": [
+      "تاریک شدن هسته پولپوزوس دیسک در T2 نشانه دژنراسیون و از دست رفتن آب دیسک است."
+    ],
+    "differentials": [
+      "دژنراسیون دیسک بین‌مهره‌ای",
+      "هیپرتروفی مفاصل فاست",
+      "لیستزیس خفیف"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "هایپرینتنسیتی CSF و چربی زیرجلدی در سکانس T2 TSE؛ کم‌سیگنال شدن دیسک تحتانی (Desiccation)",
+      "impression": "سکانس T2 ساژیتال کمری مناسب ارزیابی هیدراتاسیون دیسک و ریشه‌های عصبی."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "سکانس T2-weighted است که در آن آب/CSF پرسیگنال (سفید) دیده می‌شود",
+      "سکانس CT میلوگرافی با کنتراست یددار است",
+      "سکانس T1-weighted بدون کنتراست است",
+      "اثر تزریق گادولینیوم داخل نخاعی است"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-010",
+    "title": "MRI ساژیتال T2 کمر — ردیابی ریشه‌های دم اسبی در لبه جانبی کانال",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 کمر — ردیابی ریشه‌های دم اسبی در لبه جانبی کانال",
+    "image": "media/pacs_expansion/pacs_011_lumbar_mri_t2_tse_rst_sagittal_03.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با برش خط وسط",
+    "labContext": [
+      "SLR Test (+)",
+      "L5 dermatomal pain"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار با بی‌حسی درماتوم L5 راست و کاهش رفلکس.",
+    "question": "در برش پاراساژیتال، برجستگی دیسک به فضای اپیدورال قدامی چه تاثیری روی کیسه تکال می‌گذارد؟",
+    "hint": "نمایش واضح لبه خلفی اجسام مهره و دیسک‌ها در مجاورت کیسه تکال",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "نمایش واضح لبه خلفی اجسام مهره و دیسک‌ها در مجاورت کیسه تکال",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "شایع‌ترین سطوح فتق دیسک کمری L4–L5 و L5–S1 هستند. برش پاراساژیتال مناسب کشف فتق‌های پاراسنترال و تحت مفصلی (Subarticular).",
+    "findings": [
+      "نمایش واضح لبه خلفی اجسام مهره و دیسک‌ها در مجاورت کیسه تکال",
+      "تغییر سیگنال و کاهش ارتفاع دیسک‌های تحتانی"
+    ],
+    "explanation": "برش پاراساژیتال مناسب کشف فتق‌های پاراسنترال و تحت مفصلی (Subarticular). — شایع‌ترین سطوح فتق دیسک کمری L4–L5 و L5–S1 هستند.",
+    "teachingPoints": [
+      "شایع‌ترین سطوح فتق دیسک کمری L4–L5 و L5–S1 هستند."
+    ],
+    "differentials": [
+      "فتق پاراسنترال L4-L5",
+      "فتق L5-S1",
+      "کیست سینوویال فاست"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "نمایش واضح لبه خلفی اجسام مهره و دیسک‌ها در مجاورت کیسه تکال؛ تغییر سیگنال و کاهش ارتفاع دیسک‌های تحتانی",
+      "impression": "برش پاراساژیتال مناسب کشف فتق‌های پاراسنترال و تحت مفصلی (Subarticular)."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "افزایش قطر کانال نخاعی",
+      "فشردگی و ایجاد فرورفتگی (Indentation) روی ستون سفید CSF در قدام کیسه تکال",
+      "کلسیفیکاسیون آئورت شکمی",
+      "پارگی تاندون آشیل"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-011",
+    "title": "MRI ساژیتال T2 کمر — ارزیابی کناره کیسه تکال و فتق پاراسنترال",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "دشوار",
+    "topic": "MRI ساژیتال T2 کمر — ارزیابی کناره کیسه تکال و فتق پاراسنترال",
+    "image": "media/pacs_expansion/pacs_012_lumbar_mri_t2_tse_rst_sagittal_05.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با برش خط وسط",
+    "labContext": [
+      "Acute Sciatica",
+      "MRI T2 Sag"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۴۲ ساله با درد شدید تیرکشنده از کمر به پشت ساق.",
+    "question": "تفاوت اصلی دیسک اکسترودشده (Extrusion) از برجستگی دیفیوز (Bulge) در MRI ساژیتال چیست؟",
+    "hint": "تیره شدن دیسک‌های L4-L5/L5-S1 و بیرون‌زدگی کانونی خلفی",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "تیره شدن دیسک‌های L4-L5/L5-S1 و بیرون‌زدگی کانونی خلفی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "اگر قطعه دیسک ارتباطش را با دیسک اصلی کاملاً از دست بدهد به آن Sequestration (قطعه آزاد) می‌گویند. تفکیک مورفولوژیک Bulge، Protrusion و Extrusion بر اساس پهن‌بودن قاعده فتق.",
+    "findings": [
+      "تیره شدن دیسک‌های L4-L5/L5-S1 و بیرون‌زدگی کانونی خلفی",
+      "افکت توده‌ای روی فضای اپیدورال قدامی"
+    ],
+    "explanation": "تفکیک مورفولوژیک Bulge، Protrusion و Extrusion بر اساس پهن‌بودن قاعده فتق. — اگر قطعه دیسک ارتباطش را با دیسک اصلی کاملاً از دست بدهد به آن Sequestration (قطعه آزاد) می‌گویند.",
+    "teachingPoints": [
+      "اگر قطعه دیسک ارتباطش را با دیسک اصلی کاملاً از دست بدهد به آن Sequestration (قطعه آزاد) می‌گویند."
+    ],
+    "differentials": [
+      "Protrusion کانونی",
+      "Extrusion مهاجرت‌کرده",
+      "Sequestration"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "تیره شدن دیسک‌های L4-L5/L5-S1 و بیرون‌زدگی کانونی خلفی؛ افکت توده‌ای روی فضای اپیدورال قدامی",
+      "impression": "تفکیک مورفولوژیک Bulge، Protrusion و Extrusion بر اساس پهن‌بودن قاعده فتق."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "در برجستگی دیسک، تمام دیسک از کانال خارج شده و به لگن می‌رود",
+      "اکستروژن فقط در CT بدون کنتراست دیده می‌شود",
+      "در Bulge ستون فقرات شکسته است",
+      "در اکستروژن قطر گردن فتق از حداکثر قطر توده بیرون‌زده باریک‌تر بوده و فراتر از فضای دیسک امتداد می‌یابد"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-012",
+    "title": "MRI میدساژیتال T2 ستون فقرات کمری (استک ۹ برشی) — Conus و Cauda Equina",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "آسان",
+    "topic": "MRI میدساژیتال T2 ستون فقرات کمری",
+    "image": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareSrc": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+    "compareLabel": "مقایسه با برش جانبی",
+    "labContext": [
+      "Midline sagittal",
+      "Conus @ L1-L2"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "برش خط وسط (Midsagittal T2) به همراه استک ۹ برشی کامل ستون فقرات کمری برای بررسی کونوس مدولاریس و دیسک‌های L1 تا S1.",
+    "question": "در فرد بالغ سالم، مخروط انتهایی نخاع (Conus Medullaris) معمولاً در چه سطحی خاتمه می‌یابد؟",
+    "hint": "مشاهده مستقیم نوک مخروط انتهایی نخاع در سطح L1–L2 و الیاف دم اسبی در پایین آن",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "مشاهده مستقیم نوک مخروط انتهایی نخاع در سطح L1–L2 و الیاف دم اسبی در پایین آن",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "قرارگیری Conus پایین‌تر از L2–L3 می‌تواند نشانه سندرم طناب گیر افتاده (Tethered Cord) باشد. نمای مرجع میدساژیتال T2 برای بررسی Conus، دم اسبی و تراز مهره‌های کمری.",
+    "findings": [
+      "مشاهده مستقیم نوک مخروط انتهایی نخاع در سطح L1–L2 و الیاف دم اسبی در پایین آن",
+      "امکان اسکرول ۹ برش ساژیتال در استک PACS برای دنبال کردن دیسک و فورامن"
+    ],
+    "explanation": "نمای مرجع میدساژیتال T2 برای بررسی Conus، دم اسبی و تراز مهره‌های کمری. — قرارگیری Conus پایین‌تر از L2–L3 می‌تواند نشانه سندرم طناب گیر افتاده (Tethered Cord) باشد.",
+    "teachingPoints": [
+      "قرارگیری Conus پایین‌تر از L2–L3 می‌تواند نشانه سندرم طناب گیر افتاده (Tethered Cord) باشد."
+    ],
+    "differentials": [
+      "سندرم دم اسبی (Cauda Equina)",
+      "اسپوندیلولیستزیس",
+      "تومور اپندیموم فیلوم ترمیناله"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "مشاهده مستقیم نوک مخروط انتهایی نخاع در سطح L1–L2 و الیاف دم اسبی در پایین آن؛ امکان اسکرول ۹ برش ساژیتال در استک PACS برای دنبال کردن دیسک و فورامن",
+      "impression": "نمای مرجع میدساژیتال T2 برای بررسی Conus، دم اسبی و تراز مهره‌های کمری."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "در سطح L1 یا L1–L2",
+      "در سطح C7–T1",
+      "در سطح T4–T5",
+      "در سطح S3–S4"
+    ],
+    "answer": 0,
+    "stack": [
+      {
+        "src": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+        "label": "Sagittal T2 Slice 1/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_010_lumbar_mri_t2_tse_rst_sagittal_02.webp",
+        "label": "Sagittal T2 Slice 2/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_011_lumbar_mri_t2_tse_rst_sagittal_03.webp",
+        "label": "Sagittal T2 Slice 3/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_012_lumbar_mri_t2_tse_rst_sagittal_05.webp",
+        "label": "Sagittal T2 Slice 4/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+        "label": "Sagittal T2 Slice 5/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_014_lumbar_mri_t2_tse_rst_sagittal_08.webp",
+        "label": "Sagittal T2 Slice 6/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_015_lumbar_mri_t2_tse_rst_sagittal_09.webp",
+        "label": "Sagittal T2 Slice 7/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_016_lumbar_mri_t2_tse_rst_sagittal_10.webp",
+        "label": "Sagittal T2 Slice 8/9"
+      },
+      {
+        "src": "media/pacs_expansion/pacs_017_lumbar_mri_t2_tse_rst_sagittal_11.webp",
+        "label": "Sagittal T2 Slice 9/9"
+      }
+    ]
+  },
+  {
+    "id": "rad-pacs4-013",
+    "title": "MRI ساژیتال T2 کمر — ارزیابی هم‌ترازی و فضای اپیدورال خلفی",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 کمر — ارزیابی هم‌ترازی و فضای اپیدورال خلفی",
+    "image": "media/pacs_expansion/pacs_014_lumbar_mri_t2_tse_rst_sagittal_08.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با میدساژیتال",
+    "labContext": [
+      "Canal evaluation",
+      "No saddle anesthesia"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "ارزیابی کانال کمری و لیگامانتوم فلاووم در برش ساژیتال نزدیک به خط وسط.",
+    "question": "اگر رباط زرد (Ligamentum Flavum) در خلف کانال هیپرتروفی شود، چه الگویی در MRI دیده می‌شود؟",
+    "hint": "مشاهده واضح قدام و خلف ستون CSF درون کانال نخاعی",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "مشاهده واضح قدام و خلف ستون CSF درون کانال نخاعی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "اگر سندرم دم اسبی (بی‌اختیاری ادرار، بی‌حسی زینی) مطرح شود، MRI اورژانسی و دکمپرشن فوری الزامی است. تنگی کانال کمری اغلب ترکیب برجستگی دیسک قدامی و هیپرتروفی لیگامانتوم فلاووم خلفی است.",
+    "findings": [
+      "مشاهده واضح قدام و خلف ستون CSF درون کانال نخاعی",
+      "مقایسه مستقیم سطح L3-L4, L4-L5, L5-S1"
+    ],
+    "explanation": "تنگی کانال کمری اغلب ترکیب برجستگی دیسک قدامی و هیپرتروفی لیگامانتوم فلاووم خلفی است. — اگر سندرم دم اسبی (بی‌اختیاری ادرار، بی‌حسی زینی) مطرح شود، MRI اورژانسی و دکمپرشن فوری الزامی است.",
+    "teachingPoints": [
+      "اگر سندرم دم اسبی (بی‌اختیاری ادرار، بی‌حسی زینی) مطرح شود، MRI اورژانسی و دکمپرشن فوری الزامی است."
+    ],
+    "differentials": [
+      "تنگی کانال نخاعی (Spinal Stenosis)",
+      "هماتوم اپیدورال",
+      "آبسه اپیدورال"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "مشاهده واضح قدام و خلف ستون CSF درون کانال نخاعی؛ مقایسه مستقیم سطح L3-L4, L4-L5, L5-S1",
+      "impression": "تنگی کانال کمری اغلب ترکیب برجستگی دیسک قدامی و هیپرتروفی لیگامانتوم فلاووم خلفی است."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "ضخیم‌شدگی کم‌سیگنال در جدار خلفی کیسه تکال که همراه با فتق قدامی موجب تنگی ساعت‌شنی کانال می‌شود",
+      "افزایش ضخامت چربی زیرجلدی شکم",
+      "شکستگی استخوان خاجی",
+      "ناپدید شدن کامل CSF از بطن‌های مغزی"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-014",
+    "title": "MRI ساژیتال T2 کمر — برش پارامدیان چپ",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 کمر — برش پارامدیان چپ",
+    "image": "media/pacs_expansion/pacs_015_lumbar_mri_t2_tse_rst_sagittal_09.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با میدساژیتال",
+    "labContext": [
+      "Left radiculopathy",
+      "T2 Sagittal"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار با درد رادیکولار سمت چپ؛ بررسی برش پارامدیان چپ کانال کمری.",
+    "question": "کدام ویژگی در این برش نشانگر دژنراسیون دیسک بین‌مهره‌ای است؟",
+    "hint": "تیرگی و کاهش حجم دیسک دژنره در سکانس T2",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "تیرگی و کاهش حجم دیسک دژنره در سکانس T2",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در فتق پاراسنترال L4–L5، ریشه در حال عبور L5 تحت فشار قرار می‌گیرد. ارزیابی همزمان ارتفاع دیسک، سیگنال T2 و فشار روی ریشه‌های جانبی.",
+    "findings": [
+      "تیرگی و کاهش حجم دیسک دژنره در سکانس T2",
+      "مشاهده ریشه‌های عصبی درون CSF"
+    ],
+    "explanation": "ارزیابی همزمان ارتفاع دیسک، سیگنال T2 و فشار روی ریشه‌های جانبی. — در فتق پاراسنترال L4–L5، ریشه در حال عبور L5 تحت فشار قرار می‌گیرد.",
+    "teachingPoints": [
+      "در فتق پاراسنترال L4–L5، ریشه در حال عبور L5 تحت فشار قرار می‌گیرد."
+    ],
+    "differentials": [
+      "فتق دیسک L4-L5",
+      "دیسکتومی قبلی و اسکار",
+      "اسپوندیلوآرتروپاتی"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "تیرگی و کاهش حجم دیسک دژنره در سکانس T2؛ مشاهده ریشه‌های عصبی درون CSF",
+      "impression": "ارزیابی همزمان ارتفاع دیسک، سیگنال T2 و فشار روی ریشه‌های جانبی."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "کاهش شدت سیگنال هسته دیسک در T2 (سیاه‌شدن دیسک) و کاهش ارتفاع فضای بین‌مهره‌ای",
+      "اتساع کاذب شریان آئورت",
+      "وجود هوا داخل مثانه",
+      "روشن‌تر شدن بیش از حد استخوان مهره در T2"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-015",
+    "title": "MRI ساژیتال T2 کمر — فورامن عصبی سمت چپ و چربی اپی‌نورال",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "MRI ساژیتال T2 کمر — فورامن عصبی سمت چپ و چربی اپی‌نورال",
+    "image": "media/pacs_expansion/pacs_016_lumbar_mri_t2_tse_rst_sagittal_10.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با خط وسط",
+    "labContext": [
+      "Foraminal assessment",
+      "T2 TSE"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "برش جانبی‌تر برای بررسی وضعیت فورامن‌های خروجی ریشه‌های کمری سمت چپ.",
+    "question": "در نمای فورامن بین‌مهره‌ای سالم، ریشه عصبی کم‌سیگنال در میان چه بافتی شناور دیده می‌شود؟",
+    "hint": "کانتور واضح ریشه خروجی زیر پدیکل مهره فوقانی",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "کانتور واضح ریشه خروجی زیر پدیکل مهره فوقانی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "ریشه عصبی همیشه در نیمه فوقانی فورامن (زیر پدیکل) عبور می‌کند. سالم بودن هاله سفید چربی اطراف ریشه در فورامن، تنگی فورامینال شدید را رد می‌کند.",
+    "findings": [
+      "کانتور واضح ریشه خروجی زیر پدیکل مهره فوقانی",
+      "بررسی فورامن‌های L3-L4 تا L5-S1"
+    ],
+    "explanation": "سالم بودن هاله سفید چربی اطراف ریشه در فورامن، تنگی فورامینال شدید را رد می‌کند. — ریشه عصبی همیشه در نیمه فوقانی فورامن (زیر پدیکل) عبور می‌کند.",
+    "teachingPoints": [
+      "ریشه عصبی همیشه در نیمه فوقانی فورامن (زیر پدیکل) عبور می‌کند."
+    ],
+    "differentials": [
+      "تنگی فورامینال",
+      "استئوفیت لبه خلفی مهره",
+      "لیپوم فورامن"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "کانتور واضح ریشه خروجی زیر پدیکل مهره فوقانی؛ بررسی فورامن‌های L3-L4 تا L5-S1",
+      "impression": "سالم بودن هاله سفید چربی اطراف ریشه در فورامن، تنگی فورامینال شدید را رد می‌کند."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "استخوان کورتیکال ضخیم در کل دهانه فورامن",
+      "هوای آزاد داخل فورامن",
+      "چربی اپیدورال/فورامینال با سیگنال بالا (سفید) در بخش فوقانی فورامن",
+      "مایع سیاه متراکم فاقد سیگنال"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-016",
+    "title": "MRI ساژیتال T2 کمر — خارجی‌ترین برش پاراساژیتال (Far-Lateral Zone)",
+    "region": "ستون فقرات",
+    "modality": "MRI",
+    "difficulty": "دشوار",
+    "topic": "MRI ساژیتال T2 کمر — خارجی‌ترین برش پاراساژیتال",
+    "image": "media/pacs_expansion/pacs_017_lumbar_mri_t2_tse_rst_sagittal_11.webp",
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با خط وسط",
+    "labContext": [
+      "Far-lateral zone",
+      "L4 root pain"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۲ ساله با درد شدید قدام ران در مسیر L4 با وجود نرمال بودن برش خط وسط.",
+    "question": "چرا بررسی خارجی‌ترین برش‌های ساژیتال (Far-Lateral) در بیماران سیاتیک بدون یافته در خط وسط ضروری است؟",
+    "hint": "بررسی ناحیه خارج‌فورامینال و مفصل فاست جانبی",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه ستون فقرات.",
+      "بررسی ناحیه خارج‌فورامینال و مفصل فاست جانبی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در فتق پاراسنترال L4–L5 ریشه L5 درگیر می‌شود؛ ولی در فتق فارلترال L4–L5 ریشه خروجی L4 درگیر می‌شود! فتق Far-lateral (خارج‌فورامینال) تنها در برش‌های کناری ساژیتال و تصاویر آکسیال کشف می‌شود.",
+    "findings": [
+      "بررسی ناحیه خارج‌فورامینال و مفصل فاست جانبی",
+      "ارزیابی عضله پسواس مجاور ستون فقرات"
+    ],
+    "explanation": "فتق Far-lateral (خارج‌فورامینال) تنها در برش‌های کناری ساژیتال و تصاویر آکسیال کشف می‌شود. — در فتق پاراسنترال L4–L5 ریشه L5 درگیر می‌شود؛ ولی در فتق فارلترال L4–L5 ریشه خروجی L4 درگیر می‌شود!",
+    "teachingPoints": [
+      "در فتق پاراسنترال L4–L5 ریشه L5 درگیر می‌شود؛ ولی در فتق فارلترال L4–L5 ریشه خروجی L4 درگیر می‌شود!"
+    ],
+    "differentials": [
+      "فتق دیسک فارلترال",
+      "نوروپاتی دیابتی",
+      "پلاکسوپاتی لومبوساکرال"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد ستون فقرات",
+      "findings": "بررسی ناحیه خارج‌فورامینال و مفصل فاست جانبی؛ ارزیابی عضله پسواس مجاور ستون فقرات",
+      "impression": "فتق Far-lateral (خارج‌فورامینال) تنها در برش‌های کناری ساژیتال و تصاویر آکسیال کشف می‌شود."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "زیرا فتق‌های خارج‌فورامینال (Far-lateral) به ریشه خروجی همان سطح (مثلاً L4 در سطح L4–L5) فشار آورده و در برش میانی دیده نمی‌شوند",
+      "برای مشاهده بهتر طحال و کبد",
+      "برای اندازه‌گیری کسر جهشی قلب",
+      "برای بررسی سینوس‌های پارانازال"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-017",
+    "title": "پنوموتوراکس چپ بزرگ در CT توراکس (پنجره ریه)",
+    "region": "قفسه سینه",
+    "modality": "CT",
+    "difficulty": "آسان",
+    "topic": "پنوموتوراکس چپ بزرگ در CT توراکس",
+    "image": "media/pacs_expansion/pacs_018_pneumothorax.webp",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT ریه نرمال",
+    "labContext": [
+      "SpO2 89%",
+      "Trauma FAST/CT"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۲۹ ساله پس از ترومای بلانت قفسه سینه با تاکی‌پنه و کاهش صدای تنفسی سمت چپ.",
+    "question": "یافته قطعی در این برش CT آکسیال با پنجره ریه کدام است؟",
+    "hint": "هوای آزاد پلورال در سمت چپ با لبه مشخص پلور احشایی",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه قفسه سینه.",
+      "هوای آزاد پلورال در سمت چپ با لبه مشخص پلور احشایی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در بیمار خوابیده (Supine)، هوای پلورال در قسمت قدامی-تحتانی قفسه سینه جمع می‌شود که گاهی در گرافی ساده مخفی است (Occult PTX) و فقط در CT دیده می‌شود. پنوموتوراکس واضح سمت چپ در پنجره ریه (WW=1500, WL=-600).",
+    "findings": [
+      "هوای آزاد پلورال در سمت چپ با لبه مشخص پلور احشایی",
+      "آتلکتازی فشارنده پارانشیم ریه چپ"
+    ],
+    "explanation": "پنوموتوراکس واضح سمت چپ در پنجره ریه (WW=1500, WL=-600). — در بیمار خوابیده (Supine)، هوای پلورال در قسمت قدامی-تحتانی قفسه سینه جمع می‌شود که گاهی در گرافی ساده مخفی است (Occult PTX) و فقط در CT دیده می‌شود.",
+    "teachingPoints": [
+      "در بیمار خوابیده (Supine)، هوای پلورال در قسمت قدامی-تحتانی قفسه سینه جمع می‌شود که گاهی در گرافی ساده مخفی است (Occult PTX) و فقط در CT دیده می‌شود."
+    ],
+    "differentials": [
+      "پنوموتوراکس پنهان",
+      "بولا (Bulla) بزرگ ریوی",
+      "آمفیزم زیرجلدی"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد قفسه سینه",
+      "findings": "هوای آزاد پلورال در سمت چپ با لبه مشخص پلور احشایی؛ آتلکتازی فشارنده پارانشیم ریه چپ",
+      "impression": "پنوموتوراکس واضح سمت چپ در پنجره ریه (WW=1500, WL=-600)."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "افیوژن چرکی لوکوله با سطح هوا-مایع ضخیم",
+      "تجمع هوای سیاه بدون مارکینگ عروقی در فضای پلورال قدامی-جانبی چپ و کلاپس نسبی ریه",
+      "ادم ریوی دوطرفه پروانه‌ای",
+      "تومور متراکم مدیاستینال قدامی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-018",
+    "title": "کوفتگی ریوی و پنوماتوسل/سودوسیست تروماتیک ریه در CT توراکس",
+    "region": "قفسه سینه",
+    "modality": "CT",
+    "difficulty": "دشوار",
+    "topic": "کوفتگی ریوی و پنوماتوسل/سودوسیست تروماتیک ریه در CT توراکس",
+    "image": "media/pacs_expansion/pacs_020_pulmonary_contusion_pseudocyst_ct.webp",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با توراکس نرمال",
+    "labContext": [
+      "Blunt chest trauma",
+      "Hemoptysis"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۳۵ ساله پس از تصادف شدید موتور و هموپتیزی خفیف در روز دوم بستری.",
+    "question": "کدام ترکیب یافته در ریه راست این بیمار پس از ترومای بلانت مطرح است؟",
+    "hint": "حفره هوا-مایع دیواره نازک در ریه راست احاطه‌شده با Ground-Glass کوفتگی",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه قفسه سینه.",
+      "حفره هوا-مایع دیواره نازک در ریه راست احاطه‌شده با Ground-Glass کوفتگی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "کوفتگی ریوی معمولاً در ۶ تا ۲۴ ساعت اول ظاهر شده و طی ۵–۷ روز پاک می‌شود؛ اگر با تاخیر بدتر شود به ARDS یا پنومونی ثانویه شک کنید. کوفتگی پارانشیم ریه همراه با لاکون/سودوسیست تروماتیک ریه راست.",
+    "findings": [
+      "حفره هوا-مایع دیواره نازک در ریه راست احاطه‌شده با Ground-Glass کوفتگی",
+      "عدم تبعیت کدورت از مرزهای آناتومیک لوبار (مشخصه کوفتگی ریوی)"
+    ],
+    "explanation": "کوفتگی پارانشیم ریه همراه با لاکون/سودوسیست تروماتیک ریه راست. — کوفتگی ریوی معمولاً در ۶ تا ۲۴ ساعت اول ظاهر شده و طی ۵–۷ روز پاک می‌شود؛ اگر با تاخیر بدتر شود به ARDS یا پنومونی ثانویه شک کنید.",
+    "teachingPoints": [
+      "کوفتگی ریوی معمولاً در ۶ تا ۲۴ ساعت اول ظاهر شده و طی ۵–۷ روز پاک می‌شود؛ اگر با تاخیر بدتر شود به ARDS یا پنومونی ثانویه شک کنید."
+    ],
+    "differentials": [
+      "پارانشیم ترومایی / پارگی ریه",
+      "آبسه ریوی باکتریایی",
+      "اسپیرشن پنومونی"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد قفسه سینه",
+      "findings": "حفره هوا-مایع دیواره نازک در ریه راست احاطه‌شده با Ground-Glass کوفتگی؛ عدم تبعیت کدورت از مرزهای آناتومیک لوبار (مشخصه کوفتگی ریوی)",
+      "impression": "کوفتگی پارانشیم ریه همراه با لاکون/سودوسیست تروماتیک ریه راست."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "آبسه قارچی مزمن آسپرژیلوس",
+      "کدورت‌های تکه‌ای غیرسگمنتال کوفتگی ریوی به همراه حفره دیواره نازک (سودوسیست تروماتیک / پنوماتوسل)",
+      "برونشکتازی کیستیک مادرزادی",
+      "توبرکلوز ارزنی منتشر"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-019",
+    "title": "همبستگی X-Ray و CT در کدورت‌های شیشه‌ای مات (GGO) و پنوموتوراکس",
+    "region": "قفسه سینه",
+    "modality": "CT",
+    "difficulty": "متوسط",
+    "topic": "همبستگی X-Ray و CT در کدورت‌های شیشه‌ای مات",
+    "image": "media/pacs_expansion/pacs_021_x_ray_and_ct_of_ground_glass_opacities_and.webp",
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "SpO2 84%",
+      "CRP 98 ↑",
+      "LDH ↑"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۶ ساله با تنگی نفس پیش‌رونده و افت اشباع اکسیژن در بخش مراقبت‌های ویژه.",
+    "question": "مقایسه تصویر رادیوگرافی ساده و CT هم‌زمان این بیمار چه مزیت تشخیصی ایجاد می‌کند؟",
+    "hint": "تطابق نمای CXR با برش CT آکسیال",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه قفسه سینه.",
+      "تطابق نمای CXR با برش CT آکسیال",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "کدورت GGO (Ground-Glass Opacity) به معنی افزایش دانسیته ریه بدون محو کردن خطوط عروق و برونش‌های زمینه‌ای است. تلفیق CXR و CT توراکس برای کشف کدورت‌های GGO و عوارض پلورال.",
+    "findings": [
+      "تطابق نمای CXR با برش CT آکسیال",
+      "کدورت‌های شیشه‌ای مات همراه با فضای هوایی غیرطبیعی"
+    ],
+    "explanation": "تلفیق CXR و CT توراکس برای کشف کدورت‌های GGO و عوارض پلورال. — کدورت GGO (Ground-Glass Opacity) به معنی افزایش دانسیته ریه بدون محو کردن خطوط عروق و برونش‌های زمینه‌ای است.",
+    "teachingPoints": [
+      "کدورت GGO (Ground-Glass Opacity) به معنی افزایش دانسیته ریه بدون محو کردن خطوط عروق و برونش‌های زمینه‌ای است."
+    ],
+    "differentials": [
+      "پنومونی وایرال / COVID-19",
+      "سندرم زجر تنفسی حاد (ARDS)",
+      "ادم کاردیوژنیک"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد قفسه سینه",
+      "findings": "تطابق نمای CXR با برش CT آکسیال؛ کدورت‌های شیشه‌ای مات همراه با فضای هوایی غیرطبیعی",
+      "impression": "تلفیق CXR و CT توراکس برای کشف کدورت‌های GGO و عوارض پلورال."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "فقط استخوان‌های مچ دست قابل مشاهده‌اند",
+      "کدورت‌های محیطی GGO و هوای پلورال لوکوله که در CXR مبهم‌اند، در برش CT با تفکیک دقیق دیده می‌شوند",
+      "هر دو تصویر طبیعی هستند",
+      "رادیوگرافی ساده همیشه از CT دقیق‌تر است"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-020",
+    "title": "آرترودز مفصل ران (Hip Arthrodesis — فیوژن استخوانی کامل)",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "آرترودز مفصل ران",
+    "image": "media/pacs_expansion/pacs_024_hip_arthrodesis.webp",
+    "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+    "compareLabel": "مقایسه با لگن نرمال",
+    "labContext": [
+      "No acute pain",
+      "Hx childhood surgery"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۶۸ ساله با سابقه جراحی مفصل ران چپ در جوانی و خشکی بدون درد در همان مفصل.",
+    "question": "کدام یافته در گرافی قدامی-خلفی مفصل ران مشخصه آرترودز موفق است؟",
+    "hint": "از بین رفتن کامل خط مفصلی ایلئوفمورال و جوش‌خوردگی ترابکولار",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "از بین رفتن کامل خط مفصلی ایلئوفمورال و جوش‌خوردگی ترابکولار",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "بیماران با آرترودز هیپ به دلیل انتقال بار به ستون فقرات و زانوی هم‌طرف، مستعد کمردرد و آرتروز زودرس زانو هستند. آرترودز کامل و جوش‌خوردگی استخوانی مفصل هیپ.",
+    "findings": [
+      "از بین رفتن کامل خط مفصلی ایلئوفمورال و جوش‌خوردگی ترابکولار",
+      "تغییر زوایای بیومکانیکی لگن"
+    ],
+    "explanation": "آرترودز کامل و جوش‌خوردگی استخوانی مفصل هیپ. — بیماران با آرترودز هیپ به دلیل انتقال بار به ستون فقرات و زانوی هم‌طرف، مستعد کمردرد و آرتروز زودرس زانو هستند.",
+    "teachingPoints": [
+      "بیماران با آرترودز هیپ به دلیل انتقال بار به ستون فقرات و زانوی هم‌طرف، مستعد کمردرد و آرتروز زودرس زانو هستند."
+    ],
+    "differentials": [
+      "آرتروز پیشرفته هیپ (End-stage OA)",
+      "نکروز آواسکولار کلاپس‌شده",
+      "شکستگی ساب‌تروکانتریک"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "از بین رفتن کامل خط مفصلی ایلئوفمورال و جوش‌خوردگی ترابکولار؛ تغییر زوایای بیومکانیکی لگن",
+      "impression": "آرترودز کامل و جوش‌خوردگی استخوانی مفصل هیپ."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "شکستگی جابه‌جاشده گردن فمور همراه با فضای مفصلی باز",
+      "کلسیفیکاسیون خالص بورس تروکانتریک",
+      "دررفتگی حاد سر فمور به سمت خلف",
+      "تداوم ترابکولار استخوانی و ناپدید شدن کامل فضای مفصلی بین سر فمور و استابولوم"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-021",
+    "title": "نشانه جان-توماس مثبت (John Thomas Sign) در گرافی لگن",
+    "region": "شکم و لگن",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "نشانه جان-توماس مثبت",
+    "image": "media/pacs_expansion/pacs_025_john_thomas_sign.webp",
+    "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+    "compareLabel": "مقایسه با حالت منفی",
+    "labContext": [
+      "Trauma pelvis AP",
+      "Check Shenton line"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۱ ساله به دنبال ترومای زمین‌خوردن با درد شدید کشاله ران راست تحت گرافی AP لگن قرار گرفته است.",
+    "question": "معنای «نشانه جان-توماس مثبت» در گرافی AP لگن چیست؟",
+    "hint": "انحراف بافت نرم به سمت مفصل علامت‌دار در گرافی AP لگن",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه شکم و لگن.",
+      "انحراف بافت نرم به سمت مفصل علامت‌دار در گرافی AP لگن",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "همیشه قبل از هر چیز، پیوستگی خط شنتون (Shenton's line) و کورتکس گردن فمور را بررسی کنید. یافته رادیوگرافیک کلاسیک فرعی در گرافی لگن که جایگزین بررسی خطوط شکستگی نمی‌شود.",
+    "findings": [
+      "انحراف بافت نرم به سمت مفصل علامت‌دار در گرافی AP لگن",
+      "نیاز به بررسی دقیق خطوط شنتون و گردن فمور"
+    ],
+    "explanation": "یافته رادیوگرافیک کلاسیک فرعی در گرافی لگن که جایگزین بررسی خطوط شکستگی نمی‌شود. — همیشه قبل از هر چیز، پیوستگی خط شنتون (Shenton's line) و کورتکس گردن فمور را بررسی کنید.",
+    "teachingPoints": [
+      "همیشه قبل از هر چیز، پیوستگی خط شنتون (Shenton's line) و کورتکس گردن فمور را بررسی کنید."
+    ],
+    "differentials": [
+      "شکستگی نهفته گردن فمور",
+      "کانتوژن بافت نرم لگن",
+      "شکستگی استابولوم"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد شکم و لگن",
+      "findings": "انحراف بافت نرم به سمت مفصل علامت‌دار در گرافی AP لگن؛ نیاز به بررسی دقیق خطوط شنتون و گردن فمور",
+      "impression": "یافته رادیوگرافیک کلاسیک فرعی در گرافی لگن که جایگزین بررسی خطوط شکستگی نمی‌شود."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "سنگ شاخ‌گوزنی کلیه",
+      "انحراف سایه آلت تناسلی به سمت پهلوی دارای آسیب (فقط یک نشانه همراه غیراختصاصی)",
+      "دررفتگی مادرزادی هیپ",
+      "شکستگی دوطرفه شاخه‌های پوبیس"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-022",
+    "title": "گرافی لگن AP با خط شنتون سالم (نشانه جان-توماس منفی)",
+    "region": "شکم و لگن",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "گرافی لگن AP با خط شنتون سالم",
+    "image": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+    "compareSrc": "media/pacs_expansion/pacs_025_john_thomas_sign.webp",
+    "compareLabel": "مقایسه با نشانه مثبت",
+    "labContext": [
+      "Pelvic ring intact"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "گرافی AP لگن کنترل پس از معاینه بالینی در بیمار مشکوک به آسیب لگن.",
+    "question": "در گرافی AP لگن، مهم‌ترین قوس آناتومیک برای رد شکستگی یا دررفتگی گردن فمور کدام است؟",
+    "hint": "تقارن مفاصل هیپ و ساکروایلیاک",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه شکم و لگن.",
+      "تقارن مفاصل هیپ و ساکروایلیاک",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "هر گونه پله‌شدگی (Step-off) در قوس شنتون نشانه شکستگی جابه‌جاشده گردن فمور یا دررفتگی مفصل ران است. ارزیابی سیستماتیک لگن: حلقه لگنی، قوس شنتون، شاخه‌های پوبیس و گردن فمور.",
+    "findings": [
+      "تقارن مفاصل هیپ و ساکروایلیاک",
+      "پیوستگی قوس شنتون در هر دو سمت"
+    ],
+    "explanation": "ارزیابی سیستماتیک لگن: حلقه لگنی، قوس شنتون، شاخه‌های پوبیس و گردن فمور. — هر گونه پله‌شدگی (Step-off) در قوس شنتون نشانه شکستگی جابه‌جاشده گردن فمور یا دررفتگی مفصل ران است.",
+    "teachingPoints": [
+      "هر گونه پله‌شدگی (Step-off) در قوس شنتون نشانه شکستگی جابه‌جاشده گردن فمور یا دررفتگی مفصل ران است."
+    ],
+    "differentials": [
+      "شکستگی ناکامل استرس گردن فمور",
+      "لگن نرمال",
+      "بیماری پاژه لگن"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد شکم و لگن",
+      "findings": "تقارن مفاصل هیپ و ساکروایلیاک؛ پیوستگی قوس شنتون در هر دو سمت",
+      "impression": "ارزیابی سیستماتیک لگن: حلقه لگنی، قوس شنتون، شاخه‌های پوبیس و گردن فمور."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "خط ایلیوپکتینئال بدون ارتباط با فمور",
+      "قوس دهم دنده‌ای",
+      "قوس زاگوماتیک",
+      "قوس صاف و پیوسته شنتون (Shenton's Arc) از لبه تحتانی گردن فمور تا لبه فوقانی سوراخ اوبتوراتور"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-023",
+    "title": "استئوتومی پریاستابولار لگن (PAO — Bernese Osteotomy) پس از عمل",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "دشوار",
+    "topic": "استئوتومی پریاستابولار لگن",
+    "image": "media/pacs_expansion/pacs_027_pao_after.webp",
+    "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+    "compareLabel": "مقایسه با لگن قبل از عمل",
+    "labContext": [
+      "Post-op 6 mo",
+      "DDH follow-up"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار جوان ۳۱ ساله با سابقه دیسپلازی تکاملی هیپ (DDH) که ۶ ماه پس از جراحی استئوتومی اصلاحی لگن گرافی گرفته است.",
+    "question": "هدف اصلی جراحی استئوتومی پریاستابولار (PAO) که در این گرافی با پیچ‌های فیکساسیون دیده می‌شود چیست؟",
+    "hint": "وجود پیچ‌های فیکساسیون در استئوتومی ایلیاک/پریاستابولار",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "وجود پیچ‌های فیکساسیون در استئوتومی ایلیاک/پریاستابولار",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "زاویه نرمال Lateral Center-Edge بیش از ۲۵ درجه است؛ زیر ۲۰ درجه نشانه دیسپلازی استابولار محسوب می‌شود. وضعیت پس از عمل استئوتومی پریاستابولار برای اصلاح دیسپلازی استابولوم.",
+    "findings": [
+      "وجود پیچ‌های فیکساسیون در استئوتومی ایلیاک/پریاستابولار",
+      "بهبود زاویه LCE (Lateral Center-Edge) و پوشش سر فمور"
+    ],
+    "explanation": "وضعیت پس از عمل استئوتومی پریاستابولار برای اصلاح دیسپلازی استابولوم. — زاویه نرمال Lateral Center-Edge بیش از ۲۵ درجه است؛ زیر ۲۰ درجه نشانه دیسپلازی استابولار محسوب می‌شود.",
+    "teachingPoints": [
+      "زاویه نرمال Lateral Center-Edge بیش از ۲۵ درجه است؛ زیر ۲۰ درجه نشانه دیسپلازی استابولار محسوب می‌شود."
+    ],
+    "differentials": [
+      "تعویض کامل مفصل ران (THA)",
+      "پلاک گذاری شکستگی استابولوم",
+      "آرترودز هیپ"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "وجود پیچ‌های فیکساسیون در استئوتومی ایلیاک/پریاستابولار؛ بهبود زاویه LCE (Lateral Center-Edge) و پوشش سر فمور",
+      "impression": "وضعیت پس از عمل استئوتومی پریاستابولار برای اصلاح دیسپلازی استابولوم."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "برداشتن کامل سر فمور (Girdlestone)",
+      "چرخش و پوشش بهتر سقف استابولوم روی سر فمور بدون تعویض مفصل (Joint Preservation)",
+      "فیوژن کامل و سفت کردن مفصل ران",
+      "جایگزینی کل استابولوم با پروتز سیمانی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-024",
+    "title": "دیسکسیون آئورت استنفورد تیپ A در CT آنژیوگرافی چندنمایی",
+    "region": "عروقی و قلب",
+    "modality": "Angiography",
+    "difficulty": "دشوار",
+    "topic": "دیسکسیون آئورت استنفورد تیپ A در CT آنژیوگرافی چندنمایی",
+    "image": "media/pacs_expansion/pacs_031_cta_aortic_dissection_type_a.webp",
+    "compareSrc": "media/pacs_expansion/pacs_032_cta_aortic_dissection_type_b.webp",
+    "compareLabel": "مقایسه با تیپ B",
+    "labContext": [
+      "BP diff >20 mmHg",
+      "D-dimer ↑↑",
+      "Urgent CTA"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۶۲ ساله با درد ناگهانی، پاره‌کننده و شدید قفسه سینه با انتشار به پشت و اختلاف فشار خون دو دست.",
+    "question": "چرا این دیسکسیون در رده استنفورد تیپ A طبقه‌بندی می‌شود و درمان آن چیست؟",
+    "hint": "مشاهده فلپ اینتیمال (Intimal Flap) جداکننده لومن حقیقی و کاذب در آئورت صعودی و قوس",
+    "identificationMethod": [
+      "بررسی سیستماتیک Angiography در ناحیه عروقی و قلب.",
+      "مشاهده فلپ اینتیمال (Intimal Flap) جداکننده لومن حقیقی و کاذب در آئورت صعودی و قوس",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تیپ A خطر مرگ ساعتی بالا (تامپوناد قلبی، پارگی، سکته کرونری) دارد؛ جراحی اورژانسی حیاتی است. دیسکسیون حاد آئورت استنفورد تیپ A — اورژانس جراحی قلب و عروق.",
+    "findings": [
+      "مشاهده فلپ اینتیمال (Intimal Flap) جداکننده لومن حقیقی و کاذب در آئورت صعودی و قوس",
+      "ارزیابی همزمان نماهای آکسیال، ساژیتال و کرونال در CTA"
+    ],
+    "explanation": "دیسکسیون حاد آئورت استنفورد تیپ A — اورژانس جراحی قلب و عروق. — تیپ A خطر مرگ ساعتی بالا (تامپوناد قلبی، پارگی، سکته کرونری) دارد؛ جراحی اورژانسی حیاتی است.",
+    "teachingPoints": [
+      "تیپ A خطر مرگ ساعتی بالا (تامپوناد قلبی، پارگی، سکته کرونری) دارد؛ جراحی اورژانسی حیاتی است."
+    ],
+    "differentials": [
+      "دیسکسیون تیپ B",
+      "هماتوم داخل دیواره‌ای آئورت (IMH)",
+      "آنوریسم کاذب تروماتیک"
+    ],
+    "structuredReport": {
+      "technique": "Angiography استاندارد عروقی و قلب",
+      "findings": "مشاهده فلپ اینتیمال (Intimal Flap) جداکننده لومن حقیقی و کاذب در آئورت صعودی و قوس؛ ارزیابی همزمان نماهای آکسیال، ساژیتال و کرونال در CTA",
+      "impression": "دیسکسیون حاد آئورت استنفورد تیپ A — اورژانس جراحی قلب و عروق."
+    },
+    "curriculumDay": 6,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "فقط شریان رنال چپ درگیر شده و فقط با دارو درمان می‌شود",
+      "یک پلاک آترواسکلروتیک پایدار است",
+      "این دیسکسیون محدود به آئورت نزولی شکمی است",
+      "درگیری آئورت صعودی (Ascending Aorta) دیده می‌شود و نیازمند جراحی اورژانسی قلب باز است"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-025",
+    "title": "دیسکسیون آئورت استنفورد تیپ B در CTA آئورت نزولی",
+    "region": "عروقی و قلب",
+    "modality": "Angiography",
+    "difficulty": "دشوار",
+    "topic": "دیسکسیون آئورت استنفورد تیپ B در CTA آئورت نزولی",
+    "image": "media/pacs_expansion/pacs_032_cta_aortic_dissection_type_b.webp",
+    "compareSrc": "media/pacs_expansion/pacs_031_cta_aortic_dissection_type_a.webp",
+    "compareLabel": "مقایسه با تیپ A",
+    "labContext": [
+      "HTN 210/115",
+      "Normal Troponin"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۵۸ ساله با سابقه هیپرتانسیون کنترل‌نشده و درد شدید کمر بین دو کتف؛ آئورت صعودی سالم است.",
+    "question": "مشخصه اصلی استنفورد تیپ B در تصویر CTA کدام است؟",
+    "hint": "وجود فلپ اینتیمال در آئورت توراسیک نزولی و آئورت شکمی",
+    "identificationMethod": [
+      "بررسی سیستماتیک Angiography در ناحیه عروقی و قلب.",
+      "وجود فلپ اینتیمال در آئورت توراسیک نزولی و آئورت شکمی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در دیسکسیون تیپ B بدون عارضه، درمان طبی با بتابلوکر وریدی (هدف SBP 100–120) خط اول است. دیسکسیون آئورت استنفورد تیپ B؛ درمان پایه کنترل شدید فشار خون (بتابلوکر IV).",
+    "findings": [
+      "وجود فلپ اینتیمال در آئورت توراسیک نزولی و آئورت شکمی",
+      "سالم ماندن آئورت صعودی در نمای آکسیال"
+    ],
+    "explanation": "دیسکسیون آئورت استنفورد تیپ B؛ درمان پایه کنترل شدید فشار خون (بتابلوکر IV). — در دیسکسیون تیپ B بدون عارضه، درمان طبی با بتابلوکر وریدی (هدف SBP 100–120) خط اول است.",
+    "teachingPoints": [
+      "در دیسکسیون تیپ B بدون عارضه، درمان طبی با بتابلوکر وریدی (هدف SBP 100–120) خط اول است."
+    ],
+    "differentials": [
+      "دیسکسیون تیپ A",
+      "زخم نافذ آترواسکلروتیک (PAU)",
+      "آنوریسم شکمی پاره"
+    ],
+    "structuredReport": {
+      "technique": "Angiography استاندارد عروقی و قلب",
+      "findings": "وجود فلپ اینتیمال در آئورت توراسیک نزولی و آئورت شکمی؛ سالم ماندن آئورت صعودی در نمای آکسیال",
+      "impression": "دیسکسیون آئورت استنفورد تیپ B؛ درمان پایه کنترل شدید فشار خون (بتابلوکر IV)."
+    },
+    "curriculumDay": 6,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "تنگی مجزای شریان کرونر راست",
+      "شروع فلپ دیسکسیون دیستال به مبدأ شریان ساب‌کلاوین چپ بدون درگیری آئورت صعودی",
+      "انسداد کامل ورید اجوف فوقانی",
+      "درگیری دریچه آئورت و ریشه آئورت صعودی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-026",
+    "title": "CTA تنه‌های فوق‌آئورتی (Supra-aortic Arch & Carotids) و ارزیابی تنگی",
+    "region": "عروقی و قلب",
+    "modality": "Angiography",
+    "difficulty": "دشوار",
+    "topic": "CTA تنه‌های فوق‌آئورتی",
+    "image": "media/pacs_expansion/pacs_033_cta_supraaortic_arch.webp",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CTA توراکس",
+    "labContext": [
+      "TIA / Amaurosis fugax",
+      "Carotid bruit"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۶۶ ساله با حمله ایسکمیک گذرا (TIA) تحت CT آنژیوگرافی قوس آئورت و عروق گردنی قرار گرفته است.",
+    "question": "در ارزیابی شاخه‌های قوس آئورت با CTA، کدام ترتیب آناتومیک استاندارد از راست به چپ صحیح است؟",
+    "hint": "نمایش قوس آئورت و منشعب شدن شریان‌های کاروتید و ساب‌کلاوین",
+    "identificationMethod": [
+      "بررسی سیستماتیک Angiography در ناحیه عروقی و قلب.",
+      "نمایش قوس آئورت و منشعب شدن شریان‌های کاروتید و ساب‌کلاوین",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "گزارش تنگی کاروتید بر اساس معیار NASCET انجام می‌شود. CT آنژیوگرافی شریان‌های قوس آئورت و کاروتید جهت بررسی منبع آمبولی یا تنگی.",
+    "findings": [
+      "نمایش قوس آئورت و منشعب شدن شریان‌های کاروتید و ساب‌کلاوین",
+      "ارزیابی پلاک‌های کلسیفیه و لومن عروقی"
+    ],
+    "explanation": "CT آنژیوگرافی شریان‌های قوس آئورت و کاروتید جهت بررسی منبع آمبولی یا تنگی. — گزارش تنگی کاروتید بر اساس معیار NASCET انجام می‌شود.",
+    "teachingPoints": [
+      "گزارش تنگی کاروتید بر اساس معیار NASCET انجام می‌شود."
+    ],
+    "differentials": [
+      "تنگی شریان کاروتید داخلی",
+      "واریانت قوس بووین (Bovine arch)",
+      "دیسکسیون کاروتید"
+    ],
+    "structuredReport": {
+      "technique": "Angiography استاندارد عروقی و قلب",
+      "findings": "نمایش قوس آئورت و منشعب شدن شریان‌های کاروتید و ساب‌کلاوین؛ ارزیابی پلاک‌های کلسیفیه و لومن عروقی",
+      "impression": "CT آنژیوگرافی شریان‌های قوس آئورت و کاروتید جهت بررسی منبع آمبولی یا تنگی."
+    },
+    "curriculumDay": 6,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "تنه براکیوسفالیک (Innominate) ← کاروتید مشترک چپ ← ساب‌کلاوین چپ",
+      "ساب‌کلاوین چپ ← کاروتید راست ← تنه ریوی",
+      "شریان کرونری راست ← آئورت نزولی",
+      "کاروتید خارجی ← ورید ژوگولار داخلی"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-027",
+    "title": "آمبولی زینی ریه (Saddle Pulmonary Embolism) در CTPA",
+    "region": "عروقی و قلب",
+    "modality": "Angiography",
+    "difficulty": "متوسط",
+    "topic": "آمبولی زینی ریه",
+    "image": "media/pacs_expansion/pacs_036_ctpa_saddle_pe.webp",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با برش مدیاستن",
+    "labContext": [
+      "D-dimer 4200 ↑↑",
+      "HR 126",
+      "Wells High"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۴۹ ساله یک هفته پس از جراحی ارتوپدی دچار تنگی نفس ناگهانی، تاکی‌کاردی و سنکوپ شده است.",
+    "question": "یافته بحرانی مشاهده‌شده در دوشاخه‌شدن شریان ریوی اصلی در این CTPA کدام است؟",
+    "hint": "نقص پرشدگی بزرگ هیپودنس در محل دوشاخه شدن شریان ریوی",
+    "identificationMethod": [
+      "بررسی سیستماتیک Angiography در ناحیه عروقی و قلب.",
+      "نقص پرشدگی بزرگ هیپودنس در محل دوشاخه شدن شریان ریوی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "همیشه در Saddle PE نسبت قطر بطن راست به چپ (RV/LV > 1.0) را بررسی کنید. آمبولی زینی شدید شریان ریوی (Saddle PE) در CTPA — نیازمند ارزیابی استرین RV و آنتی‌کوآگولاسیون فوری.",
+    "findings": [
+      "نقص پرشدگی بزرگ هیپودنس در محل دوشاخه شدن شریان ریوی",
+      "گسترش ترومبوز به شریان‌های لوبار دوطرفه"
+    ],
+    "explanation": "آمبولی زینی شدید شریان ریوی (Saddle PE) در CTPA — نیازمند ارزیابی استرین RV و آنتی‌کوآگولاسیون فوری. — همیشه در Saddle PE نسبت قطر بطن راست به چپ (RV/LV > 1.0) را بررسی کنید.",
+    "teachingPoints": [
+      "همیشه در Saddle PE نسبت قطر بطن راست به چپ (RV/LV > 1.0) را بررسی کنید."
+    ],
+    "differentials": [
+      "آمبولی ریه ساب‌سگمنتال",
+      "سارکوم شریان ریوی",
+      "آرتیفکت جریان کُند کنتراست"
+    ],
+    "structuredReport": {
+      "technique": "Angiography استاندارد عروقی و قلب",
+      "findings": "نقص پرشدگی بزرگ هیپودنس در محل دوشاخه شدن شریان ریوی؛ گسترش ترومبوز به شریان‌های لوبار دوطرفه",
+      "impression": "آمبولی زینی شدید شریان ریوی (Saddle PE) در CTPA — نیازمند ارزیابی استرین RV و آنتی‌کوآگولاسیون فوری."
+    },
+    "curriculumDay": 6,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "کلسیفیکاسیون فیزیولوژیک گره‌های ناف ریه",
+      "لخته بزرگ تیره (Filling Defect) نشسته روی دوراهی تنه شریان ریوی راست و چپ (Saddle Embolus)",
+      "آنوریسم دیواره چپ قلب",
+      "تجمع مایع ساده در پریکارد بدون اختلال عروقی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-028",
+    "title": "آمبولی دوطرفه شریان ریوی و ارزیابی RV Strain در CTPA",
+    "region": "عروقی و قلب",
+    "modality": "Angiography",
+    "difficulty": "متوسط",
+    "topic": "آمبولی دوطرفه شریان ریوی و ارزیابی RV Strain در CTPA",
+    "image": "media/pacs_expansion/pacs_037_ctpa_saddle_pe_ax.webp",
+    "compareSrc": "media/pacs_expansion/pacs_036_ctpa_saddle_pe.webp",
+    "compareLabel": "مقایسه با Saddle PE",
+    "labContext": [
+      "Troponin I ↑",
+      "BNP ↑",
+      "SpO2 87%"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۶۰ ساله با تنگی نفس شدید حاد، هیپوکسمی و تروپونین مثبت خفیف.",
+    "question": "در بیمار مبتلا به PE حاد، کدام یافته در نمای ۴ حفره‌ای قلب در CTPA نشانه خطر بالای نارسایی بطن راست (RV Strain) است؟",
+    "hint": "تایید نقص پرشدگی داخل شریان‌های ریوی اصلی",
+    "identificationMethod": [
+      "بررسی سیستماتیک Angiography در ناحیه عروقی و قلب.",
+      "تایید نقص پرشدگی داخل شریان‌های ریوی اصلی",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "ترکیب CTPA مثبت + تروپونین/BNP بالا یا RV/LV>1.0 بیمار را در رده Intermediate-High Risk قرار می‌دهد. آمبولی دوطرفه ریه با اهمیت ارزیابی فوری بار بطن راست.",
+    "findings": [
+      "تایید نقص پرشدگی داخل شریان‌های ریوی اصلی",
+      "ارزیابی همزمان حفره‌های قلب و سپتوم بین‌بطنی"
+    ],
+    "explanation": "آمبولی دوطرفه ریه با اهمیت ارزیابی فوری بار بطن راست. — ترکیب CTPA مثبت + تروپونین/BNP بالا یا RV/LV>1.0 بیمار را در رده Intermediate-High Risk قرار می‌دهد.",
+    "teachingPoints": [
+      "ترکیب CTPA مثبت + تروپونین/BNP بالا یا RV/LV>1.0 بیمار را در رده Intermediate-High Risk قرار می‌دهد."
+    ],
+    "differentials": [
+      "آرتیفکت تنفسی",
+      "هیپرتانسیون مزمن ریوی (CTEPH)",
+      "پریکاردیت فشارنده"
+    ],
+    "structuredReport": {
+      "technique": "Angiography استاندارد عروقی و قلب",
+      "findings": "تایید نقص پرشدگی داخل شریان‌های ریوی اصلی؛ ارزیابی همزمان حفره‌های قلب و سپتوم بین‌بطنی",
+      "impression": "آمبولی دوطرفه ریه با اهمیت ارزیابی فوری بار بطن راست."
+    },
+    "curriculumDay": 6,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "اتساع بطن راست (RV/LV > 1.0) همراه با انحنای سپتوم به سمت چپ و رفلکس کنتراست به IVC",
+      "پُر شدن آئورت از هوا",
+      "نرمال بودن کامل قطر هر دو بطن",
+      "کوچک شدن شدید دهلیز راست و ضخیم شدن پریکارد"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-029",
+    "title": "هماتوم اپیدورال حاد (نمای عدسی‌شکل در NCCT مغز)",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "دشوار",
+    "topic": "هماتوم اپیدورال حاد",
+    "image": "media/pacs_expansion/pacs_034_ct_epidural_hematoma_pf.webp",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Lucid interval",
+      "GCS 10 ↓",
+      "Head Trauma"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار جوان پس از ضربه مستقیم به سر و دوره هوشیاری کاذب (Lucid Interval) دچار کاهش سریع هوشیاری شده است.",
+    "question": "کدام مورفولوژی در CT بدون کنتراست مشخصه هماتوم اپیدورال حاد است؟",
+    "hint": "تجمع خون هایپردنس با شکل عدسی محدب‌الطرفین در NCCT",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "تجمع خون هایپردنس با شکل عدسی محدب‌الطرفین در NCCT",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "هماتوم اپیدورال به خط سوچور محدود می‌شود، برخلاف ساب‌دورال که از سوچور عبور می‌کند. هماتوم اپیدورال حاد (Epidural Hematoma)؛ اغلب به دلیل پارگی شریان مننژیال میانی.",
+    "findings": [
+      "تجمع خون هایپردنس با شکل عدسی محدب‌الطرفین در NCCT",
+      "فشار و جابه‌جایی ساختارهای مجاور"
+    ],
+    "explanation": "هماتوم اپیدورال حاد (Epidural Hematoma)؛ اغلب به دلیل پارگی شریان مننژیال میانی. — هماتوم اپیدورال به خط سوچور محدود می‌شود، برخلاف ساب‌دورال که از سوچور عبور می‌کند.",
+    "teachingPoints": [
+      "هماتوم اپیدورال به خط سوچور محدود می‌شود، برخلاف ساب‌دورال که از سوچور عبور می‌کند."
+    ],
+    "differentials": [
+      "هماتوم ساب‌دورال حاد",
+      "هموراژی داخل پارانشیمی",
+      "مننژیومای کلسیفیه"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "تجمع خون هایپردنس با شکل عدسی محدب‌الطرفین در NCCT؛ فشار و جابه‌جایی ساختارهای مجاور",
+      "impression": "هماتوم اپیدورال حاد (Epidural Hematoma)؛ اغلب به دلیل پارگی شریان مننژیال میانی."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "خونریزی پراکنده درون شیارهای مغزی و سیسترن‌های قاعده‌ای",
+      "توده هایپردنس دوکوژ (Biconvex / Lentiform) که از خطوط سوچور جمجمه عبور نمی‌کند",
+      "ضایعه هیپودنس بدون افکت توده‌ای",
+      "توده هلالی (Crescentic) که از خطوط سوچور عبور کرده ولی از داس مغزی عبور نمی‌کند"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-030",
+    "title": "هماتوم اپیدورال فرونتال در NCCT سر (پنجره مغز و استخوان)",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "دشوار",
+    "topic": "هماتوم اپیدورال فرونتال در NCCT سر",
+    "image": "media/pacs_expansion/pacs_035_ct_bifrontal_epidural_hematoma.webp",
+    "compareSrc": "media/ct_brain_ax/slice_06.webp",
+    "compareLabel": "مقایسه با برش فرونتال نرمال",
+    "labContext": [
+      "Frontal trauma",
+      "GCS dropping"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۲۶ ساله پس از تصادف با ضربه مستقیم به ناحیه پیشانی و سردرد پیش‌رونده.",
+    "question": "در ارزیابی هماتوم اپیدورال فرونتال، چرا بررسی همزمان پنجره استخوان (Bone Window) ضروری است؟",
+    "hint": "کلکسیون خون عدسی‌شکل هایپردنس در ناحیه فرونتال",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "کلکسیون خون عدسی‌شکل هایپردنس در ناحیه فرونتال",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "هماتوم اپیدورال فرونتال می‌تواند به صورت دوطرفه از خط وسط عبور کند. هماتوم اپیدورال فرونتال با اثر فشاری؛ بررسی شکستگی جمجمه در Bone Window الزامی است.",
+    "findings": [
+      "کلکسیون خون عدسی‌شکل هایپردنس در ناحیه فرونتال",
+      "افکت توده‌ای روی شاخ‌های قدامی بطن‌های طرفی"
+    ],
+    "explanation": "هماتوم اپیدورال فرونتال با اثر فشاری؛ بررسی شکستگی جمجمه در Bone Window الزامی است. — هماتوم اپیدورال فرونتال می‌تواند به صورت دوطرفه از خط وسط عبور کند.",
+    "teachingPoints": [
+      "هماتوم اپیدورال فرونتال می‌تواند به صورت دوطرفه از خط وسط عبور کند."
+    ],
+    "differentials": [
+      "هماتوم ساب‌دورال فرونتال",
+      "کانتوژن هموراژیک فرونتال",
+      "پنموسفالوس تروماتیک"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "کلکسیون خون عدسی‌شکل هایپردنس در ناحیه فرونتال؛ افکت توده‌ای روی شاخ‌های قدامی بطن‌های طرفی",
+      "impression": "هماتوم اپیدورال فرونتال با اثر فشاری؛ بررسی شکستگی جمجمه در Bone Window الزامی است."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "زیرا در بیش از ۸۵٪ موارد شکستگی خطی استخوان جمجمه دقیقاً روی محل هماتوم دیده می‌شود",
+      "جهت حذف تصویر استخوان‌های جمجمه",
+      "پنجره استخوان فقط برای تشخیص سینوزیت است",
+      "برای دیدن مایع نخاعی با کنتراست"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-031",
+    "title": "خونریزی ساب‌آراکنوئید حاد (SAH) در سیسترن‌های قاعده‌ای",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "آسان",
+    "topic": "خونریزی ساب‌آراکنوئید حاد",
+    "image": "media/pacs_expansion/pacs_056_ct_sah_basal_cisterns.webp",
+    "compareSrc": "media/ct_brain_ax/slice_04.webp",
+    "compareLabel": "مقایسه با سیسترن‌های نرمال",
+    "labContext": [
+      "Thunderclap headache",
+      "Neck stiffness",
+      "Hunt-Hess II"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۴۶ ساله با بدترین سردرد ناگهانی عمر (Thunderclap Headache) و سفتی گردن مراجعه کرده است.",
+    "question": "پرشدن سیسترن‌های قاعده‌ای و شیار سیلویان با خون سفید هایپردنس در NCCT نشانه کدام تشخیص است؟",
+    "hint": "هایپردنسیتی منتشر در سیسترن سوپراسلار، پونتین و شیارهای سیلویان",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "هایپردنسیتی منتشر در سیسترن سوپراسلار، پونتین و شیارهای سیلویان",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در ۶ ساعت اول از شروع سردرد، حساسیت NCCT برای SAH نزدیک به ۱۰۰٪ است. خونریزی حاد ساب‌آراکنوئید (SAH) — اقدام بعدی فوری CTA مغزی برای یافتن آنوریسم.",
+    "findings": [
+      "هایپردنسیتی منتشر در سیسترن سوپراسلار، پونتین و شیارهای سیلویان",
+      "تغییر رنگ سیاه CSF طبیعی به سفید خون‌آلود"
+    ],
+    "explanation": "خونریزی حاد ساب‌آراکنوئید (SAH) — اقدام بعدی فوری CTA مغزی برای یافتن آنوریسم. — در ۶ ساعت اول از شروع سردرد، حساسیت NCCT برای SAH نزدیک به ۱۰۰٪ است.",
+    "teachingPoints": [
+      "در ۶ ساعت اول از شروع سردرد، حساسیت NCCT برای SAH نزدیک به ۱۰۰٪ است."
+    ],
+    "differentials": [
+      "Pseudo-SAH در ادم شدید مغزی",
+      "مننژیت چرکی",
+      "خونریزی داخل بطنی ایزوله"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "هایپردنسیتی منتشر در سیسترن سوپراسلار، پونتین و شیارهای سیلویان؛ تغییر رنگ سیاه CSF طبیعی به سفید خون‌آلود",
+      "impression": "خونریزی حاد ساب‌آراکنوئید (SAH) — اقدام بعدی فوری CTA مغزی برای یافتن آنوریسم."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "خونریزی حاد ساب‌آراکنوئید (SAH) به دنبال پارگی آنوریسم دایره ویلیس",
+      "سکته ایسکمیک کهنه",
+      "هیدروسفالی نرمال فشار (NPH)",
+      "کیست آراکنوئید خوش‌خیم"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-032",
+    "title": "نشان ستاره (Star Sign) خونریزی ساب‌آراکنوئید در CT مغز",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "آسان",
+    "topic": "نشان ستاره",
+    "image": "media/pacs_expansion/pacs_057_ct_sah_star_sign.webp",
+    "compareSrc": "media/ct_brain_ax/slice_04.webp",
+    "compareLabel": "مقایسه با CT نرمال",
+    "labContext": [
+      "Sudden worst headache",
+      "Photophobia"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۲ ساله با سردرد انفجاری ناگهانی، تهوع و فوتوفوبی.",
+    "question": "علت ایجاد نمای «ستاره‌ای سفید» در مرکز پایه مغز در این برش CT چیست؟",
+    "hint": "پرشدگی کامل سیسترن ستاره‌ای سوپراسلار با خون سفید",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "پرشدگی کامل سیسترن ستاره‌ای سوپراسلار با خون سفید",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "پس از تایید SAH با NCCT، انجام CTA عروق مغز در اسرع وقت حیاتی است. نشان کلاسیک ستاره در خونریزی ساب‌آراکنوئید حاد.",
+    "findings": [
+      "پرشدگی کامل سیسترن ستاره‌ای سوپراسلار با خون سفید",
+      "محو شدن فضاهای CSF سیاه قاعده مغز"
+    ],
+    "explanation": "نشان کلاسیک ستاره در خونریزی ساب‌آراکنوئید حاد. — پس از تایید SAH با NCCT، انجام CTA عروق مغز در اسرع وقت حیاتی است.",
+    "teachingPoints": [
+      "پس از تایید SAH با NCCT، انجام CTA عروق مغز در اسرع وقت حیاتی است."
+    ],
+    "differentials": [
+      "آرتیفکت کانتراست بعد از آنژیوگرافی",
+      "هموراژی داخل بطنی",
+      "نئوپلاسم ساپراسلار کلسیفیه"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "پرشدگی کامل سیسترن ستاره‌ای سوپراسلار با خون سفید؛ محو شدن فضاهای CSF سیاه قاعده مغز",
+      "impression": "نشان کلاسیک ستاره در خونریزی ساب‌آراکنوئید حاد."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "سکته لاکونار تالاموس",
+      "گسترش خون هایپردنس به درون سیسترن پنتاگونال سوپراسلار، اینترپدانکولار و شیارهای سیلویان دوطرفه",
+      "کلسیفیکاسیون جسم پینه‌آل",
+      "تزریق ماده حاجب وریدی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-033",
+    "title": "خونریزی ساب‌آراکنوئید در سیسترن پایه + بررسی هیدروسفالی حاد",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "متوسط",
+    "topic": "خونریزی ساب‌آراکنوئید در سیسترن پایه + بررسی هیدروسفالی حاد",
+    "image": "media/pacs_expansion/pacs_058_ct_sah_sylvian_blood.webp",
+    "compareSrc": "media/ct_brain_ax/slice_04.webp",
+    "compareLabel": "مقایسه با قاعده نرمال",
+    "labContext": [
+      "Fisher Grade 3-4",
+      "Monitor Temp Horns"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۹ ساله با سردرد شدید و افت تدریجی سطح هوشیاری؛ بررسی عوارض حاد SAH در CT.",
+    "question": "شایع‌ترین عارضه فوری تهدیدکننده حیات در ۲۴ ساعت اول پس از SAH که باید روی همین برش بررسی شود چیست؟",
+    "hint": "خون هایپردنس واضح در سیسترن‌های قاعده‌ای و شیار سیلویان",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "خون هایپردنس واضح در سیسترن‌های قاعده‌ای و شیار سیلویان",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "اتساع شاخ‌های تمپورال (>2mm) اولین نشانه هیدروسفالی حاد در CT است. SAH وسیع قاعده مغز؛ پایش نزدیک شاخ‌های تمپورال برای هیدروسفالی حاد.",
+    "findings": [
+      "خون هایپردنس واضح در سیسترن‌های قاعده‌ای و شیار سیلویان",
+      "بررسی قطر شاخ‌های تمپورال برای کشف هیدروسفالی زودرس"
+    ],
+    "explanation": "SAH وسیع قاعده مغز؛ پایش نزدیک شاخ‌های تمپورال برای هیدروسفالی حاد. — اتساع شاخ‌های تمپورال (>2mm) اولین نشانه هیدروسفالی حاد در CT است.",
+    "teachingPoints": [
+      "اتساع شاخ‌های تمپورال (>2mm) اولین نشانه هیدروسفالی حاد در CT است."
+    ],
+    "differentials": [
+      "پارگی آنوریسم ACom/PCom",
+      "AVM پاره",
+      "SAH پری‌مزانسفالیک"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "خون هایپردنس واضح در سیسترن‌های قاعده‌ای و شیار سیلویان؛ بررسی قطر شاخ‌های تمپورال برای کشف هیدروسفالی زودرس",
+      "impression": "SAH وسیع قاعده مغز؛ پایش نزدیک شاخ‌های تمپورال برای هیدروسفالی حاد."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "آبسه مغزی",
+      "هیدروسفالی حاد انسدادی (گشاد شدن شاخ‌های تمپورال بطن‌های طرفی) و خونریزی مجدد",
+      "میگرن بدون اورا",
+      "استئومیلیت جمجمه"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-034",
+    "title": "تشخیص خونریزی ساب‌آراکنوئید خفیف در سیسترن‌ها در NCCT",
+    "region": "مغز و اعصاب",
+    "modality": "CT",
+    "difficulty": "متوسط",
+    "topic": "تشخیص خونریزی ساب‌آراکنوئید خفیف در سیسترن‌ها در NCCT",
+    "image": "media/pacs_expansion/pacs_059_ct_sah_ncct_clean.webp",
+    "compareSrc": "media/ct_brain_ax/slice_04.webp",
+    "compareLabel": "مقایسه با CT نرمال",
+    "labContext": [
+      "LP if >6h & CT(-)",
+      "CTA Brain"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۴۱ ساله با سردرد ناگهانی حین ورزش و تهوع، ۶ ساعت پس از شروع علائم.",
+    "question": "در موارد SAH خفیف، کدام بخش‌ها در NCCT را باید با پنجره دقیق‌تر بررسی کرد؟",
+    "hint": "هایپردنسیتی ظریف ولی قطعی در سیسترن قاعده مغز",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه مغز و اعصاب.",
+      "هایپردنسیتی ظریف ولی قطعی در سیسترن قاعده مغز",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تنظیم W/L باریک‌تر به تمایز خون ظریف ساب‌آراکنوئید کمک می‌کند. SAH در سیسترن قاعده مغز در NCCT؛ در صورت شک بالینی قوی با CT منفی دیرهنگام، LP انجام می‌شود.",
+    "findings": [
+      "هایپردنسیتی ظریف ولی قطعی در سیسترن قاعده مغز",
+      "اهمیت تنظیم Window/Level مغز (WW=80, WL=40)"
+    ],
+    "explanation": "SAH در سیسترن قاعده مغز در NCCT؛ در صورت شک بالینی قوی با CT منفی دیرهنگام، LP انجام می‌شود. — تنظیم W/L باریک‌تر به تمایز خون ظریف ساب‌آراکنوئید کمک می‌کند.",
+    "teachingPoints": [
+      "تنظیم W/L باریک‌تر به تمایز خون ظریف ساب‌آراکنوئید کمک می‌کند."
+    ],
+    "differentials": [
+      "میگرن شدید",
+      "ترومبوز سینوس وریدی (CVST)",
+      "دیسکسیون عروق گردنی"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد مغز و اعصاب",
+      "findings": "هایپردنسیتی ظریف ولی قطعی در سیسترن قاعده مغز؛ اهمیت تنظیم Window/Level مغز (WW=80, WL=40)",
+      "impression": "SAH در سیسترن قاعده مغز در NCCT؛ در صورت شک بالینی قوی با CT منفی دیرهنگام، LP انجام می‌شود."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "فقط سینوس فرونتال",
+      "عضلات ماستر",
+      "نرم‌کام",
+      "شیارهای سیلویان، سیسترن اینترپدانکولار و شاخ‌های پس‌سری بطن‌های طرفی (Blood-CSF level)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-035",
+    "title": "FDG PET/CT در لنفوم مدیاستن — ارزیابی جذب متابولیک بالا",
+    "region": "پزشکی هسته‌ای",
+    "modality": "Nuclear",
+    "difficulty": "متوسط",
+    "topic": "FDG PET/CT در لنفوم مدیاستن — ارزیابی جذب متابولیک بالا",
+    "image": "media/pacs_expansion/pacs_038_petct_lymphoma_mediastinal_1.webp",
+    "compareSrc": "media/nuclear/nuclear_006_missmatch_v_p_szintigrahie_der_lunge_bei_lungenembolie.webp",
+    "compareLabel": "مقایسه با توزیع فیزیولوژیک",
+    "labContext": [
+      "B symptoms (+)",
+      "LDH 540 ↑",
+      "ESR ↑"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۲۸ ساله با کاهش وزن، تعریق شبانه (علائم B) و توده مدیاستینال قدامی تحت FDG PET/CT قرار گرفته است.",
+    "question": "نمای تیره روی MIP و ناحیه زرد-نارنجی روشن روی فیوژن PET/CT نشان‌دهنده چیست؟",
+    "hint": "تطابق دقیق تصویر MIP، برش کرونال/آکسیال و فیوژن PET/CT",
+    "identificationMethod": [
+      "بررسی سیستماتیک Nuclear در ناحیه پزشکی هسته‌ای.",
+      "تطابق دقیق تصویر MIP، برش کرونال/آکسیال و فیوژن PET/CT",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در لنفوم، اسکن PET/CT استاندارد طلایی مرحله‌بندی (Staging) و معیار پاسخ Deauville است. لنفومای مدیاستن با فعالیت متابولیک بالا در FDG PET/CT.",
+    "findings": [
+      "تطابق دقیق تصویر MIP، برش کرونال/آکسیال و فیوژن PET/CT",
+      "جذب بالای FDG در مدیاستن فوقانی (SUVmax بالا)"
+    ],
+    "explanation": "لنفومای مدیاستن با فعالیت متابولیک بالا در FDG PET/CT. — در لنفوم، اسکن PET/CT استاندارد طلایی مرحله‌بندی (Staging) و معیار پاسخ Deauville است.",
+    "teachingPoints": [
+      "در لنفوم، اسکن PET/CT استاندارد طلایی مرحله‌بندی (Staging) و معیار پاسخ Deauville است."
+    ],
+    "differentials": [
+      "لنفوم هوچکین",
+      "تیموما",
+      "سارکوئیدوز فعال"
+    ],
+    "structuredReport": {
+      "technique": "Nuclear استاندارد پزشکی هسته‌ای",
+      "findings": "تطابق دقیق تصویر MIP، برش کرونال/آکسیال و فیوژن PET/CT؛ جذب بالای FDG در مدیاستن فوقانی (SUVmax بالا)",
+      "impression": "لنفومای مدیاستن با فعالیت متابولیک بالا در FDG PET/CT."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "پانکراتیت حاد",
+      "کیست ساده پر از آب بدون متابولیسم",
+      "کلسیفیکاسیون خاموش قدیمی",
+      "جذب شدید گلوکز نشاندار 18F-FDG (هایپرمتابولیک) منطبق بر توده لنفومای فعال مدیاستینال"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-036",
+    "title": "FDG PET/CT توراکس — درگیری گره‌های لنفاوی مدیاستینال و ناف ریه",
+    "region": "پزشکی هسته‌ای",
+    "modality": "Nuclear",
+    "difficulty": "متوسط",
+    "topic": "FDG PET/CT توراکس — درگیری گره‌های لنفاوی مدیاستینال و ناف ریه",
+    "image": "media/pacs_expansion/pacs_039_petct_lymphoma_mediastinal_2.webp",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس",
+    "labContext": [
+      "Deauville Score",
+      "Staging PET/CT"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "ارزیابی گسترش لنفوم مدیاستینال با مقایسه هم‌زمان CT، PET و تصویر تلفیقی Fusion.",
+    "question": "چرا در ارزیابی لنفوم، تصویر ترکیبی PET/CT از CT تنها برتری دارد؟",
+    "hint": "نمای چندپنجره‌ای CT، PET و Fusion آکسیال قفسه سینه",
+    "identificationMethod": [
+      "بررسی سیستماتیک Nuclear در ناحیه پزشکی هسته‌ای.",
+      "نمای چندپنجره‌ای CT، PET و Fusion آکسیال قفسه سینه",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "جذب فیزیولوژیک FDG همیشه در مغز، قلب، کلیه‌ها و مثانه دیده می‌شود. ارزیابی دقیق درگیری مدیاستن در فیوژن PET/CT.",
+    "findings": [
+      "نمای چندپنجره‌ای CT، PET و Fusion آکسیال قفسه سینه",
+      "توده قدامی مدیاستن با جذب شدید FDG"
+    ],
+    "explanation": "ارزیابی دقیق درگیری مدیاستن در فیوژن PET/CT. — جذب فیزیولوژیک FDG همیشه در مغز، قلب، کلیه‌ها و مثانه دیده می‌شود.",
+    "teachingPoints": [
+      "جذب فیزیولوژیک FDG همیشه در مغز، قلب، کلیه‌ها و مثانه دیده می‌شود."
+    ],
+    "differentials": [
+      "توده اسکار نکروتیک پس از درمان",
+      "سل غدد لنفاوی مدیاستن",
+      "متاستاز کارسینوم ریه"
+    ],
+    "structuredReport": {
+      "technique": "Nuclear استاندارد پزشکی هسته‌ای",
+      "findings": "نمای چندپنجره‌ای CT، PET و Fusion آکسیال قفسه سینه؛ توده قدامی مدیاستن با جذب شدید FDG",
+      "impression": "ارزیابی دقیق درگیری مدیاستن در فیوژن PET/CT."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "PET با تابش مغناطیسی بدون اشعه کار می‌کند",
+      "PET فعالیت زنده متابولیک سلول‌های تومورال را پیش از کوچک‌شدن اندازه توده نشان داده و اسکار را از عود فعال افتراق می‌دهد",
+      "CT به تنهایی هیچ جزئیات آناتومیکی ندارد",
+      "PET فقط در بافت چربی جذب می‌شود"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-037",
+    "title": "بازسازی کرونال و آکسیال FDG PET/CT در لنفوم قفسه سینه",
+    "region": "پزشکی هسته‌ای",
+    "modality": "Nuclear",
+    "difficulty": "دشوار",
+    "topic": "بازسازی کرونال و آکسیال FDG PET/CT در لنفوم قفسه سینه",
+    "image": "media/pacs_expansion/pacs_040_petct_lymphoma_coronal_ax.webp",
+    "compareSrc": "media/pacs_expansion/pacs_038_petct_lymphoma_mediastinal_1.webp",
+    "compareLabel": "مقایسه با فاز قبل از درمان",
+    "labContext": [
+      "Post-chemo EOT",
+      "Deauville check"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۳۴ ساله پس از اتمام دوره شیمی‌درمانی برای بررسی پاسخ کامل متابولیک (CMR).",
+    "question": "بر اساس مقیاس ۵ امتیازی Deauville، اگر جذب FDG باقیمانده توده کمتر از جذب مدیاستن باشد چه معنایی دارد؟",
+    "hint": "هم‌ترازی کرونال و آکسیال با خطوط مرجع متقاطع (Crosshair)",
+    "identificationMethod": [
+      "بررسی سیستماتیک Nuclear در ناحیه پزشکی هسته‌ای.",
+      "هم‌ترازی کرونال و آکسیال با خطوط مرجع متقاطع (Crosshair)",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "امتیاز ۱ تا ۳ در معیار Deauville معمولاً به عنوان پاسخ کامل متابولیک در نظر گرفته می‌شود. استفاده از معیار Deauville با مقایسه جذب توده نسبت به مدیاستن و کبد.",
+    "findings": [
+      "هم‌ترازی کرونال و آکسیال با خطوط مرجع متقاطع (Crosshair)",
+      "مقایسه مستقیم شدت جذب توده با مدیاستن و کبد"
+    ],
+    "explanation": "استفاده از معیار Deauville با مقایسه جذب توده نسبت به مدیاستن و کبد. — امتیاز ۱ تا ۳ در معیار Deauville معمولاً به عنوان پاسخ کامل متابولیک در نظر گرفته می‌شود.",
+    "teachingPoints": [
+      "امتیاز ۱ تا ۳ در معیار Deauville معمولاً به عنوان پاسخ کامل متابولیک در نظر گرفته می‌شود."
+    ],
+    "differentials": [
+      "عود لنفوم (Deauville 4-5)",
+      "هایپرپلازی تیموسی برگشتی (Rebound)",
+      "التهاب ناشی از رادیوتراپی"
+    ],
+    "structuredReport": {
+      "technique": "Nuclear استاندارد پزشکی هسته‌ای",
+      "findings": "هم‌ترازی کرونال و آکسیال با خطوط مرجع متقاطع (Crosshair)؛ مقایسه مستقیم شدت جذب توده با مدیاستن و کبد",
+      "impression": "استفاده از معیار Deauville با مقایسه جذب توده نسبت به مدیاستن و کبد."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "امتیاز ۱ یا ۲ (پاسخ متابولیک کامل — Complete Metabolic Response) به نفع بهبودی عالی",
+      "پیشرفت قطعی بیماری و مقاومت درمانی",
+      "نیاز به جراحی فوری توراکوتومی",
+      "تومور ثانویه کلیه"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-038",
+    "title": "درگیری لنفوم فوق‌چنبری (Supraclavicular) و مدیاستن در PET/CT",
+    "region": "پزشکی هسته‌ای",
+    "modality": "Nuclear",
+    "difficulty": "متوسط",
+    "topic": "درگیری لنفوم فوق‌چنبری",
+    "image": "media/pacs_expansion/pacs_041_petct_lymphoma_supraclav.webp",
+    "compareSrc": "media/pacs_expansion/pacs_039_petct_lymphoma_mediastinal_2.webp",
+    "compareLabel": "مقایسه با برش مدیاستن",
+    "labContext": [
+      "Supraclavicular node",
+      "Biopsy target"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار با توده سفت بدون درد گردنی و یافته‌های متعدد توراسیک در بررسی اولیه.",
+    "question": "اهمیت کشف گره لنفاوی هایپرمتابولیک در حفره فوق‌ترقوه‌ای در این PET/CT چیست؟",
+    "hint": "تطابق توده در CT بدون کنتراست با کانون بسیار روشن در PET/CT فیوژن",
+    "identificationMethod": [
+      "بررسی سیستماتیک Nuclear در ناحیه پزشکی هسته‌ای.",
+      "تطابق توده در CT بدون کنتراست با کانون بسیار روشن در PET/CT فیوژن",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "چربی قهوه‌ای در CT دانسیته چربی دارد نه توده لنفادنوپاتی با بافت نرم! نقش PET/CT در هدایت محل ایمن‌ترین بیوپسی و تعیین استیج.",
+    "findings": [
+      "تطابق توده در CT بدون کنتراست با کانون بسیار روشن در PET/CT فیوژن",
+      "مشاهده گره‌های متعدد بالای دیافراگم"
+    ],
+    "explanation": "نقش PET/CT در هدایت محل ایمن‌ترین بیوپسی و تعیین استیج. — چربی قهوه‌ای در CT دانسیته چربی دارد نه توده لنفادنوپاتی با بافت نرم!",
+    "teachingPoints": [
+      "چربی قهوه‌ای در CT دانسیته چربی دارد نه توده لنفادنوپاتی با بافت نرم!"
+    ],
+    "differentials": [
+      "جذب فیزیولوژیک چربی قهوه‌ای",
+      "متاستاز کارسینوم ریه",
+      "لنفادنوپاتی راکتیو"
+    ],
+    "structuredReport": {
+      "technique": "Nuclear استاندارد پزشکی هسته‌ای",
+      "findings": "تطابق توده در CT بدون کنتراست با کانون بسیار روشن در PET/CT فیوژن؛ مشاهده گره‌های متعدد بالای دیافراگم",
+      "impression": "نقش PET/CT در هدایت محل ایمن‌ترین بیوپسی و تعیین استیج."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "فقط آرتیفکت چربی قهوه‌ای است",
+      "رد کامل هرگونه بدخیمی",
+      "تایید درگیری چندایستگاهی و ارائه محل دسترس‌پذیرتر برای بیوپسی اکسیزیونال نسبت به مدیاستینوسکوپی",
+      "نشان‌دهنده شکستگی دنده اول است"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-039",
+    "title": "نمای دوطرفه مدیاستن و ناف ریه در FDG PET/CT",
+    "region": "پزشکی هسته‌ای",
+    "modality": "Nuclear",
+    "difficulty": "متوسط",
+    "topic": "نمای دوطرفه مدیاستن و ناف ریه در FDG PET/CT",
+    "image": "media/pacs_expansion/pacs_042_petct_lymphoma_chest_3d.webp",
+    "compareSrc": "media/pacs_expansion/pacs_038_petct_lymphoma_mediastinal_1.webp",
+    "compareLabel": "مقایسه با نمای MIP",
+    "labContext": [
+      "Bulky mediastinal mass",
+      "PET/CT Staging"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۴۰ ساله با علائم تنفسی و تنگی خفیف راه هوایی ناشی از بزرگی گره‌های مدیاستینال.",
+    "question": "در ارزیابی توده حجیم مدیاستینال (Bulky Disease)، کدام معیار ابعادی برای لنفوم کلاسیک محسوب می‌شود؟",
+    "hint": "توده‌های هایپرمتابولیک بزرگ در نمای آکسیال PET/CT و MIP",
+    "identificationMethod": [
+      "بررسی سیستماتیک Nuclear در ناحیه پزشکی هسته‌ای.",
+      "توده‌های هایپرمتابولیک بزرگ در نمای آکسیال PET/CT و MIP",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "داشتن بیماری Bulky یک فاکتور پیش‌آگهی مهم در لنفوم‌های اولیه مدیاستن است. تعیین توده Bulky و بار تومورال با فیوژن PET/CT.",
+    "findings": [
+      "توده‌های هایپرمتابولیک بزرگ در نمای آکسیال PET/CT و MIP",
+      "تعیین محدوده دقیق برای رادیوتراپی هدفمند"
+    ],
+    "explanation": "تعیین توده Bulky و بار تومورال با فیوژن PET/CT. — داشتن بیماری Bulky یک فاکتور پیش‌آگهی مهم در لنفوم‌های اولیه مدیاستن است.",
+    "teachingPoints": [
+      "داشتن بیماری Bulky یک فاکتور پیش‌آگهی مهم در لنفوم‌های اولیه مدیاستن است."
+    ],
+    "differentials": [
+      "توده تیمیک",
+      "ژرم‌سل تومور مدیاستن",
+      "سل ریوی"
+    ],
+    "structuredReport": {
+      "technique": "Nuclear استاندارد پزشکی هسته‌ای",
+      "findings": "توده‌های هایپرمتابولیک بزرگ در نمای آکسیال PET/CT و MIP؛ تعیین محدوده دقیق برای رادیوتراپی هدفمند",
+      "impression": "تعیین توده Bulky و بار تومورال با فیوژن PET/CT."
+    },
+    "curriculumDay": 7,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "تغییر طول استخوان ترقوه",
+      "حداکثر قطر توده ≥ ۱۰ سانتی‌متر یا نسبت عرض توده به عرض قفسه سینه > ۱/۳",
+      "قطر بالای ۱ سانتی‌متر",
+      "ضخامت کورتکس استخوان جناغ"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-040",
+    "title": "گلیوبلاستوما (GBM) در MRI آکسیال T1 با کنتراست — تومور بدخیم مغزی",
+    "region": "مغز و اعصاب",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "گلیوبلاستوما",
+    "image": "media/pacs_expansion/pacs_044_mri_glioblastoma_t1.webp",
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با T1+C نرمال",
+    "labContext": [
+      "New-onset seizure",
+      "Papilledema"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۵۸ ساله با سردرد صبحگاهی پیش‌رونده، اختلال دید و یک نوبت تشنج فوکال.",
+    "question": "الگوی افزایش سیگنال کلاسیک در گلیوبلاستومای گرید ۴ در سکانس T1+C کدام است؟",
+    "hint": "ضایعه توده‌ای با تقویت حلقوی نامنظم در T1 با کنتراست",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه مغز و اعصاب.",
+      "ضایعه توده‌ای با تقویت حلقوی نامنظم در T1 با کنتراست",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تشخیص افتراقی اصلی Ring-enhancing (MAGIC DR): متاستاز، آبسه، گلیوبلاستوما، انفارکت، کانتوژن، دمیلیناسیون، رادیونکروز. گلیوبلاستوما مولتی‌فرم (GBM, WHO Grade 4) با نمای کلاسیک Ring-enhancing.",
+    "findings": [
+      "ضایعه توده‌ای با تقویت حلقوی نامنظم در T1 با کنتراست",
+      "نکروز مرکزی تیره و اثر فشاری روی بطن مجاور"
+    ],
+    "explanation": "گلیوبلاستوما مولتی‌فرم (GBM, WHO Grade 4) با نمای کلاسیک Ring-enhancing. — تشخیص افتراقی اصلی Ring-enhancing (MAGIC DR): متاستاز، آبسه، گلیوبلاستوما، انفارکت، کانتوژن، دمیلیناسیون، رادیونکروز.",
+    "teachingPoints": [
+      "تشخیص افتراقی اصلی Ring-enhancing (MAGIC DR): متاستاز، آبسه، گلیوبلاستوما، انفارکت، کانتوژن، دمیلیناسیون، رادیونکروز."
+    ],
+    "differentials": [
+      "آبسه چرکی مغزی",
+      "متاستاز منفرد مغزی",
+      "آستروسیتومای گرید پایین"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد مغز و اعصاب",
+      "findings": "ضایعه توده‌ای با تقویت حلقوی نامنظم در T1 با کنتراست؛ نکروز مرکزی تیره و اثر فشاری روی بطن مجاور",
+      "impression": "گلیوبلاستوما مولتی‌فرم (GBM, WHO Grade 4) با نمای کلاسیک Ring-enhancing."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "افزایش کنتراست حلقوی ضخیم و نامنظم (Ring-enhancing lesion) با مرکز نکروتیک غیرپراکنده",
+      "ضایعه کوچک کلسیفیه متقارن در گلوبوس پالیدوس",
+      "عدم تغییر سیگنال پس از تزریق گادولینیوم در کل تومور",
+      "فقط درگیری عروق سطحی مننژ بدون توده"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-041",
+    "title": "ارزیابی چندسکانسی گلیوبلاستوما (T1, T2/FLAIR و T1+C)",
+    "region": "مغز و اعصاب",
+    "modality": "MRI",
+    "difficulty": "دشوار",
+    "topic": "ارزیابی چندسکانسی گلیوبلاستوما",
+    "image": "media/pacs_expansion/pacs_045_mri_glioblastoma_multiparametric.webp",
+    "compareSrc": "media/pacs_expansion/pacs_044_mri_glioblastoma_t1.webp",
+    "compareLabel": "مقایسه با T1+C تک‌نما",
+    "labContext": [
+      "Progressive hemiparesis",
+      "DWI correlation"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۶۳ ساله با همی‌پارزی پیش‌رونده و آتاکسی؛ مقایسه هم‌زمان سه سکانس MRI مغز.",
+    "question": "تفاوت کلیدی «آبسه مغزی» از «گلیوبلاستوما» با استفاده از سکانس DWI/ADC چیست؟",
+    "hint": "مقایسه توده در T1 بدون کنتراست، FLAIR و T1+C",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه مغز و اعصاب.",
+      "مقایسه توده در T1 بدون کنتراست، FLAIR و T1+C",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "سلول‌های گلیوما فراتر از حلقه کنتراست T1+C، در داخل ادم سفیدِ سکانس FLAIR نفوذ کرده‌اند. ارزیابی مالتی‌پارامتریک GBM با تکیه بر FLAIR و T1+C.",
+    "findings": [
+      "مقایسه توده در T1 بدون کنتراست، FLAIR و T1+C",
+      "بررسی عبور ادم از جسم پینه‌آل"
+    ],
+    "explanation": "ارزیابی مالتی‌پارامتریک GBM با تکیه بر FLAIR و T1+C. — سلول‌های گلیوما فراتر از حلقه کنتراست T1+C، در داخل ادم سفیدِ سکانس FLAIR نفوذ کرده‌اند.",
+    "teachingPoints": [
+      "سلول‌های گلیوما فراتر از حلقه کنتراست T1+C، در داخل ادم سفیدِ سکانس FLAIR نفوذ کرده‌اند."
+    ],
+    "differentials": [
+      "آبسه مغزی",
+      "پلاک تومفکتیو MS",
+      "متاستاز آدنوکارسینوم"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد مغز و اعصاب",
+      "findings": "مقایسه توده در T1 بدون کنتراست، FLAIR و T1+C؛ بررسی عبور ادم از جسم پینه‌آل",
+      "impression": "ارزیابی مالتی‌پارامتریک GBM با تکیه بر FLAIR و T1+C."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "آبسه هرگز کنتراست نمی‌گیرد",
+      "در آبسه چرکی، مرکز چرکی دارای محدودیت شدید انتشار (روشن در DWI و سیاه در ADC) است؛ در نکروز GBM مرکز بدون محدودیت است",
+      "GBM فقط در ستون فقرات دیده می‌شود",
+      "هر دو دقیقاً رفتار یکسان در DWI دارند"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-042",
+    "title": "ضایعه Ring-Enhancing در T1+C و ادم وازوژنیک متناظر در FLAIR",
+    "region": "مغز و اعصاب",
+    "modality": "MRI",
+    "difficulty": "دشوار",
+    "topic": "ضایعه Ring-Enhancing در T1+C و ادم وازوژنیک متناظر در FLAIR",
+    "image": "media/pacs_expansion/pacs_046_mri_ring_enhancing_gbm.webp",
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با T1+C نرمال",
+    "labContext": [
+      "Left weakness",
+      "Steroid responsive edema"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۵۵ ساله با ضعف نیمه چپ بدن؛ مقایسه هم‌زمان نمای T1 با کنتراست (A) و FLAIR (B).",
+    "question": "واکنش بافتی روشن اطراف ضایعه در سکانس FLAIR (تصویر B) چه نام دارد و چه مشخصه‌ای دارد؟",
+    "hint": "تصویر A: تقویت حلقوی واضح در لوب فرونتال راست",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه مغز و اعصاب.",
+      "تصویر A: تقویت حلقوی واضح در لوب فرونتال راست",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "ادم وازوژنیک تومور فقط در امتداد مسیرهای ماده سفید پخش می‌شود. مقایسه همزمان T1+C و FLAIR برای تفکیک سد خونی-مغزی مختل‌شده و ادم وازوژنیک.",
+    "findings": [
+      "تصویر A: تقویت حلقوی واضح در لوب فرونتال راست",
+      "تصویر B: ادم وازوژنیک اطراف تومور در FLAIR"
+    ],
+    "explanation": "مقایسه همزمان T1+C و FLAIR برای تفکیک سد خونی-مغزی مختل‌شده و ادم وازوژنیک. — ادم وازوژنیک تومور فقط در امتداد مسیرهای ماده سفید پخش می‌شود.",
+    "teachingPoints": [
+      "ادم وازوژنیک تومور فقط در امتداد مسیرهای ماده سفید پخش می‌شود."
+    ],
+    "differentials": [
+      "متاستاز مغزی",
+      "آبسه مغزی",
+      "سکته تحت‌حاد"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد مغز و اعصاب",
+      "findings": "تصویر A: تقویت حلقوی واضح در لوب فرونتال راست؛ تصویر B: ادم وازوژنیک اطراف تومور در FLAIR",
+      "impression": "مقایسه همزمان T1+C و FLAIR برای تفکیک سد خونی-مغزی مختل‌شده و ادم وازوژنیک."
+    },
+    "curriculumDay": 4,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "ادم وازوژنیک انگشتی‌شکل در ماده سفید با حفظ کورتکس روی آن",
+      "خونریزی ساب‌دورال مزمن",
+      "ادم سیتوتوکسیک منحصر به کورتکس در سکته حاد",
+      "کلسیم‌سازی منتشر هسته‌های قاعده‌ای"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-043",
+    "title": "پارگی نسبی رباط متقاطع قدامی (Partial ACL Tear) در MRI زانو",
+    "region": "اسکلتی-عضلانی",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "پارگی نسبی رباط متقاطع قدامی",
+    "image": "media/pacs_expansion/pacs_047_mri_knee_acl_partial_tear.webp",
+    "compareSrc": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+    "compareLabel": "مقایسه با ACL نرمال",
+    "labContext": [
+      "Lachman (+)",
+      "Hemarthrosis"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "ورزشکار ۲۳ ساله با پیچ‌خوردگی زانو حین فوتبال؛ تست لاخمن اندکی شل است.",
+    "question": "کدام یافته در نمای ساژیتال PD Fat-Sat نشانگر پارگی رباط ACL است؟",
+    "hint": "گسستگی و ابهام الیاف ACL در میانه رباط با افزایش سیگنال ادم",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه اسکلتی-عضلانی.",
+      "گسستگی و ابهام الیاف ACL در میانه رباط با افزایش سیگنال ادم",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "نشانه ثانویه بسیار مهم پارگی ACL، «کبودی استخوانی بوسنده» در کندیل خارجی فمور و بخش خلفی پلاتوی تیبیا است. پارگی پارشیال/بینابینی رباط متقاطع قدامی (ACL) در برش ساژیتال PD-FS.",
+    "findings": [
+      "گسستگی و ابهام الیاف ACL در میانه رباط با افزایش سیگنال ادم",
+      "سالم ماندن تاندون چهارسر و کشکک"
+    ],
+    "explanation": "پارگی پارشیال/بینابینی رباط متقاطع قدامی (ACL) در برش ساژیتال PD-FS. — نشانه ثانویه بسیار مهم پارگی ACL، «کبودی استخوانی بوسنده» در کندیل خارجی فمور و بخش خلفی پلاتوی تیبیا است.",
+    "teachingPoints": [
+      "نشانه ثانویه بسیار مهم پارگی ACL، «کبودی استخوانی بوسنده» در کندیل خارجی فمور و بخش خلفی پلاتوی تیبیا است."
+    ],
+    "differentials": [
+      "پارگی کامل ACL",
+      "پارگی منیسک باکت‌هندل",
+      "آسیب PCL"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد اسکلتی-عضلانی",
+      "findings": "گسستگی و ابهام الیاف ACL در میانه رباط با افزایش سیگنال ادم؛ سالم ماندن تاندون چهارسر و کشکک",
+      "impression": "پارگی پارشیال/بینابینی رباط متقاطع قدامی (ACL) در برش ساژیتال PD-FS."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "گسستگی الیاف رباط، تورم و افزایش سیگنال مایع‌مانند درون رباط",
+      "ضخیم‌شدگی نرمال تاندون پاتلار",
+      "تداوم صاف، خطی و تماماً سیاه رباط از فمور تا تیبیا",
+      "تجمع ساده گاز درون استخوان کشکک"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-044",
+    "title": "پارگی کامل ACL زانو در سکانس STIR ساژیتال با ادم شدید",
+    "region": "اسکلتی-عضلانی",
+    "modality": "MRI",
+    "difficulty": "متوسط",
+    "topic": "پارگی کامل ACL زانو در سکانس STIR ساژیتال با ادم شدید",
+    "image": "media/pacs_expansion/pacs_048_mri_knee_acl_stir_tear.webp",
+    "compareSrc": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+    "compareLabel": "مقایسه با زانوی نرمال",
+    "labContext": [
+      "Pop sound",
+      "Acute hemarthrosis <2h"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۲۷ ساله با صدای «پاپ» حین فرود از پرش و تورم سریع زانو طی ۲ ساعت (همارتروز حاد).",
+    "question": "در پارگی کامل ACL در MRI ساژیتال STIR، شکل و زاویه رباط چه تغییری می‌کند؟",
+    "hint": "محو شدن و ادم شدید در مسیر ACL و افیوژن روشن در بورس سوپراپاتلار",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه اسکلتی-عضلانی.",
+      "محو شدن و ادم شدید در مسیر ACL و افیوژن روشن در بورس سوپراپاتلار",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "همارتروز حاد طی <2 ساعت بعد از آسیب زانو در ۷۰٪ موارد نشانه آسیب ACL است. پارگی کامل رباط متقاطع قدامی همراه با همارتروز زانو در STIR.",
+    "findings": [
+      "محو شدن و ادم شدید در مسیر ACL و افیوژن روشن در بورس سوپراپاتلار",
+      "دیده شدن جابه‌جایی خفیف قدامی تیبیا"
+    ],
+    "explanation": "پارگی کامل رباط متقاطع قدامی همراه با همارتروز زانو در STIR. — همارتروز حاد طی <2 ساعت بعد از آسیب زانو در ۷۰٪ موارد نشانه آسیب ACL است.",
+    "teachingPoints": [
+      "همارتروز حاد طی <2 ساعت بعد از آسیب زانو در ۷۰٪ موارد نشانه آسیب ACL است."
+    ],
+    "differentials": [
+      "دررفتگی کشکک",
+      "شکستگی پلاتوی تیبیا",
+      "پارگی منیسک محیطی"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد اسکلتی-عضلانی",
+      "findings": "محو شدن و ادم شدید در مسیر ACL و افیوژن روشن در بورس سوپراپاتلار؛ دیده شدن جابه‌جایی خفیف قدامی تیبیا",
+      "impression": "پارگی کامل رباط متقاطع قدامی همراه با همارتروز زانو در STIR."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "کلسیفیکاسیون منیسک داخلی",
+      "عدم تداوم کامل الیاف و خوابیدن دیستال رباط به صورت افقی همراه با افیوژن مفصلی",
+      "رباط قدامی سفت‌تر و سیاه‌تر از حالت طبیعی دیده می‌شود",
+      "تغییر زاویه PCL به خط مستقیم افقی"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-045",
+    "title": "نمای طبیعی رباط متقاطع قدامی (Normal ACL) در MRI ساژیتال PD-FS",
+    "region": "اسکلتی-عضلانی",
+    "modality": "MRI",
+    "difficulty": "آسان",
+    "topic": "نمای طبیعی رباط متقاطع قدامی",
+    "image": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+    "compareSrc": "media/pacs_expansion/pacs_048_mri_knee_acl_stir_tear.webp",
+    "compareLabel": "مقایسه با پارگی ACL",
+    "labContext": [
+      "Normal anatomy ref",
+      "PD-FS Sagittal"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "MRI کنترل زانوی سالم جهت آموزش آناتومی رباط متقاطع قدامی در سکانس PD سرکوب چربی.",
+    "question": "مشخصه ACL سالم در نمای ساژیتال PD-FS چیست؟",
+    "hint": "الیاف منظم و پیوسته ACL موازی خط بلومنزات",
+    "identificationMethod": [
+      "بررسی سیستماتیک MRI در ناحیه اسکلتی-عضلانی.",
+      "الیاف منظم و پیوسته ACL موازی خط بلومنزات",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "سکانس PD Fat-Sat بهترین تعادل بین وضوح آناتومیک بالا و حساسیت به ادم زانو را دارد. رباط متقاطع قدامی (ACL) کاملاً سالم در برش ساژیتال PD Fat-Sat.",
+    "findings": [
+      "الیاف منظم و پیوسته ACL موازی خط بلومنزات",
+      "غضروف مفصلی یکنواخت"
+    ],
+    "explanation": "رباط متقاطع قدامی (ACL) کاملاً سالم در برش ساژیتال PD Fat-Sat. — سکانس PD Fat-Sat بهترین تعادل بین وضوح آناتومیک بالا و حساسیت به ادم زانو را دارد.",
+    "teachingPoints": [
+      "سکانس PD Fat-Sat بهترین تعادل بین وضوح آناتومیک بالا و حساسیت به ادم زانو را دارد."
+    ],
+    "differentials": [
+      "تخریب موکوئیدی ACL",
+      "گسستگی پارشیال",
+      "کیست گانگلیون ACL"
+    ],
+    "structuredReport": {
+      "technique": "MRI استاندارد اسکلتی-عضلانی",
+      "findings": "الیاف منظم و پیوسته ACL موازی خط بلومنزات؛ غضروف مفصلی یکنواخت",
+      "impression": "رباط متقاطع قدامی (ACL) کاملاً سالم در برش ساژیتال PD Fat-Sat."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "یک توده کروی سفید در مرکز مفصل",
+      "شکستگی افقی پلاتوی تیبیا",
+      "باند منظم و کشیده با سیگنال پایین که موازی سقف ناچ بین‌کندیلی (Blumensaat's line) است",
+      "پاره شدن کامل تاندون پاتلار"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-046",
+    "title": "شکستگی کالیس دیستال رادیوس (Colles Fracture) در نماهای AP و لترال",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "آسان",
+    "topic": "شکستگی کالیس دیستال رادیوس",
+    "image": "media/pacs_expansion/pacs_050_xray_colles_distal_radius.webp",
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مچ نرمال",
+    "labContext": [
+      "FOOSH trauma",
+      "Dinner-fork deformity"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۶۷ ساله پس از سقوط روی کف دست باز (FOOSH) با درد و تغییر شکل «چنگال شام» مچ دست چپ.",
+    "question": "تغییر زاویه اصلی دیستال رادیوس در نمای لترال شکستگی کالیس کدام است؟",
+    "hint": "شکستگی خارج‌مفصلی متافیز دیستال رادیوس در نمای AP و لترال",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "شکستگی خارج‌مفصلی متافیز دیستال رادیوس در نمای AP و لترال",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تیلت ولار طبیعی دیستال رادیوس حدود ۱۱ درجه به سمت کف دست است. شکستگی کلاسیک کالیس (Colles) با جابه‌جایی خلفی.",
+    "findings": [
+      "شکستگی خارج‌مفصلی متافیز دیستال رادیوس در نمای AP و لترال",
+      "تیلت خلفی سطح مفصلی رادیوس"
+    ],
+    "explanation": "شکستگی کلاسیک کالیس (Colles) با جابه‌جایی خلفی. — تیلت ولار طبیعی دیستال رادیوس حدود ۱۱ درجه به سمت کف دست است.",
+    "teachingPoints": [
+      "تیلت ولار طبیعی دیستال رادیوس حدود ۱۱ درجه به سمت کف دست است."
+    ],
+    "differentials": [
+      "شکستگی اسمیت (Smith - Volar)",
+      "شکستگی بارتون (داخل مفصلی)",
+      "دررفتگی پری‌لونیت"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "شکستگی خارج‌مفصلی متافیز دیستال رادیوس در نمای AP و لترال؛ تیلت خلفی سطح مفصلی رادیوس",
+      "impression": "شکستگی کلاسیک کالیس (Colles) با جابه‌جایی خلفی."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "جابه‌جایی قطعه دیستال به سمت کف دست (Volar)",
+      "زاویه‌دار شدن و جابه‌جایی قطعه دیستال به سمت خلف (Dorsal angulation)",
+      "دررفتگی خالص مفصل آرنج",
+      "شکستگی سر اولنا بدون درگیری رادیوس"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-047",
+    "title": "شکستگی کمر استخوان اسکافوئید (Scaphoid Waist Fracture)",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "شکستگی کمر استخوان اسکافوئید",
+    "image": "media/pacs_expansion/pacs_051_xray_scaphoid_waist_fx.webp",
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مچ نرمال",
+    "labContext": [
+      "Snuffbox tenderness (+)",
+      "Thumb axial load pain"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۲۱ ساله پس از افتادن روی مچ دست راست با درد و حساسیت لمسی در «انفیه دان تشریحی» (Snuffbox).",
+    "question": "چرا تشخیص سریع و بی‌حرکتی شکستگی کمر اسکافوئید حیاتی است؟",
+    "hint": "خط شکستگی عرضی شفاف در کمر استخوان اسکافوئید",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "خط شکستگی عرضی شفاف در کمر استخوان اسکافوئید",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "اگر گرافی اولیه منفی باشد ولی حساسیت Snuffbox واضح باشد، آتل Thumb Spica ببندید و ۱۰–۱۴ روز بعد گرافی یا MRI بدهید. شکستگی کمر اسکافوئید (شایع‌ترین استخوان کارپال دچار شکستگی).",
+    "findings": [
+      "خط شکستگی عرضی شفاف در کمر استخوان اسکافوئید",
+      "تورم بافت نرم شعاعی مجاور"
+    ],
+    "explanation": "شکستگی کمر اسکافوئید (شایع‌ترین استخوان کارپال دچار شکستگی). — اگر گرافی اولیه منفی باشد ولی حساسیت Snuffbox واضح باشد، آتل Thumb Spica ببندید و ۱۰–۱۴ روز بعد گرافی یا MRI بدهید.",
+    "teachingPoints": [
+      "اگر گرافی اولیه منفی باشد ولی حساسیت Snuffbox واضح باشد، آتل Thumb Spica ببندید و ۱۰–۱۴ روز بعد گرافی یا MRI بدهید."
+    ],
+    "differentials": [
+      "شکستگی قطب پروگزیمال اسکافوئید",
+      "ناپایداری اسکافولونیت",
+      "اسپرین ساده مچ"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "خط شکستگی عرضی شفاف در کمر استخوان اسکافوئید؛ تورم بافت نرم شعاعی مجاور",
+      "impression": "شکستگی کمر اسکافوئید (شایع‌ترین استخوان کارپال دچار شکستگی)."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "زیرا استخوان اسکافوئید اصلاً مفصلی نیست",
+      "زیرا تنها ظرف ۲۴ ساعت بدون گچ جوش می‌خورد",
+      "زیرا خونرسانی اسکافوئید رتروگراد است و تاخیر در درمان خطر بالای نکروز آواسکولار قطعه پروگزیمال دارد",
+      "زیرا به عصب اولنار آسیبی نمی‌رسد"
+    ],
+    "answer": 2
+  },
+  {
+    "id": "rad-pacs4-048",
+    "title": "شکستگی خردشده دیستال رادیوس با کاهش طول رادیال",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "شکستگی خردشده دیستال رادیوس با کاهش طول رادیال",
+    "image": "media/pacs_expansion/pacs_052_xray_wrist_colles_ap.webp",
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مچ نرمال",
+    "labContext": [
+      "Post-FOOSH",
+      "Check Ulnar variance"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۶۱ ساله با درد و محدودیت حرکتی مچ دست پس از سقوط.",
+    "question": "در نمای AP مچ دست، کدام سه خط/زاویه کلیدی را برای ارزیابی جااندازی دیستال رادیوس می‌سنجند؟",
+    "hint": "کاهش ارتفاع رادیال و فشردگی خط شکستگی متافیز دیستال رادیوس",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "کاهش ارتفاع رادیال و فشردگی خط شکستگی متافیز دیستال رادیوس",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "بیش از ۲ میلی‌متر پله مفصلی اندیکاسیون جراحی دارد. ارزیابی جابه‌جایی و کوتاه‌شدگی دیستال رادیوس در نمای PA.",
+    "findings": [
+      "کاهش ارتفاع رادیال و فشردگی خط شکستگی متافیز دیستال رادیوس",
+      "ارزیابی زائده استیلوئید اولنا برای شکستگی همراه"
+    ],
+    "explanation": "ارزیابی جابه‌جایی و کوتاه‌شدگی دیستال رادیوس در نمای PA. — بیش از ۲ میلی‌متر پله مفصلی اندیکاسیون جراحی دارد.",
+    "teachingPoints": [
+      "بیش از ۲ میلی‌متر پله مفصلی اندیکاسیون جراحی دارد."
+    ],
+    "differentials": [
+      "شکستگی بارتون",
+      "شکستگی Chauffeur",
+      "آرتریت روماتوئید مچ"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "کاهش ارتفاع رادیال و فشردگی خط شکستگی متافیز دیستال رادیوس؛ ارزیابی زائده استیلوئید اولنا برای شکستگی همراه",
+      "impression": "ارزیابی جابه‌جایی و کوتاه‌شدگی دیستال رادیوس در نمای PA."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "ارتفاع رادیال (~11-12mm)، انحراف رادیال (~22°) و پیوستگی مفصل رادیواولنار دیستال (DRUJ)",
+      "خط مک‌ری در جمجمه",
+      "زاویه کب و قوس شنتون",
+      "نسبت CTR قلبی"
+    ],
+    "answer": 0
+  },
+  {
+    "id": "rad-pacs4-049",
+    "title": "شکستگی بدون جابه‌جایی اسکافوئید در نمای اختصاصی Ulnar Deviation",
+    "region": "اسکلتی-عضلانی",
+    "modality": "X-Ray",
+    "difficulty": "دشوار",
+    "topic": "شکستگی بدون جابه‌جایی اسکافوئید در نمای اختصاصی Ulnar Deviation",
+    "image": "media/pacs_expansion/pacs_053_xray_scaphoid_nondisplaced.webp",
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با نمای عادی",
+    "labContext": [
+      "Scaphoid view",
+      "No displacement"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "بیمار ۲۴ ساله با درد پایدار Snuffbox؛ گرافی معمولی مشکوک بوده و نمای اختصاصی اسکافوئید گرفته شده است.",
+    "question": "چرا نمای مچ با انحراف به اولنار در شک به شکستگی اسکافوئید گرفته می‌شود؟",
+    "hint": "خط ظریف رادیولوسنت در میانه اسکافوئید بدون جابه‌جایی شدید",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه اسکلتی-عضلانی.",
+      "خط ظریف رادیولوسنت در میانه اسکافوئید بدون جابه‌جایی شدید",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "محو شدن خطوط چربی اسکافوئید می‌تواند اولین سرنخ ظریف پیش از دیده شدن خط شکستگی باشد. شکستگی بدون جابه‌جایی اسکافوئید آشکارشده در نمای اختصاصی.",
+    "findings": [
+      "خط ظریف رادیولوسنت در میانه اسکافوئید بدون جابه‌جایی شدید",
+      "بازشدن واضح کمر اسکافوئید با Ulnar deviation"
+    ],
+    "explanation": "شکستگی بدون جابه‌جایی اسکافوئید آشکارشده در نمای اختصاصی. — محو شدن خطوط چربی اسکافوئید می‌تواند اولین سرنخ ظریف پیش از دیده شدن خط شکستگی باشد.",
+    "teachingPoints": [
+      "محو شدن خطوط چربی اسکافوئید می‌تواند اولین سرنخ ظریف پیش از دیده شدن خط شکستگی باشد."
+    ],
+    "differentials": [
+      "شکستگی کاپیتیت",
+      "جوش‌نخوردگی قدیمی (Nonunion)",
+      "گرافی طبیعی"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد اسکلتی-عضلانی",
+      "findings": "خط ظریف رادیولوسنت در میانه اسکافوئید بدون جابه‌جایی شدید؛ بازشدن واضح کمر اسکافوئید با Ulnar deviation",
+      "impression": "شکستگی بدون جابه‌جایی اسکافوئید آشکارشده در نمای اختصاصی."
+    },
+    "curriculumDay": 5,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "برای بزرگنمایی کاذب قلب",
+      "زیرا اسکافوئید را در محور طولی دراز کرده و هم‌پوشانی استخوان‌های مجاور را باز می‌کند تا خط شکستگی ظریف دیده شود",
+      "برای بررسی دنده گردنی",
+      "برای مشاهده بهتر مفصل آرنج"
+    ],
+    "answer": 1
+  },
+  {
+    "id": "rad-pacs4-050",
+    "title": "دیورتیکولیت حاد سیگموئید در CT شکم و لگن با کنتراست",
+    "region": "شکم و لگن",
+    "modality": "CT",
+    "difficulty": "متوسط",
+    "topic": "دیورتیکولیت حاد سیگموئید در CT شکم و لگن با کنتراست",
+    "image": "media/pacs_expansion/pacs_055_ct_acute_diverticulitis_sigmoid.webp",
+    "compareSrc": "media/ct_abdomen_ax/slice_14.webp",
+    "compareLabel": "مقایسه با لگن نرمال",
+    "labContext": [
+      "LLQ pain + fever",
+      "WBC 14.5 ↑",
+      "CRP 112 ↑"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۶۲ ساله با درد ربع تحتانی چپ شکم (LLQ)، تب خفیف و لکوسیتوز.",
+    "question": "یافته‌های کلاسیک دیورتیکولیت حاد سیگموئید در این برش CT کدام‌اند؟",
+    "hint": "ضخیم‌شدگی سگمنتال دیواره سیگموئید همراه با دیورتیکولوز",
+    "identificationMethod": [
+      "بررسی سیستماتیک CT در ناحیه شکم و لگن.",
+      "ضخیم‌شدگی سگمنتال دیواره سیگموئید همراه با دیورتیکولوز",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "در دیورتیکولیت حاد، همیشه به دنبال حباب هوای خارج‌لومنی یا آبسه برای طبقه‌بندی Hinchey بگردید. دیورتیکولیت حاد غیرعارضه‌دار سیگموئید (Hinchey 0/Ia).",
+    "findings": [
+      "ضخیم‌شدگی سگمنتال دیواره سیگموئید همراه با دیورتیکولوز",
+      "مه التهابی چربی پری‌کولیک"
+    ],
+    "explanation": "دیورتیکولیت حاد غیرعارضه‌دار سیگموئید (Hinchey 0/Ia). — در دیورتیکولیت حاد، همیشه به دنبال حباب هوای خارج‌لومنی یا آبسه برای طبقه‌بندی Hinchey بگردید.",
+    "teachingPoints": [
+      "در دیورتیکولیت حاد، همیشه به دنبال حباب هوای خارج‌لومنی یا آبسه برای طبقه‌بندی Hinchey بگردید."
+    ],
+    "differentials": [
+      "آدنوکارسینوم کولون سیگموئید",
+      "کولیت ایسکمیک",
+      "آپاندیسیت اپیپلوئیک"
+    ],
+    "structuredReport": {
+      "technique": "CT استاندارد شکم و لگن",
+      "findings": "ضخیم‌شدگی سگمنتال دیواره سیگموئید همراه با دیورتیکولوز؛ مه التهابی چربی پری‌کولیک",
+      "impression": "دیورتیکولیت حاد غیرعارضه‌دار سیگموئید (Hinchey 0/Ia)."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "سنگ بزرگ کیسه صفرا بدون تغییر روده",
+      "آئورت شکمی نرمال بدون ضایعه",
+      "هوای آزاد زیر دیافراگم با آپاندیس ملتهب",
+      "دیورتیکول‌های متعدد همراه با ضخیم‌شدن دیواره کولون و التهاب چربی اطراف (Fat Stranding)"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-051",
+    "title": "انسداد مکانیکی روده باریک (SBO) در گرافی ایستاده شکم",
+    "region": "شکم و لگن",
+    "modality": "X-Ray",
+    "difficulty": "آسان",
+    "topic": "انسداد مکانیکی روده باریک",
+    "image": "media/pacs_expansion/pacs_060_xray_sbo_upright_levels.webp",
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Bilious vomiting",
+      "Prior laparotomy",
+      "Electrolyte check"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "خانم ۵۵ ساله با سابقه سزارین قبلی، درد کرامپی شکم، استفراغ صفراوی و عدم دفع گاز.",
+    "question": "نمای مشخصه گرافی ایستاده شکم در تصویر چیست؟",
+    "hint": "سطوح هوا-مایع پله‌ای متعدد در مرکز شکم",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه شکم و لگن.",
+      "سطوح هوا-مایع پله‌ای متعدد در مرکز شکم",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "شایع‌ترین علت SBO در بزرگسالان چسبندگی‌های پس از جراحی است. انسداد مکانیکی کامل روده باریک (احتمالاً ناشی از چسبندگی پس از جراحی).",
+    "findings": [
+      "سطوح هوا-مایع پله‌ای متعدد در مرکز شکم",
+      "عدم وجود گاز در رکتوم و کولون محیطی"
+    ],
+    "explanation": "انسداد مکانیکی کامل روده باریک (احتمالاً ناشی از چسبندگی پس از جراحی). — شایع‌ترین علت SBO در بزرگسالان چسبندگی‌های پس از جراحی است.",
+    "teachingPoints": [
+      "شایع‌ترین علت SBO در بزرگسالان چسبندگی‌های پس از جراحی است."
+    ],
+    "differentials": [
+      "ایلئوس پارالیتیک منتشر",
+      "ولولوس سکوم",
+      "انسداد کولون (LBO)"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد شکم و لگن",
+      "findings": "سطوح هوا-مایع پله‌ای متعدد در مرکز شکم؛ عدم وجود گاز در رکتوم و کولون محیطی",
+      "impression": "انسداد مکانیکی کامل روده باریک (احتمالاً ناشی از چسبندگی پس از جراحی)."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "توده‌های کلسیفیه متعدد کبد",
+      "سنگ شاخ‌گوزنی دوطرفه",
+      "هلال سیاه بزرگ تنها زیر دیافراگم بدون اتساع روده",
+      "قوس‌های متسع مرکزی روده باریک با سطوح متعدد هوا-مایع در ارتفاعات مختلف"
+    ],
+    "answer": 3
+  },
+  {
+    "id": "rad-pacs4-052",
+    "title": "قوس‌های متسع روده باریک و سطوح هوا-مایع متعدد در گرافی ایستاده",
+    "region": "شکم و لگن",
+    "modality": "X-Ray",
+    "difficulty": "متوسط",
+    "topic": "قوس‌های متسع روده باریک و سطوح هوا-مایع متعدد در گرافی ایستاده",
+    "image": "media/pacs_expansion/pacs_061_xray_sbo_dilated_loops.webp",
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "High-pitched bowel sounds",
+      "NG tube decompression"
+    ],
+    "imageType": "real-clinical",
+    "hasBakedAnnotation": false,
+    "scenario": "مرد ۴۹ ساله با اتساع شدید شکم، درد کولیکی و صداهای روده‌ای تشدیدیافته.",
+    "question": "چگونه قوس‌های روده باریک را در این گرافی از کولون متسع افتراق می‌دهیم؟",
+    "hint": "قوس‌های پرگاز مرکزی با سطوح هوا-مایع متعدد",
+    "identificationMethod": [
+      "بررسی سیستماتیک X-Ray در ناحیه شکم و لگن.",
+      "قوس‌های پرگاز مرکزی با سطوح هوا-مایع متعدد",
+      "مقایسه کشویی با نمای مرجع در PACS."
+    ],
+    "clinicalReasoning": "تاکی‌کاردی، تب، لکوسیتوز یا لاکتات بالا در SBO نشانه خطر ایسکمی/استرنگولاسیون است. انسداد پیشرفته روده باریک در گرافی ایستاده؛ قدم بعدی CT شکم برای یافتن Transition Point.",
+    "findings": [
+      "قوس‌های پرگاز مرکزی با سطوح هوا-مایع متعدد",
+      "چین‌های عرضی پیوسته مخاطی روده باریک"
+    ],
+    "explanation": "انسداد پیشرفته روده باریک در گرافی ایستاده؛ قدم بعدی CT شکم برای یافتن Transition Point. — تاکی‌کاردی، تب، لکوسیتوز یا لاکتات بالا در SBO نشانه خطر ایسکمی/استرنگولاسیون است.",
+    "teachingPoints": [
+      "تاکی‌کاردی، تب، لکوسیتوز یا لاکتات بالا در SBO نشانه خطر ایسکمی/استرنگولاسیون است."
+    ],
+    "differentials": [
+      "ایلئوس فلجی",
+      "گاستروانتریت حاد",
+      "پرفوراسیون کولون"
+    ],
+    "structuredReport": {
+      "technique": "X-Ray استاندارد شکم و لگن",
+      "findings": "قوس‌های پرگاز مرکزی با سطوح هوا-مایع متعدد؛ چین‌های عرضی پیوسته مخاطی روده باریک",
+      "impression": "انسداد پیشرفته روده باریک در گرافی ایستاده؛ قدم بعدی CT شکم برای یافتن Transition Point."
+    },
+    "curriculumDay": 3,
+    "reference": "Radiopaedia / Wikimedia Commons Clinical PACS Archive",
+    "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+    "options": [
+      "قرارگیری مرکزی قوس‌ها و وجود چین‌های ظریف و کامل Valvulae Conniventes از یک دیواره تا دیواره مقابل",
+      "قرارگیری همیشه در محیط شکم با هاوستراهای ناقص",
+      "عدم وجود هرگونه چین مخاطی",
+      "وجود گاز فقط درون رکتوم"
+    ],
+    "answer": 0
+  }
+]

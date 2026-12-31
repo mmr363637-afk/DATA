@@ -4,13 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#06b6d4">
-  <meta name="description" content="آزمایشگاه جامع رادیولوژی پزشکی (RadioLab Studio) — آناتومی رادیولوژیک، مدالیتی‌ها، کارگاه تعاملی X-Ray، CT چندسطحی، MRI چندسکانسی، شبیه‌ساز و بانک ۱۰۰۰ کیس واقعی">
+  <meta name="description" content="آزمایشگاه جامع رادیولوژی پزشکی (RadioLab Studio) — آناتومی رادیولوژیک، مدالیتی‌ها، کارگاه تعاملی X-Ray، CT چندسطحی، MRI چندسکانسی، شبیه‌ساز C-Arm/DICOM و بانک ۱۰۵۲ کیس واقعی">
   <title>آزمایشگاه جامع رادیولوژی پزشکی | RadioLab Studio</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%2307101f'/%3E%3Crect x='4' y='4' width='16' height='16' rx='4' fill='none' stroke='%2306b6d4' stroke-width='1.8'/%3E%3Ccircle cx='12' cy='12' r='4.5' fill='none' stroke='%2334d399' stroke-width='1.7'/%3E%3C/svg%3E">
   <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="css/tokens.css?v=3.2">
-  <link rel="stylesheet" href="css/layout.css?v=3.2">
-  <link rel="stylesheet" href="css/components.css?v=3.2">
-  <link rel="stylesheet" href="css/morph.css?v=3.2">
+  <link rel="stylesheet" href="css/tokens.css?v=4.0">
+  <link rel="stylesheet" href="css/layout.css?v=4.0">
+  <link rel="stylesheet" href="css/components.css?v=4.0">
+  <link rel="stylesheet" href="css/morph.css?v=4.0">
 </head>
 <body data-mode="learning">
   <div class="app-shell">
@@ -45,7 +46,7 @@
           <button class="mode-btn" type="button" data-mode-val="exam" title="مخفی‌سازی برچسب‌ها برای خودارزیابی OSCE">آزمون OSCE</button>
         </div>
         <div class="stat-pill hide-sm" id="topbarProgressPill" title="پیشرفت در بانک کیس‌ها">
-          <span class="dot"></span><span class="mono">0/1000</span>
+          <span class="dot"></span><span class="mono">0/1052</span>
         </div>
         <button class="icon-btn" id="openAttribBtn" type="button" title="منابع علمی و اعتبار تصاویر">📜</button>
         <button class="icon-btn" id="themeToggleBtn" type="button" title="تغییر تم تاریک / روشن">☀️</button>
@@ -71,7 +72,7 @@
           <span class="nav-icon">🩻</span><span>C. کارگاه X-Ray</span>
         </button>
         <button class="nav-item" type="button" data-route="ct">
-          <span class="nav-icon">🖥️</span><span>D. کارگاه CT اسکن</span><span class="nav-badge">105</span>
+          <span class="nav-icon">🖥️</span><span>D. کارگاه CT اسکن</span><span class="nav-badge">151</span>
         </button>
         <button class="nav-item" type="button" data-route="mri">
           <span class="nav-icon">🧲</span><span>E. کارگاه MRI</span>
@@ -85,7 +86,7 @@
 
         <div class="nav-section-label">ارزیابی و کیس‌های بالینی</div>
         <button class="nav-item" type="button" data-route="cases">
-          <span class="nav-icon">📋</span><span>G. بانک کیس‌ها</span><span class="nav-badge" id="navCasesBadge">1000</span>
+          <span class="nav-icon">📋</span><span>G. بانک کیس‌ها</span><span class="nav-badge" id="navCasesBadge">1052</span>
         </button>
         <button class="nav-item" type="button" data-route="survival">
           <span class="nav-icon">📚</span><span>H. آکادمی و درس‌نامه‌ها</span><span class="nav-badge">31</span>
@@ -99,7 +100,7 @@
       </aside>
 
       <main class="main-content" id="mainContent" role="main">
-        <div class="card"><p>در حال بارگذاری ایستگاه کاری PACS و بانک ۱۰۰۰ کیس رادیولوژی...</p></div>
+        <div class="card"><p>در حال بارگذاری ایستگاه کاری PACS و بانک ۱۰۵۲ کیس رادیولوژی...</p></div>
       </main>
     </div>
 
@@ -122,7 +123,7 @@
   <div class="modal-backdrop" id="searchModal" role="dialog" aria-modal="true" aria-label="جستجوی یکپارچه">
     <div class="modal-card">
       <div class="modal-head">
-        <input type="search" id="globalSearchInput" placeholder="جستجو در ساختارهای آناتومی و ۱۰۰۰ کیس بالینی..." style="flex:1;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--bg-2)" />
+        <input type="search" id="globalSearchInput" placeholder="جستجو در ساختارهای آناتومی و ۱۰۵۲ کیس بالینی..." style="flex:1;padding:8px 12px;border-radius:9px;border:1px solid var(--border);background:var(--bg-2)" />
         <button type="button" class="btn sm" id="closeSearchModal">بستن</button>
       </div>
       <div class="modal-body" id="globalSearchResults" style="display:flex;flex-direction:column;gap:4px"></div>
@@ -140,6 +141,6 @@
     </div>
   </div>
 
-  <script type="module" src="js/app.js?v=3.2"></script>
+  <script type="module" src="js/app.js?v=4.0"></script>
 </body>
 </html>
