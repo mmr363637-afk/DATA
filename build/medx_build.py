@@ -38,7 +38,8 @@ THEME_FILES = ("medx-core.css", "medx-content.css", "medx-reader.css", "medx-cor
 # ../assets/theme/ می‌خوانند، پس باید همیشه با assets/ همگام باشند (اختیاری =
 # اگر فایل نباشد خطا نمی‌دهیم).
 THEME_OPTIONAL = ("base.css", "library.css", "library.js", "viewer.js", "qbank.css", "qbank.js",
-                  "marks-lite.css", "marks-lite.js")
+                  "marks-lite.css", "marks-lite.js",
+                  "refs.css", "refs.js")
 
 
 # ---------------------------------------------------------------------------

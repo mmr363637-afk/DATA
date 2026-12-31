@@ -37,7 +37,7 @@ jobs:
 
       - name: نصب وابستگی‌ها
         if: steps.gate.outputs.should_build == 'true'
-        run: pip install beautifulsoup4 lxml
+        run: pip install beautifulsoup4 lxml pypdf
 
       - name: ساخت نقشهٔ فایل‌ها → درس
         if: steps.gate.outputs.should_build == 'true'
@@ -76,6 +76,13 @@ jobs:
         run: |
           python3 build/build_sketch_library.py
           python3 build/build_labs.py
+
+      # مراجع دوزبانه (متن کامل منبع + ترجمهٔ فارسی بند‌به‌بند + تصویرها)
+      # از refs/<slug>/ خوانده می‌شود و content/refs/ را بازمی‌سازد؛ همگام‌سازی
+      # docs در گام انتشار انجام می‌شود، پس --no-sync.
+      - name: مراجع دوزبانه
+        if: steps.gate.outputs.should_build == 'true'
+        run: python3 build/refs_build.py --no-sync
 
       # اعتبار نویسنده/نوار بازگشت و راه‌های برگشت درسنامه‌های پیش‌ساخته
       - name: اتصال درسنامه‌های پیش‌ساخته به لایهٔ کتابخانه

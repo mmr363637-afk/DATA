@@ -33,7 +33,8 @@ THEME_FILES = ("medx-core.css", "medx-content.css", "medx-reader.css",
                "medx-core.js", "medx-reader.js", "medx-exam.js")
 # فایل‌های اختیاری تم (اگر در assets/ باشند، همگام می‌شوند)
 THEME_OPTIONAL = ("base.css", "library.css", "library.js", "viewer.js",
-                  "qbank.css", "qbank.js", "marks-lite.css", "marks-lite.js")
+                  "qbank.css", "qbank.js", "marks-lite.css", "marks-lite.js",
+                  "refs.css", "refs.js")
 
 
 def sync_assets(verbose: bool = True) -> list[str]:

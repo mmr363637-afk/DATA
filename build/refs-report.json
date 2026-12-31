@@ -1,0 +1,38 @@
+{
+ "generatedAt": "2026-12-31T14:07:16Z",
+ "problems": [],
+ "refs": [
+  {
+   "slug": "_example",
+   "path": "refs/_example.html",
+   "title_fa": "تشدید حاد آسم — ارزیابی بالینی و درمان خط اول",
+   "title_en": "Acute Asthma Exacerbation — Bedside Assessment and First-Line Treatment",
+   "kind": "note",
+   "rights": "licensed",
+   "subject": "pulmo",
+   "source": {
+    "book": "نمونهٔ آموزشی — متن تألیفی",
+    "edition": "۱",
+    "year": 2026,
+    "note": "برای مرجع واقعی: نام کتاب، ویراست، سال و شمارهٔ فصل را در همین بخش بگذارید."
+   },
+   "source_line": "نمونهٔ آموزشی (متن تألیفی) · تصویر: Mikael Häggström، Wikimedia Commons، CC0",
+   "summary_fa": "نمونهٔ کاملِ خط لولهٔ «مراجع»: متن انگلیسیِ منبع دست‌نخورده، ترجمهٔ فارسیِ بند‌به‌بند و تصویر خودِ منبع. متن انگلیسی این نمونه تألیفی است و تصویر آن (رادیوگرافی طبیعی قفسهٔ سینه) از Wikimedia Commons با مجوز CC0 است تا بتوانید خروجی را بدون هیچ محدودیتی ببینید.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 12,
+   "words_en": 308,
+   "words_fa": 344,
+   "figures": 1,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/_example/cxr-normal-pa.jpg"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 6
+  }
+ ]
+}
