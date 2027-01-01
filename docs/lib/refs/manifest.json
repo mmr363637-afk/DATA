@@ -5,11 +5,11 @@
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 36,
-  "pairs": 2702,
-  "wordsEn": 200821,
-  "wordsFa": 199273,
-  "figures": 148
+  "refs": 37,
+  "pairs": 2916,
+  "wordsEn": 216953,
+  "wordsFa": 215381,
+  "figures": 166
  },
  "refs": [
   {
@@ -1376,6 +1376,59 @@
    "media_missing": [],
    "media_external": [],
    "terms": 30
+  },
+  {
+   "slug": "harrison-ch034",
+   "path": "refs/harrison-ch034.html",
+   "title_fa": "اختلالات چشم (Disorders of the Eye)",
+   "title_en": "Disorders of the Eye",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "34",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 4: Disorders of Eyes, Ears, Nose, and Throat",
+    "pages": "220-237",
+    "year": "2025",
+    "authors": "Jonathan C. Horton"
+   },
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۳۴ · ص ۲۲۰-۲۳۷",
+   "summary_fa": "فصل ۳۴ هریسون: اختلالات چشم. دستگاه بینایی انسان: شبکیه، استوانه‌ها و مخروط‌ها، فووآ، سلول‌های گانگلیونی و مسیر شبکیه‌ای‑زانویی‑قشری، ملانوپسین و بازتاب مردمک، دستگاه حرکتی چشم؛ ارزیابی بالینی: وضعیت انکساری (نزدیک‌بینی، دوربینی، آستیگماتیسم، پیرچشمی، LASIK/PRK)، حدت بینایی (اسنلن، روزنبام، کوری قانونی، معیار رانندگی)، مردمک‌ها (PERRLA، نقص آوران نسبی، مارکوس گان، هورنر، آدی، مردمک تونیک)، حرکات و هم‌ترازی چشم (آزمون پوشاندن، منشور فرنل)، استریوپسیس، دید رنگ (ایشی‌هارا، اکروماتوپسی مغزی)، میدان‌های بینایی (شکل ۳۴-۱: اسکوتومای کمانی، نقص ارتفاعی، سکوسنترال، همی‌آنوپی بای‌تمپورال و هومونیموس، حفظ ماکولا)؛ اختلالات: چشم قرمز یا دردناک (ساییدگی قرنیه، خون‌ریزی زیرملتحمه، پینگوکولا، بلفاریت و گل‌مژه، داکریوسیستیت، کنژنکتیویت باکتریایی/ویروسی/آلرژیک، خشکی چشم، کراتیت، هرپس سیمپلکس و زوستر، اپی‌اسکلریت و اسکلریت، یووئیت قدامی و خلفی، گلوکوم حاد بسته‌شدهٔ زاویه، اندوفتالمیت و لکهٔ راث)؛ افت گذرا یا ناگهانی بینایی (آموروزیس فوگاکس و پلاک هولنهورست، رتینوپاتی فشار خون بالا، انسداد شریان و ورید شبکیه، AION آرتریتیک و غیرآرتریتیک و آرتریت سلول ژانت، نوروپاتی ایسکمیک خلفی، نوریت اپتیک و ONTT، NMO و MOG، نوروپاتی ارثی لبر، نوروپاتی سمی، پاپیل‌ادما و تومور کاذب مغزی، دروزن دیسک بینایی، دژنراسیون زجاجیه و مگس‌پرک، جداشدگی شبکیه، میگرن کلاسیک، TIA ورتبروبازیلار، سکته، افت بینایی ساختگی)؛ افت بینایی مزمن (آب‌مروارید، گلوکوم و کاپینگ، دژنراسیون ماکولا خشک و مرطوب و آنتی‌VEGF، کوریورتینوپاتی سروز مرکزی، رتینوپاتی دیابتی، رتینیت پیگمنتوزا، غشای اپی‌رتینال و سوراخ ماکولا، ملانوم کوروئید و تومورهای متاستاتیک)؛ پروپتوز (افتالموپاتی گریوز و تپروتوموماب، تومور کاذب حفره، سلولیت حفره و MRSA، تومورهای حفره، فیستول کاروتید‑غاری)؛ پتوز (مکانیکی، آپونوروتیک، میوژنیک، نوروژنیک)، دوبینی (میاستنی گراویس، فلج اعصاب III/IV/VI و سندرم‌های نوثناگل‑بندیکت‑کلود‑وبر، بازسازی نابجا، فلج‌های متعدد اعصاب و مننژیت کارسینوماتوز، اختلالات سوپرانوکلئار نگاه، نگاه افقی و INO و سندرم یک‌ونیم، نگاه عمودی و سندرم پارینو، نیستاگموس)؛ مطالعهٔ بیشتر.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 214,
+   "words_en": 16132,
+   "words_fa": 16108,
+   "figures": 18,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch034/figure-34-1.png",
+    "media/harrison-ch034/figure-34-2.png",
+    "media/harrison-ch034/figure-34-3.png",
+    "media/harrison-ch034/figure-34-4.png",
+    "media/harrison-ch034/figure-34-5.png",
+    "media/harrison-ch034/figure-34-6.png",
+    "media/harrison-ch034/figure-34-7.png",
+    "media/harrison-ch034/figure-34-8.png",
+    "media/harrison-ch034/figure-34-9.png",
+    "media/harrison-ch034/figure-34-10.png",
+    "media/harrison-ch034/figure-34-11.png",
+    "media/harrison-ch034/figure-34-12.png",
+    "media/harrison-ch034/figure-34-13.png",
+    "media/harrison-ch034/figure-34-14.png",
+    "media/harrison-ch034/figure-34-15.png",
+    "media/harrison-ch034/figure-34-16.png",
+    "media/harrison-ch034/figure-34-17.png",
+    "media/harrison-ch034/figure-34-18.png",
+    "media/harrison-ch034/figure-34-19.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 50
   }
  ]
 }
