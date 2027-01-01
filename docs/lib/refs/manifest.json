@@ -5,11 +5,11 @@
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 38,
-  "pairs": 2961,
-  "wordsEn": 222182,
-  "wordsFa": 220953,
-  "figures": 173
+  "refs": 40,
+  "pairs": 3241,
+  "wordsEn": 238796,
+  "wordsFa": 237603,
+  "figures": 186
  },
  "refs": [
   {
@@ -142,43 +142,6 @@
    "media_missing": [],
    "media_external": [],
    "terms": 22
-  },
-  {
-   "slug": "harrison-ch007",
-   "path": "refs/harrison-ch007.html",
-   "title_fa": "ایمنی و کیفیت مراقبت سلامت (The Safety and Quality of Health Care)",
-   "title_en": "The Safety and Quality of Health Care",
-   "kind": "chapter",
-   "rights": "licensed",
-   "subject": "general",
-   "source": {
-    "book": "Harrison's Principles of Internal Medicine",
-    "edition": "22",
-    "chapter": "7",
-    "part": "Part 1: The Profession of Medicine",
-    "pages": "42-45",
-    "year": "2025",
-    "authors": "David W. Bates"
-   },
-   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۷ · ص ۴۲-۴۵",
-   "summary_fa": "فصل ۷ هریسون: ایمنی و کیفیت مراقبت سلامت. نظریهٔ ایمنی و نظریهٔ سامانه‌ها («پنیر سوئیسی»)، عوامل افزایش‌دهندهٔ خطا (خستگی، وقفه، پیچیدگی، انتقال‌ها)، فراوانی رخدادهای ناگوار و رخدادهای دارویی، راهبردهای پیشگیری (چک‌لیست، CPOE، بارکد، پمپ هوشمند)، وضعیت ملی ایمنی، سنجش ایمنی، نظریهٔ کیفیت (ساختار/فرآیند/پیامد)، چرخهٔ PDCA، عوامل مرتبط با کیفیت، داده‌های RAND و Dartmouth، راهبردهای بهبود کیفیت، الگوی مراقبت مزمن، سنجش ملی کیفیت، گزارش‌دهی عمومی و پرداخت به‌ازای عملکرد.",
-   "format": "markdown",
-   "source_file": "source.en.md",
-   "translation_file": "source.fa.md",
-   "pairs": 72,
-   "words_en": 4578,
-   "words_fa": 4398,
-   "figures": 3,
-   "coverage": 100,
-   "missing": 0,
-   "media": [
-    "media/harrison-ch007/fig-7-1.png",
-    "media/harrison-ch007/fig-7-2.png",
-    "media/harrison-ch007/fig-7-3.png"
-   ],
-   "media_missing": [],
-   "media_external": [],
-   "terms": 20
   },
   {
    "slug": "harrison-ch003",
@@ -333,41 +296,41 @@
    "terms": 20
   },
   {
-   "slug": "harrison-ch466",
-   "path": "refs/harrison-ch466.html",
-   "title_fa": "کانابیس و اختلال مصرف کانابیس",
-   "title_en": "Cannabis and Cannabis Use Disorder",
+   "slug": "harrison-ch007",
+   "path": "refs/harrison-ch007.html",
+   "title_fa": "ایمنی و کیفیت مراقبت سلامت (The Safety and Quality of Health Care)",
+   "title_en": "The Safety and Quality of Health Care",
    "kind": "chapter",
-   "rights": "private",
-   "subject": "psych",
+   "rights": "licensed",
+   "subject": "general",
    "source": {
     "book": "Harrison's Principles of Internal Medicine",
     "edition": "22",
-    "chapter": "466",
-    "part": "Part 13: Neurologic Disorders",
-    "pages": "3686–3688",
-    "year": 2025,
-    "authors": [
-     "Nora D. Volkow",
-     "Aidan Hampson",
-     "Ruben Baler"
-    ]
+    "chapter": "7",
+    "part": "Part 1: The Profession of Medicine",
+    "pages": "42-45",
+    "year": "2025",
+    "authors": "David W. Bates"
    },
-   "source_line": "Harrison 22e · ج ۴۶۶ · ص ۳۶۸۶–۳۶۸۸ · متن کامل + ترجمهٔ فارسی",
-   "summary_fa": "ترجمهٔ کامل و بند‌به‌بندِ فصل ۴۶۶ هریسون (ویرایش ۲۲)، بخش ۱۳ «اختلالات نورولوژیک»، نوشتهٔ Nora D. Volkow، Aidan Hampson و Ruben Baler، صفحات ۳۶۸۶ تا ۳۶۸۸. متن انگلیسی عیناً از PDF فصل استخراج شده (بدون خلاصه‌سازی) و ترجمهٔ فارسی در برابر هر بند قرار گرفته. اصطلاحات پزشکی به لاتین نگه داشته شده‌اند. این فصل شکل یا جدول ندارد؛ متن از دو صفحهٔ ۳۶۸۶–۳۶۸۷ به‌همراه دنبالهٔ صفحهٔ ۳۶۸۸ (که در فایل برشِ فصل بعدی افتاده بود) کامل شده است. به‌دلیل حقوق نشر، این صفحه از فهرست موتورهای جست‌وجو کنار گذاشته می‌شود و فقط برای استفادهٔ شخصی است.",
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۷ · ص ۴۲-۴۵",
+   "summary_fa": "فصل ۷ هریسون: ایمنی و کیفیت مراقبت سلامت. نظریهٔ ایمنی و نظریهٔ سامانه‌ها («پنیر سوئیسی»)، عوامل افزایش‌دهندهٔ خطا (خستگی، وقفه، پیچیدگی، انتقال‌ها)، فراوانی رخدادهای ناگوار و رخدادهای دارویی، راهبردهای پیشگیری (چک‌لیست، CPOE، بارکد، پمپ هوشمند)، وضعیت ملی ایمنی، سنجش ایمنی، نظریهٔ کیفیت (ساختار/فرآیند/پیامد)، چرخهٔ PDCA، عوامل مرتبط با کیفیت، داده‌های RAND و Dartmouth، راهبردهای بهبود کیفیت، الگوی مراقبت مزمن، سنجش ملی کیفیت، گزارش‌دهی عمومی و پرداخت به‌ازای عملکرد.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 41,
-   "words_en": 3017,
-   "words_fa": 3377,
-   "figures": 0,
+   "pairs": 72,
+   "words_en": 4578,
+   "words_fa": 4398,
+   "figures": 3,
    "coverage": 100,
    "missing": 0,
-   "media": [],
+   "media": [
+    "media/harrison-ch007/fig-7-1.png",
+    "media/harrison-ch007/fig-7-2.png",
+    "media/harrison-ch007/fig-7-3.png"
+   ],
    "media_missing": [],
    "media_external": [],
-   "terms": 15
+   "terms": 20
   },
   {
    "slug": "harrison-ch008",
@@ -1470,6 +1433,124 @@
    "media_missing": [],
    "media_external": [],
    "terms": 77
+  },
+  {
+   "slug": "harrison-ch036",
+   "path": "refs/harrison-ch036.html",
+   "title_fa": "اختلالات شنوایی (Disorders of Hearing)",
+   "title_en": "Disorders of Hearing",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "36",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 4: Disorders of Eyes, Ears, Nose, and Throat",
+    "pages": "244-251",
+    "year": "2025",
+    "authors": "Anil K. Lalwani"
+   },
+   "source_line": "هریسون ۲۰۲۵ — فصل ۳۶ (ص ۲۴۴-۲۵۱)",
+   "summary_fa": "فصل ۳۶ هریسون: اختلالات شنوایی. فیزیولوژی شنوایی: تقویت صدا در گوش خارجی و میانی، تطبیق امپدانس پردهٔ صماخ و زنجیرهٔ استخوانچه‌ای، مکانیوترانسداکشن سلول‌های مویی، تقویت‌کنندهٔ حلزونی، غشای پایه و موج سیار، حفظ ویژگی فرکانسی در مسیر شنوایی مرکزی، برتری گوش راست و جانبی‌شدگی پردازش گفتار. اختلالات حس شنوایی: کم‌شنوایی هدایتی (انسداد مجرا، سوراخ‌شدگی پرده، اختلال لولهٔ استاش، کولستئاتوما، اتواسکلروز، پنجرهٔ سوم و دِهیسِنس مجرای نیم‌دایرهٔ فوقانی)، کم‌شنوایی حسی-عصبی (اوتوتوکسیسیته، ترومای استخوان تمپورال، منییر، نوروپاتی شنوایی، تومورهای زاویهٔ پونتوسربلار)، کم‌شنوایی ناشی از صدا و کم‌شنوایی پنهان، پیرگوشی، وزوز، اختلال پردازش شنوایی مرکزی. علل ژنتیکی: HHI غیرسندرمیک و سندرمیک، GJB2/کانکسین ۲۶ و موتاسیون‌های 35delG و 167delT، ژن‌های ساختاری و کانالی، حساسیت میتوکندریایی به آمینوگلیکوزید. رویکرد به بیمار: شرح حال، معاینهٔ گوش و پردهٔ صماخ، آزمون‌های دیاپازون رینه و وبر. ارزیابی آزمایشگاهی: ادیومتری تُن خالص و گفتار، تیمپانومتری و انواع A/B/C/Ad/As، رفلکس آکوستیک، OAE، الکتروکوکلئوگرافی، BAER/ABR، VEMP، CT و MRI. درمان: تیمپانوپلاستی، استاپدکتومی، سمعک، CROS/BAHA/BICROS، کاشت حلزون و هیبریدی، کاشت ساقهٔ مغز، درمان‌های مولکولی و ژن‌درمانی، مدیریت وزوز. پیشگیری: واکسن و آنتی‌بیوتیک در AOM، محافظ شنوایی و استانداردهای OSHA.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 89,
+   "words_en": 8211,
+   "words_fa": 7895,
+   "figures": 8,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch036/figure-36-1.png",
+    "media/harrison-ch036/table-36-1.png",
+    "media/harrison-ch036/figure-36-2.png",
+    "media/harrison-ch036/table-36-2.png",
+    "media/harrison-ch036/figure-36-3.png",
+    "media/harrison-ch036/figure-36-4.png",
+    "media/harrison-ch036/table-36-3.png",
+    "media/harrison-ch036/table-36-4.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 16
+  },
+  {
+   "slug": "harrison-ch037",
+   "path": "refs/harrison-ch037.html",
+   "title_fa": "علائم تنفسی فوقانی، شامل گوش‌درد، علائم سینوسی و گلودرد (Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat)",
+   "title_en": "Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "37",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 4: Disorders of Eyes, Ears, Nose, and Throat",
+    "pages": "252-259",
+    "year": "2025",
+    "authors": "Rachel L. Amdur, Jeffrey A. Linder"
+   },
+   "source_line": "هریسون ۲۰۲۵ — فصل ۳۷ (ص ۲۵۲-۲۵۹)",
+   "summary_fa": "فصل ۳۷ هریسون: علائم تنفسی فوقانی. عفونت‌های تنفسی فوقانی و بار مراجعه، SARS-CoV-2؛ بهبود تجویز آنتی‌بیوتیک سرپایی و مدیریت بهینهٔ آنتی‌بیوتیک (عناصر اصلی CDC، مداخلات مؤثر، نسخهٔ تأخیری). سرماخوردگی معمولی: تعریف و اتیولوژی ویروسی، حساسیت فردی، علائم و نشانه‌ها، درمان علامتی و داروهای بی‌اثر. درد گوش: علل ارجاعی (نورالژی سه‌قلو، رامزی هانت، بل، آسیب دندانی و مفصل تمپورومندیبولار، ریفلاکس، انفارکتوس)، پلی‌کندریت عودکننده؛ اوتیت خارجی و بدخیم؛ اوتیت میانی حاد (اپیدمیولوژی، پاتوژن‌ها، معیارهای تشخیص، نشانه‌های آنتی‌بیوتیک، آموکسی‌سیلین با دوز بالا، پیگیری)؛ اوتیت میانی همراه با افیوژن و کولستئاتوما؛ ماستوئیدیت حاد (پاتوژنز، ارزیابی، تشخیص افتراقی، درمان وریدی). علائم سینوسی: سینوزیت حاد (تعریف، معیارهای آنتی‌بیوتیک، عوارض، سینوزیت قارچی تهاجمی و بیمارستانی)، سینوزیت مزمن (سه نوع، پولیپ، رینوسینوزیت قارچی آلرژیک، درمان و جراحی). گلودرد و گردن‌درد: فارنژیت استرپتوکوکی (معیارهای سنتور، آزمون سریع و کشت حلق، پنی‌سیلین و مدت درمان)، فارنژیت غیراسترپتوکوکی (مونونوکلئوز، لمییر، گونوکوک، دیفتری، HIV حاد)، آبسه‌های سر و گردن، اپی‌گلوتیت و لارنژیت.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 191,
+   "words_en": 8403,
+   "words_fa": 8755,
+   "figures": 5,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch037/table-37-1.png",
+    "media/harrison-ch037/table-37-2.png",
+    "media/harrison-ch037/table-37-3.png",
+    "media/harrison-ch037/table-37-4.png",
+    "media/harrison-ch037/table-37-5.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 15
+  },
+  {
+   "slug": "harrison-ch466",
+   "path": "refs/harrison-ch466.html",
+   "title_fa": "کانابیس و اختلال مصرف کانابیس",
+   "title_en": "Cannabis and Cannabis Use Disorder",
+   "kind": "chapter",
+   "rights": "private",
+   "subject": "psych",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "466",
+    "part": "Part 13: Neurologic Disorders",
+    "pages": "3686–3688",
+    "year": 2025,
+    "authors": [
+     "Nora D. Volkow",
+     "Aidan Hampson",
+     "Ruben Baler"
+    ]
+   },
+   "source_line": "Harrison 22e · ج ۴۶۶ · ص ۳۶۸۶–۳۶۸۸ · متن کامل + ترجمهٔ فارسی",
+   "summary_fa": "ترجمهٔ کامل و بند‌به‌بندِ فصل ۴۶۶ هریسون (ویرایش ۲۲)، بخش ۱۳ «اختلالات نورولوژیک»، نوشتهٔ Nora D. Volkow، Aidan Hampson و Ruben Baler، صفحات ۳۶۸۶ تا ۳۶۸۸. متن انگلیسی عیناً از PDF فصل استخراج شده (بدون خلاصه‌سازی) و ترجمهٔ فارسی در برابر هر بند قرار گرفته. اصطلاحات پزشکی به لاتین نگه داشته شده‌اند. این فصل شکل یا جدول ندارد؛ متن از دو صفحهٔ ۳۶۸۶–۳۶۸۷ به‌همراه دنبالهٔ صفحهٔ ۳۶۸۸ (که در فایل برشِ فصل بعدی افتاده بود) کامل شده است. به‌دلیل حقوق نشر، این صفحه از فهرست موتورهای جست‌وجو کنار گذاشته می‌شود و فقط برای استفادهٔ شخصی است.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 41,
+   "words_en": 3017,
+   "words_fa": 3377,
+   "figures": 0,
+   "coverage": 100,
+   "missing": 0,
+   "media": [],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 15
   }
  ]
 }
