@@ -25,7 +25,7 @@ export function updateItem(item, correct, itemDifficulty = 2) {
   let { prob, streak, interval, lapses } = item;
 
   if (correct) {
-    /* پنالتی: با هر پاسخ صحیح، prob به ۰٫۹۵ 被封 می‌شود */
+    /* پنالتی: با هر پاسخ صحیح، prob به ۰٫۹۵ محدود می‌شود */
     const pLearn = 0.2 / d;
     prob = prob + (0.95 - prob) * pLearn;
     streak += 1;
@@ -35,7 +35,7 @@ export function updateItem(item, correct, itemDifficulty = 2) {
     else interval = Math.round(interval * (1.6 - 0.1 * d));
     if (interval > 60) interval = 60;
   } else {
-    /* پاسخ اشتباه: prob 被封، stریک قطع، فاصلهٔ بازبینی کوتاه می‌شود */
+    /* پاسخ اشتباه: احتمال کاهش، استریک قطع، فاصلهٔ بازبینی کوتاه می‌شود */
     const pGuess = 0.2 / d;
     prob = prob * (1 - pGuess);
     if (prob < 0.1) prob = 0.1;

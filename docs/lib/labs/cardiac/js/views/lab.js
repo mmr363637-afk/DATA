@@ -37,11 +37,11 @@ const STATE = {
   tab: 'rate',
 };
 
-export function mount(root) {
+export function mount(root, ctx = {}) {
   const NOISE = { baselineWander: 0, muscleNoise: 0, mainsNoise: 0 };
-  /* an optional preset handed over by the pattern library */
+  /* an optional preset handed over by URL ?pattern=... or pattern library */
   try {
-    const pid = sessionStorage.getItem('heartecg.preset');
+    const pid = ctx?.params?.pattern || sessionStorage.getItem('heartecg.preset');
     if (pid) {
       sessionStorage.removeItem('heartecg.preset');
       const p = PATTERNS.find((x) => x.id === pid);
@@ -106,8 +106,8 @@ export function mount(root) {
 
   const sigPanel = panel('فعالیت الکتریکی لحظه‌ای',
     'بردار دوقطبی قلب و تصویر آن روی لیدها',
-    h('div', { style: 'display:grid;grid-template-columns:auto 1fr;gap:16px;align-items:center' },
-      h('div', { id: 'hex-slot' }),
+    h('div', { style: 'display:flex;flex-direction:column;gap:14px;align-items:stretch' },
+      h('div', { id: 'hex-slot', style: 'display:flex;justify-content:center' }),
       readout));
 
   root.append(titleRow, h('div.grid.g-side', {},
@@ -116,7 +116,7 @@ export function mount(root) {
       h('div.panel-body', {}, interpBox))), ladderPanel, statsRow),
     h('aside.col', {}, ctrl)));
 
-  hex = hexaxial({ size: 250 });
+  hex = hexaxial({ size: 215 });
   root.querySelector('#hex-slot').appendChild(hex.svg);
 
   paper = new ECGPaper(cv);

@@ -1,7 +1,7 @@
 // RadioLab Studio — Section H: Textbook Academy (Felson + Raby + Merrill's + Bontrager + Weir & Abrahams),
 // ER Survival Pitfalls & Radiography Positioning Lab
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
 
 const READ_KEY = 'radiolab_textbook_read_v1';
 

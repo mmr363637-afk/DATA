@@ -431,6 +431,7 @@ function buildCases() {
         ...others.slice(0, 6).map((x) => x.fa),
       ];
       const { options, answer } = arrange(p.fa, dNames, p.id + 'dx');
+      const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'dx_n');
       cases.push({
         ...common,
         id: 'k-' + p.id + '-dx',
@@ -438,7 +439,7 @@ function buildCases() {
         title: `${cl.t} — تشخیص`,
         questions: [
           { q: 'تشخیص الکتروکاردیوگرافیک این نوار چیست؟', options, answer, why: `${p.desc} ${p.features ? 'یافته‌های کلیدی: ' + p.features.join('؛ ') + '.' : ''}` },
-          { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+          { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
         ],
       });
     }
@@ -452,6 +453,7 @@ function buildCases() {
         ...others.flatMap((x) => (x.features || []).slice(0, 1)),
       ];
       const { options, answer } = arrange(correct, pool, p.id + 'find');
+      const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'find_n');
       cases.push({
         ...common,
         id: 'k-' + p.id + '-find',
@@ -459,7 +461,7 @@ function buildCases() {
         title: `${cl.t} — یافتهٔ کلیدی`,
         questions: [
           { q: 'کدام یافتهٔ الکتروکاردیوگرافیک، این الگو را توضیح می‌دهد؟', options, answer, why: `${p.fa}: ${p.desc} ${p.features ? 'ویژگی‌ها: ' + p.features.join('؛ ') + '.' : ''}` },
-          { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+          { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
         ],
       });
     }
@@ -493,6 +495,7 @@ function buildCases() {
         const cand = [r, r - 8, r + 8, r - 15, r + 15, r - 22, r + 22].filter((x) => x >= 30 && x <= 220 && x !== r);
         const wrong = shuffled(cand, rngOf(p.id + 'rate')).slice(0, 3).map((x) => `${x} ضربان/دقیقه`);
         const { options, answer } = arrange(`${r} ضربان/دقیقه`, wrong, p.id + 'rate');
+        const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'rate_n');
         cases.push({
           ...common,
           id: 'k-' + p.id + '-rate',
@@ -500,7 +503,7 @@ function buildCases() {
           title: `${cl.t} — تخمین ضربان`,
           questions: [
             { q: 'ضربان این نوار در دقیقه، حدوداً چقدر است؟', options, answer, why: `مقدار تخمین‌زده: ${options[answer]}. ${p.desc} ${p.rhythm ? 'ریتم: ' + p.rhythm + '.' : ''}` },
-            { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+            { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
           ],
         });
       }
@@ -514,6 +517,7 @@ function buildCases() {
         ...others.slice(0, 5).map((x) => x.fa),
       ];
       const { options, answer } = arrange(correct, pool, p.id + 'mimic' + mi);
+      const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'mimic' + mi + '_n');
       cases.push({
         ...common,
         id: 'k-' + p.id + '-mimic' + mi,
@@ -521,7 +525,7 @@ function buildCases() {
         title: `${cl.t} — افتراق از ${mi === 0 ? 'نزدیک‌ترین' : 'مقلد دوم'}`,
         questions: [
           { q: 'نزدیک‌ترین تشخیص افتراقی این نوار کدام است؟', options, answer, why: `${correct}: ${m.why}${p.trap ? ' نکتهٔ دام: ' + p.trap : ''}` },
-          { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+          { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
         ],
       });
     });
@@ -530,6 +534,7 @@ function buildCases() {
     if (DANGER[p.id]) {
       const d = DANGER[p.id];
       const { options, answer } = arrange(d.o[0], [d.o[1], d.o[2], d.o[3]], p.id + 'danger');
+      const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'danger_n');
       cases.push({
         ...common,
         id: 'k-' + p.id + '-danger',
@@ -537,7 +542,7 @@ function buildCases() {
         title: `${cl.t} — هشدار و اقدام اورژانسی`,
         questions: [
           { q: d.q, options, answer, why: `${d.w} ${p.desc} ${p.features ? p.features.join('؛ ') + '.' : ''}` },
-          { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+          { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
         ],
       });
     }
@@ -546,6 +551,7 @@ function buildCases() {
     if (FOLLOWUP[p.id]) {
       const f = FOLLOWUP[p.id];
       const { options, answer } = arrange(f.o[0], [f.o[1], f.o[2], f.o[3]], p.id + 'followup');
+      const nextArr = arrange(cl.n.o[0], cl.n.o.slice(1), p.id + 'followup_n');
       cases.push({
         ...common,
         id: 'k-' + p.id + '-followup',
@@ -553,7 +559,7 @@ function buildCases() {
         title: `${cl.t} — پیگیری و پیشگیری ثانویه`,
         questions: [
           { q: f.q, options, answer, why: `${f.w} ${p.desc} ${p.features ? p.features.join('؛ ') + '.' : ''}` },
-          { q: cl.n.q, options: cl.n.o, answer: 0, why: cl.n.why },
+          { q: cl.n.q, options: nextArr.options, answer: nextArr.answer, why: cl.n.why },
         ],
       });
     }

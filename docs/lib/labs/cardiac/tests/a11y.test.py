@@ -2,19 +2,26 @@
 """Phase 8 — Accessibility checks: keyboard navigation, focus management,
 screen-reader labels, interactive elements reachable."""
 from playwright.sync_api import sync_playwright
+import os
+
+CHROME = '/opt/playwright/browsers/chromium-1247/chrome-linux64/chrome'
+LAUNCH_KW = {'args': ['--no-sandbox']}
+BASE_URL = os.environ.get('BASE_URL', 'http://127.0.0.1:8899')
+if os.path.exists(CHROME):
+    LAUNCH_KW['executable_path'] = CHROME
 
 ok, bad = [], []
 def chk(name, cond, info=''):
     (ok if cond else bad).append(f"{'✔' if cond else '✘'} {name}{' — ' + info if info else ''}")
 
 with sync_playwright() as p:
-    browser = p.chromium.launch(args=['--no-sandbox'])
+    browser = p.chromium.launch(**LAUNCH_KW)
     page = browser.new_page(viewport={'width': 1280, 'height': 900})
 
     # 1. Tab navigation reaches interactive elements on each key route
     routes_to_check = ['home', 'library', 'cases', 'anatomy', 'drills', 'quiz']
     for r in routes_to_check:
-        page.goto(f'http://127.0.0.1:8899/#/{r}', wait_until='networkidle')
+        page.goto(f'{BASE_URL}/#/{r}', wait_until='networkidle')
         page.wait_for_timeout(600)
         # tab through and collect focusable elements
         focused = []
@@ -28,7 +35,7 @@ with sync_playwright() as p:
         chk(f'route {r}: keyboard focus reaches elements', has_focus, f'{len(focused)} focused')
 
     # 2. Interactive elements have accessible names
-    page.goto('http://127.0.0.1:8899/#/home', wait_until='networkidle')
+    page.goto(f'{BASE_URL}/#/home', wait_until='networkidle')
     page.wait_for_timeout(500)
     no_label = page.evaluate('''() => {
       const els = document.querySelectorAll('button, a[href], [role="button"], input, select, textarea');
@@ -44,7 +51,7 @@ with sync_playwright() as p:
     chk('home: interactive elements have accessible names', len(no_label) == 0, f'{len(no_label)} unlabeled: {no_label[:5]}')
 
     # 3. Images have alt text
-    page.goto('http://127.0.0.1:8899/#/anatomy', wait_until='networkidle')
+    page.goto(f'{BASE_URL}/#/anatomy', wait_until='networkidle')
     page.wait_for_timeout(800)
     no_alt = page.evaluate('''() => {
       const imgs = document.querySelectorAll('img');
@@ -53,7 +60,7 @@ with sync_playwright() as p:
     chk('anatomy: images have alt text', len(no_alt) == 0, f'{len(no_alt)} without alt: {no_alt[:5]}')
 
     # 4. Document has lang attribute
-    page.goto('http://127.0.0.1:8899/#/home', wait_until='networkidle')
+    page.goto(f'{BASE_URL}/#/home', wait_until='networkidle')
     lang = page.evaluate('() => document.documentElement.lang || document.documentElement.getAttribute("lang")')
     chk('document: has lang attribute', bool(lang), f'lang={lang}')
 

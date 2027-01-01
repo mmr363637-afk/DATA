@@ -1,6 +1,6 @@
 {
   "lab": "RadioLab Studio",
-  "version": "1.0.0",
+  "version": "4.0.0",
   "provenancePolicy": "All clinical scans are real open-license medical images (Wikimedia Commons CC0/CC-BY/Public Domain, PulmoLab CXR archive, NeuroLab neuroimaging archive, and Ortho QBank verified radiographs). Reconstructed multispectral MRI images and modality equipment photos are explicitly tagged.",
   "reusedExternalAssets": [
     {
@@ -19,11 +19,13 @@
   "summary": {
     "harvestedClinicalImages": 686,
     "orthoMskRadiographs": 42,
-    "multiSliceStackSlices": 119,
-    "multiSliceStacks": 6,
+    "multiSliceStackSlices": 165,
+    "multiSliceStacks": 8,
     "reusedPulmoLabImages": 70,
     "reusedNeuroLabImages": 83,
-    "totalAvailableImages": 1003
+    "totalAvailableImages": 1101,
+    "pacsExpansionImages": 52,
+    "totalCases": 1052
   },
   "stacks": {
     "ct_thorax_ax": [
@@ -1464,6 +1466,402 @@
         "dimensions": "352x512",
         "bytes": 7938,
         "imageType": "real-clinical"
+      }
+    ],
+    "ct_thorax_cor": [
+      {
+        "sliceIndex": 1,
+        "file": "media/ct_thorax_cor/slice_01.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 2,
+        "file": "media/ct_thorax_cor/slice_02.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 3,
+        "file": "media/ct_thorax_cor/slice_03.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 4,
+        "file": "media/ct_thorax_cor/slice_04.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 5,
+        "file": "media/ct_thorax_cor/slice_05.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 6,
+        "file": "media/ct_thorax_cor/slice_06.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 7,
+        "file": "media/ct_thorax_cor/slice_07.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 8,
+        "file": "media/ct_thorax_cor/slice_08.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 9,
+        "file": "media/ct_thorax_cor/slice_09.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 10,
+        "file": "media/ct_thorax_cor/slice_10.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 11,
+        "file": "media/ct_thorax_cor/slice_11.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 12,
+        "file": "media/ct_thorax_cor/slice_12.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 13,
+        "file": "media/ct_thorax_cor/slice_13.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 14,
+        "file": "media/ct_thorax_cor/slice_14.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 15,
+        "file": "media/ct_thorax_cor/slice_15.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 16,
+        "file": "media/ct_thorax_cor/slice_16.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 17,
+        "file": "media/ct_thorax_cor/slice_17.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 18,
+        "file": "media/ct_thorax_cor/slice_18.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 19,
+        "file": "media/ct_thorax_cor/slice_19.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 20,
+        "file": "media/ct_thorax_cor/slice_20.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 21,
+        "file": "media/ct_thorax_cor/slice_21.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      },
+      {
+        "sliceIndex": 22,
+        "file": "media/ct_thorax_cor/slice_22.webp",
+        "wikimediaTitle": "File:COR-2-STND-CHEST.ogg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:COR-2-STND-CHEST.ogg",
+        "license": "CC-BY-SA-4.0",
+        "dimensions": "768x682"
+      }
+    ],
+    "ct_cervical_ax": [
+      {
+        "sliceIndex": 1,
+        "origNum": 4,
+        "file": "media/ct_cervical_ax/slice_01.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 4.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_4.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 2,
+        "origNum": 8,
+        "file": "media/ct_cervical_ax/slice_02.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 8.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_8.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 3,
+        "origNum": 12,
+        "file": "media/ct_cervical_ax/slice_03.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 12.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_12.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 4,
+        "origNum": 16,
+        "file": "media/ct_cervical_ax/slice_04.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 16.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_16.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 5,
+        "origNum": 20,
+        "file": "media/ct_cervical_ax/slice_05.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 20.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_20.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 6,
+        "origNum": 24,
+        "file": "media/ct_cervical_ax/slice_06.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 24.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_24.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 7,
+        "origNum": 28,
+        "file": "media/ct_cervical_ax/slice_07.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 28.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_28.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 8,
+        "origNum": 32,
+        "file": "media/ct_cervical_ax/slice_08.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 32.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_32.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 9,
+        "origNum": 36,
+        "file": "media/ct_cervical_ax/slice_09.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 36.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_36.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 10,
+        "origNum": 40,
+        "file": "media/ct_cervical_ax/slice_10.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 40.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_40.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 11,
+        "origNum": 44,
+        "file": "media/ct_cervical_ax/slice_11.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 44.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_44.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 12,
+        "origNum": 48,
+        "file": "media/ct_cervical_ax/slice_12.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 48.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_48.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 13,
+        "origNum": 52,
+        "file": "media/ct_cervical_ax/slice_13.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 52.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_52.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 14,
+        "origNum": 56,
+        "file": "media/ct_cervical_ax/slice_14.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 56.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_56.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 15,
+        "origNum": 60,
+        "file": "media/ct_cervical_ax/slice_15.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 60.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_60.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 16,
+        "origNum": 64,
+        "file": "media/ct_cervical_ax/slice_16.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 64.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_64.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 17,
+        "origNum": 68,
+        "file": "media/ct_cervical_ax/slice_17.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 68.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_68.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 18,
+        "origNum": 72,
+        "file": "media/ct_cervical_ax/slice_18.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 72.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_72.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 19,
+        "origNum": 76,
+        "file": "media/ct_cervical_ax/slice_19.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 76.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_76.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 20,
+        "origNum": 80,
+        "file": "media/ct_cervical_ax/slice_20.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 80.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_80.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 21,
+        "origNum": 84,
+        "file": "media/ct_cervical_ax/slice_21.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 84.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_84.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 22,
+        "origNum": 88,
+        "file": "media/ct_cervical_ax/slice_22.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 88.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_88.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 23,
+        "origNum": 92,
+        "file": "media/ct_cervical_ax/slice_23.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 92.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_92.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
+      },
+      {
+        "sliceIndex": 24,
+        "origNum": 96,
+        "file": "media/ct_cervical_ax/slice_24.webp",
+        "wikimediaTitle": "File:Computed tomographs of normal cervical vertebrae, axial plane 96.jpg",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computed_tomographs_of_normal_cervical_vertebrae,_axial_plane_96.jpg",
+        "license": "CC0",
+        "dimensions": "398x566"
       }
     ]
   },
@@ -12767,6 +13165,424 @@
       "title": "Abdominal Ultrasound Full Exam 06 (Normal RUQ)",
       "license": "CC BY-SA 4.0",
       "source": "Wikimedia Commons"
+    }
+  ],
+  "pacsExpansion": [
+    {
+      "id": "rad-pacs4-001",
+      "file": "media/pacs_expansion/pacs_002_calcificaciones_en_pop_corn_cc_02.webp",
+      "title": "فیبروآدنوم کلسیفیه پستان (کلسیفیکاسیون پاپ‌کورنی - نمای CC)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-002",
+      "file": "media/pacs_expansion/pacs_003_calcificaciones_en_pop_corn_oml_01.webp",
+      "title": "فیبروآدنوم کلسیفیه پستان (کلسیفیکاسیون پاپ‌کورنی - نمای MLO)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-003",
+      "file": "media/pacs_expansion/pacs_004_lesion_cutanea_cc.webp",
+      "title": "ضایعه پوستی خوش‌خیم پستان در نمای کرانیوکودال (CC)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-004",
+      "file": "media/pacs_expansion/pacs_005_lesion_cutanea_oml.webp",
+      "title": "ضایعه پوستی سطحی در نمای MLO دوطرفه پستان",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-005",
+      "file": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+      "title": "ماموگرافی طبیعی با بافت چربی غلبه (BI-RADS A)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-006",
+      "file": "media/pacs_expansion/pacs_007_mammogram_showing_small_lesion.webp",
+      "title": "ضایعه کانونی کوچک در ماموگرافی غربالگری (BI-RADS 4)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-007",
+      "file": "media/pacs_expansion/pacs_043_mammo_4view_standard.webp",
+      "title": "ارزیابی کامل ماموگرافی ۴ نمایی (RCC, LCC, RMLO, LMLO)",
+      "modality": "Mammography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-008",
+      "file": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+      "title": "MRI ساژیتال T2 ستون فقرات کمری — برش پاراساژیتال جانبی",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-009",
+      "file": "media/pacs_expansion/pacs_010_lumbar_mri_t2_tse_rst_sagittal_02.webp",
+      "title": "MRI ساژیتال T2 کمر — ارزیابی مفاصل فاست و فورامن‌های عصبی",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-010",
+      "file": "media/pacs_expansion/pacs_011_lumbar_mri_t2_tse_rst_sagittal_03.webp",
+      "title": "MRI ساژیتال T2 کمر — ردیابی ریشه‌های دم اسبی در لبه جانبی کانال",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-011",
+      "file": "media/pacs_expansion/pacs_012_lumbar_mri_t2_tse_rst_sagittal_05.webp",
+      "title": "MRI ساژیتال T2 کمر — ارزیابی کناره کیسه تکال و فتق پاراسنترال",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-012",
+      "file": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+      "title": "MRI میدساژیتال T2 ستون فقرات کمری (استک ۹ برشی) — Conus و Cauda Equina",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-013",
+      "file": "media/pacs_expansion/pacs_014_lumbar_mri_t2_tse_rst_sagittal_08.webp",
+      "title": "MRI ساژیتال T2 کمر — ارزیابی هم‌ترازی و فضای اپیدورال خلفی",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-014",
+      "file": "media/pacs_expansion/pacs_015_lumbar_mri_t2_tse_rst_sagittal_09.webp",
+      "title": "MRI ساژیتال T2 کمر — برش پارامدیان چپ",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-015",
+      "file": "media/pacs_expansion/pacs_016_lumbar_mri_t2_tse_rst_sagittal_10.webp",
+      "title": "MRI ساژیتال T2 کمر — فورامن عصبی سمت چپ و چربی اپی‌نورال",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-016",
+      "file": "media/pacs_expansion/pacs_017_lumbar_mri_t2_tse_rst_sagittal_11.webp",
+      "title": "MRI ساژیتال T2 کمر — خارجی‌ترین برش پاراساژیتال (Far-Lateral Zone)",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-017",
+      "file": "media/pacs_expansion/pacs_018_pneumothorax.webp",
+      "title": "پنوموتوراکس چپ بزرگ در CT توراکس (پنجره ریه)",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-018",
+      "file": "media/pacs_expansion/pacs_020_pulmonary_contusion_pseudocyst_ct.webp",
+      "title": "کوفتگی ریوی و پنوماتوسل/سودوسیست تروماتیک ریه در CT توراکس",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-019",
+      "file": "media/pacs_expansion/pacs_021_x_ray_and_ct_of_ground_glass_opacities_and.webp",
+      "title": "همبستگی X-Ray و CT در کدورت‌های شیشه‌ای مات (GGO) و پنوموتوراکس",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-020",
+      "file": "media/pacs_expansion/pacs_024_hip_arthrodesis.webp",
+      "title": "آرترودز مفصل ران (Hip Arthrodesis — فیوژن استخوانی کامل)",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-021",
+      "file": "media/pacs_expansion/pacs_025_john_thomas_sign.webp",
+      "title": "نشانه جان-توماس مثبت (John Thomas Sign) در گرافی لگن",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-022",
+      "file": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+      "title": "گرافی لگن AP با خط شنتون سالم (نشانه جان-توماس منفی)",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-023",
+      "file": "media/pacs_expansion/pacs_027_pao_after.webp",
+      "title": "استئوتومی پریاستابولار لگن (PAO — Bernese Osteotomy) پس از عمل",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-024",
+      "file": "media/pacs_expansion/pacs_031_cta_aortic_dissection_type_a.webp",
+      "title": "دیسکسیون آئورت استنفورد تیپ A در CT آنژیوگرافی چندنمایی",
+      "modality": "Angiography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-025",
+      "file": "media/pacs_expansion/pacs_032_cta_aortic_dissection_type_b.webp",
+      "title": "دیسکسیون آئورت استنفورد تیپ B در CTA آئورت نزولی",
+      "modality": "Angiography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-026",
+      "file": "media/pacs_expansion/pacs_033_cta_supraaortic_arch.webp",
+      "title": "CTA تنه‌های فوق‌آئورتی (Supra-aortic Arch & Carotids) و ارزیابی تنگی",
+      "modality": "Angiography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-027",
+      "file": "media/pacs_expansion/pacs_036_ctpa_saddle_pe.webp",
+      "title": "آمبولی زینی ریه (Saddle Pulmonary Embolism) در CTPA",
+      "modality": "Angiography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-028",
+      "file": "media/pacs_expansion/pacs_037_ctpa_saddle_pe_ax.webp",
+      "title": "آمبولی دوطرفه شریان ریوی و ارزیابی RV Strain در CTPA",
+      "modality": "Angiography",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-029",
+      "file": "media/pacs_expansion/pacs_034_ct_epidural_hematoma_pf.webp",
+      "title": "هماتوم اپیدورال حاد (نمای عدسی‌شکل در NCCT مغز)",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-030",
+      "file": "media/pacs_expansion/pacs_035_ct_bifrontal_epidural_hematoma.webp",
+      "title": "هماتوم اپیدورال فرونتال در NCCT سر (پنجره مغز و استخوان)",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-031",
+      "file": "media/pacs_expansion/pacs_056_ct_sah_basal_cisterns.webp",
+      "title": "خونریزی ساب‌آراکنوئید حاد (SAH) در سیسترن‌های قاعده‌ای",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-032",
+      "file": "media/pacs_expansion/pacs_057_ct_sah_star_sign.webp",
+      "title": "نشان ستاره (Star Sign) خونریزی ساب‌آراکنوئید در CT مغز",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-033",
+      "file": "media/pacs_expansion/pacs_058_ct_sah_sylvian_blood.webp",
+      "title": "خونریزی ساب‌آراکنوئید در سیسترن پایه + بررسی هیدروسفالی حاد",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-034",
+      "file": "media/pacs_expansion/pacs_059_ct_sah_ncct_clean.webp",
+      "title": "تشخیص خونریزی ساب‌آراکنوئید خفیف در سیسترن‌ها در NCCT",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-035",
+      "file": "media/pacs_expansion/pacs_038_petct_lymphoma_mediastinal_1.webp",
+      "title": "FDG PET/CT در لنفوم مدیاستن — ارزیابی جذب متابولیک بالا",
+      "modality": "Nuclear",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-036",
+      "file": "media/pacs_expansion/pacs_039_petct_lymphoma_mediastinal_2.webp",
+      "title": "FDG PET/CT توراکس — درگیری گره‌های لنفاوی مدیاستینال و ناف ریه",
+      "modality": "Nuclear",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-037",
+      "file": "media/pacs_expansion/pacs_040_petct_lymphoma_coronal_ax.webp",
+      "title": "بازسازی کرونال و آکسیال FDG PET/CT در لنفوم قفسه سینه",
+      "modality": "Nuclear",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-038",
+      "file": "media/pacs_expansion/pacs_041_petct_lymphoma_supraclav.webp",
+      "title": "درگیری لنفوم فوق‌چنبری (Supraclavicular) و مدیاستن در PET/CT",
+      "modality": "Nuclear",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-039",
+      "file": "media/pacs_expansion/pacs_042_petct_lymphoma_chest_3d.webp",
+      "title": "نمای دوطرفه مدیاستن و ناف ریه در FDG PET/CT",
+      "modality": "Nuclear",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-040",
+      "file": "media/pacs_expansion/pacs_044_mri_glioblastoma_t1.webp",
+      "title": "گلیوبلاستوما (GBM) در MRI آکسیال T1 با کنتراست — تومور بدخیم مغزی",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-041",
+      "file": "media/pacs_expansion/pacs_045_mri_glioblastoma_multiparametric.webp",
+      "title": "ارزیابی چندسکانسی گلیوبلاستوما (T1, T2/FLAIR و T1+C)",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-042",
+      "file": "media/pacs_expansion/pacs_046_mri_ring_enhancing_gbm.webp",
+      "title": "ضایعه Ring-Enhancing در T1+C و ادم وازوژنیک متناظر در FLAIR",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-043",
+      "file": "media/pacs_expansion/pacs_047_mri_knee_acl_partial_tear.webp",
+      "title": "پارگی نسبی رباط متقاطع قدامی (Partial ACL Tear) در MRI زانو",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-044",
+      "file": "media/pacs_expansion/pacs_048_mri_knee_acl_stir_tear.webp",
+      "title": "پارگی کامل ACL زانو در سکانس STIR ساژیتال با ادم شدید",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-045",
+      "file": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+      "title": "نمای طبیعی رباط متقاطع قدامی (Normal ACL) در MRI ساژیتال PD-FS",
+      "modality": "MRI",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-046",
+      "file": "media/pacs_expansion/pacs_050_xray_colles_distal_radius.webp",
+      "title": "شکستگی کالیس دیستال رادیوس (Colles Fracture) در نماهای AP و لترال",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-047",
+      "file": "media/pacs_expansion/pacs_051_xray_scaphoid_waist_fx.webp",
+      "title": "شکستگی کمر استخوان اسکافوئید (Scaphoid Waist Fracture)",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-048",
+      "file": "media/pacs_expansion/pacs_052_xray_wrist_colles_ap.webp",
+      "title": "شکستگی خردشده دیستال رادیوس با کاهش طول رادیال",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-049",
+      "file": "media/pacs_expansion/pacs_053_xray_scaphoid_nondisplaced.webp",
+      "title": "شکستگی بدون جابه‌جایی اسکافوئید در نمای اختصاصی Ulnar Deviation",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-050",
+      "file": "media/pacs_expansion/pacs_055_ct_acute_diverticulitis_sigmoid.webp",
+      "title": "دیورتیکولیت حاد سیگموئید در CT شکم و لگن با کنتراست",
+      "modality": "CT",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-051",
+      "file": "media/pacs_expansion/pacs_060_xray_sbo_upright_levels.webp",
+      "title": "انسداد مکانیکی روده باریک (SBO) در گرافی ایستاده شکم",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
+    },
+    {
+      "id": "rad-pacs4-052",
+      "file": "media/pacs_expansion/pacs_061_xray_sbo_dilated_loops.webp",
+      "title": "قوس‌های متسع روده باریک و سطوح هوا-مایع متعدد در گرافی ایستاده",
+      "modality": "X-Ray",
+      "attribution": "Verified Clean Clinical Scan (RadioLab Studio v4.0)",
+      "license": "CC0 / CC-BY / Open Educational Archive"
     }
   ]
 }
