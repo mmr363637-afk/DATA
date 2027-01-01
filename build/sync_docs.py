@@ -24,6 +24,9 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "build"))
+
+import publish_guard  # noqa: E402  (نگهبان لینک‌های خصوصی در آینهٔ انتشار)
 ASSETS = ROOT / "assets"
 CONTENT = ROOT / "content"
 DOCS = ROOT / "docs"
@@ -77,6 +80,8 @@ def sync_docs(verbose: bool = True) -> None:
     (DOCS / ".nojekyll").write_text("", encoding="utf-8")
     if verbose:
         print("✓ content → docs/lib و content/assets → docs/assets")
+    # آینهٔ انتشار نباید به صفحه‌هایی لینک بدهد که در git نیستند (۴۰۴).
+    publish_guard.run(lib, verbose=verbose)
 
 
 def check() -> int:
@@ -105,8 +110,19 @@ def check() -> int:
         dirs[:] = [d for d in dirs if d != "assets" or root != str(CONTENT)]
         for f in files:
             src = Path(root) / f
-            mirror = DOCS / "lib" / src.relative_to(CONTENT)
-            if not mirror.exists() or not filecmp.cmp(src, mirror, shallow=False):
+            rel = src.relative_to(CONTENT).as_posix()
+            mirror = DOCS / "lib" / rel
+            if not mirror.exists():
+                print(f"  ✗ {mirror.relative_to(ROOT)} با {src.relative_to(ROOT)} یکی نیست")
+                bad += 1
+                continue
+            # در آینهٔ انتشار، لینک‌های خصوصی به صفحهٔ توضیح می‌چرخند
+            if src.suffix == ".html":
+                expected, _ = publish_guard.guard(src.read_text(encoding="utf-8"), rel)
+                if expected != mirror.read_text(encoding="utf-8"):
+                    print(f"  ✗ {mirror.relative_to(ROOT)} با {src.relative_to(ROOT)} یکی نیست")
+                    bad += 1
+            elif not filecmp.cmp(src, mirror, shallow=False):
                 print(f"  ✗ {mirror.relative_to(ROOT)} با {src.relative_to(ROOT)} یکی نیست")
                 bad += 1
     print("✓ همهٔ آینه‌ها همگام‌اند" if not bad else f"✗ {bad} اختلاف")

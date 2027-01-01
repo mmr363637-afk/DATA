@@ -168,7 +168,9 @@ def main() -> int:
         slugs.add(slug)
     for slug in sorted(slugs):
         check_page(slug)
-    all_pages = {p.stem for p in R.REFS_OUT.glob("*.html") if p.stem != "index"}
+    # local-only.html صفحهٔ توضیحِ «چرا فصل پروانه‌دار در سایت نیست» است، نه یک مرجع.
+    all_pages = {p.stem for p in R.REFS_OUT.glob("*.html")
+                 if p.stem not in ("index", "local-only")}
     built = {s for s in all_pages if not s.startswith("_")}
     if include_example:
         check_manifest(all_pages)
