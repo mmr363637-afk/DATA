@@ -6,10 +6,10 @@
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
   "refs": 40,
-  "pairs": 3241,
-  "wordsEn": 238796,
-  "wordsFa": 237603,
-  "figures": 186
+  "pairs": 3252,
+  "wordsEn": 237682,
+  "wordsFa": 236570,
+  "figures": 188
  },
  "refs": [
   {
@@ -90,23 +90,23 @@
     "year": "2025",
     "authors": "Dennis L. Kasper, Anthony S. Fauci, Stephen L. Hauser, Dan L. Longo, J. Larry Jameson, Joseph Loscalzo"
    },
-   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۱ · ص ۱-۸",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۱ (ص ۱-۸)",
    "summary_fa": "فصل ۱ هریسون: طبابت، ارزش‌های پایدار حرفهٔ پزشکی و مهارت‌های بالینی. این فصل اصول بنیادین طبابت را شرح می‌دهد: ارزش‌های پایدار حرفه، رابطهٔ بیمار و پزشک، شرح‌حال‌گیری و معاینهٔ بالینی، بررسی‌های تشخیصی، مراقبت تیمی، تفکیک بستری و سرپایی، کاهش استرس بیماری حاد، تصمیم‌گیری پزشکی، راهنماهای بالینی، پزشکی دقیق، ارزیابی پیامدها، خطاها در ارائهٔ مراقبت، رضایت آگاهانه، پروندهٔ الکترونیک پزشکی، رویکرد به پیش‌آگهی‌های وخیم و مرگ، حفظ انسانیت و حرفه‌ای‌گری، عصر اومیکس، جهانی‌شدن پزشکی، پزشکی در اینترنت، انتظارات عمومی و پاسخ‌گویی، اخلاق پزشکی و فناوری‌های نو، آموزش پزشکی و physician به‌عنوان دانشجوی همیشگی و شهروند.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 103,
-   "words_en": 9655,
-   "words_fa": 9038,
+   "pairs": 105,
+   "words_en": 9609,
+   "words_fa": 9186,
    "figures": 1,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch001/fig-1-1.png"
+    "media/harrison-ch001/figure-1-1.png"
    ],
    "media_missing": [],
    "media_external": [],
-   "terms": 23
+   "terms": 26
   },
   {
    "slug": "harrison-ch002",
@@ -125,19 +125,21 @@
     "year": "2025",
     "authors": "Donald M. Lloyd-Jones, Kathleen M. McKibbin"
    },
-   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۲ · ص ۸-۱۳",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۲ (ص ۸-۱۳)",
    "summary_fa": "فصل ۲ هریسون: ارتقای سلامت و پیشگیری. تعریف سطوح پیشگیری (سه‌گانه، ثانویه، اولیه، بنیادین)، فشرده‌سازی ابتلا و «مربع‌کردن منحنی سلامت»، تفکیک پیشگیری از غربالگری، ارتقای سلامت و سنجه‌های Life’s Essential 8، اولویت‌بندی راهبردهای پیشگیری و مصاحبهٔ انگیزشی، ارزیابی‌های دوره‌ای سلامت، الگوهای غذایی سالم و جدول راهنمای تغذیهٔ آمریکا، تحرک بدنی و جدول توصیه‌های فعالیت بدنی، بهداشت خواب و اختلال‌های خواب، مدیریت وزن، ترک تنباکو، ایمن‌سازی، سلامت روان و اعتیاد، الکل و مواد افیونی، حوادث و خودکشی، و رویکرد به بیمار در ویزیت سلامت.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 63,
-   "words_en": 6585,
-   "words_fa": 6687,
-   "figures": 1,
+   "pairs": 72,
+   "words_en": 5517,
+   "words_fa": 5506,
+   "figures": 3,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch002/fig-2-1.png"
+    "media/harrison-ch002/figure-2-1.png",
+    "media/harrison-ch002/table-2-1.png",
+    "media/harrison-ch002/table-2-2.png"
    ],
    "media_missing": [],
    "media_external": [],
