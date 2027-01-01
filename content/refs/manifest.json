@@ -5,11 +5,11 @@
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 35,
-  "pairs": 2544,
-  "wordsEn": 188889,
-  "wordsFa": 186973,
-  "figures": 143
+  "refs": 36,
+  "pairs": 2702,
+  "wordsEn": 200821,
+  "wordsFa": 199273,
+  "figures": 148
  },
  "refs": [
   {
@@ -1337,6 +1337,45 @@
    "media_missing": [],
    "media_external": [],
    "terms": 35
+  },
+  {
+   "slug": "harrison-ch033",
+   "path": "refs/harrison-ch033.html",
+   "title_fa": "اختلالات خواب (Sleep Disorders)",
+   "title_en": "Sleep Disorders",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "33",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 3: Nervous System Dysfunction",
+    "pages": "209-219",
+    "year": "2025",
+    "authors": "Thomas E. Scammell, Clifford B. Saper, Charles A. Czeisler"
+   },
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۳۳ · ص ۲۰۹-۲۱۹",
+   "summary_fa": "فصل ۳۳ هریسون: اختلالات خواب. بار بیماری و وضعیت تشخیص‌نشده؛ فیزیولوژی خواب و بیداری: مراحل خواب (N1–N3، REM)، EEG/EOG/EMG و پلی‌سومنوگرافی، سازمان‌یابی خواب در طول عمر (شکل ۳۳-۱)، اثر کمبود خواب بر شناخت و متابولیسم؛ مدارهای مغزی بیداری و خواب: دستگاه فعال‌ساز صعودی، اورکسین/هیپوکرتین، دستگاه خواب‌آور پری‌اپتیک، کلید دوحالته، کلید NREM‑REM و فلج خواب (شکل ۳۳-۲ و داروهای بی‌خوابی)؛ هومئوستاز (آدنوزین، پروستاگلاندین D2)، آلواستاز و تنش، ریتم شبانه‌روزی: SCN، ژن‌های ساعت، ملاتونین، DLMO؛ تغییرات فیزیولوژیک خواب در دستگاه‌های قلبی‑عروقی، تنفسی، فضای برون‌سلولی و پاک‌سازی بتا‑آمیلوئید، درون‌ریز و تنظیم دما؛ رویکرد به بیمار و پلی‌سومنوگرافی/MSLT؛ خواب‌آلودگی روزانهٔ مفرط (جدول ۳۳-۱) و مسئلهٔ رانندگی؛ خواب ناکافی؛ سندرم‌های آپنهٔ خواب؛ نارکولپسی: اورکسین، خودایمنی و HLA DQB1*06:02، کاتاپلکسی، توهم‌های هیپناگوژیک، فلج خواب، تشخیص با MSLT (شکل ۳۳-۳) و درمان (مودافینیل، سولریامفتول، پیتولیسانت، ونلافاکسین، سدیم اکسیبات)؛ بی‌خوابی: عوامل روانی‑فیزیولوژیک، بهداشت خواب، اختلالات روانی، داروها، بیماری‌های پزشکی و نورولوژیک؛ درمان بی‌خوابی: CBT، بهداشت خواب (جدول ۳۳-۲)، آنتی‌هیستامین‌ها، BzRAها، ضدافسردگی‌های هتروسیکلیک، آنتاگونیست‌های اورکسین و احتیاط‌ها؛ سندرم پای بی‌قرار و PLMD؛ پاراسومنیاها: راه رفتن در خواب، وحشت شبانه، شب‌ادراری، بروکسیزم، RBD و پیوند با سینوکلئینوپاتی‌ها؛ اختلالات شبانه‌روزی: فاز تأخیری و پیش‌افتاده، ریتم غیر ۲۴ ساعته، اختلال کار شیفتی و درمان آن، جت‌لگ و جت‌لگ اجتماعی؛ پیامدهای پزشکی ریتم شبانه‌روزی؛ شرح ویدئوها و پانویس‌ها.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 158,
+   "words_en": 11932,
+   "words_fa": 12300,
+   "figures": 5,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch033/figure-33-1.png",
+    "media/harrison-ch033/figure-33-2.png",
+    "media/harrison-ch033/table-33-1.png",
+    "media/harrison-ch033/figure-33-3.png",
+    "media/harrison-ch033/table-33-2.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 30
   }
  ]
 }
