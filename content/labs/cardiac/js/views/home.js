@@ -1,11 +1,17 @@
-/* views/home.js — نقشهٔ استودیو: ایستگاه‌های متصل‌به‌هم + wayfinding.
-   Cardiac Observatory design system — no inline styles, all token-driven. */
+/* views/home.js — CardioLab Studio v2.0 Landing & Interactive ECG Hero.
+ * Dribbble UI Graphics: Hero + Live ECG Monitor, 3-Track Quick Start,
+ * Asymmetric Bento Feature Gallery, Clean Bloom (6-col) & Gamify (5-col),
+ * and 8-Station Wayfinding Flow without blocking onboarding blur-wall.
+ */
 import { h, panel, icon, faNum, clear } from '../ui/kit.js';
-import { heartSVG } from '../data/heart.js';
-import { PATTERNS } from '../data/patterns.js';
+import { PATTERNS, byId } from '../data/patterns.js';
 import { STATIONS } from '../data/studio.js';
 import { bloomProgress, BLOOM_LEVELS } from '../core/bloom.js';
 import { Gamify } from '../core/gamify.js';
+import { renderECG } from '../core/engine.js';
+import { CASES } from '../data/cases.js';
+import { EMERGENCIES } from '../data/emergencies.js';
+import { CASE_BANK } from '../data/casebank.js';
 
 function loadDone() {
   try {
@@ -26,54 +32,50 @@ function loadDone() {
       lab: v.lab ? 0.4 : 0,
       leads: v.leads ? 0.4 : 0,
       monitor: v.monitor ? 0.3 : 0,
+      angio: v.angio ? 0.4 : 0,
       library: v.library ? 0.3 : 0,
       compare: v.compare ? 0.3 : 0,
       cases: Object.keys(cprog).length ? 0.5 : 0,
       workup: Object.keys(wup).length ? 0.5 : 0,
+      patient: v.patient ? 0.4 : 0,
+      calc: v.calc ? 0.4 : 0,
       quiz: qhist.length ? 0.6 : 0,
       drills: Object.keys(dr).length ? 0.5 : 0,
       review: Object.keys(srs).length ? 0.5 : 0,
-      auscultation: 0.2,
+      auscultation: v.auscultation ? 0.4 : 0.2,
       exam: res.length ? 0.6 : 0,
       about: v.about ? 0.3 : 0,
     };
   } catch { return {}; }
 }
 
-function heroArt() {
-  return h('div.hero-art', {
-    class: 'hero-art',
-  }, h('img', {
-    src: 'assets/heart-real.webp',
-    alt: 'نمای قدامی قلب انسان',
-    class: 'hero-heart-img',
-    width: 900, height: 1080, decoding: 'async',
-    onerror: (e) => {
-      const div = h('div', { class: 'hero-heart-fallback' });
-      div.innerHTML = heartSVG({ coronaries: true, labels: false, cls: 'hero-heart' });
-      e.target.replaceWith(div);
-    },
-  }));
-}
+const HERO_PRESETS = [
+  { id: 'normal', label: 'سینوسی نرمال', lead: 'II', hr: '72 bpm', axis: '+60°', qtc: '410 ms', tag: 'طبیعی', color: '#2fe0c2' },
+  { id: 'stemi_ant', label: 'STEMI قدامی', lead: 'V2', hr: '98 bpm', axis: '+40°', qtc: '445 ms', tag: 'اورژانس LAD', color: '#ff4d6d' },
+  { id: 'af', label: 'فیبریلاسیون دهلیزی', lead: 'II', hr: '132 bpm', axis: '+50°', qtc: '420 ms', tag: 'نامنظمِ نامنظم', color: '#ffb347' },
+  { id: 'vt', label: 'VT حاد', lead: 'II', hr: '185 bpm', axis: '-65°', qtc: '—', tag: 'QRS پهن بحرانی', color: '#ff4d6d' },
+];
 
 function bloomPanel() {
-  const learn = JSON.parse(localStorage.getItem('heartecg.learn') || '{}');
-  const visited = learn.visited || {};
+  let visited = {};
+  try { visited = (JSON.parse(localStorage.getItem('heartecg.learn') || '{}')).visited || {}; } catch {}
   const bp = bloomProgress(visited);
-  return h('section.panel', { style: 'margin-top:14px' },
+  return h('section.panel', { style: 'margin-top:16px' },
     h('header.panel-head', {},
       h('h2', {}, 'نقشهٔ بلوم — تسلط شناختی'),
-      h('span.sub', {}, `${faNum(bp.pct)}٪ از طبقات، ${faNum(bp.touched.length)} / ${faNum(bp.total)}`),
+      h('span.sub', {}, `${faNum(bp.pct)}٪ پوشش · ${faNum(bp.touched.length)} / ${faNum(bp.total)}`),
       h('div.spacer'),
-      h('span.chip.ok', {}, `${faNum(bp.touched.length)} طبقهٔ راه‌یافته`)),
-    h('div.panel-body', { style: 'padding:10px' },
-      h('div.row', { style: 'gap:6px;flex-wrap:wrap' },
-        BLOOM_LEVELS.map((l) => h('div', {
-          style: `flex:1 1 auto;min-width:${100/6}%;text-align:center;padding:8px;border-radius:8px;background:${bp.touched.includes(l.id) ? 'var(--teal-dim)' : 'var(--bg-void)'};border:1px solid ${bp.touched.includes(l.id) ? 'var(--teal)' : 'var(--line-1)'}`
-        },
-          h('div', { style: `font-size:${l.id}px;font-weight:700;color:${bp.touched.includes(l.id) ? 'var(--teal-bright)' : 'var(--ink-3)'}` }, faNum(l.id)),
-          h('div.small', { style: `color:${bp.touched.includes(l.id) ? 'var(--ink-1)' : 'var(--ink-3)'};font-size:10px;margin-top:2px` }, l.fa)
-        ))
+      h('span.chip.ok', {}, `${faNum(bp.touched.length)} طبقه فعال`)),
+    h('div.panel-body', {},
+      h('div.bloom-grid-6', {},
+        BLOOM_LEVELS.map((l) => {
+          const on = bp.touched.includes(l.id);
+          return h('div', { class: 'bloom-cell' + (on ? ' on' : '') },
+            h('div.bloom-num', { style: `color:${on ? 'var(--teal-bright)' : 'var(--ink-3)'}` }, faNum(l.id)),
+            h('div.bloom-lbl', { style: `color:${on ? 'var(--ink)' : 'var(--ink-2)'}` }, l.fa),
+            h('div.small.muted', { style: 'font-size:10.5px;margin-top:3px' }, on ? 'فعال' : 'در انتظار')
+          );
+        })
       )
     )
   );
@@ -82,20 +84,18 @@ function bloomPanel() {
 function gamifyPanel() {
   const g = Gamify.getStats();
   const badges = Gamify.getBadges();
-  return h('section.panel', { style: 'margin-top:14px' },
+  return h('section.panel', { style: 'margin-top:16px' },
     h('header.panel-head', {},
-      h('h2', {}, 'دستاوردان و پیشرفت'),
-      h('span.sub', {}, `${faNum(g.points)} امتیاز  ·  ${faNum(g.badges)}/${faNum(g.totalBadges)} badge`),
+      h('h2', {}, 'دستاوردها و پیشرفت بالینی'),
+      h('span.sub', {}, `${faNum(g.points)} امتیاز · ${faNum(g.badges)}/${faNum(g.totalBadges)} نشان`),
       h('div.spacer'),
-      h('span.chip.gold', {}, `📈 استقامت: ${faNum(g.streak)}`)),
-    h('div.panel-body', { style: 'padding:10px' },
-      h('div.row', { style: 'gap:6px;flex-wrap:wrap' },
-        badges.map((b) => h('div', {
-          style: `flex:1 1 auto;min-width:${100/10}%;text-align:center;padding:10px 6px;border-radius:8px;background:${b.earned ? 'var(--teal-dim)' : 'var(--bg-void)'};border:1px solid ${b.earned ? 'var(--teal)' : 'var(--line-1)'};opacity:${b.earned ? '1' : '0.4'}`
-        },
+      h('span.chip.gold', {}, `🔥 استریک: ${faNum(g.streak)}`)),
+    h('div.panel-body', {},
+      h('div.badge-grid-5', {},
+        badges.map((b) => h('div', { class: 'badge-cell' + (b.earned ? ' on' : ''), style: `opacity:${b.earned ? '1' : '0.68'}` },
           h('div', { style: 'font-size:20px;margin-bottom:4px' }, b.earned ? '🏅' : '🔒'),
-          h('div.small', { style: `font-weight:700;color:${b.earned ? 'var(--teal-bright)' : 'var(--ink-3)'}` }, b.fa),
-          h('div.small', { style: 'font-size:9px;color:var(--ink-3);margin-top:2px' }, b.desc)
+          h('div.small', { style: `font-weight:800;color:${b.earned ? 'var(--teal-bright)' : 'var(--ink)'}` }, b.fa),
+          h('div.small.muted', { style: 'font-size:10.5px;margin-top:3px;line-height:1.4' }, b.desc)
         ))
       )
     )
@@ -107,7 +107,7 @@ function pathButton(ctx) {
   try { st = JSON.parse(localStorage.getItem('heartecg.learn') || 'null'); } catch { st = null; }
   const n = st ? Object.keys(st.visited || {}).length : 0;
   return h('button.btn.ghost', { onclick: () => ctx.navigate('path') },
-    n ? `مسیر یادگیری — ${faNum(n)} بخش بازدید‌شده` : 'مسیر یادگیری');
+    n ? `🧭 مسیر یادگیری (${faNum(n)} بخش)` : '🧭 نقشهٔ مسیر یادگیری');
 }
 
 function stationIcon(st, size) {
@@ -123,54 +123,190 @@ function statCard(v, k, d) {
     h('div.d', {}, d));
 }
 
-function howtoCard() {
-  return panel('چطور از این استودیو استفاده کنم؟', 'سه الگوی کار',
-    h('div.col', { class: 'howto-col' },
-      h('div.howto-item', {},
-        h('span.chip.violet', {}, '۱'),
-        h('div', {}, h('div.howto-t', {}, 'مفهوم را ببینید'),
-          h('div.small.muted', {}, 'در ایستگاه بنیاد، ساختارها را انتخاب کنید تا توضیح و نقش آن‌ها را ببینید.'))),
-      h('div.howto-item', {},
-        h('span.chip.violet', {}, '۲'),
-        h('div', {}, h('div.howto-t', {}, 'دستکاری کنید'),
-          h('div.small.muted', {}, 'در ایستگاه الکتروفیزیولوژی، محور یا الکترودها را تغییر دهید و ببینید کدام لیدها و چرا تغییر می‌کنند.'))),
-      h('div.howto-item', {},
-        h('span.chip.violet', {}, '۳'),
-        h('div', {}, h('div.howto-t', {}, 'تمرین کنید'),
-          h('div.small.muted', {}, 'در ایستگاه بالینی و تمرین، کیس‌ها را بخوانید، تفسیر خود را بنویسید و با پاسخ تشریحی مقایسه کنید.')))));
-}
-
-function aboutCard(ctx) {
-  return panel('دربارهٔ علمی', 'شفافیت مدل',
-    h('div.small.muted', { style: 'line-height:1.9' },
-      'مدل: دایپل معادل جریان (Einthoven؛ بسط Burger–van Milaan) با منابع زمانی برای دپلاریزاسیون دهلیزی، سپتوم، بطن راست، بطن چپ، بازوی پایه و رپلاریزاسیون؛ ',
-      'و کالیبراسیون دامنه بر پایهٔ توصیه‌های AHA/ACCF/HRS. '),
-    h('button.btn.sm.ghost', { class: 'about-detail-btn', onclick: () => ctx.navigate('about') }, 'جزئیات روش و منابع'));
-}
-
 export function mount(root, ctx) {
   const done = loadDone();
+  const totalCases = CASES.length + EMERGENCIES.length + CASE_BANK.length;
   const firstStop = (st) => ctx.navigate(st.stops[0]);
 
-  const hero = h('section.hero', {},
-    h('div.hero-txt', {},
-      h('div.chip.ok', {}, 'استودیو قلب و ECG · آموزش پزشکی'),
-      h('h1', {}, 'از آناتومی قلب تا تفسیر نوار — در یک استودیوی تعاملی'),
-      h('p.muted', {}, 'این استودیو، سیگنال ECG را «تولید» می‌کند: یک مدل دایپل قلبی، فعالیت الکتریکی را می‌سازد و همان فعالیت روی محور هر لید تصویر می‌شود. با تغییر محور قلب، جای الکترود، سرعت هدایت یا ضربان، شکل موج‌ها به‌طور سازگار و فیزیولوژیک درست تغییر می‌کنند.'),
-      h('div.row', {},
-        h('button.btn.primary', { onclick: () => ctx.navigate('lab') }, 'ورود به آزمایشگاه ECG'),
-        h('button.btn.ghost', { onclick: () => ctx.navigate('anatomy') }, 'شروع از آناتومی'),
-        h('button.btn.ghost', { onclick: () => ctx.navigate('pretest') }, '🎯 تست سطح من'),
-        pathButton(ctx)),
-      h('div.hero-art', {}, heroArt())));
+  /* ---------------- Live ECG Hero Monitor ---------------- */
+  let activePreset = HERO_PRESETS[0];
+  let simData = null;
+  let rafId = null;
+  let scanPhase = 0;
 
-  const stats = h('div.grid.g4.stat-grid', {},
-    statCard('۱۲', 'لید استاندارد', 'هر لید از همان یک بردار قلب ساخته می‌شود'),
-    statCard(faNum(PATTERNS.length), 'الگوی آماده', 'همه با مدل تولید می‌شوند، نه تصویر ذخیره‌شده'),
-    statCard('۵۰۰', 'نمونه در ثانیه', 'بالاتر از حداقل ۲۵۰ Hz توصیه‌شده'),
-    statCard('۲۵', 'میلی‌متر بر ثانیه', 'کاغذ با مقیاس واقعی ۱ mm = ۰٫۰۴ s'));
+  const ecgCanvas = h('canvas', { style: 'width:100%;height:190px;display:block' });
+  const tabsWrap = h('div.ecg-hero-tabs');
+  const metaWrap = h('div.ecg-hero-meta');
 
-  const flow = panel('نقشهٔ استودیو', '۸ ایستگاه متصل‌به‌هم',
+  function rebuildHeroECG() {
+    const p = byId(activePreset.id) || PATTERNS[0];
+    simData = renderECG({
+      rhythm: p.rhythm,
+      rate: p.rate || 72,
+      morph: p.morph || {},
+      duration: 4200,
+      sampleRate: 250,
+    });
+    clear(tabsWrap);
+    HERO_PRESETS.forEach((pr) => {
+      tabsWrap.append(h('button', {
+        class: 'ecg-hero-tab' + (pr.id === activePreset.id ? ' on' : ''),
+        onclick: () => { activePreset = pr; rebuildHeroECG(); },
+      }, pr.label));
+    });
+    clear(metaWrap);
+    metaWrap.append(
+      h('div', { style: 'display:flex;align-items:center;gap:8px;flex-wrap:wrap' },
+        h('span', { style: 'color:#e2e8f0;font-weight:700' }, h('span.ecg-live-dot'), `لید ${activePreset.lead}`),
+        h('span.chip', { style: `border-color:${activePreset.color};color:${activePreset.color};font-size:11px` }, activePreset.tag)),
+      h('div', { style: 'display:flex;gap:12px;font-family:var(--font-mono);font-size:11.5px;color:#9fb3d0;direction:ltr' },
+        h('span', {}, `HR ${activePreset.hr}`),
+        h('span', {}, `Axis ${activePreset.axis}`),
+        h('span', {}, `QTc ${activePreset.qtc}`))
+    );
+  }
+
+  function drawHeroFrame() {
+    const W = ecgCanvas.clientWidth || 520;
+    const H = 190;
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    if (ecgCanvas.width !== Math.round(W * dpr)) {
+      ecgCanvas.width = Math.round(W * dpr);
+      ecgCanvas.height = Math.round(H * dpr);
+    }
+    const c = ecgCanvas.getContext('2d');
+    c.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+    // Dark monitor grid
+    c.fillStyle = '#040912';
+    c.fillRect(0, 0, W, H);
+    c.strokeStyle = 'rgba(47, 224, 194, 0.08)';
+    c.lineWidth = 1;
+    for (let x = 0; x < W; x += 22) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); }
+    for (let y = 0; y < H; y += 22) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+
+    if (simData && simData.leads) {
+      const arr = simData.leads[activePreset.lead] || simData.leads.II;
+      const startIdx = Math.floor(arr.length * 0.08);
+      const endIdx = Math.floor(arr.length * 0.92);
+      const len = endIdx - startIdx;
+      const midY = H * 0.56;
+      const scaleY = H * 0.28;
+
+      scanPhase = (scanPhase + 0.0045) % 1;
+      const headX = scanPhase * W;
+
+      // Glow trail
+      c.save();
+      c.strokeStyle = activePreset.color;
+      c.lineWidth = 2.2;
+      c.shadowColor = activePreset.color;
+      c.shadowBlur = 10;
+      c.beginPath();
+      for (let i = 0; i < len; i++) {
+        const x = (i / (len - 1)) * W;
+        // Erase brief wipe gap right ahead of sweep beam
+        const dist = (x - headX + W) % W;
+        if (dist > 0 && dist < 18) {
+          c.stroke();
+          c.beginPath();
+          continue;
+        }
+        const y = midY - arr[startIdx + i] * scaleY;
+        if (i === 0) c.moveTo(x, y);
+        else c.lineTo(x, y);
+      }
+      c.stroke();
+      c.restore();
+
+      // Sweep cursor
+      c.strokeStyle = 'rgba(255,255,255,0.28)';
+      c.lineWidth = 1.5;
+      c.beginPath(); c.moveTo(headX, 0); c.lineTo(headX, H); c.stroke();
+    }
+    rafId = requestAnimationFrame(drawHeroFrame);
+  }
+
+  rebuildHeroECG();
+  rafId = requestAnimationFrame(drawHeroFrame);
+
+  const hero = h('section.cl-hero', {},
+    h('div', {},
+      h('div.chip.ok', {}, 'CardioLab Studio v2.0 · شبیه‌ساز بالینی و الکتروفیزیولوژی'),
+      h('h1', {}, 'از آناتومی تا کات‌لب و ECG — استودیوی یکپارچه قلب'),
+      h('p.cl-hero-sub', {},
+        'سیگنال ECG با مدل ریاضی دایپل قلبی تولید می‌شود، دریچه‌ها را با فونوکاردیوگرام دوقابی مقایسه کنید، آنژیوگرافی کرونری C-Arm را در سه پنل تمرین کنید و بیش از ۳۱۰ کیس بالینی را گام‌به‌گام حل نمایید.'),
+      h('div.cl-hero-actions', {},
+        h('button.btn.primary', { onclick: () => ctx.navigate('lab') }, '⚡ آزمایشگاه ۱۲ لید ECG'),
+        h('button.btn', { onclick: () => ctx.navigate('auscultation') }, '🎧 سمع دوقابی دریچه‌ها'),
+        h('button.btn', { onclick: () => ctx.navigate('angio') }, '🫀 آنژیوگرافی C-Arm'),
+        pathButton(ctx)
+      )
+    ),
+    h('div.ecg-hero-frame', {},
+      tabsWrap,
+      h('div.ecg-hero-canvas-wrap', {}, ecgCanvas),
+      metaWrap,
+      h('div', { style: 'display:flex;justify-content:space-between;align-items:center;margin-top:10px' },
+        h('span.small', { style: 'color:#6b809e' }, 'تولید زنده با مدل دایپل · ۲۵ mm/s'),
+        h('button.btn.sm.primary', { onclick: () => ctx.navigate('lab') }, 'باز کردن در کارگاه کامل ◀')
+      )
+    )
+  );
+
+  /* ---------------- 3-Track "Where to Start" ---------------- */
+  const tracks = h('div.quick-start-grid', {},
+    h('button.track-card', { onclick: () => ctx.navigate('anatomy') },
+      h('span.track-badge', { style: 'background:var(--teal-dim);color:var(--teal-bright)' }, 'مسیر ۱ · پایه و استاجری'),
+      h('div.track-title', {}, 'آناتومی لایه‌دار، چرخهٔ ویگرز و هدایت'),
+      h('div.track-desc', {}, 'تسلط بر حفره‌ها، دریچه‌ها، نمودار فشار-حجم و انتقال ایمپالس از SA تا پورکنژ.')),
+    h('button.track-card', { onclick: () => ctx.navigate('angio') },
+      h('span.track-badge', { style: 'background:var(--azure-dim);color:var(--azure-bright)' }, 'مسیر ۲ · کارگاه تخصصی و کات‌لب'),
+      h('div.track-title', {}, 'آزمایشگاه ECG + آنژیوگرافی C-Arm + سمع'),
+      h('div.track-desc', {}, 'دستکاری محور قلب، نماهای LAO/RAO کات‌لب با تزریق کنتراست، و مقایسه صوتی/تصویری دریچه‌ها.')),
+    h('button.track-card', { onclick: () => ctx.navigate('cases') },
+      h('span.track-badge', { style: 'background:var(--crimson-dim);color:var(--crimson-bright)' }, 'مسیر ۳ · کشیک و تصمیم بالینی'),
+      h('div.track-title', {}, `${faNum(totalCases)} کیس بالینی + بیمار مجازی + فرمول‌ها`),
+      h('div.track-desc', {}, 'مدیریت کیس‌های اورژانس، تجویز دارو با تأثیر بر علائم حیاتی و ماشین‌حساب‌های قلبی.')))
+  ;
+
+  const stats = h('div.grid.g4.stat-grid', { style: 'margin-top:16px' },
+    statCard('۱۲+۷', 'لید استاندارد و تکمیلی', 'محاسبهٔ هم‌زمان V1–V6، اندامی و V7–V9 / V4R'),
+    statCard(faNum(PATTERNS.length), 'الگوی پاتولوژیک', 'آریتمی، STEMI، بلوک‌ها، مادرزادی و دریچه‌ای'),
+    statCard(faNum(totalCases), 'کیس و سناریوی بالینی', 'شامل ۲۰ اورژانس واقعی و بیمار مجازی تعاملی'),
+    statCard('۶', 'ماشین‌حساب و ابزار کات‌لب', 'QTc، CHA₂DS₂-VASc، HEART، HAS-BLED + شبیه‌ساز C-Arm'));
+
+  /* ---------------- Asymmetric Bento Showcase ---------------- */
+  const bento = panel('کارگاه‌های ویژهٔ نسخهٔ ۲.۰', 'دسترسی سریع به ماژول‌های تعاملی',
+    h('div.bento-grid', {},
+      h('button.bento-card.span2', { onclick: () => ctx.navigate('angio') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '🫀'), h('span.chip.violet', {}, 'جدید · کات‌لب ۳پنلی')),
+        h('div.bento-title', {}, 'شبیه‌ساز آنژیوگرافی کرونری C-Arm'),
+        h('div.bento-desc', {}, 'تنظیم زوایای LAO/RAO و CRA/CAU، تزریق کنتراست زنده در فلوروسکوپی، نمایش تنگی و آزمون تشخیص رگ درگیر.')),
+      h('button.bento-card.span2', { onclick: () => ctx.navigate('auscultation') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '🎧'), h('span.chip.ok', {}, 'ارتقایافته · دوقابی')),
+        h('div.bento-title', {}, 'آزمایشگاه سمع قلب + مقایسه دوقابی دریچه‌ها'),
+        h('div.bento-desc', {}, 'مقایسه هم‌زمان AS/AR و MS/MR با انیمیشن لت‌های دریچه، فیلتر Bell/Diaphragm و اسلایدر See-Through قفسه سینه.')),
+      h('button.bento-card', { onclick: () => ctx.navigate('calc') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '🧮'), h('span.chip.gold', {}, '۶ ابزار بالینی')),
+        h('div.bento-title', {}, 'هاب ماشین‌حساب‌های قلبی'),
+        h('div.bento-desc', {}, 'محاسبه آنی QTc، MAP، CHA₂DS₂-VASc، HAS-BLED، HEART و BSA.')),
+      h('button.bento-card', { onclick: () => ctx.navigate('patient') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '🩺'), h('span.chip', {}, 'مانیتور علائم حیاتی')),
+        h('div.bento-title', {}, 'بیمار مجازی بدون لو رفتن تشخیص'),
+        h('div.bento-desc', {}, 'بررسی شرح حال، ECG و مانیتور علائم حیاتی و تصمیم‌گیری درمانی.')),
+      h('button.bento-card', { onclick: () => ctx.navigate('compare') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '⚖️'), h('span.chip', {}, 'تفکیک الگوها')),
+        h('div.bento-title', {}, 'مقایسهٔ دو الگوی ECG'),
+        h('div.bento-desc', {}, 'افتراق STEMI از پریکاردیت، VT از SVT و بلوک‌ها در یک نما.')),
+      h('button.bento-card', { onclick: () => ctx.navigate('review') },
+        h('div.bento-head', {}, h('span.bento-ico', {}, '🧠'), h('span.chip', {}, 'SRS هوشمند')),
+        h('div.bento-title', {}, 'مرور فاصله‌دار و آزمون تستی'),
+        h('div.bento-desc', {}, 'الگوریتم مرور هوشمند برای تثبیت طولانی‌مدت نوارخوانی.'))
+    )
+  );
+
+  const flow = panel('نقشهٔ ۸ ایستگاه استودیو', 'مسیر خطی آموزش — روی هر ایستگاه کلیک کنید',
     h('div.studio-flow', {},
       STATIONS.map((st, i) => {
         const vals = st.stops.map((sid) => done[sid]).filter((v) => v != null);
@@ -187,57 +323,17 @@ export function mount(root, ctx) {
 
   root.append(
     hero,
-    h('div.stat-section', {}, stats),
+    tracks,
+    stats,
+    h('div', { style: 'margin-top:16px' }, bento),
     bloomPanel(),
     gamifyPanel(),
-    flow,
-    h('div.grid.g2.home-lower', {}, howtoCard(), aboutCard(ctx))
+    h('div', { style: 'margin-top:16px' }, flow)
   );
 
-  // onboarding overlay
-  let onb = null;
-  try { onb = localStorage.getItem('heartecg.onboarded'); } catch { onb = null; }
-  if (!onb) {
-    const steps = [
-      { t: 'خوش‌آمدید به استودیو قلب', d: 'این استودیو، مدل‌محور ECG را آموزش می‌دهد: از آناتومی و فیزیولوژی تا تفسیر کیس‌های بالینی.' },
-      { t: '۸ ایستگاه آموزشی', d: 'مسیر شما در نقشهٔ پایین نمایش داده شده: بنیاد قلبی، الکتروفیزیولوژی، الگوها، بالینی، تمرین، ارزیابی.' },
-      { t: 'تولید نوار، نه نمایش تصویر', d: 'هر الگو با تغییر محور/الکترود/ضربان، نوار واقعی‌یی تولید می‌کند — کاملاً آفلاین و محلی.' },
-      { t: 'شروع کنید', d: 'ورود به آزمایشگاه ECG یا شروع از آناتومی. هر وقت خواستید می‌توانید از این راهنما عبور کنید.' },
-    ];
-    let si = 0;
-    const obOverlay = h('div.ob-overlay', {
-      onclick: (e) => { if (e.target === obOverlay) dismiss(); },
-    });
-    const obCard = h('div.ob-card');
-    function renderOb() {
-      clear(obCard);
-      const st = steps[si];
-      obCard.append(
-        h('div.ob-icon', {}, si < steps.length - 1 ? '🫀' : '🚀'),
-        h('div.ob-progress', {}, `${faNum(si + 1)} / ${faNum(steps.length)}`),
-        h('h2.ob-title', {}, st.t),
-        h('p.ob-desc', {}, st.d),
-        h('div.ob-btns', {},
-          h('button.btn.sm.ghost', {
-            onclick: () => { si = Math.max(0, si - 1); renderOb(); },
-            disabled: si === 0,
-          }, 'قبلی'),
-          h('button.btn.primary', {
-            onclick: () => {
-              if (si < steps.length - 1) { si++; renderOb(); }
-              else dismiss();
-            },
-          }, si < steps.length - 1 ? 'بعدی' : 'شروع کار')
-        )
-      );
-    }
-    function dismiss() {
-      try { localStorage.setItem('heartecg.onboarded', '1'); } catch {}
-      if (obOverlay.parentNode) obOverlay.parentNode.removeChild(obOverlay);
-    }
-    obOverlay.appendChild(obCard);
-    root.appendChild(obOverlay);
-    renderOb();
-  }
-  return {};
+  return {
+    destroy() {
+      if (rafId) cancelAnimationFrame(rafId);
+    },
+  };
 }
