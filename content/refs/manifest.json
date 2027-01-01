@@ -5,11 +5,11 @@
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 40,
-  "pairs": 3240,
-  "wordsEn": 236622,
-  "wordsFa": 236550,
-  "figures": 194
+  "refs": 42,
+  "pairs": 3367,
+  "wordsEn": 246382,
+  "wordsFa": 246448,
+  "figures": 203
  },
  "refs": [
   {
@@ -302,6 +302,83 @@
    "media_missing": [],
    "media_external": [],
    "terms": 25
+  },
+  {
+   "slug": "harrison-ch007",
+   "path": "refs/harrison-ch007.html",
+   "title_fa": "ایمنی و کیفیت مراقبت سلامت (The Safety and Quality of Health Care)",
+   "title_en": "The Safety and Quality of Health Care",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "7",
+    "part": "Part 1: The Profession of Medicine",
+    "pages": "42-45",
+    "year": "2025",
+    "authors": "David W. Bates"
+   },
+   "source_line": "هریسون ۲۰۲۵ — فصل ۷ (ص ۴۲-۴۵)",
+   "summary_fa": "فصل ۷ هریسون: ایمنی و کیفیت مراقبت سلامت. ایمنی و کیفیت به‌مثابه دو بُعد مرکزی مراقبت سلامت و نسبت آن‌ها، نظریهٔ ایمنی (لغزش و اشتباه) و نظریهٔ سامانه‌ها با نمودار «پنیر سوئیسی» (شکل ۷-۱)، عوامل افزایش‌دهندهٔ احتمال خطا (خستگی، استرس، وقفه‌ها، پیچیدگی و گذارها)، فراوانی رویدادهای نامطلوب در مراقبت سلامت بر اساس مطالعهٔ عملکرد پزشکی هاروارد و رویدادهای نامطلوب دارویی، راهبردهای پیشگیری (فهرست‌های وارسی، ورود رایانه‌ای دستور پزشک، بارکدگذاری و پمپ‌های هوشمند)، تصویر ملی ایمنی و سنجش ایمنی، نظریهٔ کیفیت دونابدین (ساختار، فرایند و پیامد)، چرخهٔ برنامه‌ریزی-اجرا-بررسی-اقدام (شکل ۷-۲) و بهبود مستمر کیفیت، داده‌های وضعیت کنونی کیفیت (مطالعهٔ رند و اطلس دارتموث)، راهبردهای بهبود کیفیت در سطح فردی و سامانه‌ای، مدل مراقبت مزمن (شکل ۷-۳)، وضعیت ملی سنجش کیفیت و سنجه‌های بالینی کیفیت الکترونیک، گزارش‌دهی عمومی و پرداخت بر اساس عملکرد.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 75,
+   "words_en": 4733,
+   "words_fa": 4853,
+   "figures": 3,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch007/figure-7-1.png",
+    "media/harrison-ch007/figure-7-2.png",
+    "media/harrison-ch007/figure-7-3.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 25
+  },
+  {
+   "slug": "harrison-ch008",
+   "path": "refs/harrison-ch008.html",
+   "title_fa": "ارزش معاینهٔ فیزیکی در پزشکی مدرن (The Value of the Physical Examination in Modern Medicine)",
+   "title_en": "The Value of the Physical Examination in Modern Medicine",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "8",
+    "part": "Part 1: The Profession of Medicine",
+    "pages": "46-51",
+    "year": "2025",
+    "authors": "Abraham Verghese, Steven McGee"
+   },
+   "source_line": "هریسون ۲۰۲۵ — فصل ۸ (ص ۴۶-۵۱)",
+   "summary_fa": "فصل ۸ هریسون: ارزش معاینهٔ فیزیکی در پزشکی مدرن. پیشرفت پزشکی و نقش هوش مصنوعی در برابر تجربهٔ شخصی بیمار، سیر تاریخی معاینهٔ فیزیکی از بقراط و وسالیوس تا دق آونبروگر و ابزارهای جدید بالینی (گوشی پزشکی، افتالموسکوپ، دماسنج، چکش رفلکس و کاف فشار خون)، حکایت جو بل و مهارت بازرسی، پنج دلیل مرتبط‌ماندن معاینهٔ فیزیکی، معاینهٔ فیزیکی به‌مثابه تنها وسیلهٔ تشخیص (جدول ۸-۱)، معاینهٔ فیزیکی مبتنی بر شواهد با قابلیت اعتماد و آمارهٔ کاپا، احتمال پیش‌آزمون و پس‌آزمون (جدول ۸-۲)، نسبت احتمال و تفسیر آن (جدول ۸-۳ و شکل ۸-۱)، علائم فیزیکی به‌مثابه نقاط تصمیم و قواعد توقف (جدول ۸-۴)، یافتن سرنخ‌های اختلالات بدون علامت (جدول ۸-۵)، خطای پزشکی ناشی از غفلت در معاینه و نقش رادیولوژیست‌ها، و معاینهٔ فیزیکی به‌مثابه آیین معنادار برای بیمار و پزشک.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 52,
+   "words_en": 5027,
+   "words_fa": 5045,
+   "figures": 6,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch008/table-8-1.png",
+    "media/harrison-ch008/table-8-3.png",
+    "media/harrison-ch008/table-8-2.png",
+    "media/harrison-ch008/figure-8-1.png",
+    "media/harrison-ch008/table-8-4.png",
+    "media/harrison-ch008/table-8-5.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 48
   },
   {
    "slug": "harrison-ch007",

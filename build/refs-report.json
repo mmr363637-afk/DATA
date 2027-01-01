@@ -1,47 +1,46 @@
 {
- "generatedAt": "2027-01-01T21:48:45Z",
+ "generatedAt": "2027-01-01T22:06:27Z",
  "problems": [],
  "refs": [
   {
-   "slug": "harrison-ch006",
-   "path": "refs/harrison-ch006.html",
-   "title_fa": "غربالگری و پیشگیری از بیماری (Screening and Prevention of Disease)",
-   "title_en": "Screening and Prevention of Disease",
+   "slug": "harrison-ch008",
+   "path": "refs/harrison-ch008.html",
+   "title_fa": "ارزش معاینهٔ فیزیکی در پزشکی مدرن (The Value of the Physical Examination in Modern Medicine)",
+   "title_en": "The Value of the Physical Examination in Modern Medicine",
    "kind": "chapter",
    "rights": "licensed",
    "subject": "general",
    "source": {
     "book": "Harrison's Principles of Internal Medicine",
     "edition": "22",
-    "chapter": "6",
+    "chapter": "8",
     "part": "Part 1: The Profession of Medicine",
-    "pages": "37-41",
+    "pages": "46-51",
     "year": "2025",
-    "authors": "Gary J. Martin"
+    "authors": "Abraham Verghese, Steven McGee"
    },
-   "source_line": "هریسون ۲۰۲۵ — فصل ۶ (ص ۳۷-۴۱)",
-   "summary_fa": "فصل ۶ هریسون: غربالگری و پیشگیری از بیماری. تعریف خدمات پیشگیرانه و تفاوت آن با مداخلات درمانی، داده‌های ژنومی زایا و امتیازهای خطر چندژنی، داده‌های اُمیک و تصویربرداری در لایه‌بندی خطر، اصول بنیادی غربالگری سازمان جهانی بهداشت (جدول ۶-۱) و بار بیماری‌های شایع (جدول ۶-۲)، فاز پیش‌بالینی و مدت بقا، روش‌های سنجش سودهای سلامت (سوگیری زمان پیش‌رو و زمان طول، نقاط پایانی، شمار لازم برای غربالگری، امید به زندگی؛ جدول ۶-۳)، آسیب‌های غربالگری (مثبت کاذب، تشخیص بیش‌ازحد، اضطراب، پرتو)، سنجش سود در برابر آسیب و نقش کارگروه خدمات پیشگیرانهٔ ایالات متحده (جدول‌های ۶-۴ و ۶-۵)، تصمیم‌گیری مشترک، مشاوره دربارهٔ رفتارهای سالم (جدول ۶-۶)، و اجرای پیشگیری در عمل (جدول ۶-۷).",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۸ (ص ۴۶-۵۱)",
+   "summary_fa": "فصل ۸ هریسون: ارزش معاینهٔ فیزیکی در پزشکی مدرن. پیشرفت پزشکی و نقش هوش مصنوعی در برابر تجربهٔ شخصی بیمار، سیر تاریخی معاینهٔ فیزیکی از بقراط و وسالیوس تا دق آونبروگر و ابزارهای جدید بالینی (گوشی پزشکی، افتالموسکوپ، دماسنج، چکش رفلکس و کاف فشار خون)، حکایت جو بل و مهارت بازرسی، پنج دلیل مرتبط‌ماندن معاینهٔ فیزیکی، معاینهٔ فیزیکی به‌مثابه تنها وسیلهٔ تشخیص (جدول ۸-۱)، معاینهٔ فیزیکی مبتنی بر شواهد با قابلیت اعتماد و آمارهٔ کاپا، احتمال پیش‌آزمون و پس‌آزمون (جدول ۸-۲)، نسبت احتمال و تفسیر آن (جدول ۸-۳ و شکل ۸-۱)، علائم فیزیکی به‌مثابه نقاط تصمیم و قواعد توقف (جدول ۸-۴)، یافتن سرنخ‌های اختلالات بدون علامت (جدول ۸-۵)، خطای پزشکی ناشی از غفلت در معاینه و نقش رادیولوژیست‌ها، و معاینهٔ فیزیکی به‌مثابه آیین معنادار برای بیمار و پزشک.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 44,
-   "words_en": 3523,
-   "words_fa": 3634,
-   "figures": 7,
+   "pairs": 52,
+   "words_en": 5027,
+   "words_fa": 5045,
+   "figures": 6,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch006/table-6-1.png",
-    "media/harrison-ch006/table-6-2.png",
-    "media/harrison-ch006/table-6-3.png",
-    "media/harrison-ch006/table-6-4.png",
-    "media/harrison-ch006/table-6-5.png",
-    "media/harrison-ch006/table-6-6.png",
-    "media/harrison-ch006/table-6-7.png"
+    "media/harrison-ch008/table-8-1.png",
+    "media/harrison-ch008/table-8-3.png",
+    "media/harrison-ch008/table-8-2.png",
+    "media/harrison-ch008/figure-8-1.png",
+    "media/harrison-ch008/table-8-4.png",
+    "media/harrison-ch008/table-8-5.png"
    ],
    "media_missing": [],
    "media_external": [],
-   "terms": 25
+   "terms": 48
   }
  ]
 }
