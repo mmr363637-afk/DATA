@@ -5,11 +5,11 @@
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 34,
-  "pairs": 2452,
-  "wordsEn": 179558,
-  "wordsFa": 178099,
-  "figures": 138
+  "refs": 35,
+  "pairs": 2544,
+  "wordsEn": 188889,
+  "wordsFa": 186973,
+  "figures": 143
  },
  "refs": [
   {
@@ -1298,6 +1298,45 @@
    "media_missing": [],
    "media_external": [],
    "terms": 20
+  },
+  {
+   "slug": "harrison-ch032",
+   "path": "refs/harrison-ch032.html",
+   "title_fa": "آفازی، از دست رفتن حافظه و سایر اختلالات شناختی (Aphasia, Memory Loss, and Other Cognitive Disorders)",
+   "title_en": "Aphasia, Memory Loss, and Other Cognitive Disorders",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "32",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 3: Nervous System Dysfunction",
+    "pages": "200-208",
+    "year": "2025",
+    "authors": "M.-Marsel Mesulam"
+   },
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۳۲ · ص ۲۰۰-۲۰۸",
+   "summary_fa": "فصل ۳۲ هریسون: آفازی، از دست رفتن حافظه و سایر اختلالات شناختی. قشر ارتباطی و پنج شبکهٔ بزرگ‌مقیاس (پری‌سیلویان چپ برای زبان، آهیانه‌ای‑پیشانی برای جهت‌یابی فضایی، پس‌سری‑گیجگاهی برای بازشناسی چهره و شیء، لیمبیک برای حافظهٔ رویدادی، پیش‌پیشانی برای کارکرد اجرایی) و شبکهٔ حالت پیش‌فرض؛ معاینهٔ بالینی زبان (آنومی، پارافازی معنایی و واجی، روانی، نحو، درک، تکرار، آلکسی/آگرافیا)؛ آفازی‌های سکته (جدول ۳۲-۱): ورنیکه، بروکا، هدایتی، ترانس‌کورتیکال روان و ناروان، کلی و انزوایی، آنومیک، زیرقشری، کری خالص واژه، آلکسی خالص بدون آگرافیا؛ آپراکسی گفتار و آفمیا، آپراکسی ایدئوموتور، بوکوفاسیال، ایده‌ای، اندام‑حرکتی و سندرم دست بیگانه؛ سندرم گرستمن؛ کاربردشناسی و آهنگ کلام؛ آفازی‌های پیشروندهٔ neurodegenerative (PPA): آگراماتیک، معنایی، لوگوپنیک و مختلط؛ شبکهٔ آهیانه‌ای‑پیشانی و بی‌توجهی نیم‌فضایی (شکل ۳۲-۳)، خاموشی، آنوزوگنوزیا؛ سندرم بالینت، سیمولتاناگنوزیا، آپراکسی لباس پوشیدن و ساخت‌وساز، اختلالات مسیریابی؛ آتروفی قشری پسین (PCA) و شکل ۳۲-۴؛ پروزوپاگنوزیا، آگنوزیای بینایی، آکروماتوپسیا، دمانس معنایی؛ شبکهٔ لیمبیک، مدار پاپز، حالت فراموشی، تظاهرسازی حافظه، علل (آلزایمر/DAT/aMCI، ورنیکه‑کورساکوف، آنسفالیت لیمبیک، فراموشی کلی گذرا)؛ شبکهٔ پیش‌پیشانی: سندرم اَبولیک و رفع بازداری، معاینه (دامنهٔ ارقام، روانی کلامی، برو‑نرو)، bvFTD و علل؛ مراقبت از بیماران با نقص کارکردهای عالی مغزی: بهبود خودبه‌خودی، دیاشیز، مداخلات دارویی و غیردارویی، تشخیص اتیولوژیک با نشانگرهای زیستی.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 92,
+   "words_en": 9331,
+   "words_fa": 8874,
+   "figures": 5,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch032/figure-32-1.png",
+    "media/harrison-ch032/table-32-1.png",
+    "media/harrison-ch032/figure-32-2.png",
+    "media/harrison-ch032/figure-32-3.png",
+    "media/harrison-ch032/figure-32-4.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 35
   }
  ]
 }
