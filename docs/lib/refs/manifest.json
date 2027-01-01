@@ -6,10 +6,10 @@
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
   "refs": 40,
-  "pairs": 3252,
-  "wordsEn": 237682,
-  "wordsFa": 236570,
-  "figures": 188
+  "pairs": 3240,
+  "wordsEn": 236909,
+  "wordsFa": 236195,
+  "figures": 191
  },
  "refs": [
   {
@@ -162,24 +162,25 @@
     "year": "2025",
     "authors": "Julie A. Bettinger, Hana Mitchell"
    },
-   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۳ · ص ۱۵-۱۹",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۳ (ص ۱۵-۱۹)",
    "summary_fa": "فصل ۳ هریسون: مخالفت و تردید نسبت به واکسن. تعریف WHO/SAGE از تردید واکسن، پوشش واکسیناسیون و شیوع‌های سرخک در آمریکای شمالی (جدول ۳-۱)، پیوستار پذیرش واکسن (شکل ۳-۱) و سه تعیین‌کنندهٔ بی‌خیالی، آسودگی و اعتماد، روندهای اجتماعی و فرهنگی (مراقبت فردمحور، فرزندپروری، رسانه‌های سنتی، اینترنت و شبکه‌های اجتماعی و همه‌گیری اطلاعات)، رویکرد به بیمار و مؤلفه‌های توصیهٔ مؤثر واکسن (قدرت توصیه، ارتباط متناسب، شفافیت، منابع در دسترس، تقویت)، نمونه گفت‌وگوها (جدول ۳-۲)، فرصت‌های ازدست‌رفته، رخدادهای ناگوار، نابرابری در دسترسی، مراقبت از نظر فرهنگی ایمن و گفت‌وگو با بیماران ردکنندهٔ واکسن.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 86,
-   "words_en": 6437,
-   "words_fa": 6369,
-   "figures": 2,
+   "pairs": 73,
+   "words_en": 5667,
+   "words_fa": 5895,
+   "figures": 3,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch003/fig-3-1.png",
+    "media/harrison-ch003/table-3-1.png",
+    "media/harrison-ch003/figure-3-1.png",
     "media/harrison-ch003/table-3-2.png"
    ],
    "media_missing": [],
    "media_external": [],
-   "terms": 22
+   "terms": 24
   },
   {
    "slug": "harrison-ch004",
@@ -198,24 +199,26 @@
     "year": "2025",
     "authors": "Daniel B. Mark, John B. Wong"
    },
-   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۴ · ص ۲۰-۲۸",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۴ (ص ۲۰-۲۸)",
    "summary_fa": "فصل ۴ هریسون: تصمیم‌گیری در پزشکی بالینی. تخصص بالینی و استدلال شهودی در برابر تحلیلی (نظریهٔ دوفرآیندی، تشخیص الگو، میان‌برهای نمایندگی/دسترس‌پذیری/لنگراندازی/سادگی، مدل فرضیه‌ای-استنتاجی، متن‌های بیماری)، تصمیم‌گیری فردی‌شده و تأثیرهای غیربالینی (سبک طبابت، محیط طبابت، نظام‌های پرداخت)، سنجه‌های دقت آزمون تشخیصی (حساسیت، ویژگی، جدول ۴-۱)، منحنی ROC (شکل ۴-۱)، قاعدهٔ بیز و نوموگرام (شکل ۴-۲)، نسبت درست‌نمایی، کاربرد در تشخیص CAD، مدل‌های پیش‌بینی خطر و قاعدهٔ ولز (جدول ۴-۲)، تحلیل تصمیم، نظام‌های پشتیبانی تصمیم و هوش مصنوعی، تشخیص به‌عنوان عنصری از کیفیت مراقبت، پزشکی مبتنی بر شواهد، منابع شواهد (کارآزمایی‌ها و ثبت‌ها)، فراتحلیل و NNT، و راهنماهای طبابت بالینی.",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 109,
-   "words_en": 10858,
-   "words_fa": 10775,
-   "figures": 2,
+   "pairs": 110,
+   "words_en": 10855,
+   "words_fa": 10874,
+   "figures": 4,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch004/fig-4-1.png",
-    "media/harrison-ch004/fig-4-2.png"
+    "media/harrison-ch004/table-4-1.png",
+    "media/harrison-ch004/figure-4-1.png",
+    "media/harrison-ch004/figure-4-2.png",
+    "media/harrison-ch004/table-4-2.png"
    ],
    "media_missing": [],
    "media_external": [],
-   "terms": 24
+   "terms": 28
   },
   {
    "slug": "harrison-ch005",
