@@ -1,7 +1,30 @@
 // RadioLab Studio — Section D: Interactive CT Lab
 // Axial, Coronal, Sagittal Multi-Slice Stacks + Filmstrip + HU Windowing + CT Pathology & Contrast Comparison
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
+
+function buildScoutSvg(plane, pct) {
+  const clamped = Math.max(0.06, Math.min(0.94, pct));
+  const y = (10 + clamped * 56).toFixed(1);
+  const x = (10 + clamped * 48).toFixed(1);
+  const isSag = /sagittal/i.test(plane || '');
+  const isCor = /coronal/i.test(plane || '');
+  // Anatomical silhouette (head/torso) + dynamic cut line
+  return `
+    <svg class="scout-svg" viewBox="0 0 68 76" aria-hidden="true">
+      <rect x="1" y="1" width="66" height="74" rx="6" fill="#040914" stroke="rgba(148,179,224,0.22)"/>
+      <circle cx="34" cy="18" r="9" fill="none" stroke="rgba(148,179,224,0.38)" stroke-width="1.4"/>
+      <path d="M18 32 Q34 27 50 32 L52 67 L16 67 Z" fill="rgba(34,211,238,0.06)" stroke="rgba(148,179,224,0.38)" stroke-width="1.4"/>
+      ${isSag
+        ? `<line x1="${x}" y1="6" x2="${x}" y2="70" stroke="#22d3ee" stroke-width="2"/><circle cx="${x}" cy="38" r="2.2" fill="#22d3ee"/>`
+        : isCor
+        ? `<line x1="12" y1="${y}" x2="56" y2="${y}" stroke="#f59e0b" stroke-width="2" stroke-dasharray="3 1.5"/><circle cx="34" cy="${y}" r="2.2" fill="#f59e0b"/>`
+        : `<line x1="10" y1="${y}" x2="58" y2="${y}" stroke="#22d3ee" stroke-width="2"/><circle cx="34" cy="${y}" r="2.2" fill="#22d3ee"/>`
+      }
+      <text x="5" y="72" fill="#7dd3fc" font-size="6.5" font-family="monospace">${isSag ? 'SAG' : isCor ? 'COR' : 'AX'}</text>
+    </svg>
+  `;
+}
 
 export function renderCtView(container, ctx) {
   const ctLab = ctx.studies?.ctLab || { stacks: [], pathologyCases: [] };
@@ -18,7 +41,7 @@ export function renderCtView(container, ctx) {
             <p style="margin-top:3px">اسکرول برش‌های واقعی Axial، Coronal و Sagittal با اسکرولر موس و نوار Filmstrip، تنظیم پنجره‌های هونسفیلد و مقایسه کنتراست‌دار با بدون کنتراست.</p>
           </div>
           <div class="chip-row" id="ctModeBar">
-            <button type="button" class="chip ${mode === 'stacks' ? 'active' : ''}" data-ct-mode="stacks">📚 اسکرول چندسطحی استک‌ها (۱۰۵ برش)</button>
+            <button type="button" class="chip ${mode === 'stacks' ? 'active' : ''}" data-ct-mode="stacks">📚 اسکرول چندسطحی استک‌ها (۱۵۱ برش)</button>
             <button type="button" class="chip ${mode === 'pathology' ? 'active' : ''}" data-ct-mode="pathology">🩺 پاتولوژی‌ها و مقایسه کنتراست</button>
           </div>
         </div>
@@ -58,12 +81,18 @@ export function renderCtView(container, ctx) {
         <div style="display:flex;flex-direction:column;gap:12px">
           <div class="card">
             <div class="card-header">
-              <h3 class="card-title">📍 سطح برش فعلی</h3>
+              <h3 class="card-title">📍 لوکالایزر اسکاوت و سطح برش</h3>
               <span class="badge cyan ltr" id="ctSliceBadge">Slice 1 / ${stack.slices.length}</span>
             </div>
-            <div class="callout cyan" id="ctSliceNote">${stack.slices[0]?.label || ''}</div>
-            <p style="font-size:12px;color:var(--text-2);margin:10px 0 0">
-              💡 <strong>نکته تعاملی:</strong> چرخ موس را روی تصویر بچرخانید، از اسلایدر پایین یا تصاویر کوچک نوار Filmstrip استفاده کنید تا از بالا به پایین یا از قدام به خلف حرکت کنید.
+            <div class="scout-widget">
+              <div id="ctScoutSlot">${buildScoutSvg(stack.plane, 0.5)}</div>
+              <div style="font-size:12px;line-height:1.6">
+                <div style="font-weight:800;color:var(--accent)">Mini-Scout Localizer</div>
+                <div id="ctSliceNote" style="color:var(--text-0)">${stack.slices[0]?.label || ''}</div>
+              </div>
+            </div>
+            <p style="font-size:12px;color:var(--text-2);margin:6px 0 0">
+              💡 <strong>نکته تعاملی:</strong> از چرخ موس، کلیدهای <span class="mono">←/→</span> یا دکمه <span class="mono">▶ Cine</span> برای پخش پیوسته استفاده کنید.
             </p>
           </div>
 
@@ -95,8 +124,10 @@ export function renderCtView(container, ctx) {
       onSliceChange: (idx, sl) => {
         const badge = body.querySelector('#ctSliceBadge');
         const note = body.querySelector('#ctSliceNote');
+        const scout = body.querySelector('#ctScoutSlot');
         if (badge) badge.textContent = `Slice ${idx + 1} / ${stack.slices.length}`;
         if (note) note.textContent = sl?.label || '';
+        if (scout) scout.innerHTML = buildScoutSvg(stack.plane, idx / Math.max(1, stack.slices.length - 1));
       },
     });
 
@@ -104,6 +135,8 @@ export function renderCtView(container, ctx) {
     const midIdx = Math.floor(stack.slices.length / 2);
     body.querySelector('#ctSliceBadge').textContent = `Slice ${midIdx + 1} / ${stack.slices.length}`;
     body.querySelector('#ctSliceNote').textContent = stack.slices[midIdx]?.label || '';
+    const initScout = body.querySelector('#ctScoutSlot');
+    if (initScout) initScout.innerHTML = buildScoutSvg(stack.plane, midIdx / Math.max(1, stack.slices.length - 1));
 
     body.querySelector('#ctStackChips').addEventListener('click', (e) => {
       const b = e.target.closest('[data-st]');
@@ -136,6 +169,14 @@ export function renderCtView(container, ctx) {
             <strong>🔍 یافته تشخیصی کلیدی:</strong>
             <p style="margin:4px 0 0">${item.finding}</p>
           </div>
+          ${(item.labContext && item.labContext.length) ? `
+            <div style="margin-bottom:10px">
+              <div style="font-size:11.5px;font-weight:700;color:var(--text-2)">🧪 زمینه آزمایشگاهی مرتبط (Lab Context):</div>
+              <div class="lab-chips-row">
+                ${item.labContext.map((lc) => `<span class="lab-chip ${lc.status || ''}">${lc.label}: <span class="mono">${lc.value}</span></span>`).join('')}
+              </div>
+            </div>
+          ` : ''}
           <div class="callout">
             <strong>💉 نقش کنتراست وریدی یددار:</strong>
             <ul style="margin:6px 0 0;padding-right:18px;font-size:12.5px">

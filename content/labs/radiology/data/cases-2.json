@@ -52,7 +52,9 @@
       "فشردگی نخاع گردنی و میلوپاتی C6–C7",
       "مننژیوم نخاعی اینترادورال-اکسترامدولاری"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-spine-cervical-myelopathy",
@@ -107,7 +109,9 @@
       "تنگی کانال نخاعی کمری",
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-spine-lumbar-disc",
@@ -161,7 +165,9 @@
       "آبسه اپیدورال نخاع کمری همراه با سندرم دم اسب (Spinal Epidural Abscess)",
       "فشردگی نخاع گردنی و میلوپاتی C6–C7"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-spine-lumbar-stenosis",
@@ -215,7 +221,9 @@
       "سیرنگومیلی (Syringomyelia)",
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-spine-syringomyelia",
@@ -270,7 +278,9 @@
       "فشردگی نخاع گردنی و میلوپاتی C6–C7",
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-spine-meningioma",
@@ -325,7 +335,9 @@
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)",
       "هرنیاسیون دیسک بین‌مهره‌ای کمری"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-ct-chronic-sdh-bilat",
@@ -380,7 +392,14 @@
       "هماتوم ساب‌دورال حاد-روی-مزمن دوطرفه (Bilateral Acute-on-Chronic SDH)",
       "شیزنسفالی لب‌باز (Open-Lip Schizencephaly)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-malignant-mca-pca",
@@ -435,7 +454,14 @@
       "کوفتگی خونریزی‌دهنده فرونتال کنترکوپ (Contrecoup Hemorrhagic Contusion)",
       "کیست آراکنوئید تمپورال چپ (یافته خوش‌خیم — مقلد SDH مزمن)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-pneumocephalus-fuji",
@@ -490,7 +516,14 @@
       "پنموسفالوس فشاری (Tension Pneumocephalus — Mount Fuji Sign)",
       "مالفورماسیون شریانی-وریدی مغزی (Cerebral AVM)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-contrecoup-contusion",
@@ -545,7 +578,14 @@
       "انسداد حاد M1 شریان مغزی میانی (Hyperdense MCA Sign)",
       "نشت مایع مغزی-نخاعی و پنوموسفالی پس از جراحی ترانس‌اسفنوئیدال هیپوفیز"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-oligodendroglioma",
@@ -600,7 +640,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "مالفورماسیون شریانی-وریدی مغزی (Cerebral AVM)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-ct-arachnoid-cyst",
@@ -655,7 +697,14 @@
       "مالفورماسیون دندی-واکر (Dandy-Walker)",
       "کیست آراکنوئید مغزی (Arachnoid Cyst)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-avm-coronal",
@@ -710,7 +759,14 @@
       "هماتوم اپیدورال حاد (Acute EDH)",
       "مالفورماسیون شریانی-وریدی مغزی (Cerebral AVM)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-nph-evans",
@@ -765,7 +821,9 @@
       "هماتوم ساب‌دورال حاد-روی-مزمن دوطرفه (Bilateral Acute-on-Chronic SDH)",
       "سکته ایسکمیک وسیع قلمرو شریان مغزی میانی چپ"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-cpm-trident",
@@ -820,7 +878,9 @@
       "کوردوم کلیووس (Clival Chordoma — Midline Skull Base)",
       "آنژیوگرافی رزونانس مغناطیسی حلقه ویلیس (TOF-MRA)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-hsv-encephalitis",
@@ -875,7 +935,14 @@
       "سکته ایسکمیک حاد شریان مغزی قدامی (ACA Infarction)",
       "گلیوبلاستوما با ادم وازوژنیک شدید در T2"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pcnsl-t2",
@@ -930,7 +997,14 @@
       "کاورتومای مغزی (Cerebral Cavernous Malformation — T2 Popcorn Sign)",
       "لنفوم اولیه سیستم عصبی مرکزی (PCNSL — نمای T2)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pcnsl-t1c",
@@ -985,7 +1059,14 @@
       "آنسفالوپاتی ورنیکه (درگیری Periaqueductal Gray — PAG)",
       "مننژیوما مغزی (Extra-axial Mass + Dural Tail)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pres-flair",
@@ -1040,7 +1121,9 @@
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI",
       "مننژیوم بزرگ برون‌محوری فرونتال"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-medulloblastoma-dwi",
@@ -1095,7 +1178,9 @@
       "آمیلوئید آنژیوپاتی مغزی (Cerebral Amyloid Angiopathy — CAA)",
       "مننژیوما مغزی (Extra-axial Mass + Dural Tail)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-cavernoma-t2",
@@ -1150,7 +1235,14 @@
       "آنسفالیت هرپسی HSV-1 (Herpes Simplex Encephalitis)",
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-cavernoma-swi",
@@ -1205,7 +1297,14 @@
       "گلیوم درجه پایین / الیگودندروگلیومای تمپورال راست (Low-Grade Glioma)",
       "کاورتوما + DVA همراه (SWI Blooming & Caput Medusae)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-epidermoid-t2",
@@ -1260,7 +1359,9 @@
       "کوردوم کلیووس (Clival Chordoma — Midline Skull Base)",
       "ام‌آر‌آی ساجیتال T1 طبیعی (مرجع مقایسه کیاری/هیپوفیز)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-epidermoid-dwi",
@@ -1315,7 +1416,9 @@
       "متاستازهای متعدد مغزی",
       "گلیوبلاستوما با ادم وازوژنیک شدید در T2"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-wernicke-dwi",
@@ -1370,7 +1473,9 @@
       "آستروسیتوم پیلوسیتیک مسیر بینایی/دیانسفالیک (Optic Pathway Glioma — NF1)",
       "آنسفالوپاتی حاد ورنیکه (درگیری متقارن تالاموس مدیال)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-wernicke-pag",
@@ -1425,7 +1530,14 @@
       "سکته ایسکمیک حاد مخچه در قلمرو PICA",
       "آنسفالوپاتی ورنیکه (درگیری Periaqueductal Gray — PAG)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-caa-t2star",
@@ -1480,7 +1592,14 @@
       "آمیلوئید آنژیوپاتی مغزی (Cerebral Amyloid Angiopathy — CAA)",
       "لکوآنسفالوپاتی چندکانونی پیشرونده (PML — JC Polyomavirus)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-colloid-ax",
@@ -1535,7 +1654,9 @@
       "کیست آراکنوئید تمپورال چپ (یافته خوش‌خیم — مقلد SDH مزمن)",
       "کیست کلوئید بطن سوم (Colloid Cyst of Foramen of Monro)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-ct-colloid-cor",
@@ -1590,7 +1711,9 @@
       "کیست کلوئید بطن سوم (نمای Coronal CT)",
       "هماتوم ساب‌دورال حاد (Acute SDH)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-chiari1-sag",
@@ -1645,7 +1768,9 @@
       "فشردگی نخاع گردنی و میلوپاتی C6–C7",
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-neuro-img-mri-dandy-walker",
@@ -1700,7 +1825,9 @@
       "توبروس اسکلروزیس — توبرهای قشری و ندول‌های ساب‌اپندیمال (TSC)",
       "طیف مالفورماسیون دندی-واکر (Dandy-Walker Malformation/Variant)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-schwannoma-cpa",
@@ -1755,7 +1882,9 @@
       "مننژیوم بزرگ برون‌محوری فرونتال",
       "شوانوم وستیبولار (Acoustic Neuroma — Ice-Cream Cone Sign)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-butterfly-gbm",
@@ -1810,7 +1939,9 @@
       "گلیوبلاستومای پروانه‌ای جسم پینه‌ای (Butterfly Glioblastoma)",
       "لکوآنسفالوپاتی چندکانونی پیشرونده (PML — JC Polyomavirus)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-mts-hippo",
@@ -1865,7 +1996,9 @@
       "کیست اپیدرموئید (محدودیت شدید DWI — افتراق قطعی از آراکنوئید)",
       "متاستازهای متعدد مغزی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-spinal-epi-abscess",
@@ -1920,7 +2053,14 @@
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)",
       "آبسه اپیدورال نخاع کمری همراه با سندرم دم اسب (Spinal Epidural Abscess)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-hepatocerebral-t1",
@@ -1975,7 +2115,9 @@
       "توبروس اسکلروزیس با تومور SEGA در فورامن مونرو و هیدروسفالی انسدادی",
       "آمیلوئید آنژیوپاتی مغزی (Cerebral Amyloid Angiopathy — CAA)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-cjd-dwi",
@@ -2030,7 +2172,9 @@
       "اپندیموم بطن چهارم با اکستنشن فورامن ماژندی و هیدروسفالی انسدادی",
       "کاورتومای مغزی (Cerebral Cavernous Malformation — T2 Popcorn Sign)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-toxoplasmosis",
@@ -2085,7 +2229,9 @@
       "توکسوپلاسموزیس مغزی (Cerebral Toxoplasmosis — HIV/CD4<100)",
       "متاستازهای متعدد مغزی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-ependymoma-t2",
@@ -2140,7 +2286,14 @@
       "ام‌آر‌آی آگزیال T2 طبیعی",
       "کیست اپیدرموئید (محدودیت شدید DWI — افتراق قطعی از آراکنوئید)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-ependymoma-flair",
@@ -2195,7 +2348,13 @@
       "لنفوم اولیه سیستم عصبی مرکزی (PCNSL — نمای T2)",
       "مننژیوما مغزی (Extra-axial Mass + Dural Tail)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "K+ / Na+ Check",
+      "Lactate Monitor"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pml-flair",
@@ -2250,7 +2409,9 @@
       "کاورتومای مغزی (Cerebral Cavernous Malformation — T2 Popcorn Sign)",
       "ترومبوز سینوس وریدی در MRV"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-pml-t2",
@@ -2305,7 +2466,9 @@
       "گلیوم درجه پایین / الیگودندروگلیومای تمپورال راست (Low-Grade Glioma)",
       "گلیوبلاستومای پروانه‌ای جسم پینه‌ای (Butterfly Glioblastoma)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-tsc-sega",
@@ -2360,7 +2523,13 @@
       "کیست اپیدرموئید (محدودیت شدید DWI — افتراق قطعی از آراکنوئید)",
       "توبروس اسکلروزیس با تومور SEGA در فورامن مونرو و هیدروسفالی انسدادی"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "K+ / Na+ Check",
+      "Lactate Monitor"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-tsc-sag",
@@ -2415,7 +2584,9 @@
       "آنسفالوپاتی حاد ورنیکه (درگیری متقارن تالاموس مدیال)",
       "سکته ایسکمیک فوق‌حاد ۴ ساعته (DWI Hyperintense)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-ct-schizencephaly",
@@ -2470,7 +2641,14 @@
       "سکته ایسکمیک وسیع قلمرو شریان مغزی میانی چپ",
       "مالفورماسیون دندی-واکر (Dandy-Walker)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-huntington-cor",
@@ -2525,7 +2703,9 @@
       "بیماری کروتزفلد-جاکوب اسپورادیک (sCJD — Cortical Ribboning)",
       "گلیوم درجه پایین / الیگودندروگلیومای تمپورال راست (Low-Grade Glioma)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-subdural-empyema",
@@ -2580,7 +2760,14 @@
       "سکته ایسکمیک حاد مخچه در قلمرو PICA",
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-clival-chordoma",
@@ -2635,7 +2822,9 @@
       "سکته ایسکمیک حاد مخچه در قلمرو PICA",
       "سکته ایسکمیک فوق‌حاد ۴ ساعته (DWI Hyperintense)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-oligo-flair",
@@ -2690,7 +2879,9 @@
       "کاورتوما + DVA همراه (SWI Blooming & Caput Medusae)",
       "گلیوم درجه پایین / الیگودندروگلیومای تمپورال راست (Low-Grade Glioma)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-oligo-t2",
@@ -2745,7 +2936,9 @@
       "گلیوم درجه پایین تمپورال راست — جفت T2 جهت بررسی T2-FLAIR Mismatch",
       "کرانیوفارنژیومای سوپراسلار (Adamantinomatous Craniopharyngioma)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-craniopharyn-t1c",
@@ -2800,7 +2993,14 @@
       "لکوآنسفالوپاتی چندکانونی پیشرونده (PML — JC Polyomavirus)",
       "آنسفالوپاتی ورنیکه (درگیری Periaqueductal Gray — PAG)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pilocytic-optic",
@@ -2855,7 +3055,9 @@
       "طیف مالفورماسیون دندی-واکر (Dandy-Walker Malformation/Variant)",
       "آستروسیتوم پیلوسیتیک مسیر بینایی/دیانسفالیک (Optic Pathway Glioma — NF1)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-ct-pituitary-postop",
@@ -2910,7 +3112,14 @@
       "نشت مایع مغزی-نخاعی و پنوموسفالی پس از جراحی ترانس‌اسفنوئیدال هیپوفیز",
       "شیزنسفالی لب‌باز (Open-Lip Schizencephaly)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-ortho-ortho-003",
@@ -2958,7 +3167,14 @@
       "شکستگی استرسی؛ استراحت و گچ",
       "استئوبلاستوما؛ رادیوتراپی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-ortho-ortho-008",
@@ -3006,7 +3222,9 @@
       "Frozen Shoulder؛ کپسول فیبروزه مانع حرکت است",
       "پارگی وسیع سوپرااسپیناتوس؛ دلتوئید حرکت را ادامه می‌دهد"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-012",
@@ -3054,7 +3272,9 @@
       "فیزیوتراپی برای بازگرداندن حجم عضلات تنار",
       "ناودان گچی شبانه و داروی ضدالتهاب به مدت سه ماه"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-013",
@@ -3102,7 +3322,14 @@
       "نقص ایمنی؛ تجویز ایمونوگلوبولین و پانسمان",
       "ماندن استخوان مرده؛ بیرون‌آوردن سکستر با دبریدمان"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-ortho-ortho-019",
@@ -3150,7 +3377,9 @@
       "شیمی‌درمانی، سپس برداشتن وسیع و دوباره شیمی‌درمانی",
       "برداشتن وسیع تومور به‌تنهایی و پیگیری"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-020",
@@ -3198,7 +3427,9 @@
       "پایین‌کشیدن کتف و دوختن دوبارهٔ عضلات",
       "بریس میلواکی تا پایان رشد"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-026",
@@ -3246,7 +3477,9 @@
       "یک دورهٔ آنتی‌بیوتیک خوراکی و پیگیری",
       "برداشتن وسیع استخوان و شیمی‌درمانی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-029",
@@ -3294,7 +3527,9 @@
       "نوروم مورتون",
       "سزاموئیدیت"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-032",
@@ -3342,7 +3577,9 @@
       "آویز سه‌گوش به‌تنهایی به مدت سه هفته",
       "یخ، داروی ضدالتهاب و تزریق کورتون ساب‌آکرومیال"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-033",
@@ -3390,7 +3627,9 @@
       "دیوارهٔ قدامی؛ Obturator View",
       "شکستگی عرضی؛ Inlet View"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-037",
@@ -3438,7 +3677,9 @@
       "تحت نظر گرفتن، بدون بیوپسی",
       "MRI، اسکن استخوان و ارجاع برای شیمی‌درمانی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-039",
@@ -3486,7 +3727,14 @@
       "کورتاژ و پیوند استخوان همهٔ ضایعات پیش از جراحی غده",
       "برداشتن غدهٔ غیرطبیعی پاراتیروئید؛ کیست‌ها خودبه‌خود بهبود می‌یابند"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-ortho-ortho-048",
@@ -3534,7 +3782,9 @@
       "انگشتان با بازکردن مچ دست آسان‌تر راست می‌شوند",
       "دامنهٔ حرکت پاسیو انگشتان کامل است و تنها حرکت اکتیو مختل است"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-049",
@@ -3582,7 +3832,9 @@
       "MRI زانو و فیزیوتراپی چهارسر",
       "جااندازی بسته با مانیپولاسیون و گچ Hip Spica"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-051",
@@ -3630,7 +3882,9 @@
       "جوش‌نخوردن اسکافوئید",
       "گانگلیون پنهان در پشت مچ دست"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-055",
@@ -3678,7 +3932,9 @@
       "دررفتگی مفصل دیستال رادیواولنار دیده نشده است",
       "دررفتگی سر رادیوس دیده نشده، چون مفصل آرنج بررسی نشده بود"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-065",
@@ -3726,7 +3982,9 @@
       "Jumper's Knee",
       "بورسیت Pes Anserinus"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-067",
@@ -3774,7 +4032,9 @@
       "ضعف ابداکتورهای ران چپ",
       "گرفتاری داخل‌مفصلی ران راست"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-073",
@@ -3822,7 +4082,9 @@
       "فعالیت بیش از حد استئوبلاست‌ها",
       "پرخونی ضایعه"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-074",
@@ -3870,7 +4132,14 @@
       "بی‌حرکتی؛ کورتاژ و پیوند تنها اگر حفره پر نشود",
       "بیوپسی باز و شیمی‌درمانی پیش از هر اقدام"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-ortho-ortho-078",
@@ -3918,7 +4187,9 @@
       "کشش با پین‌های گاردنر و سپس گردن‌بند",
       "فیوژن C1–C2"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-ortho-ortho-090",
@@ -3966,7 +4237,9 @@
       "بیماری De Quervain",
       "بیماری Kienböck"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-098",
@@ -4014,7 +4287,9 @@
       "آلکالین فسفاتاز بسیار بالا و اسکن استخوان منفی",
       "آلکالین فسفاتاز طبیعی و اسکن استخوان مثبت"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-105",
@@ -4062,7 +4337,9 @@
       "گچ تامب اسپایکا و رادیوگرافی دوباره پس از دو هفته",
       "آتل ولار و بررسی نوار عصب در صورت پایدارماندن گزگز"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-112",
@@ -4110,7 +4387,9 @@
       "تنوتومی تاندون آشیل",
       "آزادسازی جراحی گستردهٔ خلفی‌داخلی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-123",
@@ -4158,7 +4437,9 @@
       "بی‌حرکتی DIP در اکستانسیون کامل به مدت 4 تا 6 هفته، با PIP آزاد",
       "ترمیم جراحی فوری وتر بازکننده و خشک‌کردن مفصل DIP"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-127",
@@ -4206,7 +4487,9 @@
       "آنتی‌بیوتیک وسیع‌الطیف وریدی به‌تنهایی",
       "قطع اندام از زیر زانو"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-134",
@@ -4254,7 +4537,9 @@
       "آرتریت حاد نقرسی زانو",
       "آرتریت چرکی استافیلوکوکی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-136",
@@ -4302,7 +4587,9 @@
       "تعویض کامل مفصل ران",
       "Core Decompression و محدودکردن وزن‌گذاری"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-147",
@@ -4350,7 +4637,9 @@
       "منیسک داخلی",
       "رباط متقاطع خلفی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-149",
@@ -4398,7 +4687,9 @@
       "شکستگی خودبه‌خود که جوش نمی‌خورد",
       "اصلاح خودبه‌خود تا دوسالگی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-156",
@@ -4446,7 +4737,9 @@
       "کنده‌شدن لبروم گلنوئید عامل عود است و باید با جراحی به جای خود دوخته شود",
       "پارگی روتاتور کاف عامل عود است و باید ترمیم شود"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-158",
@@ -4494,7 +4787,9 @@
       "آلوپورینول",
       "NSAID، به‌ویژه ایندومتاسین"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-159",
@@ -4542,7 +4837,14 @@
       "تراشیدن و پرکردن با استخوان یا سیمان",
       "شیمی‌درمانی و سپس برداشتن وسیع"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-ortho-ortho-162",
@@ -4590,7 +4892,9 @@
       "برش و تخلیه و آنتی‌بیوتیک وریدی",
       "برداشتن کامل بورس با جراحی باز"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-165",
@@ -4638,7 +4942,9 @@
       "برداشتن کامل منیسک برای پیشگیری از عود",
       "دوختن پارگی با آرتروسکوپ"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-166",
@@ -4686,7 +4992,9 @@
       "ثابت‌کردن اپی‌فیز در جا با پیچ",
       "تخلیهٔ جراحی مفصل و آنتی‌بیوتیک"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-171",
@@ -4734,7 +5042,9 @@
       "پایین‌بودن فسفاتاز قلیایی",
       "پایین‌بودن پاراتورمون سرم"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-176",
@@ -4782,7 +5092,9 @@
       "دیستروفی صورتی‌شانه‌ای‌بازویی",
       "دیستروفی لگنی‌شانه‌ای"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-184",
@@ -4830,7 +5142,9 @@
       "ضدالتهاب غیراستروئیدی",
       "آلوپورینول با دوز افزاینده"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-193",
@@ -4878,7 +5192,9 @@
       "جااندازی بسته و گچ بلند دست",
       "برداشتن انتهای پایینی اولنا"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-ortho-ortho-200",
@@ -4926,7 +5242,9 @@
       "خار نشانهٔ عفونت مزمن استخوان است و آنتی‌بیوتیک می‌خواهد",
       "خار نشانهٔ شکستگی استرسی پاشنه است و گچ لازم دارد"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-abdomen-001",
@@ -4973,7 +5291,14 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-002",
@@ -5020,7 +5345,14 @@
       "پانکراتیت حاد (Acute Pancreatitis)",
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-003",
@@ -5067,7 +5399,14 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "پانکراتیت حاد (Acute Pancreatitis)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-004",
@@ -5114,7 +5453,14 @@
       "میلولیپوم آدرنال (Adrenal Myelolipoma)",
       "آسیب و پارگی طحال در تروما (Splenic Laceration)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-005",
@@ -5161,6 +5507,13 @@
       "پانکراتیت حاد (Acute Pancreatitis)",
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   }
 ]

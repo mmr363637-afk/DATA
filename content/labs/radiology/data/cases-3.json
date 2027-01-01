@@ -44,7 +44,9 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "کارسینوم سلول کلیوی (RCC) در CT با کنتراست"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-msk-001",
@@ -136,7 +138,9 @@
       "درد پاشنه و فاشئیت پلانتار: خار علت درد نیست؛ کاهش وزن، ضدالتهاب و Heel Pad",
       "ضایعات منیسک: برداشتن بخش پاره با آرتروسکوپ"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-006",
@@ -182,7 +186,9 @@
       "MRI مفاصل (زانو، شانه، تاندون و منیسک)",
       "شکستگی اسمیت (Smith's Fracture — کالیس معکوس)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-007",
@@ -228,7 +234,9 @@
       "MRI مفاصل (زانو، شانه، تاندون و منیسک)",
       "استئوسارکوم استخوان (Sunburst & Codman Triangle)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-008",
@@ -274,7 +282,9 @@
       "پای دیابتی: تنها کفش مناسب برای برداشتن فشار",
       "بیماری فرایبرگ (Freiberg's — AVN سر متاتارس دوم)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-009",
@@ -320,7 +330,9 @@
       "MRI مفاصل (زانو، شانه، تاندون و منیسک)",
       "بیماری کین‌باخ (Kienböck's — استئونکروز لونیت)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-010",
@@ -366,7 +378,9 @@
       "دررفتگی مکرر شانه: نقص خلفی‌خارجی سر بازو عامل اصلی است و باید سر بازو با ",
       "تومور سلول ژانت: آمپوتاسیون ساعد از بالای محل ضایعهٔ استخوانی"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-011",
@@ -412,7 +426,9 @@
       "لغزش اپی‌فیز سر استخوان ران: استراحت چندروزه و بازگشت به فعالیت",
       "درد پاشنه و فاشئیت پلانتار: خار علت درد نیست؛ کاهش وزن، ضدالتهاب و Heel Pad"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-018",
@@ -458,7 +474,9 @@
       "فیبروم استخوانی‌نشده: کورتاژ و پیوند استخوان در همهٔ موارد",
       "بیماری پرتس: برداشتن وزن با استراحت در بستر یا بریس ایسکیال"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-019",
@@ -504,7 +522,9 @@
       "شکستگی اسکافوئید و دررفتگی لونیت: آزادسازی تونل کارپ به‌تنهایی",
       "سندرم گیرکردن و پارگی روتاتور کاف: پارگی ساب‌اسکاپولاریس؛ چرخش داخلی از دست رفته است"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-020",
@@ -550,7 +570,9 @@
       "بیماری کین‌باخ (Kienböck's — استئونکروز لونیت)",
       "درد جلوی پا (متاتارسالژی): استئونکروز سر متاتارس دوم"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-021",
@@ -596,7 +618,9 @@
       "نقرس: پروبنسید",
       "شکستگی استخوان اسکافوئید (Scaphoid Fracture)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-023",
@@ -642,7 +666,9 @@
       "بیماری دکوروان: سندرم تونل کارپ",
       "میلوم متعدد: آلکالین فسفاتاز بسیار بالا و اسکن استخوان مثبت"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-024",
@@ -688,7 +714,9 @@
       "استئوسارکوم: رادیوتراپی به‌تنهایی و سپس پیگیری بیمار",
       "سارکوم یوئینگ (Ewing Sarcoma — Onion-Skin)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-vascular-001",
@@ -734,7 +762,9 @@
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)",
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CTA استاندارد"
   },
   {
     "id": "rad-h-mri-sequences-001",
@@ -826,7 +856,9 @@
       "تأیید محدودیت انتشار واقعی در نقشه ADC",
       "کاورتومای مغزی (Cerebral Cavernous Malformation — T2 Popcorn Sign)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-mri-sequences-003",
@@ -872,7 +904,9 @@
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI",
       "اپندیموم بطن چهارم (Fourth Ventricular Ependymoma — Plastic Tumor)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-mri-sequences-004",
@@ -918,7 +952,9 @@
       "آمیلوئید آنژیوپاتی مغزی (Cerebral Amyloid Angiopathy — CAA)",
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-mri-sequences-005",
@@ -964,7 +1000,9 @@
       "کوردوم کلیووس (Clival Chordoma — Midline Skull Base)",
       "ناهنجاری کیاری نوع ۱ (Chiari I)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-thorax-ct-001",
@@ -1010,7 +1048,9 @@
       "پاتولوژی پارانشیم ریه و قفسه سینه (پنومونی، COVID-19، توده ریه یا آمفیزم زیرجلدی)",
       "پنوموتوراکس در تصویربرداری توراکس"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct-002",
@@ -1057,7 +1097,9 @@
       "مزوتلیومای بدخیم پلور (Pleural Mesothelioma)",
       "آمفیزم پاناسینار / کمبود آلفا-۱ آنتی‌تریپسین در CT"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct-003",
@@ -1103,7 +1145,9 @@
       "برونشکتازی در HRCT (Signet-Ring & Tram-Track)",
       "افیوژن پلور در CT توراکس (Pleural Effusion)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-pediatric-001",
@@ -1150,7 +1194,12 @@
       "پاتولوژی تخصصی تصویربرداری کودکان و نوزادان",
       "خروسک حاد اطفال (Croup — Steeple Sign)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-spine-001",
@@ -1244,7 +1293,9 @@
       "تنگی کانال نخاعی کمری",
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-003",
@@ -1291,7 +1342,9 @@
       "تنگی کانال نخاعی کمری",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-004",
@@ -1338,7 +1391,9 @@
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته",
       "سیرنگومیلی (Syringomyelia)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-005",
@@ -1385,7 +1440,9 @@
       "مننژیوم نخاعی اینترادورال-اکسترامدولاری",
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-006",
@@ -1432,7 +1489,9 @@
       "اسپوندیلودیسکیت عفونی / دیسیت (Spondylodiscitis)",
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-007",
@@ -1479,7 +1538,9 @@
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-008",
@@ -1526,7 +1587,9 @@
       "سیرنگومیلی (Syringomyelia)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-009",
@@ -1573,7 +1636,9 @@
       "سیرنگومیلی (Syringomyelia)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-010",
@@ -1620,7 +1685,9 @@
       "هرنیاسیون دیسک بین‌مهره‌ای کمری",
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-011",
@@ -1667,7 +1734,9 @@
       "سیرنگومیلی (Syringomyelia)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-012",
@@ -1714,7 +1783,9 @@
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)",
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-013",
@@ -1761,7 +1832,9 @@
       "تنگی کانال نخاعی کمری",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-014",
@@ -1808,7 +1881,9 @@
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-021",
@@ -1855,7 +1930,9 @@
       "مالفورماسیون کیاری نوع ۱ (Chiari I Malformation)",
       "بیماری باستروپ — بوسیدن زوائد خاری (Baastrup's / Kissing Spine)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-022",
@@ -1902,7 +1979,9 @@
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته",
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-abdomen-007",
@@ -1996,7 +2075,9 @@
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)",
       "مگاکولون توکسیک (Toxic Megacolon)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-010",
@@ -2043,7 +2124,9 @@
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)",
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-011",
@@ -2090,7 +2173,9 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-013",
@@ -2137,7 +2222,9 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-014",
@@ -2184,7 +2271,9 @@
       "مگاکولون توکسیک (Toxic Megacolon)",
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-015",
@@ -2231,7 +2320,9 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-016",
@@ -2278,7 +2369,9 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-019",
@@ -2372,7 +2465,9 @@
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)",
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-fluoro-001",
@@ -3026,7 +3121,14 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-003",
@@ -3073,7 +3175,14 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-006",
@@ -3120,7 +3229,9 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال"
   },
   {
     "id": "rad-h-mammo-007",
@@ -3167,7 +3278,14 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-008",
@@ -3214,7 +3332,9 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال"
   },
   {
     "id": "rad-h-mammo-011",
@@ -3261,7 +3381,14 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-012",
@@ -3308,7 +3435,14 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-013",
@@ -3355,7 +3489,14 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-014",
@@ -3402,7 +3543,14 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-015",
@@ -3449,7 +3597,14 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-016",
@@ -3496,7 +3651,14 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-017",
@@ -3543,7 +3705,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-vascular-002",
@@ -4004,7 +4171,9 @@
       "ستون فقرات گردنی: Hard Collar به مدت 12 هفته",
       "هرنیاسیون دیسک بین‌مهره‌ای کمری"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-vascular-013",
@@ -4050,7 +4219,9 @@
       "سندرم باد-کیاری (Budd-Chiari — ترومبوز وریدهای کبدی)",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CTA استاندارد"
   },
   {
     "id": "rad-h-vascular-015",
@@ -4096,7 +4267,9 @@
       "سندرم باد-کیاری (Budd-Chiari — ترومبوز وریدهای کبدی)",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CTA استاندارد"
   },
   {
     "id": "rad-h-vascular-016",
@@ -4142,7 +4315,9 @@
       "افیوژن پریکارد و ارزیابی تامپوناد در CT/CXR",
       "افیوژن پریکارد و پری‌میوکاردیت در CT"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CTA استاندارد"
   },
   {
     "id": "rad-h-vascular-017",

@@ -101,25 +101,17 @@
    },
    "entry": "radiology/index.html",
    "app": "radiology/index.html",
-   "source": "RadioLab Studio v3.2 · ۵ ZIP",
-   "sources": [
-    "01_RadioLab_Core_App_Data_and_Images.zip",
-    "02_Ultrasound_Cine_Part1_of_4.zip",
-    "03_Ultrasound_Cine_Part2_of_4.zip",
-    "04_Ultrasound_Cine_Part3_of_4.zip",
-    "05_Ultrasound_Cine_Part4_of_4.zip"
-   ],
+   "source": "radiology",
    "manifest": "radiology/manifest.webmanifest",
-   "files": 1257,
-   "bytes": 347031361,
+   "files": 894,
+   "bytes": 31406661,
    "counts": {
-    "cases": 1000,
-    "images": 1003,
+    "cases": 1052,
+    "images": 1101,
     "anatomySystems": 8,
-    "ctSlices": 105,
-    "stations": 7,
-    "ultrasoundCases": 346,
-    "lessons": 31
+    "ctSlices": 151,
+    "ultrasoundClips": 346,
+    "stations": 8
    }
   }
  ]

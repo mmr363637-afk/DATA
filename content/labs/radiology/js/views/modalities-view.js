@@ -1,7 +1,7 @@
 // RadioLab Studio — Section B: Imaging Modalities
 // X-Ray, CT, MRI, Fluoroscopy, Mammography + Cross-Modality Regional Comparator + What to Order When
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
 
 export function renderModalitiesView(container, ctx) {
   const data = ctx.modalities || { modalities: [], crossComparisons: [], whatToOrder: [] };

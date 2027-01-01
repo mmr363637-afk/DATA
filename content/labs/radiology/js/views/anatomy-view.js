@@ -2,8 +2,8 @@
 // 8 Systems, Multi-View Real Scans, Layer Filter Drawer, Leader Lines,
 // Slide-to-Compare Wipe, and Spot-Identification Quiz.
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
-import { store } from '../core/state.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
+import { store } from '../core/state.js?v=4.0';
 
 export function renderAnatomyView(container, ctx) {
   const systems = ctx.anatomy || [];
@@ -14,6 +14,7 @@ export function renderAnatomyView(container, ctx) {
   let spotFeedback = null;
   let spotMisses = 0;
   let hiddenLayers = new Set();
+  let pinOpacity = 1;
   let pacs = null;
 
   function currentSystem() { return systems[sysIdx] || systems[0]; }
@@ -92,16 +93,29 @@ export function renderAnatomyView(container, ctx) {
           <div class="card">
             <div class="card-header">
               <h3 class="card-title">📑 لایه‌های آناتومیک (Layer Menu)</h3>
-              <span class="badge">${sys.layers.length} لایه</span>
+              <div style="display:flex;gap:4px;align-items:center">
+                <button type="button" class="btn sm" id="anatAllLayersBtn" style="padding:3px 7px;font-size:10.5px">همه</button>
+                <button type="button" class="btn sm" id="anatNoneLayersBtn" style="padding:3px 7px;font-size:10.5px">هیچ‌کدام</button>
+                <span class="badge">${sys.layers.length} لایه</span>
+              </div>
+            </div>
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 8px;margin-bottom:8px;border-radius:9px;background:var(--bg-2);font-size:11.5px">
+              <span>👁️ شفافیت برچسب/ساختار (See-Through):</span>
+              <div style="display:flex;align-items:center;gap:6px">
+                <input type="range" id="anatSeeThroughSlider" min="0" max="100" value="${Math.round(pinOpacity * 100)}" style="width:90px;accent-color:var(--accent)" />
+                <span class="mono" id="anatSeeThroughPct" style="min-width:34px;text-align:left">${Math.round(pinOpacity * 100)}%</span>
+              </div>
             </div>
             <div class="layer-list" id="anatLayerList">
               ${sys.layers.map((L) => {
                 const on = !hiddenLayers.has(L.key);
+                const cnt = view.pins.filter((p) => p.layer === L.key).length;
                 return `
                   <label class="layer-item ${on ? 'active' : ''}">
                     <span style="display:flex;align-items:center;gap:8px">
                       <span class="layer-swatch" style="background:${L.color}"></span>
                       <span>${L.label}</span>
+                      <span class="badge" style="font-size:10px;padding:1px 6px">${cnt}</span>
                     </span>
                     <input type="checkbox" data-layer-toggle="${L.key}" ${on ? 'checked' : ''} style="accent-color:var(--accent)" />
                   </label>
@@ -157,6 +171,7 @@ export function renderAnatomyView(container, ctx) {
       preset: view.preset || 'standard',
       pins: view.pins,
       hiddenLayers,
+      pinOpacity,
       activePinId: activePin?.id || null,
       showLabels: !isExam && !spotTarget,
       hudTopLeft: `${sys.enTitle} · ${view.modality}`,
@@ -222,6 +237,23 @@ export function renderAnatomyView(container, ctx) {
       else hiddenLayers.add(key);
       if (pacs) pacs.toggleLayer(key, cb.checked);
       cb.closest('.layer-item').classList.toggle('active', cb.checked);
+    });
+
+    container.querySelector('#anatAllLayersBtn').addEventListener('click', () => {
+      hiddenLayers.clear();
+      render();
+    });
+
+    container.querySelector('#anatNoneLayersBtn').addEventListener('click', () => {
+      hiddenLayers = new Set(sys.layers.map((L) => L.key));
+      render();
+    });
+
+    container.querySelector('#anatSeeThroughSlider').addEventListener('input', (e) => {
+      pinOpacity = Number(e.target.value) / 100;
+      const lbl = container.querySelector('#anatSeeThroughPct');
+      if (lbl) lbl.textContent = `${e.target.value}%`;
+      if (pacs) pacs.setPinOpacity(pinOpacity);
     });
 
     container.querySelector('#anatPinList').addEventListener('click', (e) => {

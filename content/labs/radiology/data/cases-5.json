@@ -44,7 +44,14 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-abdomen-052",
@@ -91,7 +98,14 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-abdomen-053",
@@ -138,7 +152,14 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "مگاکولون توکسیک (Toxic Megacolon)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-abdomen-054",
@@ -185,7 +206,14 @@
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)",
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-abdomen-055",
@@ -232,7 +260,14 @@
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)",
       "مگاکولون توکسیک (Toxic Megacolon)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-abdomen-056",
@@ -279,7 +314,14 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-h-msk-041",
@@ -373,7 +415,9 @@
       "شکستگی بنت (Bennett's Fracture — قاعده متاکارپ اول)",
       "تصویربرداری تخصصی اسکلتی-عضلانی (تروما، آرتریت، آرتروپلاستی، MRI/CT)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-043",
@@ -420,7 +464,9 @@
       "ضایعات منیسک: برداشتن بخش پاره با آرتروسکوپ",
       "شکستگی جونز (Jones Fracture — قاعده متاتارس پنجم)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-044",
@@ -467,7 +513,9 @@
       "شکستگی اسمیت (Smith's Fracture — کالیس معکوس)",
       "راشیتیسم تغذیه‌ای: پایین‌بودن چشمگیر کلسیم سرم"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-045",
@@ -514,7 +562,9 @@
       "تومور سلول ژانت: آمپوتاسیون ساعد از بالای محل ضایعهٔ استخوانی",
       "بیماری کین‌باخ (Kienböck's — استئونکروز لونیت)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-046",
@@ -561,7 +611,9 @@
       "بیماری دکوروان: سندرم تونل کارپ",
       "تصویربرداری تخصصی اسکلتی-عضلانی (تروما، آرتریت، آرتروپلاستی، MRI/CT)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-047",
@@ -608,7 +660,9 @@
       "اسپوندیلوآرتروپاتی‌ها: متوتروکسات",
       "تاندینیت کلسیفیه و شانهٔ منجمد: آنتی‌بیوتیک وریدی و تخلیهٔ مفصل"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-nuclear-006",
@@ -655,7 +709,12 @@
       "اسکن FDG PET مغز در دمانس و آلزایمر",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-thorax-ct-034",
@@ -702,7 +761,12 @@
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)",
       "افیوژن پریکارد و ارزیابی تامپوناد در CT/CXR"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-msk-048",
@@ -748,7 +812,9 @@
       "آسیب مفصل لیسفرانک (Lisfranc Injury)",
       "شکستگی-دررفتگی گالئاتزی (Galeazzi)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-049",
@@ -794,7 +860,9 @@
       "شکستگی کالیس (Colles Fracture — دیستال رادیوس)",
       "شکستگی-دررفتگی گالئاتزی (Galeazzi)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-nuclear-009",
@@ -841,7 +909,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-007",
@@ -888,7 +961,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-010",
@@ -935,7 +1013,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-008",
@@ -982,7 +1065,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-012",
@@ -1029,7 +1117,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-011",
@@ -1076,7 +1169,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-016",
@@ -1123,7 +1221,12 @@
       "اسکن FDG PET مغز در دمانس و آلزایمر",
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-014",
@@ -1170,7 +1273,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-017",
@@ -1217,7 +1325,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-018",
@@ -1264,7 +1377,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن FDG PET مغز در دمانس و آلزایمر"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-019",
@@ -1311,7 +1429,12 @@
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)",
       "اسکن هسته‌ای تیروئید / پاراتیروئید"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-021",
@@ -1358,7 +1481,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-022",
@@ -1405,7 +1533,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-020",
@@ -1452,7 +1585,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن FDG PET مغز در دمانس و آلزایمر"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-023",
@@ -1499,7 +1637,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-025",
@@ -1546,7 +1689,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-027",
@@ -1687,7 +1835,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-041",
@@ -1734,7 +1887,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-052",
@@ -1781,7 +1939,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-056",
@@ -1922,7 +2085,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن هسته‌ای تیروئید / پاراتیروئید"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-059",
@@ -1969,7 +2137,12 @@
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)",
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-060",
@@ -2016,7 +2189,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-007",
@@ -2298,7 +2476,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "خروسک حاد اطفال (Croup — Steeple Sign)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-023",
@@ -2486,7 +2669,12 @@
       "پاتولوژی تخصصی تصویربرداری کودکان و نوزادان",
       "آترزی دئودنوم نوزاد (Double Bubble Sign)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-033",
@@ -2768,7 +2956,12 @@
       "بیماری لگ-کالوه-پرتس (Legg-Calvé-Perthes — AVN سر فمور کودک)",
       "آترزی دئودنوم نوزاد (Double Bubble Sign)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-mammo-019",
@@ -2815,7 +3008,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-018",
@@ -2862,7 +3060,14 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-024",
@@ -2909,7 +3114,9 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال"
   },
   {
     "id": "rad-h-mammo-025",
@@ -2956,7 +3163,9 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال"
   },
   {
     "id": "rad-h-mammo-030",
@@ -3003,7 +3212,12 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-032",
@@ -3050,7 +3264,9 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال"
   },
   {
     "id": "rad-h-mammo-033",
@@ -3097,7 +3313,14 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-034",
@@ -3144,7 +3367,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-037",
@@ -3285,7 +3513,12 @@
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)",
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-012",
@@ -3566,7 +3799,12 @@
       "فیستول آئورتو-انتریک (Aortoenteric Fistula)",
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-021",
@@ -3613,7 +3851,12 @@
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)",
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-022",
@@ -3660,7 +3903,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-023",
@@ -3707,7 +3955,12 @@
       "افیوژن پریکارد و ارزیابی تامپوناد در CT/CXR",
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-024",
@@ -3754,7 +4007,12 @@
       "افیوژن پریکارد و پری‌میوکاردیت در CT",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-025",
@@ -3801,7 +4059,12 @@
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)",
       "افیوژن پریکارد و پری‌میوکاردیت در CT"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-029",
@@ -3847,7 +4110,12 @@
       "افیوژن پریکارد و پری‌میوکاردیت در CT",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-030",
@@ -3989,7 +4257,9 @@
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI",
       "هیدروسفالی با فشار نرمال (Normal Pressure Hydrocephalus — NPH)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-vascular-037",
@@ -4036,7 +4306,12 @@
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)",
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-038",
@@ -4130,7 +4405,12 @@
       "فیستول آئورتو-انتریک (Aortoenteric Fistula)",
       "افیوژن پریکارد و پری‌میوکاردیت در CT"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-045",
@@ -4177,7 +4457,12 @@
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)",
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-046",
@@ -4223,7 +4508,12 @@
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)",
       "سندرم باد-کیاری (Budd-Chiari — ترومبوز وریدهای کبدی)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-047",
@@ -4270,7 +4560,14 @@
       "هماتوم ساب‌دورال حاد (Acute SDH)",
       "خونریزی داخل مغزی هیپرتانسیو با گسترش بطنی (Deep ICH + IVH)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-048",
@@ -4317,7 +4614,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-050",
@@ -4364,7 +4666,12 @@
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-052",
@@ -4411,7 +4718,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-053",
@@ -4458,7 +4770,12 @@
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)",
       "آنژیوگرافی / CTA عروق مرکزی، کرونری یا مداخله عروقی (IR)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-055",
@@ -4505,7 +4822,14 @@
       "ترومبوز سینوس وریدی مغزی (CVT)",
       "آنوریسم عروق مغزی یا التهاب آئورت (CTA / DSA)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-057",
@@ -4599,7 +4923,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "آنژیوگرافی کرونری و عروقی (تنگی شریانی / PCI)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-061",

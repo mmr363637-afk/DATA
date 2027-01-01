@@ -1,17 +1,17 @@
 // RadioLab Studio — Main Application Controller (v3.1 Fast Route-Aware Loader + PowerPoint Morph Engine)
 
-import { store, initStudyTimer } from './core/state.js?v=3.2';
-import { runWithViewMorph } from './core/morph-engine.js?v=3.2';
-import { renderHomeView } from './views/home-view.js?v=3.2';
-import { renderAnatomyView } from './views/anatomy-view.js?v=3.2';
-import { renderModalitiesView } from './views/modalities-view.js?v=3.2';
-import { renderXrayView } from './views/xray-view.js?v=3.2';
-import { renderCtView } from './views/ct-view.js?v=3.2';
-import { renderMriView } from './views/mri-view.js?v=3.2';
-import { renderSimulatorView } from './views/simulator-view.js?v=3.2';
-import { renderCasesView } from './views/cases-view.js?v=3.2';
-import { renderSurvivalView } from './views/survival-view.js?v=3.2';
-import { renderUltrasoundView } from './views/ultrasound-view.js?v=3.2';
+import { store, initStudyTimer } from './core/state.js?v=4.0';
+import { runWithViewMorph } from './core/morph-engine.js?v=4.0';
+import { renderHomeView } from './views/home-view.js?v=4.0';
+import { renderAnatomyView } from './views/anatomy-view.js?v=4.0';
+import { renderModalitiesView } from './views/modalities-view.js?v=4.0';
+import { renderXrayView } from './views/xray-view.js?v=4.0';
+import { renderCtView } from './views/ct-view.js?v=4.0';
+import { renderMriView } from './views/mri-view.js?v=4.0';
+import { renderSimulatorView } from './views/simulator-view.js?v=4.0';
+import { renderCasesView } from './views/cases-view.js?v=4.0';
+import { renderSurvivalView } from './views/survival-view.js?v=4.0';
+import { renderUltrasoundView } from './views/ultrasound-view.js?v=4.0';
 
 const ROUTES = {
   home:       { title: 'نمای کلی آزمایشگاه', render: renderHomeView },
@@ -20,8 +20,8 @@ const ROUTES = {
   xray:       { title: 'C. آزمایشگاه تعاملی X-Ray', render: renderXrayView },
   ct:         { title: 'D. آزمایشگاه تعاملی CT', render: renderCtView },
   mri:        { title: 'E. آزمایشگاه تعاملی MRI', render: renderMriView },
-  simulator:  { title: 'F. شبیه‌ساز استنتاج رادیولوژیک', render: renderSimulatorView },
-  cases:      { title: 'G. بانک جامع ۱۰۰۰ کیس بالینی', render: renderCasesView },
+  simulator:  { title: 'F. شبیه‌ساز استنتاج، C-Arm و DICOM', render: renderSimulatorView },
+  cases:      { title: 'G. بانک جامع ۱۰۵۲ کیس بالینی', render: renderCasesView },
   survival:   { title: 'H. آکادمی درس‌نامه‌ها، کشیک و پوزیشنینگ', render: renderSurvivalView },
   ultrasound: { title: 'I. کارگاه سونوگرافی دوبعدی تعاملی', render: renderUltrasoundView },
 };
@@ -305,7 +305,7 @@ async function boot() {
         window.location.reload();
       }
     });
-    navigator.serviceWorker.register('./sw.js?v=3.2').then((reg) => {
+    navigator.serviceWorker.register('./sw.js?v=4.0').then((reg) => {
       reg.update().catch(() => {});
     }).catch(() => {});
   }

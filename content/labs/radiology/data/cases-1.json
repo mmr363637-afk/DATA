@@ -98,7 +98,9 @@
       "فیبروز ریوی بینابینی (الگوی رتیکولار قاعده‌ای)",
       "آمفیزم شدید زیرجلدی قفسهٔ سینه و گردن + چست‌تیوب"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-normal-ap",
@@ -147,7 +149,9 @@
       "گرافی طبیعی قفسهٔ سینه (نمای AP)",
       "آتلکتازی لوب فوقانی چپ (نشانهٔ هلال هوایی Luftsichel)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-lobar-pneumonia",
@@ -196,7 +200,14 @@
       "پنومونی ویروسی کووید-۱۹ (کدورت‌های محیطی دوطرفه)",
       "پرفشاری خون ریوی (CTEPH) بر زمینهٔ COPD"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-bronchopneumonia",
@@ -245,7 +256,14 @@
       "افیوژن پلور بزرگ در نمای نیم‌رخ (Lateral)",
       "سینهٔ قیفی (پکتوس اکسکاواتوم) — شبیه‌ساز کاردیومگالی و پنومونی RML"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-bronchopneumonia-lat",
@@ -293,7 +311,14 @@
       "آبسهٔ ریوی و پنومونی نکروزان حفره‌ای",
       "پیکربندی آئورتیک قلب و برجستگی قوس آئورت (تنگی آئورت)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-interstitial-kerley",
@@ -342,7 +367,9 @@
       "الگوی بینابینی و خطوط کرلی B (احتقان ریوی)",
       "افیوژن پریکارد همراه با کاتتر تخلیه (پریکاردیوسنتز)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pulmonary-edema",
@@ -391,7 +418,9 @@
       "ادم ریوی حاد آلوئولار (نمای بال خفاشی)",
       "آمفیزم شدید قواعد ریه در کمبود آلفا-۱ آنتی‌تریپسین (AATD)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pleural-effusion",
@@ -440,7 +469,14 @@
       "افیوژن پریکارد همراه با کاتتر تخلیه (پریکاردیوسنتز)",
       "گرافی طبیعی قفسهٔ سینه (نمای Lateral)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-pleural-effusion-lat",
@@ -488,7 +524,14 @@
       "چین پوستی شبیه‌ساز پنوموتوراکس (تلهٔ ICU)",
       "آمفیزم شدید تحت درمان با کویل‌های کاهندهٔ حجم ریه (LVRC)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-pneumothorax",
@@ -537,7 +580,9 @@
       "سایهٔ نوک پستان شبیه‌ساز ندول ریوی",
       "دنده‌های گردنی دوطرفه (واریانت آناتومیک C7)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-hydropneumothorax",
@@ -585,7 +630,9 @@
       "آمفیزم شدید زیرجلدی قفسهٔ سینه و گردن + چست‌تیوب",
       "هیدروپنوموتوراکس (سطح افقی هوا-مایع)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-atelectasis",
@@ -634,7 +681,9 @@
       "پنوموپریتوئن — هوای آزاد هلالی زیر دیافراگم (اورژانس جراحی!)",
       "آتلکتازی تحت‌کامل ریهٔ چپ (شیفت هم‌جهت)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-cavitary-tb",
@@ -683,7 +732,14 @@
       "پنومومدیاستن با نشانهٔ بادبان تیموس (Spinnaker Sail Sign)",
       "سل ریوی حفره‌ای فعال (پست‌پرایمری قله‌ای)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-miliary-tb",
@@ -730,7 +786,14 @@
       "آمفیزم شدید قواعد ریه در کمبود آلفا-۱ آنتی‌تریپسین (AATD)",
       "سل ارزنی (Miliary Tuberculosis)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-lung-abscess",
@@ -779,7 +842,14 @@
       "آبسهٔ ریوی و پنومونی نکروزان حفره‌ای",
       "پیکربندی آئورتیک قلب و برجستگی قوس آئورت (تنگی آئورت)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-cxr-cxr-pulmonary-fibrosis",
@@ -828,7 +898,9 @@
       "پنومونی آتیپیک مایکوپلاسما (الگوی بینابینی-رتیکولار)",
       "فیبروز ریوی بینابینی (الگوی رتیکولار قاعده‌ای)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-sarcoidosis",
@@ -876,7 +948,9 @@
       "قفسهٔ سینهٔ شناور (Flail Chest) پس از فیکساسیون دنده‌ها",
       "مزوتلیومای بدخیم پلور راست (ضخامت ندولار پلور + کاهش حجم)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-lung-mass-cancer",
@@ -924,7 +998,14 @@
       "انتوباسیون اشتباه در برونش اصلی راست + کلاپس کامل ریهٔ چپ",
       "افیوژن پریکارد همراه با کاتتر تخلیه (پریکاردیوسنتز)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-bronchiectasis",
@@ -972,7 +1053,9 @@
       "متاستازهای متعدد توپ‌جنگی (Cannonball Pulmonary Metastases)",
       "برونشکتازی قاعدهٔ چپ (نمای ریل قطار)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-ards",
@@ -1021,7 +1104,9 @@
       "آمفیزم شدید تحت درمان با کویل‌های کاهندهٔ حجم ریه (LVRC)",
       "سندرم دیسترس تنفسی حاد (ARDS شدید)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-cardiomegaly",
@@ -1069,7 +1154,9 @@
       "کاردیومگالی شدید (CTR > 0.5)",
       "برگشتن کاتتر پورت شیمی‌درمانی به داخل ورید ژوگولار داخلی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-copd-exacerbation-ap",
@@ -1118,7 +1205,9 @@
       "تشدید COPD و پرهوایی ریوی (نمای AP)",
       "سندرم دیسترس تنفسی حاد (ARDS شدید)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-copd-exacerbation-lat",
@@ -1166,7 +1255,9 @@
       "فتق هیاتال حجیم با سطح هوا-مایع خلف قلب (شبیه‌ساز توده/آبسه)",
       "پرهوایی COPD در نمای نیم‌رخ (Lateral)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pneumonia-effusion",
@@ -1215,7 +1306,14 @@
       "کارسینوم ریه (تودهٔ لوب فوقانی راست — SCC)",
       "گرانولوم‌های کلسیفیه قلهٔ ریه (اثر سل قدیمی / کمپلکس رنکه)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-copd-cteph",
@@ -1264,7 +1362,9 @@
       "الگوی بینابینی و خطوط کرلی B (احتقان ریوی)",
       "پرفشاری خون ریوی (CTEPH) بر زمینهٔ COPD"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-mimic-skin-fold",
@@ -1309,7 +1409,9 @@
       "فیبروز بینابینی ریه / نمای لانه زنبوری (UIP/IPF)",
       "سندرم دیسترس تنفسی حاد (ARDS شدید)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-mimic-mastectomy",
@@ -1354,7 +1456,9 @@
       "برگشتن کاتتر پورت شیمی‌درمانی به داخل ورید ژوگولار داخلی",
       "پرشفافیت یک‌طرفهٔ ریه پس از ماستکتومی (تلهٔ تشخیصی)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-mimic-nipple-shadow",
@@ -1399,7 +1503,9 @@
       "سایهٔ نوک پستان شبیه‌ساز ندول ریوی",
       "کاردیومگالی شدید (CTR > 0.5)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-variant-pectus-excavatum",
@@ -1444,7 +1550,14 @@
       "آبسهٔ ریوی و پنومونی نکروزان حفره‌ای",
       "هیدروپنوموتوراکس (سطح افقی هوا-مایع)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-cervical-ribs",
@@ -1489,7 +1602,9 @@
       "آدنوکارسینوم محیطی ریه (تودهٔ گرد منفرد RUL)",
       "نشانهٔ شیار عمیق (Deep Sulcus Sign) در پنوموتوراکس خوابیده"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-rul-pneumonia",
@@ -1534,7 +1649,14 @@
       "پنومونی لوبار فوقانی راست با مرز تیز شیار افقی",
       "پرفشاری خون ریوی (CTEPH) بر زمینهٔ COPD"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-covid-pneumonia",
@@ -1579,7 +1701,14 @@
       "آدنوکارسینوم محیطی ریه (تودهٔ گرد منفرد RUL)",
       "فیبروز بینابینی ریه / نمای لانه زنبوری (UIP/IPF)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-covid-icu-vent",
@@ -1624,7 +1753,14 @@
       "پنومونی آتیپیک مایکوپلاسما (الگوی بینابینی-رتیکولار)",
       "پنومونی شدید کووید-۱۹ در ICU زیر تهویهٔ مکانیکی"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-legionella-pneumonia",
@@ -1669,7 +1805,14 @@
       "آشالازی پیشرفته (پهن‌شدگی مدیاستن خلفی در راست)",
       "چین پوستی شبیه‌ساز پنوموتوراکس (تلهٔ ICU)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-mycoplasma-pneumonia",
@@ -1714,7 +1857,14 @@
       "سندرم دیسترس تنفسی حاد (ARDS شدید)",
       "سل ریوی حفره‌ای فعال (پست‌پرایمری قله‌ای)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-calcified-tb-granulomas",
@@ -1759,7 +1909,14 @@
       "هموتوراکس وسیع چپ (سفیدشدگی کامل همی‌توراکس)",
       "انتوباسیون اشتباه در برونش اصلی راست + کلاپس کامل ریهٔ چپ"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-deep-sulcus-ptx",
@@ -1804,7 +1961,9 @@
       "پرشفافیت یک‌طرفهٔ ریه پس از ماستکتومی (تلهٔ تشخیصی)",
       "افیوژن پلور راست در وضعیت خوابیده (Veiling Opacity)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-tension-ptx-severe",
@@ -1849,7 +2008,9 @@
       "پنوموتوراکس کامل راست با کلاپس ریه",
       "سل ارزنی (Miliary Tuberculosis)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pneumothorax-trauma",
@@ -1894,7 +2055,9 @@
       "آشالازی پیشرفته (پهن‌شدگی مدیاستن خلفی در راست)",
       "افیوژن پلور بزرگ در نمای نیم‌رخ (Lateral)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-hemothorax-left",
@@ -1939,7 +2102,9 @@
       "آتلکتازی لوب فوقانی چپ (نشانهٔ هلال هوایی Luftsichel)",
       "هموتوراکس وسیع چپ (سفیدشدگی کامل همی‌توراکس)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-supine-effusion-right",
@@ -1984,7 +2149,14 @@
       "پرهوایی COPD در نمای نیم‌رخ (Lateral)",
       "هیدروپنوموتوراکس (سطح افقی هوا-مایع)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-calcified-fibrothorax",
@@ -2029,7 +2201,14 @@
       "کلسیفیکاسیون پلور و فیبروتوراکس یک‌طرفه (پس از سل / هموتوراکس)",
       "کارسینوم ریه (تودهٔ لوب فوقانی راست — SCC)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-lul-atelectasis",
@@ -2074,7 +2253,9 @@
       "الگوی بینابینی و خطوط کرلی B (احتقان ریوی)",
       "آتلکتازی لوب فوقانی چپ (نشانهٔ هلال هوایی Luftsichel)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-bilateral-ll-atelectasis",
@@ -2119,7 +2300,9 @@
       "قفسهٔ سینهٔ شناور (Flail Chest) پس از فیکساسیون دنده‌ها",
       "آتلکتازی لوب‌های تحتانی دوطرفه (نشانه‌های مثلثی خلف قلب)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-edema-cardiogenic-shock",
@@ -2164,7 +2347,9 @@
       "ادم ریوی حاد شدید در شوک کاردیوژنیک",
       "پیس‌میکر قلبی و الکترود داخل دهلیزی روی گرافی قفسهٔ سینه"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-aspiration-lll-atelectasis",
@@ -2209,7 +2394,9 @@
       "کارسینوم ریه (تودهٔ لوب فوقانی راست — SCC)",
       "سینهٔ قیفی (پکتوس اکسکاواتوم) — شبیه‌ساز کاردیومگالی و پنومونی RML"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-sarcoidosis-bhl",
@@ -2254,7 +2441,9 @@
       "برونکوپنومونی (نمای PA — آنفلوآنزا + هموفیلوس)",
       "برونکوپنومونی (نمای Lateral — جفت PA)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-kerley-ab-detail",
@@ -2299,7 +2488,9 @@
       "گرافی طبیعی قفسهٔ سینه (نمای PA)",
       "خطای مسیر کاتتر ورید مرکزی (CVC) داخل ورید آزیگوس"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-aat-emphysema",
@@ -2344,7 +2535,9 @@
       "تشدید COPD و پرهوایی ریوی (نمای AP)",
       "پنوموتوراکس چپ با اثر فشاری"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-foreign-body-valve",
@@ -2389,7 +2582,9 @@
       "نمای بزرگ‌نمایی‌شدهٔ خطوط کرلی A و B در احتقان بینابینی",
       "آسپیراسیون جسم خارجی با مکانیسم دریچه یک‌طرفه (پرهوایی راست)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-emphysema-coils",
@@ -2434,7 +2629,9 @@
       "فیبروز بینابینی ریه / نمای لانه زنبوری (UIP/IPF)",
       "پنومونی آتیپیک مایکوپلاسما (الگوی بینابینی-رتیکولار)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-adenocarcinoma-lung",
@@ -2479,7 +2676,14 @@
       "گرافی طبیعی قفسهٔ سینه (نمای AP)",
       "سارکوئیدوز ریوی مرحله ۱–۲ (لنفادنوپاتی نافی دوطرفه کلاسیک)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-cxr-cxr-cannonball-metastases",
@@ -2524,7 +2728,14 @@
       "متاستازهای متعدد توپ‌جنگی (Cannonball Pulmonary Metastases)",
       "سل ارزنی (Miliary Tuberculosis)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-cxr-cxr-mesothelioma-right",
@@ -2569,7 +2780,9 @@
       "برونکوپنومونی (نمای PA — آنفلوآنزا + هموفیلوس)",
       "برونکوپنومونی (نمای Lateral — جفت PA)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-hiatal-hernia-mediastinum",
@@ -2614,7 +2827,14 @@
       "فتق هیاتال حجیم با سطح هوا-مایع خلف قلب (شبیه‌ساز توده/آبسه)",
       "سل ریوی حفره‌ای فعال (پست‌پرایمری قله‌ای)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-cxr-cxr-achalasia-mediastinum",
@@ -2659,7 +2879,9 @@
       "افیوژن پلور راست در وضعیت خوابیده (Veiling Opacity)",
       "سندرم دیسترس تنفسی حاد (ARDS شدید)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pericardial-effusion-waterbottle",
@@ -2704,7 +2926,14 @@
       "افیوژن حجیم پریکارد (قلب بطری‌آبی / Water-Bottle Heart)",
       "تشدید COPD و پرهوایی ریوی (نمای AP)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-pericardial-drain",
@@ -2749,7 +2978,14 @@
       "افیوژن پلور حجیم چپ با شیفت مدیاستن",
       "برونکوپنومونی (نمای Lateral — جفت PA)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-cxr-cxr-aortic-stenosis-silhouette",
@@ -2794,7 +3030,9 @@
       "پیکربندی آئورتیک قلب و برجستگی قوس آئورت (تنگی آئورت)",
       "چین پوستی شبیه‌ساز پنوموتوراکس (تلهٔ ICU)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-aortic-arch-right",
@@ -2839,7 +3077,9 @@
       "آتلکتازی لوب فوقانی چپ (نشانهٔ هلال هوایی Luftsichel)",
       "افیوژن پلور حجیم چپ با شیفت مدیاستن"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pneumoperitoneum",
@@ -2884,7 +3124,14 @@
       "سندرم دیسترس تنفسی حاد (ARDS شدید)",
       "سایهٔ نوک پستان شبیه‌ساز ندول ریوی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال",
+    "labContext": [
+      "Lactate ↑",
+      "WBC ↑",
+      "Peritonitis"
+    ]
   },
   {
     "id": "rad-cxr-cxr-subcutaneous-emphysema",
@@ -2929,7 +3176,9 @@
       "سل ارزنی (Miliary Tuberculosis)",
       "آمفیزم شدید زیرجلدی قفسهٔ سینه و گردن + چست‌تیوب"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pneumomediastinum-sail",
@@ -2974,7 +3223,9 @@
       "آمفیزم شدید قواعد ریه در کمبود آلفا-۱ آنتی‌تریپسین (AATD)",
       "گرافی طبیعی قفسهٔ سینه (نمای AP)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-rib-clips-flail-chest",
@@ -3019,7 +3270,9 @@
       "سینهٔ قیفی (پکتوس اکسکاواتوم) — شبیه‌ساز کاردیومگالی و پنومونی RML",
       "نشانهٔ شیار عمیق (Deep Sulcus Sign) در پنوموتوراکس خوابیده"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-ett-right-mainstem",
@@ -3064,7 +3317,9 @@
       "پرفشاری خون ریوی (CTEPH) بر زمینهٔ COPD",
       "فیبروز ریوی بینابینی (الگوی رتیکولار قاعده‌ای)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-cvc-azygos-malposition",
@@ -3109,7 +3364,9 @@
       "پنومونی آتیپیک مایکوپلاسما (الگوی بینابینی-رتیکولار)",
       "افیوژن پلور حجیم چپ با شیفت مدیاستن"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-port-ijv-malposition",
@@ -3154,7 +3411,9 @@
       "پنومونی آتیپیک مایکوپلاسما (الگوی بینابینی-رتیکولار)",
       "فتق هیاتال حجیم با سطح هوا-مایع خلف قلب (شبیه‌ساز توده/آبسه)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-chest-tube-ptx",
@@ -3199,7 +3458,9 @@
       "الگوی بینابینی و خطوط کرلی B (احتقان ریوی)",
       "فیبروز ریوی بینابینی (الگوی رتیکولار قاعده‌ای)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-cxr-cxr-pacemaker-dual",
@@ -3244,7 +3505,9 @@
       "پیس‌میکر قلبی و الکترود داخل دهلیزی روی گرافی قفسهٔ سینه",
       "خطای مسیر کاتتر ورید مرکزی (CVC) داخل ورید آزیگوس"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-neuro-img-normal-ct-head",
@@ -3300,7 +3563,14 @@
       "سی‌تی اسکن مغز طبیعی (Normal Head CT)",
       "شیزنسفالی لب‌باز (Open-Lip Schizencephaly)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-normal-mri-t1-sag",
@@ -3356,7 +3626,9 @@
       "ام‌آر‌آی ساجیتال T1 طبیعی (مرجع مقایسه کیاری/هیپوفیز)",
       "مننژیوم بزرگ برون‌محوری فرونتال"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-normal-mri-t2-ax",
@@ -3412,7 +3684,9 @@
       "ام‌آر‌آی آگزیال T2 طبیعی",
       "آنژیوگرافی رزونانس مغناطیسی حلقه ویلیس (TOF-MRA)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-ncct-dense-mca",
@@ -3468,7 +3742,14 @@
       "ترومبوز سینوس وریدی مغزی (CVT)",
       "انسداد حاد M1 شریان مغزی میانی (Hyperdense MCA Sign)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-ncct-left-mca",
@@ -3524,7 +3805,14 @@
       "ماکروآدنوم هیپوفیز (Pituitary Macroadenoma)",
       "سکته ایسکمیک وسیع قلمرو شریان مغزی میانی چپ"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-dwi-acute-stroke",
@@ -3579,7 +3867,14 @@
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)",
       "سکته ایسکمیک فوق‌حاد ۴ ساعته (DWI Hyperintense)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-neuro-img-adc-acute-stroke",
@@ -3634,7 +3929,14 @@
       "ام‌آر‌آی آگزیال T2 طبیعی",
       "تأیید محدودیت انتشار واقعی در نقشه ADC"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-dwi-adc-aca",
@@ -3689,7 +3991,14 @@
       "سندرم والنبرگ — انفارکتوس بصل‌النخاع جانبی",
       "سکته ایسکمیک حاد شریان مغزی قدامی (ACA Infarction)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-dwi-wallenberg",
@@ -3744,7 +4053,14 @@
       "تأیید محدودیت انتشار واقعی در نقشه ADC",
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-dwi-pica",
@@ -3799,7 +4115,14 @@
       "آنوریسم عروق مغزی یا التهاب آئورت (CTA / DSA)",
       "آنسفالوپاتی ورنیکه (درگیری Periaqueductal Gray — PAG)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-mra-circle-willis",
@@ -3853,7 +4176,14 @@
       "آنژیوگرافی رزونانس مغناطیسی حلقه ویلیس (TOF-MRA)",
       "PML پیشرفته در زمینه نقص ایمنی شدید (Advanced JC-Virus PML)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-epidural",
@@ -3909,7 +4239,14 @@
       "هماتوم اپیدورال حاد (Acute EDH)",
       "هماتوم ساب‌دورال حاد-روی-مزمن دوطرفه (Bilateral Acute-on-Chronic SDH)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-subdural",
@@ -3964,7 +4301,14 @@
       "سندرم فار — کلسیفیکاسیون متقارن عقده‌های قاعده‌ای (Fahr's Disease)",
       "ترومبوز سینوس وریدی مغزی (CVT)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-sah-basal",
@@ -4019,7 +4363,14 @@
       "پاتولوژی مغز در CT/MRI (تومور، ایسکمی، آبسه، فتق یا الکترود DBS)",
       "خونریزی زیرعنکبوتیه آنوریسمی (Aneurysmal SAH)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-sah-ivh",
@@ -4074,7 +4425,14 @@
       "کیست آراکنوئید تمپورال چپ (یافته خوش‌خیم — مقلد SDH مزمن)",
       "خونریزی داخل مغزی هیپرتانسیو با گسترش بطنی (Deep ICH + IVH)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-ich-temporal",
@@ -4129,7 +4487,14 @@
       "خونریزی داخل مغزی هیپرتانسیو با گسترش بطنی (Deep ICH + IVH)",
       "هیدروسفالی با فشار نرمال (Normal Pressure Hydrocephalus — NPH)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-cerebellar-ich",
@@ -4184,7 +4549,14 @@
       "خونریزی زیرعنکبوتیه آنوریسمی (Aneurysmal SAH)",
       "پنموسفالوس فشاری (Tension Pneumocephalus — Mount Fuji Sign)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-swi-caa",
@@ -4239,7 +4611,14 @@
       "آنژیوپاتی آمیلوئید مغزی (CAA)",
       "آنسفالوپاتی حاد ورنیکه (درگیری متقارن تالاموس مدیال)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "Coag / INR Check",
+      "GCS Monitor",
+      "Platelets"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-gbm-t1c",
@@ -4294,7 +4673,9 @@
       "گلیوبلاستوما مولتی‌فرم (Glioblastoma)",
       "شوانوم وستیبولار (Acoustic Neuroma)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-gbm-t2",
@@ -4349,7 +4730,14 @@
       "MRI مغز و تحلیل سکانس‌های T1 / T2 / FLAIR / DWI",
       "آنوریسم عروق مغزی یا التهاب آئورت (CTA / DSA)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-meningioma",
@@ -4404,7 +4792,9 @@
       "سندرم والنبرگ — انفارکتوس بصل‌النخاع جانبی",
       "بیماری هانتینگتون (Huntington Disease — Boxcar Ventricles)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-schwannoma",
@@ -4459,7 +4849,9 @@
       "سکته ایسکمیک فوق‌حاد ۴ ساعته (DWI Hyperintense)",
       "آنسفالوپاتی ورنیکه (درگیری Periaqueductal Gray — PAG)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-metastases",
@@ -4514,7 +4906,14 @@
       "متاستازهای متعدد مغزی",
       "گلیوبلاستوما مولتی‌فرم (Glioblastoma)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-neuro-img-mri-pituitary",
@@ -4569,7 +4968,9 @@
       "کیست آراکنوئید تمپورال چپ (یافته خوش‌خیم — مقلد SDH مزمن)",
       "خونریزی زیرعنکبوتیه با گسترش بطنی و هیدروسفالی"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-abscess",
@@ -4624,7 +5025,14 @@
       "آبسه چرکی مغز (Pyogenic Brain Abscess)",
       "متاستازهای متعدد مغزی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-cvt",
@@ -4679,7 +5087,9 @@
       "ترومبوز سینوس وریدی مغزی (CVT)",
       "خونریزی زیرعنکبوتیه با گسترش بطنی و هیدروسفالی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mrv-cvt",
@@ -4733,7 +5143,13 @@
       "ترومبوز سینوس وریدی در MRV",
       "میلینولیز مرکزی پونز (Central Pontine Myelinolysis — ODS)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "K+ / Na+ Check",
+      "Lactate Monitor"
+    ]
   },
   {
     "id": "rad-neuro-img-ct-hydrocephalus",
@@ -4788,7 +5204,9 @@
       "هیدروسفالی حاد با فشار بالا",
       "سکته ایسکمیک وسیع قلمرو شریان مغزی میانی چپ"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-ms-flair",
@@ -4843,7 +5261,9 @@
       "متاستازهای متعدد مغزی",
       "توکسوپلاسموزیس مغزی (Cerebral Toxoplasmosis — HIV/CD4<100)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-neuro-img-mri-chiari",
@@ -4897,6 +5317,8 @@
       "ناهنجاری کیاری نوع ۱ (Chiari I)",
       "آنژیوپاتی آمیلوئید مغزی (CAA)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   }
 ]
