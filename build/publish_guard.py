@@ -60,6 +60,17 @@ def _git_ignored(paths: list[str]) -> set[str]:
     return {p for p in paths if _ignored_cache.get(p)}
 
 
+def _missing(paths: list[str]) -> set[str]:
+    """صفحه‌هایی که مقصدشان در content/ ساخته نشده است (فایل وجود ندارد)."""
+    out: set[str] = set()
+    for relpath in paths:
+        if not relpath.endswith(".html"):
+            continue
+        if not (CONTENT / relpath).is_file():
+            out.add(relpath)
+    return out
+
+
 def guard(text: str, rel: str) -> tuple[str, int]:
     """لینک‌های خصوصیِ یک صفحه را به صفحهٔ توضیح می‌چرخاند.
 
@@ -80,7 +91,8 @@ def guard(text: str, rel: str) -> tuple[str, int]:
         # تصمیم فقط با الگوهای .gitignore گرفته می‌شود.
         targets[m.group("href")] = target
 
-    private = _git_ignored(sorted(set(targets.values())))
+    private = _git_ignored(sorted(set(targets.values()))) | _missing(
+        sorted(set(targets.values())))
     if not private:
         return text, 0
 
