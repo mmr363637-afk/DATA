@@ -1,15 +1,15 @@
 {
  "schema": "medx-refs/1",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "basePath": "",
  "index": "refs/index.html",
  "note": "هر مرجع: متن اصلی دست‌نخورده + ترجمهٔ فارسیِ بند‌به‌بند + تصویرهای خود منبع.",
  "counts": {
-  "refs": 33,
-  "pairs": 2398,
-  "wordsEn": 173543,
-  "wordsFa": 172251,
-  "figures": 131
+  "refs": 34,
+  "pairs": 2452,
+  "wordsEn": 179558,
+  "wordsFa": 178099,
+  "figures": 138
  },
  "refs": [
   {
@@ -1253,6 +1253,47 @@
     "media/harrison-ch030/figure-30-2.png",
     "media/harrison-ch030/figure-30-3.png",
     "media/harrison-ch030/table-30-1.png"
+   ],
+   "media_missing": [],
+   "media_external": [],
+   "terms": 20
+  },
+  {
+   "slug": "harrison-ch031",
+   "path": "refs/harrison-ch031.html",
+   "title_fa": "دمانس (Dementia)",
+   "title_en": "Dementia",
+   "kind": "chapter",
+   "rights": "licensed",
+   "subject": "general",
+   "source": {
+    "book": "Harrison's Principles of Internal Medicine",
+    "edition": "22",
+    "chapter": "31",
+    "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 3: Nervous System Dysfunction",
+    "pages": "193-199",
+    "year": "2025",
+    "authors": "Gil D. Rabinovici, William W. Seeley, Bruce L. Miller"
+   },
+   "source_line": "Harrison's Principles of Internal Medicine · ویراست 22 · ۲۰۲۵ · فصل ۳۱ · ص ۱۹۳-۱۹۹",
+   "summary_fa": "فصل ۳۱ هریسون: دمانس. تعریف و بار بیماری، حافظهٔ رویدادی، MCI و مرحلهٔ پیش‌بالینی؛ آناتومی کارکردی دمانس‌ها (شبکه‌های نورونی، مسیرهای پیشانی‑استریاتوم، زبان و آفازی پیشروندهٔ اولیه)؛ علل دمانس (جدول ۳۱-۱): AD، دمانس عروقی، PDD/DLB، LATE، CTE، FTD، HD، پریون، علل برگشت‌پذیر؛ دمانس پیش‌روندهٔ سریع و زیست‌شناسی مولکولی (جدول ۳۱-۲: Aβ/tau، α‑سینوکلئین، TDP-43، PrP)؛ عوامل خطر قابل اصلاح؛ رویکرد به بیمار (جدول ۳۱-۳): شرح حال (شروع، سیر، نشانه‌های افتراقی)، معاینهٔ فیزیکی و نورولوژیک، بررسی شناختی و عصب‌روان‌پزشکی (MMSE، MOCA)، آزمون‌های آزمایشگاهی، MRI/CT و الگوهای آتروفی (شکل ۳۱-۱ تا ۳۱-۳)، FDG‑PET و SPECT، PET آمیلوئید و tau، CSF و زیست‌نشانگرهای خونی، EEG و بیوپسی؛ جدول ۳۱-۴ تمایز بالینی دمانس‌های عمده؛ ملاحظات جهانی؛ درمان: اصلاح علل، داروهای ضدافسردگی و ضدتشنج، ادارهٔ بی‌قراری و سایکوز (برکسیپرازول)، مهارکننده‌های کولین‌استراز و ممانتین، آنتی‌بادی‌های مونوکلونال ضد Aβ (آدوکانوماب، لکانماب، دونانماب) و ARIA؛ درمان رفتاری غیردارویی و حمایت از مراقبان.",
+   "format": "markdown",
+   "source_file": "source.en.md",
+   "translation_file": "source.fa.md",
+   "pairs": 54,
+   "words_en": 6015,
+   "words_fa": 5848,
+   "figures": 7,
+   "coverage": 100,
+   "missing": 0,
+   "media": [
+    "media/harrison-ch031/table-31-1.png",
+    "media/harrison-ch031/table-31-2.png",
+    "media/harrison-ch031/table-31-3.png",
+    "media/harrison-ch031/table-31-4.png",
+    "media/harrison-ch031/figure-31-1.png",
+    "media/harrison-ch031/figure-31-2.png",
+    "media/harrison-ch031/figure-31-3.png"
    ],
    "media_missing": [],
    "media_external": [],
