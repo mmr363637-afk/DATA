@@ -1,81 +1,47 @@
 {
- "generatedAt": "2027-01-01T20:07:16Z",
+ "generatedAt": "2027-01-01T21:48:45Z",
  "problems": [],
  "refs": [
   {
-   "slug": "harrison-ch003",
-   "path": "refs/harrison-ch003.html",
-   "title_fa": "مخالفت و تردید نسبت به واکسن (Vaccine Opposition and Hesitancy)",
-   "title_en": "Vaccine Opposition and Hesitancy",
-   "kind": "chapter",
-   "rights": "licensed",
-   "subject": "infectious",
-   "source": {
-    "book": "Harrison's Principles of Internal Medicine",
-    "edition": "22",
-    "chapter": "3",
-    "part": "Part 1: The Profession of Medicine",
-    "pages": "15-19",
-    "year": "2025",
-    "authors": "Julie A. Bettinger, Hana Mitchell"
-   },
-   "source_line": "هریسون ۲۰۲۵ — فصل ۳ (ص ۱۵-۱۹)",
-   "summary_fa": "فصل ۳ هریسون: مخالفت و تردید نسبت به واکسن. تعریف WHO/SAGE از تردید واکسن، پوشش واکسیناسیون و شیوع‌های سرخک در آمریکای شمالی (جدول ۳-۱)، پیوستار پذیرش واکسن (شکل ۳-۱) و سه تعیین‌کنندهٔ بی‌خیالی، آسودگی و اعتماد، روندهای اجتماعی و فرهنگی (مراقبت فردمحور، فرزندپروری، رسانه‌های سنتی، اینترنت و شبکه‌های اجتماعی و همه‌گیری اطلاعات)، رویکرد به بیمار و مؤلفه‌های توصیهٔ مؤثر واکسن (قدرت توصیه، ارتباط متناسب، شفافیت، منابع در دسترس، تقویت)، نمونه گفت‌وگوها (جدول ۳-۲)، فرصت‌های ازدست‌رفته، رخدادهای ناگوار، نابرابری در دسترسی، مراقبت از نظر فرهنگی ایمن و گفت‌وگو با بیماران ردکنندهٔ واکسن.",
-   "format": "markdown",
-   "source_file": "source.en.md",
-   "translation_file": "source.fa.md",
-   "pairs": 73,
-   "words_en": 5667,
-   "words_fa": 5895,
-   "figures": 3,
-   "coverage": 100,
-   "missing": 0,
-   "media": [
-    "media/harrison-ch003/table-3-1.png",
-    "media/harrison-ch003/figure-3-1.png",
-    "media/harrison-ch003/table-3-2.png"
-   ],
-   "media_missing": [],
-   "media_external": [],
-   "terms": 24
-  },
-  {
-   "slug": "harrison-ch004",
-   "path": "refs/harrison-ch004.html",
-   "title_fa": "تصمیم‌گیری در پزشکی بالینی (Decision-Making in Clinical Medicine)",
-   "title_en": "Decision-Making in Clinical Medicine",
+   "slug": "harrison-ch006",
+   "path": "refs/harrison-ch006.html",
+   "title_fa": "غربالگری و پیشگیری از بیماری (Screening and Prevention of Disease)",
+   "title_en": "Screening and Prevention of Disease",
    "kind": "chapter",
    "rights": "licensed",
    "subject": "general",
    "source": {
     "book": "Harrison's Principles of Internal Medicine",
     "edition": "22",
-    "chapter": "4",
+    "chapter": "6",
     "part": "Part 1: The Profession of Medicine",
-    "pages": "20-28",
+    "pages": "37-41",
     "year": "2025",
-    "authors": "Daniel B. Mark, John B. Wong"
+    "authors": "Gary J. Martin"
    },
-   "source_line": "هریسون ۲۰۲۵ — فصل ۴ (ص ۲۰-۲۸)",
-   "summary_fa": "فصل ۴ هریسون: تصمیم‌گیری در پزشکی بالینی. تخصص بالینی و استدلال شهودی در برابر تحلیلی (نظریهٔ دوفرآیندی، تشخیص الگو، میان‌برهای نمایندگی/دسترس‌پذیری/لنگراندازی/سادگی، مدل فرضیه‌ای-استنتاجی، متن‌های بیماری)، تصمیم‌گیری فردی‌شده و تأثیرهای غیربالینی (سبک طبابت، محیط طبابت، نظام‌های پرداخت)، سنجه‌های دقت آزمون تشخیصی (حساسیت، ویژگی، جدول ۴-۱)، منحنی ROC (شکل ۴-۱)، قاعدهٔ بیز و نوموگرام (شکل ۴-۲)، نسبت درست‌نمایی، کاربرد در تشخیص CAD، مدل‌های پیش‌بینی خطر و قاعدهٔ ولز (جدول ۴-۲)، تحلیل تصمیم، نظام‌های پشتیبانی تصمیم و هوش مصنوعی، تشخیص به‌عنوان عنصری از کیفیت مراقبت، پزشکی مبتنی بر شواهد، منابع شواهد (کارآزمایی‌ها و ثبت‌ها)، فراتحلیل و NNT، و راهنماهای طبابت بالینی.",
+   "source_line": "هریسون ۲۰۲۵ — فصل ۶ (ص ۳۷-۴۱)",
+   "summary_fa": "فصل ۶ هریسون: غربالگری و پیشگیری از بیماری. تعریف خدمات پیشگیرانه و تفاوت آن با مداخلات درمانی، داده‌های ژنومی زایا و امتیازهای خطر چندژنی، داده‌های اُمیک و تصویربرداری در لایه‌بندی خطر، اصول بنیادی غربالگری سازمان جهانی بهداشت (جدول ۶-۱) و بار بیماری‌های شایع (جدول ۶-۲)، فاز پیش‌بالینی و مدت بقا، روش‌های سنجش سودهای سلامت (سوگیری زمان پیش‌رو و زمان طول، نقاط پایانی، شمار لازم برای غربالگری، امید به زندگی؛ جدول ۶-۳)، آسیب‌های غربالگری (مثبت کاذب، تشخیص بیش‌ازحد، اضطراب، پرتو)، سنجش سود در برابر آسیب و نقش کارگروه خدمات پیشگیرانهٔ ایالات متحده (جدول‌های ۶-۴ و ۶-۵)، تصمیم‌گیری مشترک، مشاوره دربارهٔ رفتارهای سالم (جدول ۶-۶)، و اجرای پیشگیری در عمل (جدول ۶-۷).",
    "format": "markdown",
    "source_file": "source.en.md",
    "translation_file": "source.fa.md",
-   "pairs": 110,
-   "words_en": 10855,
-   "words_fa": 10874,
-   "figures": 4,
+   "pairs": 44,
+   "words_en": 3523,
+   "words_fa": 3634,
+   "figures": 7,
    "coverage": 100,
    "missing": 0,
    "media": [
-    "media/harrison-ch004/table-4-1.png",
-    "media/harrison-ch004/figure-4-1.png",
-    "media/harrison-ch004/figure-4-2.png",
-    "media/harrison-ch004/table-4-2.png"
+    "media/harrison-ch006/table-6-1.png",
+    "media/harrison-ch006/table-6-2.png",
+    "media/harrison-ch006/table-6-3.png",
+    "media/harrison-ch006/table-6-4.png",
+    "media/harrison-ch006/table-6-5.png",
+    "media/harrison-ch006/table-6-6.png",
+    "media/harrison-ch006/table-6-7.png"
    ],
    "media_missing": [],
    "media_external": [],
-   "terms": 28
+   "terms": 25
   }
  ]
 }
