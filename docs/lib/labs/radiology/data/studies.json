@@ -139,7 +139,19 @@
           "هلال سیاه هوای آزاد زیر همی‌دیافراگم",
           "تایید پرفوراسیون احشای توخالی (زخم معده/دئودنوم یا دیورتیکول)"
         ],
-        "pearl": "حساس‌ترین نمای رادیوگرافیک برای هوای آزاد، CXR ایستاده یا نمای لترال دکوبیتوس چپ است (نه KUB خوابیده!)."
+        "pearl": "حساس‌ترین نمای رادیوگرافیک برای هوای آزاد، CXR ایستاده یا نمای لترال دکوبیتوس چپ است (نه KUB خوابیده!).",
+        "labContext": [
+          {
+            "label": "D-dimer",
+            "value": "3.4 µg/mL",
+            "status": "crit"
+          },
+          {
+            "label": "SpO₂",
+            "value": "88%",
+            "status": "crit"
+          }
+        ]
       },
       {
         "id": "xr-sbo",
@@ -154,7 +166,19 @@
           "چین‌های کامل Valvulae Conniventes از یک دیواره تا دیواره مقابل",
           "سطوح متعدد هوا-مایع پله‌ای (Step-ladder Air-Fluid Levels)"
         ],
-        "pearl": "قانون ۳–۶–۹: حداکثر قطر نرمال روده باریک ۳cm، کولون ۶cm و سکوم ۹cm است."
+        "pearl": "قانون ۳–۶–۹: حداکثر قطر نرمال روده باریک ۳cm، کولون ۶cm و سکوم ۹cm است.",
+        "labContext": [
+          {
+            "label": "Lactate",
+            "value": "2.8 mmol/L",
+            "status": "high"
+          },
+          {
+            "label": "K⁺",
+            "value": "3.2 mEq/L",
+            "status": "high"
+          }
+        ]
       },
       {
         "id": "xr-volvulus",
@@ -178,6 +202,138 @@
           "دیده شدن واضح هر دو سطح داخلی و خارجی دیواره روده"
         ],
         "pearl": "در رادیوگرافی خوابیده که هوا زیر دیافراگم نمی‌رود، علامت ریگلر کلید تشخیص پرفوراسیون است!"
+      },
+      {
+        "id": "xr-scaphoid-waist",
+        "cat": "bone",
+        "title": "شکستگی کمر اسکافوئید (Scaphoid Waist)",
+        "view": "Wrist PA",
+        "src": "media/pacs_expansion/pacs_051_xray_scaphoid_waist_fx.webp",
+        "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+        "compareLabel": "مچ نرمال",
+        "labContext": [
+          "Snuffbox tenderness (+)"
+        ],
+        "findings": [
+          "خط شکستگی واضح در کمر استخوان اسکافوئید",
+          "تورم ملایم بافت نرم سمت رادیال"
+        ],
+        "pearl": "به دلیل خون‌رسانی رتروگراد از دیستال به پروگزیمال، عدم بی‌حرکتی خطر نکروز آواسکولار قطعه پروگزیمال دارد."
+      },
+      {
+        "id": "xr-scaphoid-ulnar",
+        "cat": "bone",
+        "title": "شکستگی بدون جابه‌جایی اسکافوئید (نمای اختصاصی)",
+        "view": "Ulnar Deviation",
+        "src": "media/pacs_expansion/pacs_053_xray_scaphoid_nondisplaced.webp",
+        "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+        "compareLabel": "مچ نرمال",
+        "findings": [
+          "گسستگی ظریف کورتکس در نمای بازشده اسکافوئید با انحراف اولنار",
+          "نیاز به آتل Thumb Spica"
+        ],
+        "pearl": "در شک بالینی قوی با گرافی اولیه طبیعی، ۱۰ روز بعد گرافی تکرار کنید یا مستقیم MRI بدهید."
+      },
+      {
+        "id": "xr-colles-comminuted",
+        "cat": "bone",
+        "title": "شکستگی خردشده دیستال رادیوس و کوتاهی رادیال",
+        "view": "Wrist AP",
+        "src": "media/pacs_expansion/pacs_052_xray_wrist_colles_ap.webp",
+        "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+        "compareLabel": "مچ نرمال",
+        "findings": [
+          "فشردگی و کاهش ارتفاع رادیال در متافیز دیستال",
+          "بررسی همزمان زائده استیلوئید اولنا و DRUJ"
+        ],
+        "pearl": "پله مفصلی بالای ۲ میلی‌متر اندیکاسیون جااندازی دقیق یا فیکساسیون جراحی دارد."
+      },
+      {
+        "id": "xr-hip-arthrodesis",
+        "cat": "bone",
+        "title": "آرترودز مفصل هیپ (جوش‌خوردگی کامل)",
+        "view": "Hip AP",
+        "src": "media/pacs_expansion/pacs_024_hip_arthrodesis.webp",
+        "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+        "compareLabel": "لگن نرمال",
+        "findings": [
+          "ناپدید شدن کامل فضای مفصلی هیپ چپ و تداوم ترابکولار",
+          "فقدان حرکت در مفصل فیوزشده"
+        ],
+        "pearl": "فشار اضافی ناشی از فیوژن هیپ در طول زمان باعث درد کمر و زانوی هم‌طرف می‌شود."
+      },
+      {
+        "id": "xr-pao-osteotomy",
+        "cat": "bone",
+        "title": "استئوتومی پریاستابولار لگن (PAO پس از عمل)",
+        "view": "Pelvis AP",
+        "src": "media/pacs_expansion/pacs_027_pao_after.webp",
+        "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+        "compareLabel": "لگن نرمال",
+        "findings": [
+          "پیچ‌های فیکساسیون در سقف استابولوم اصلاح‌شده",
+          "افزایش پوشش استخوانی سر فمور (بهبود زاویه LCE)"
+        ],
+        "pearl": "استئوتومی Bernese جراحی حفظ مفصل در جوانان مبتلا به دیسپلازی استابولار (DDH) است."
+      },
+      {
+        "id": "xr-sbo-levels-2",
+        "cat": "abdomen",
+        "title": "انسداد روده باریک — سطوح هوا-مایع پله‌ای متعدد",
+        "view": "Abdomen Erect",
+        "src": "media/pacs_expansion/pacs_060_xray_sbo_upright_levels.webp",
+        "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+        "compareLabel": "KUB نرمال",
+        "labContext": [
+          "Bilious vomiting",
+          "Lactate check"
+        ],
+        "findings": [
+          "اتساع قوس‌های مرکزی روده باریک (>3cm)",
+          "سطوح هوا-مایع متعدد در سطوح متفاوت (Step-ladder)",
+          "گاز کولونی و رکتال ناچیز یا غایب"
+        ],
+        "pearl": "تفاوت سطوح هوا-مایع در دو سر یک قوس نشانه حرکات فعال روده علیه انسداد مکانیکی است."
+      },
+      {
+        "id": "xr-sbo-valvulae",
+        "cat": "abdomen",
+        "title": "انسداد کامل روده باریک با چین‌های کامل Valvulae",
+        "view": "Abdomen Erect",
+        "src": "media/pacs_expansion/pacs_061_xray_sbo_dilated_loops.webp",
+        "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+        "compareLabel": "KUB نرمال",
+        "findings": [
+          "خطوط عرضی کامل Valvulae Conniventes از یک جدار تا جدار مقابل",
+          "تجمع مرکزی حلقه‌های متسع"
+        ],
+        "pearl": "برخلاف هاوستراهای کولون که ناقص‌اند، چین‌های Valvulae Conniventes سرتاسر عرض لومن را طی می‌کنند.",
+        "labContext": [
+          {
+            "label": "Lactate",
+            "value": "2.8 mmol/L",
+            "status": "high"
+          },
+          {
+            "label": "K⁺",
+            "value": "3.2 mEq/L",
+            "status": "high"
+          }
+        ]
+      },
+      {
+        "id": "xr-john-thomas",
+        "cat": "abdomen",
+        "title": "ارزیابی خطوط شنتون و بافت نرم در گرافی لگن",
+        "view": "Pelvis AP",
+        "src": "media/pacs_expansion/pacs_025_john_thomas_sign.webp",
+        "compareSrc": "media/pacs_expansion/pacs_026_negative_john_thomas_sign.webp",
+        "compareLabel": "مقایسه با حالت منفی",
+        "findings": [
+          "بررسی حلقه لگنی، قوس شنتون و گردن فمور دوطرفه",
+          "ثبت نشانه جان-توماس (انحراف بافت نرم به سمت ضایعه)"
+        ],
+        "pearl": "در ترومای لگن، همواره ثبات شاخه‌های فوقانی و تحتانی پوبیس و مفاصل SI را کنترل کنید."
       }
     ]
   },
@@ -642,6 +798,206 @@
             "label": "Axial Brain · اسلایس 19/19 — سانترا سمی‌اواله، ورتکس و سینوس ساژیتال فوقانی"
           }
         ]
+      },
+      {
+        "id": "ct_thorax_cor",
+        "title": "CT توراکس کرونال (۲۲ اسلایس)",
+        "plane": "Coronal Thorax",
+        "preset": "lung",
+        "slices": [
+          {
+            "src": "media/ct_thorax_cor/slice_01.webp",
+            "label": "Coronal Thorax · اسلایس 1/22 — قدام قفسه سینه — جناغ، غضروف‌های دنده‌ای، بطن راست و چربی پریکارد"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_02.webp",
+            "label": "Coronal Thorax · اسلایس 2/22 — قدام قفسه سینه — جناغ، غضروف‌های دنده‌ای، بطن راست و چربی پریکارد"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_03.webp",
+            "label": "Coronal Thorax · اسلایس 3/22 — قدام قفسه سینه — جناغ، غضروف‌های دنده‌ای، بطن راست و چربی پریکارد"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_04.webp",
+            "label": "Coronal Thorax · اسلایس 4/22 — قدام قفسه سینه — جناغ، غضروف‌های دنده‌ای، بطن راست و چربی پریکارد"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_05.webp",
+            "label": "Coronal Thorax · اسلایس 5/22 — قدام قفسه سینه — جناغ، غضروف‌های دنده‌ای، بطن راست و چربی پریکارد"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_06.webp",
+            "label": "Coronal Thorax · اسلایس 6/22 — میانی-قدامی — قوس آئورت صعودی، بطن چپ و لوب میانی/لینگولا"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_07.webp",
+            "label": "Coronal Thorax · اسلایس 7/22 — میانی-قدامی — قوس آئورت صعودی، بطن چپ و لوب میانی/لینگولا"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_08.webp",
+            "label": "Coronal Thorax · اسلایس 8/22 — میانی-قدامی — قوس آئورت صعودی، بطن چپ و لوب میانی/لینگولا"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_09.webp",
+            "label": "Coronal Thorax · اسلایس 9/22 — میانی-قدامی — قوس آئورت صعودی، بطن چپ و لوب میانی/لینگولا"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_10.webp",
+            "label": "Coronal Thorax · اسلایس 10/22 — میانی-قدامی — قوس آئورت صعودی، بطن چپ و لوب میانی/لینگولا"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_11.webp",
+            "label": "Coronal Thorax · اسلایس 11/22 — ناف ریه و کارینا — نای، برونش‌های اصلی چپ و راست، شریان‌های ریوی و کبد/معده"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_12.webp",
+            "label": "Coronal Thorax · اسلایس 12/22 — ناف ریه و کارینا — نای، برونش‌های اصلی چپ و راست، شریان‌های ریوی و کبد/معده"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_13.webp",
+            "label": "Coronal Thorax · اسلایس 13/22 — ناف ریه و کارینا — نای، برونش‌های اصلی چپ و راست، شریان‌های ریوی و کبد/معده"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_14.webp",
+            "label": "Coronal Thorax · اسلایس 14/22 — ناف ریه و کارینا — نای، برونش‌های اصلی چپ و راست، شریان‌های ریوی و کبد/معده"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_15.webp",
+            "label": "Coronal Thorax · اسلایس 15/22 — ناف ریه و کارینا — نای، برونش‌های اصلی چپ و راست، شریان‌های ریوی و کبد/معده"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_16.webp",
+            "label": "Coronal Thorax · اسلایس 16/22 — میانی-خلفی — آئورت نزولی، دهلیز چپ، فیشورهای مایل و بخش‌های قاعده‌ای ریه"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_17.webp",
+            "label": "Coronal Thorax · اسلایس 17/22 — میانی-خلفی — آئورت نزولی، دهلیز چپ، فیشورهای مایل و بخش‌های قاعده‌ای ریه"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_18.webp",
+            "label": "Coronal Thorax · اسلایس 18/22 — میانی-خلفی — آئورت نزولی، دهلیز چپ، فیشورهای مایل و بخش‌های قاعده‌ای ریه"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_19.webp",
+            "label": "Coronal Thorax · اسلایس 19/22 — میانی-خلفی — آئورت نزولی، دهلیز چپ، فیشورهای مایل و بخش‌های قاعده‌ای ریه"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_20.webp",
+            "label": "Coronal Thorax · اسلایس 20/22 — خلف قفسه سینه — ستون مهره‌های توراسیک، دنده‌های خلفی و سینوس‌های کوستوفرنیک خلفی"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_21.webp",
+            "label": "Coronal Thorax · اسلایس 21/22 — خلف قفسه سینه — ستون مهره‌های توراسیک، دنده‌های خلفی و سینوس‌های کوستوفرنیک خلفی"
+          },
+          {
+            "src": "media/ct_thorax_cor/slice_22.webp",
+            "label": "Coronal Thorax · اسلایس 22/22 — خلف قفسه سینه — ستون مهره‌های توراسیک، دنده‌های خلفی و سینوس‌های کوستوفرنیک خلفی"
+          }
+        ]
+      },
+      {
+        "id": "ct_cervical_ax",
+        "title": "CT مهره‌های گردن آکسیال (۲۴ اسلایس)",
+        "plane": "Axial Cervical Spine",
+        "preset": "bone",
+        "slices": [
+          {
+            "src": "media/ct_cervical_ax/slice_01.webp",
+            "label": "Axial Cervical Spine · اسلایس 1/24 — قاعده جمجمه و مفصل آتلانتو-اکسیپیتال — کندیل‌های اکسیپیتال و سوراخ مگنوم"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_02.webp",
+            "label": "Axial Cervical Spine · اسلایس 2/24 — قاعده جمجمه و مفصل آتلانتو-اکسیپیتال — کندیل‌های اکسیپیتال و سوراخ مگنوم"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_03.webp",
+            "label": "Axial Cervical Spine · اسلایس 3/24 — قاعده جمجمه و مفصل آتلانتو-اکسیپیتال — کندیل‌های اکسیپیتال و سوراخ مگنوم"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_04.webp",
+            "label": "Axial Cervical Spine · اسلایس 4/24 — قاعده جمجمه و مفصل آتلانتو-اکسیپیتال — کندیل‌های اکسیپیتال و سوراخ مگنوم"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_05.webp",
+            "label": "Axial Cervical Spine · اسلایس 5/24 — C1 اطلس و دنس C2 (آکسیس) — قوس قدامی/خلفی C1 و مفصل آتلانتو-آکسیال"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_06.webp",
+            "label": "Axial Cervical Spine · اسلایس 6/24 — C1 اطلس و دنس C2 (آکسیس) — قوس قدامی/خلفی C1 و مفصل آتلانتو-آکسیال"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_07.webp",
+            "label": "Axial Cervical Spine · اسلایس 7/24 — C1 اطلس و دنس C2 (آکسیس) — قوس قدامی/خلفی C1 و مفصل آتلانتو-آکسیال"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_08.webp",
+            "label": "Axial Cervical Spine · اسلایس 8/24 — C1 اطلس و دنس C2 (آکسیس) — قوس قدامی/خلفی C1 و مفصل آتلانتو-آکسیال"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_09.webp",
+            "label": "Axial Cervical Spine · اسلایس 9/24 — مهره‌های گردنی فوقانی (C3–C4) — جسم مهره، لامینا، زائده خاری و راه هوایی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_10.webp",
+            "label": "Axial Cervical Spine · اسلایس 10/24 — مهره‌های گردنی فوقانی (C3–C4) — جسم مهره، لامینا، زائده خاری و راه هوایی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_11.webp",
+            "label": "Axial Cervical Spine · اسلایس 11/24 — مهره‌های گردنی فوقانی (C3–C4) — جسم مهره، لامینا، زائده خاری و راه هوایی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_12.webp",
+            "label": "Axial Cervical Spine · اسلایس 12/24 — مهره‌های گردنی فوقانی (C3–C4) — جسم مهره، لامینا، زائده خاری و راه هوایی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_13.webp",
+            "label": "Axial Cervical Spine · اسلایس 13/24 — مهره‌های گردنی فوقانی (C3–C4) — جسم مهره، لامینا، زائده خاری و راه هوایی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_14.webp",
+            "label": "Axial Cervical Spine · اسلایس 14/24 — مهره‌های میانی (C4–C6) — فورامن عرضی، حنجره/نای و کانال نخاعی گردنی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_15.webp",
+            "label": "Axial Cervical Spine · اسلایس 15/24 — مهره‌های میانی (C4–C6) — فورامن عرضی، حنجره/نای و کانال نخاعی گردنی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_16.webp",
+            "label": "Axial Cervical Spine · اسلایس 16/24 — مهره‌های میانی (C4–C6) — فورامن عرضی، حنجره/نای و کانال نخاعی گردنی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_17.webp",
+            "label": "Axial Cervical Spine · اسلایس 17/24 — مهره‌های میانی (C4–C6) — فورامن عرضی، حنجره/نای و کانال نخاعی گردنی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_18.webp",
+            "label": "Axial Cervical Spine · اسلایس 18/24 — مهره‌های میانی (C4–C6) — فورامن عرضی، حنجره/نای و کانال نخاعی گردنی"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_19.webp",
+            "label": "Axial Cervical Spine · اسلایس 19/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_20.webp",
+            "label": "Axial Cervical Spine · اسلایس 20/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_21.webp",
+            "label": "Axial Cervical Spine · اسلایس 21/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_22.webp",
+            "label": "Axial Cervical Spine · اسلایس 22/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_23.webp",
+            "label": "Axial Cervical Spine · اسلایس 23/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          },
+          {
+            "src": "media/ct_cervical_ax/slice_24.webp",
+            "label": "Axial Cervical Spine · اسلایس 24/24 — مهره‌های تحتانی (C6–C7/T1) — مدخل قفسه سینه، تیروئید و دنده‌های اول"
+          }
+        ]
       }
     ],
     "pathologyCases": [
@@ -653,7 +1009,19 @@
         "src": "media/thorax_ct/thorax_ct_020_embolie_ct.webp",
         "compareSrc": "media/ct_thorax/slice_13.webp",
         "compareLabel": "مقایسه با توراکس نرمال",
-        "finding": "ترومبوز تاریک (Filling Defect) داخل شاخه‌های شریان ریوی روشن پر از کنتراست."
+        "finding": "ترومبوز تاریک (Filling Defect) داخل شاخه‌های شریان ریوی روشن پر از کنتراست.",
+        "labContext": [
+          {
+            "label": "D-dimer",
+            "value": "3.4 µg/mL",
+            "status": "crit"
+          },
+          {
+            "label": "SpO₂",
+            "value": "88%",
+            "status": "crit"
+          }
+        ]
       },
       {
         "id": "ct-p-bronch",
@@ -709,7 +1077,19 @@
         "src": "../neurolab/media/neuroimaging/neuro_ct_epidural.jpg",
         "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_ct_head.jpg",
         "compareLabel": "مقایسه با NCCT نرمال",
-        "finding": "تجمع خون سفید حاد عدسی‌شکل (Biconvex) محدود به خطوط سوچور همراه با اثر توده‌ای."
+        "finding": "تجمع خون سفید حاد عدسی‌شکل (Biconvex) محدود به خطوط سوچور همراه با اثر توده‌ای.",
+        "labContext": [
+          {
+            "label": "GCS",
+            "value": "11 -> 8",
+            "status": "crit"
+          },
+          {
+            "label": "Hb",
+            "value": "12.4 g/dL",
+            "status": "normal"
+          }
+        ]
       },
       {
         "id": "ct-p-sdh",
@@ -720,6 +1100,176 @@
         "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_ct_head.jpg",
         "compareLabel": "مقایسه با NCCT نرمال",
         "finding": "تجمع هلالی (Crescentic) که از خطوط سوچور عبور می‌کند اما از خط وسط (فالس) نمی‌گذرد."
+      },
+      {
+        "id": "ct-epidural-pf",
+        "title": "هماتوم اپیدورال حاد (نمای عدسی‌شکل)",
+        "protocol": "NCCT Brain",
+        "preset": "brain",
+        "src": "media/pacs_expansion/pacs_034_ct_epidural_hematoma_pf.webp",
+        "compareSrc": "media/ct_brain_ax/slice_05.webp",
+        "compareLabel": "مغز نرمال",
+        "labContext": [
+          "Head Trauma",
+          "Lucid Interval"
+        ],
+        "finding": "توده هایپردنس عدسی‌شکل (Biconvex) محدود به خطوط سوچور همراه با افکت توده‌ای — اورژانس جراحی اعصاب."
+      },
+      {
+        "id": "ct-epidural-bifrontal",
+        "title": "هماتوم اپیدورال فرونتال حاد",
+        "protocol": "NCCT Brain",
+        "preset": "subdural",
+        "src": "media/pacs_expansion/pacs_035_ct_bifrontal_epidural_hematoma.webp",
+        "compareSrc": "media/ct_brain_ax/slice_06.webp",
+        "compareLabel": "مغز نرمال",
+        "finding": "هماتوم عدسی‌شکل در قطب فرونتال با فشردگی شاخ‌های قدامی بطن‌ها؛ بررسی پنجره استخوان برای شکستگی خطی جمجمه الزامی است."
+      },
+      {
+        "id": "ct-sah-star",
+        "title": "خونریزی ساب‌آراکنوئید — نشان ستاره (Star Sign)",
+        "protocol": "NCCT Brain",
+        "preset": "brain",
+        "src": "media/pacs_expansion/pacs_057_ct_sah_star_sign.webp",
+        "compareSrc": "media/ct_brain_ax/slice_04.webp",
+        "compareLabel": "مغز نرمال",
+        "labContext": [
+          "Thunderclap Headache",
+          "Neck Stiffness"
+        ],
+        "finding": "پرشدن کامل سیسترن‌های قاعده‌ای ستاره‌ای‌شکل با خون هایپردنس سفید — نیازمند CTA مغزی اورژانسی برای یافتن آنوریسم."
+      },
+      {
+        "id": "ct-sah-basal",
+        "title": "خونریزی ساب‌آراکنوئید قاعده مغز و شیار سیلویان",
+        "protocol": "NCCT Brain",
+        "preset": "brain",
+        "src": "media/pacs_expansion/pacs_056_ct_sah_basal_cisterns.webp",
+        "compareSrc": "media/ct_brain_ax/slice_04.webp",
+        "compareLabel": "مغز نرمال",
+        "finding": "خون تازه در سیسترن‌های سوپراسلار و سیلویان دوطرفه همراه با محو شدن فضای CSF پایه مغز.",
+        "labContext": [
+          {
+            "label": "CSF RBC",
+            "value": ">50,000/µL",
+            "status": "crit"
+          },
+          {
+            "label": "BP",
+            "value": "195/110",
+            "status": "crit"
+          }
+        ]
+      },
+      {
+        "id": "ct-aortic-type-a",
+        "title": "دیسکسیون آئورت استنفورد تیپ A (چندنمایی)",
+        "protocol": "CTA Aorta",
+        "preset": "mediastinum",
+        "src": "media/pacs_expansion/pacs_031_cta_aortic_dissection_type_a.webp",
+        "compareSrc": "media/pacs_expansion/pacs_032_cta_aortic_dissection_type_b.webp",
+        "compareLabel": "مقایسه با تیپ B",
+        "labContext": [
+          "D-dimer ↑↑",
+          "BP diff >20mmHg"
+        ],
+        "finding": "فلپ اینتیمال در آئورت صعودی با لومن حقیقی و کاذب در نماهای همزمان آکسیال و ساژیتال — جراحی قلب باز فوری."
+      },
+      {
+        "id": "ct-aortic-type-b",
+        "title": "دیسکسیون آئورت استنفورد تیپ B",
+        "protocol": "CTA Aorta",
+        "preset": "mediastinum",
+        "src": "media/pacs_expansion/pacs_032_cta_aortic_dissection_type_b.webp",
+        "compareSrc": "media/pacs_expansion/pacs_031_cta_aortic_dissection_type_a.webp",
+        "compareLabel": "مقایسه با تیپ A",
+        "finding": "شروع فلپ دیستال به ساب‌کلاوین چپ با درگیری آئورت نزولی و حفظ آئورت صعودی.",
+        "labContext": [
+          {
+            "label": "D-dimer",
+            "value": "3.4 µg/mL",
+            "status": "crit"
+          },
+          {
+            "label": "SpO₂",
+            "value": "88%",
+            "status": "crit"
+          }
+        ]
+      },
+      {
+        "id": "ct-ctpa-saddle",
+        "title": "آمبولی زینی ریه (Saddle PE)",
+        "protocol": "CTPA (Arterial)",
+        "preset": "mediastinum",
+        "src": "media/pacs_expansion/pacs_036_ctpa_saddle_pe.webp",
+        "compareSrc": "media/ct_thorax/slice_13.webp",
+        "compareLabel": "توراکس نرمال",
+        "labContext": [
+          "D-dimer 4200 ↑",
+          "HR 124",
+          "SpO2 88%"
+        ],
+        "finding": "نقص پرشدگی عظیم سوار بر دوراهی تنه شریان ریوی اصلی؛ بررسی استرین بطن راست (RV/LV > 1) حیاتی است."
+      },
+      {
+        "id": "ct-ctpa-bilateral",
+        "title": "آمبولی دوطرفه شریان ریوی + ارزیابی بطن راست",
+        "protocol": "CTPA",
+        "preset": "mediastinum",
+        "src": "media/pacs_expansion/pacs_037_ctpa_saddle_pe_ax.webp",
+        "compareSrc": "media/pacs_expansion/pacs_036_ctpa_saddle_pe.webp",
+        "compareLabel": "نمای Saddle PE",
+        "finding": "لخته‌های متعدد درون شریان‌های ریوی اصلی با لزوم بررسی جابه‌جایی سپتوم و اتساع بطن راست."
+      },
+      {
+        "id": "ct-ptx-lung",
+        "title": "پنوموتوراکس چپ و کلاپس نسبی ریه",
+        "protocol": "CT Thorax (Lung)",
+        "preset": "lung",
+        "src": "media/pacs_expansion/pacs_018_pneumothorax.webp",
+        "compareSrc": "media/ct_thorax/slice_13.webp",
+        "compareLabel": "ریه نرمال",
+        "finding": "تجمع هوای سیاه بدون رگ در فضای پلورال چپ همراه با آتلکتازی فشارنده لب مجاور."
+      },
+      {
+        "id": "ct-contusion-cyst",
+        "title": "کوفتگی ریوی و پنوماتوسل/سودوسیست تروماتیک",
+        "protocol": "CT Thorax Trauma",
+        "preset": "lung",
+        "src": "media/pacs_expansion/pacs_020_pulmonary_contusion_pseudocyst_ct.webp",
+        "compareSrc": "media/ct_thorax/slice_13.webp",
+        "compareLabel": "ریه نرمال",
+        "finding": "حفره دیواره نازک با سطح هوا-مایع در میان کدورت‌های غیرسگمنتال کوفتگی ریه راست پس از ترومای بلانت."
+      },
+      {
+        "id": "ct-diverticulitis",
+        "title": "دیورتیکولیت حاد سیگموئید",
+        "protocol": "CT Abd/Pelvis IV",
+        "preset": "abdomen",
+        "src": "media/pacs_expansion/pacs_055_ct_acute_diverticulitis_sigmoid.webp",
+        "compareSrc": "media/ct_abdomen_ax/slice_14.webp",
+        "compareLabel": "لگن نرمال",
+        "labContext": [
+          "LLQ Pain + Fever",
+          "WBC 14.5 ↑",
+          "CRP 112 ↑"
+        ],
+        "finding": "ضخیم‌شدن دیواره کولون سیگموئید همراه با دیورتیکول‌های متعدد و مه التهابی چربی پری‌کولیک (Fat stranding)."
+      },
+      {
+        "id": "ct-pet-lymphoma",
+        "title": "FDG PET/CT لنفوم مدیاستن (تطابق CT و متابولیک)",
+        "protocol": "18F-FDG PET/CT",
+        "preset": "standard",
+        "src": "media/pacs_expansion/pacs_038_petct_lymphoma_mediastinal_1.webp",
+        "compareSrc": "media/pacs_expansion/pacs_040_petct_lymphoma_coronal_ax.webp",
+        "compareLabel": "مقایسه کرونال",
+        "labContext": [
+          "B-Symptoms (+)",
+          "LDH 540 ↑"
+        ],
+        "finding": "تطابق توده مدیاستینال قدامی در CT با جذب شدید 18F-FDG برای استیجینگ و امتیازدهی Deauville."
       }
     ]
   },
@@ -806,7 +1356,19 @@
         "src": "../neurolab/media/neuroimaging/neuro_dwi_acute_stroke.jpg",
         "compareSrc": "../neurolab/media/neuroimaging/neuro_adc_acute_stroke.jpg",
         "compareLabel": "مقایسه DWI با نقشه ADC",
-        "finding": "ناحیه پرنور درخشان در DWI که در نقشه ADC هم‌زمان تیره (سیاه) است ← تایید قطعی محدودیت انتشار حاد (Acute Infarct)."
+        "finding": "ناحیه پرنور درخشان در DWI که در نقشه ADC هم‌زمان تیره (سیاه) است ← تایید قطعی محدودیت انتشار حاد (Acute Infarct).",
+        "labContext": [
+          {
+            "label": "NIHSS",
+            "value": "14",
+            "status": "crit"
+          },
+          {
+            "label": "Gluc",
+            "value": "112 mg/dL",
+            "status": "normal"
+          }
+        ]
       },
       {
         "id": "mri-ms-flair",
@@ -815,7 +1377,19 @@
         "src": "../neurolab/media/neuroimaging/neuro_mri_ms_flair.jpg",
         "compareSrc": "../neurolab/media/neuroimaging/neuro_normal_mri_t2_ax.jpg",
         "compareLabel": "مقایسه با T2 نرمال",
-        "finding": "با سرکوب سیگنال CSF داخل بطن‌ها (سیاه)، پلاک‌های سفید دمیلینیزان اطراف بطن (Dawson Fingers) وضوح فوق‌العاده پیدا می‌کنند."
+        "finding": "با سرکوب سیگنال CSF داخل بطن‌ها (سیاه)، پلاک‌های سفید دمیلینیزان اطراف بطن (Dawson Fingers) وضوح فوق‌العاده پیدا می‌کنند.",
+        "labContext": [
+          {
+            "label": "CSF OCB",
+            "value": "Positive",
+            "status": "high"
+          },
+          {
+            "label": "IgG Index",
+            "value": "Elevated",
+            "status": "high"
+          }
+        ]
       },
       {
         "id": "mri-gbm",
@@ -824,7 +1398,19 @@
         "src": "../neurolab/media/neuroimaging/neuro_mri_gbm_t1c.jpg",
         "compareSrc": "../neurolab/media/neuroimaging/neuro_mri_gbm_t2.jpg",
         "compareLabel": "مقایسه T1+C با T2",
-        "finding": "ضایعه با نکروز مرکزی، تقویت حلقه‌ای ضخیم و نامنظم با گادولینیوم و ادم وازوژنیک وسیع اطراف."
+        "finding": "ضایعه با نکروز مرکزی، تقویت حلقه‌ای ضخیم و نامنظم با گادولینیوم و ادم وازوژنیک وسیع اطراف.",
+        "labContext": [
+          {
+            "label": "IDH1/2",
+            "value": "Wildtype",
+            "status": "high"
+          },
+          {
+            "label": "Ki-67",
+            "value": "High",
+            "status": "crit"
+          }
+        ]
       },
       {
         "id": "mri-meningioma",
@@ -848,6 +1434,179 @@
         "compareSrc": "media/spine/spine_025_lumbar_mri_t2_tse_rst_sagittal_06.webp",
         "compareLabel": "مقایسه با ستون فقرات نرمال",
         "finding": "کاهش سیگنال دیسک دژنره (سیاه شدن) همراه با بیرون‌زدگی خلفی به درون ستون روشن CSF ساک تکال."
+      },
+      {
+        "id": "mri-lumbar-stack-t2",
+        "title": "استک ۹ برشی کامل MRI کمر (Sagittal T2 TSE)",
+        "seq": "T2 Sag Stack (9 Slices)",
+        "src": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+        "compareSrc": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+        "compareLabel": "مقایسه خط وسط با فورامن",
+        "stack": [
+          {
+            "src": "media/pacs_expansion/pacs_009_lumbar_mri_t2_tse_rst_sagittal_01.webp",
+            "label": "Lumbar Sag T2 · برش 1/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_010_lumbar_mri_t2_tse_rst_sagittal_02.webp",
+            "label": "Lumbar Sag T2 · برش 2/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_011_lumbar_mri_t2_tse_rst_sagittal_03.webp",
+            "label": "Lumbar Sag T2 · برش 3/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_012_lumbar_mri_t2_tse_rst_sagittal_05.webp",
+            "label": "Lumbar Sag T2 · برش 4/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+            "label": "Lumbar Sag T2 · برش 5/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_014_lumbar_mri_t2_tse_rst_sagittal_08.webp",
+            "label": "Lumbar Sag T2 · برش 6/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_015_lumbar_mri_t2_tse_rst_sagittal_09.webp",
+            "label": "Lumbar Sag T2 · برش 7/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_016_lumbar_mri_t2_tse_rst_sagittal_10.webp",
+            "label": "Lumbar Sag T2 · برش 8/9"
+          },
+          {
+            "src": "media/pacs_expansion/pacs_017_lumbar_mri_t2_tse_rst_sagittal_11.webp",
+            "label": "Lumbar Sag T2 · برش 9/9"
+          }
+        ],
+        "finding": "اسکرول کامل از فورامن‌های راست تا خط وسط (Conus @ L1-L2) و فورامن‌های چپ — بررسی دژنراسیون دیسک‌های تحتانی، فتق پاراسنترال و تنگی فورامن."
+      },
+      {
+        "id": "mri-gbm-t1c",
+        "title": "گلیوبلاستوما مولتی‌فرم (Ring-Enhancing T1+C)",
+        "seq": "T1+C",
+        "src": "media/pacs_expansion/pacs_044_mri_glioblastoma_t1.webp",
+        "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+        "compareLabel": "مقایسه با T1+C نرمال",
+        "finding": "ضایعه با دیواره تقویت‌شونده نامنظم و مرکز نکروتیک تیره در T1 با کنتراست گادولینیوم همراه با اثر توده‌ای.",
+        "labContext": [
+          {
+            "label": "IDH1/2",
+            "value": "Wildtype",
+            "status": "high"
+          },
+          {
+            "label": "Ki-67",
+            "value": "High",
+            "status": "crit"
+          }
+        ]
+      },
+      {
+        "id": "mri-gbm-mp",
+        "title": "گلیوبلاستوما — مقایسه مالتی‌پارامتریک T1 / FLAIR / T1+C",
+        "seq": "T1 / FLAIR / T1+C",
+        "src": "media/pacs_expansion/pacs_045_mri_glioblastoma_multiparametric.webp",
+        "compareSrc": "media/pacs_expansion/pacs_046_mri_ring_enhancing_gbm.webp",
+        "compareLabel": "مقایسه FLAIR",
+        "finding": "وسعت ادم وازوژنیک و ارتشاح تومورال در FLAIR فراتر از حاشیه کنتراست‌گیر T1+C را نشان می‌دهد.",
+        "labContext": [
+          {
+            "label": "IDH1/2",
+            "value": "Wildtype",
+            "status": "high"
+          },
+          {
+            "label": "Ki-67",
+            "value": "High",
+            "status": "crit"
+          }
+        ]
+      },
+      {
+        "id": "mri-gbm-flair",
+        "title": "تطابق T1+C و ادم وازوژنیک انگشتی در FLAIR",
+        "seq": "T1+C vs FLAIR",
+        "src": "media/pacs_expansion/pacs_046_mri_ring_enhancing_gbm.webp",
+        "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+        "compareLabel": "T1+C نرمال",
+        "finding": "ادم وازوژنیک انگشتی در ماده سفید با حفظ قشر روی آن، مشخصه تومور یا متاستاز در سکانس FLAIR.",
+        "labContext": [
+          {
+            "label": "IDH1/2",
+            "value": "Wildtype",
+            "status": "high"
+          },
+          {
+            "label": "Ki-67",
+            "value": "High",
+            "status": "crit"
+          }
+        ]
+      },
+      {
+        "id": "mri-acl-partial",
+        "title": "پارگی نسبی ACL زانو در برش ساژیتال PD-FS",
+        "seq": "PD-FS Sagittal",
+        "src": "media/pacs_expansion/pacs_047_mri_knee_acl_partial_tear.webp",
+        "compareSrc": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+        "compareLabel": "مقایسه با ACL نرمال",
+        "finding": "گسستگی نسبی و افزایش سیگنال ادم درون الیاف رباط متقاطع قدامی بدون قطع کامل کل باندل‌ها.",
+        "labContext": [
+          {
+            "label": "Joint Fluid",
+            "value": "Hemarthrosis",
+            "status": "high"
+          },
+          {
+            "label": "Lachman",
+            "value": "+2",
+            "status": "high"
+          }
+        ]
+      },
+      {
+        "id": "mri-acl-complete",
+        "title": "پارگی کامل ACL زانو و همارتروز در STIR",
+        "seq": "STIR Sagittal",
+        "src": "media/pacs_expansion/pacs_048_mri_knee_acl_stir_tear.webp",
+        "compareSrc": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+        "compareLabel": "مقایسه با ACL نرمال",
+        "finding": "گسستگی کامل ACL همراه با افتادگی افقی بقایای دیستال رباط و افیوژن شدید مفصلی در STIR.",
+        "labContext": [
+          {
+            "label": "Joint Fluid",
+            "value": "Hemarthrosis",
+            "status": "high"
+          },
+          {
+            "label": "Lachman",
+            "value": "+2",
+            "status": "high"
+          }
+        ]
+      },
+      {
+        "id": "mri-acl-normal",
+        "title": "رباط متقاطع قدامی (ACL) نرمال زانو — مرجع آناتومیک",
+        "seq": "PD-FS Sagittal",
+        "src": "media/pacs_expansion/pacs_049_mri_knee_acl_pdf_normal.webp",
+        "compareSrc": "media/pacs_expansion/pacs_048_mri_knee_acl_stir_tear.webp",
+        "compareLabel": "مقایسه با پارگی کامل",
+        "finding": "الیاف پیوسته، منظم و موازی با سقف ناچ بین‌کندیلی (خط بلومنزات).",
+        "labContext": [
+          {
+            "label": "Joint Fluid",
+            "value": "Hemarthrosis",
+            "status": "high"
+          },
+          {
+            "label": "Lachman",
+            "value": "+2",
+            "status": "high"
+          }
+        ]
       }
     ]
   }

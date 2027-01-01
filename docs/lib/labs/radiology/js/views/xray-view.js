@@ -1,7 +1,7 @@
 // RadioLab Studio — Section C: Interactive X-Ray Lab
 // Chest (PA/AP/Lat), Bone & Spine, Abdomen + Normal vs Pathological Compare + Caliper/CTR & ABCDE Checklist
 
-import { createPacsViewport } from '../core/pacs-engine.js?v=3.2';
+import { createPacsViewport } from '../core/pacs-engine.js?v=4.0';
 
 export function renderXrayView(container, ctx) {
   const xLab = ctx.studies?.xrayLab || { categories: [], items: [] };
@@ -55,6 +55,14 @@ export function renderXrayView(container, ctx) {
                 ${item.findings.map((f) => `<li>${f}</li>`).join('')}
               </ul>
             </div>
+            ${(item.labContext && item.labContext.length) ? `
+              <div style="margin-bottom:10px">
+                <div style="font-size:11.5px;font-weight:700;color:var(--text-2)">🧪 زمینه آزمایشگاهی مرتبط (Lab Context):</div>
+                <div class="lab-chips-row">
+                  ${item.labContext.map((lc) => `<span class="lab-chip ${lc.status || ''}">${lc.label}: <span class="mono">${lc.value}</span></span>`).join('')}
+                </div>
+              </div>
+            ` : ''}
             <div class="callout emerald">
               <strong>💡 مروارید بالینی:</strong> ${item.pearl}
             </div>

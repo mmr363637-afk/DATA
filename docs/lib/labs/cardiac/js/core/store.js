@@ -2,7 +2,7 @@
  * core/store.js — IndexedDB backing store + backup/restore.
  *
  * محلی و آفلاین: تمام داده‌های کاربر (SRS، پیشرفت کیس، آزمون، etc.) در
- * IndexedDB ذخیره می‌شود و امکان backup (导出 JSON) و restore (导入 JSON) دارد.
+ * IndexedDB ذخیره می‌شود و امکان پشتیبان‌گیری (خروجی JSON) و بازیابی (ورودی JSON) دارد.
  * ==========================================================================*/
 
 const DB_NAME = 'heartecg-db';

@@ -1,0 +1,43 @@
+{
+  "version": "3.0",
+  "audio": {
+    "normal.wav": "Wikimedia Commons · Benboncan (Human heart beating at 61 bpm, CC BY 3.0)",
+    "as.wav": "Yaseen et al. PCG Dataset (Applied Sciences 2018) · Aortic Stenosis real recording",
+    "ar.wav": "PhysioNet / CinC Challenge 2016 (a0004) · Real clinical Aortic Regurgitation recording",
+    "ar_diastolic.wav": "University of Washington PhysDx Heart Sounds · Early diastolic murmur",
+    "ms.wav": "Yaseen et al. PCG Dataset · Mitral Stenosis real recording",
+    "mr.wav": "Yaseen et al. PCG Dataset · Mitral Regurgitation real recording",
+    "mvp.wav": "Yaseen et al. PCG Dataset · Mitral Valve Prolapse real recording",
+    "vsd.wav": "Wikimedia Commons · Ventricular Septal Defect real human recording (CC BY-SA 4.0)",
+    "pda.wav": "University of Washington PhysDx Heart Sounds · Patent Ductus Arteriosus",
+    "asd.wav": "University of Washington PhysDx Heart Sounds · Atrial Septal Defect (fixed split S2)",
+    "tr.wav": "Wikimedia Commons · Tricuspid area real auscultation recording (CC BY-SA 4.0)",
+    "s3.wav": "Clinical Heart Sound Library · Ventricular gallop (S3)",
+    "s4.wav": "Clinical Heart Sound Library · Atrial gallop (S4)",
+    "pericardial_rub.wav": "Clinical Auscultation Library · Friction rub",
+    "innocent.wav": "Wikimedia Commons · Still's innocent murmur (CC BY-SA 3.0)",
+    "afib.wav": "Wikimedia Commons · Rapid atrial fibrillation (CC BY-SA 3.0)",
+    "hf_crackles.wav": "DATA PulmoLab · Fine crackles in heart failure (PhysioNet/HF clinical recording)"
+  },
+  "media": {
+    "heart-autopsy.webp": "Wikimedia Commons · Human heart male adult autopsy (CC0 Public Domain)",
+    "heart-coronal-4ch.webp": "Yale C.AIM · Patrick J. Lynch & C. Carl Jaffe MD (CC BY 2.5)",
+    "heart-valves-anterior.webp": "Yale C.AIM · Patrick J. Lynch & C. Carl Jaffe MD (CC BY 2.5)",
+    "heart-koch-triangle.webp": "Sanchez-Quintana et al., BioMed Res Int 2015 · Triangle of Koch dissection (CC BY 3.0)",
+    "heart-cabg-valve.webp": "Yale C.AIM · Patrick J. Lynch (CABG + Mechanical Valve, CC BY 2.0)",
+    "cmr-4chamber.gif": "Wikimedia Commons · Four-chamber cardiovascular MRI cine (CC BY-SA 3.0)",
+    "echo-plax.webm": "CardioNetworks ECHOpedia · Parasternal Long Axis normal cine (CC BY-SA 3.0)",
+    "echo-a4c.webm": "CardioNetworks ECHOpedia · Apical 4-Chamber normal cine (CC BY-SA 3.0)",
+    "echo-tamponade.webm": "CardioNetworks ECHOpedia E00667 · Pericardial effusion / Swinging heart (CC BY-SA 3.0)",
+    "angio-lad-stenosis.jpg": "Wikimedia Commons · High-degree proximal LAD stenosis (CC BY-SA 3.0)",
+    "angio-lad-stent.gif": "CardioNetworks ECGpedia · Critical proximal LAD stenosis pre/post stent (CC BY-SA 3.0)",
+    "angio-lcx-stemi.jpg": "Todt et al., BMC Cardiovasc Disord 2012 · LCx STEMI PCI (CC BY 2.0)",
+    "angio-rca-ptca.jpg": "Wikimedia Commons · JHeuser · RCA occlusion pre/post PTCA (CC BY-SA 3.0)",
+    "angio-left-normal.jpg": "Wikimedia Commons · Bleiglass · Left coronary circulation (CC BY-SA 3.0)",
+    "cxr-cardiomegaly.jpg": "DATA PulmoLab · Clinical Chest X-Ray Cardiomegaly",
+    "cxr-pulmonary-edema.jpg": "DATA PulmoLab · Clinical Chest X-Ray Cardiogenic Pulmonary Edema",
+    "cxr-tamponade-waterbottle.jpg": "DATA PulmoLab · Clinical Chest X-Ray Water-Bottle Pericardial Effusion",
+    "cta-aortic-dissection-a.webp": "DATA RadioLab · Clinical CTA Stanford Type A Aortic Dissection"
+  },
+  "textbookReference": "Harrison's Principles of Internal Medicine — Cardiology Chapters (DATA/content/cardio/*.html)"
+}

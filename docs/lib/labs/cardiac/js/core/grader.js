@@ -38,7 +38,7 @@ const KEYWORDS = {
   posterior_mi: ['انفارکتوس خلفی', 'posterior mi', 'خلفی'],
   stemi_rv: ['انفارکتوس بطن راست', 'rv infarct', 'stemi rv'],
   nstemi: ['nstemi', 'ایسکمی', 'subendocardial', 'زیراندوکاردی'],
-  old_mi: ['انفارکتوس قدیمی', 'old mi', 'เก่า'],
+  old_mi: ['انفارکتوس قدیمی', 'old mi', 'سکته قدیمی'],
   pericarditis: ['پریکاردیت', 'pericarditis', 'پریکارد'],
   hyperkalaemia: ['هیپرکالمی', 'hyperkalemia', 'کالیم بالا'],
   hypokalaemia: ['هیپوکالمی', 'hypokalemia', 'کالیم پایین'],
@@ -58,7 +58,7 @@ const DIFFERENTIAL_TOPICS = {
     fa: 'افتراق STEMI قدامی',
     differentials: [
       { name: 'پریکاردیت حاد', why: 'ST محدب و منتشر، افت متقابل ندارد، PR کاهش‌یابنده است.' },
-      { name: 'بازسازی زودهنگام', why: 'ST محدب در V2-V3، J point升高، T بزرگ؛ در لیدهای تحتانی تغییر ندارد.' },
+      { name: 'بازسازی زودهنگام', why: 'ST محدب در V2-V3، نقطهٔ J بالا رفته و موج T بلند؛ در لیدهای تحتانی تغییر ندارد.' },
       { name: 'بلوک شاخه چپ', why: 'LBBB ST را غیرقابل تفسیر می‌کند؛ در LBBB واقعی، ST تغییرات قدامی افزایش می‌یابد.' },
     ],
   },
@@ -113,7 +113,7 @@ const DIFFERENTIAL_TOPICS = {
   hyperkalaemia: {
     fa: 'افتراق هیپرکالمی',
     differentials: [
-      { name: 'LVH', why: 'LVH با QRS高额 و ST-T changes؛ هیپرکالمی با wide QRS و T sharp/peaked.' },
+      { name: 'LVH', why: 'LVH با ولتاژ بالای QRS و تغییرات ثانویهٔ ST-T؛ هیپرکالمی با wide QRS و T sharp/peaked.' },
       { name: 'LBBB', why: 'LBBB با wide QRS و T discordant؛ هیپرکالمی با T peaked در تمام لیدها.' },
       { name: 'دیگوکسین', why: 'دیگوکسین: T reverse و ST depression (scooped); هیپرکالمی: T peaked.' },
     ],
@@ -131,7 +131,7 @@ const DIFFERENTIAL_TOPICS = {
     differentials: [
       { name: 'LBBB', why: 'LBBB: wide QRS با paused conduction؛ WPW: delta wave و PR کاهش‌یابنده.' },
       { name: 'PVC', why: 'PVC: single premature beat با wide QRS و no delta wave.' },
-      { name: 'LVH', why: 'LVH با high voltage แต่ PR طبیعی و بدون delta wave.' },
+      { name: 'LVH', why: 'LVH با ولتاژ بالا اما PR طبیعی و بدون موج دلتا.' },
     ],
   },
   lvh: {
@@ -162,7 +162,7 @@ const DIFFERENTIAL_TOPICS = {
     fa: 'افتراق پریکاردیت',
     differentials: [
       { name: 'STEMI', why: 'STEMI: ST elevation محدود به یک territory؛ پریکاردیت: منتشر.' },
-      { name: 'early repol', why: 'early repol: ST elevation محدب در V2-V3؛ پریکاردیت: PR下降 و ST منتشر.' },
+      { name: 'early repol', why: 'early repol: بالا رفتن مقعر ST در V2-V3؛ پریکاردیت: افت قطعهٔ PR و صعود منتشر ST.' },
       { name: 'LVH', why: 'LVH: high voltage و ST-T changes در لیدهای جانبی.' },
     ],
   },

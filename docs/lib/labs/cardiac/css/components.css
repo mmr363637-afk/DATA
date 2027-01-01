@@ -673,15 +673,19 @@
 .anno-spot.on:hover .anno-label {
   opacity: 1;
   transform: translateY(0);
-  background: var(--crimson-dim);
+  background: rgba(6, 13, 24, 0.95);
   border-color: var(--crimson);
-  color: var(--crimson-bright);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
 }
 
 .anno-spot.on .anno-tip {
   opacity: 1;
   transform: translateY(0);
-  color: var(--crimson-bright);
+  background: rgba(6, 13, 24, 0.92);
+  padding: 2px 6px;
+  border-radius: 6px;
+  color: #ffd1dc;
 }
 
 /* ---- reduced motion ---- */
@@ -972,14 +976,14 @@ label.field .val {
    پورت از app.css قدیمی — کلاس‌هایی که در JS استفاده می‌شوند
    ولی در CSS لودشده تعریف نداشتند (علت دکمه‌های سفید و ورودی‌های خام)
    ============================================================ */
-.seg { display: inline-flex; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 3px; gap: 2px; max-width: 100%; flex-shrink: 0; }
+.seg { display: inline-flex; flex-wrap: wrap; background: var(--bg-2); border: 1px solid var(--line); border-radius: 10px; padding: 3px; gap: 3px; max-width: 100%; flex-shrink: 0; }
 .seg button {
   border: 0; background: transparent; color: var(--ink-2); cursor: pointer;
   padding: 6px 11px; border-radius: 7px; font-size: 12.5px; font-weight: 600; white-space: nowrap;
   transition: all var(--t-fast) var(--ease);
 }
 .seg button:hover { color: var(--ink); }
-.seg button.on { background: linear-gradient(135deg, var(--teal-dim), var(--azure-dim)); color: var(--teal-bright); box-shadow: inset 0 0 0 1px rgba(47, 224, 194, 0.18); }
+.seg button.on { background: linear-gradient(135deg, var(--teal-dim), var(--azure-dim)); color: var(--teal-bright); box-shadow: inset 0 0 0 1px rgba(47, 224, 194, 0.22); }
 .seg.tiny button { padding: 4px 8px; font-size: 11.5px; }
 
 input[type="range"] { -webkit-appearance: none; appearance: none; width: 100%; height: 22px; background: transparent; cursor: pointer; }
@@ -1014,3 +1018,425 @@ textarea { resize: vertical; min-height: 74px; line-height: 1.7; }
 .lad-wrap { overflow: hidden; border-radius: 10px; }
 .lad-wrap svg { width: 100%; height: auto; display: block; }
 .strip-canvas { display: block; }
+
+/* ============================================================
+   CardioLab Studio v2.0 — Dribbble UI Graphics & New Modules
+   ============================================================ */
+
+/* ---- Landing Hero with Live ECG Monitor ---- */
+.cl-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: center;
+  padding: 28px;
+  border-radius: 24px;
+  background:
+    radial-gradient(600px 300px at 85% 15%, var(--teal-dim), transparent 65%),
+    radial-gradient(500px 280px at 12% 90%, var(--crimson-dim), transparent 65%),
+    var(--grad-glass);
+  border: 1px solid var(--line-2);
+  box-shadow: var(--shadow-glass);
+  position: relative;
+  overflow: hidden;
+}
+.cl-hero h1 {
+  margin: 12px 0 10px;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 900;
+  line-height: 1.25;
+  background: var(--grad-hero-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.cl-hero-sub {
+  font-size: 14px;
+  color: var(--ink-2);
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+.cl-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.ecg-hero-frame {
+  background: rgba(4, 10, 20, 0.92);
+  border: 1px solid rgba(47, 224, 194, 0.28);
+  border-radius: 18px;
+  padding: 14px;
+  box-shadow: 0 20px 50px -20px rgba(0,0,0,0.75), inset 0 1px 0 rgba(255,255,255,0.06);
+  position: relative;
+}
+html[data-theme="light"] .ecg-hero-frame {
+  background: #08121f;
+  color: #f2f7ff;
+}
+.ecg-hero-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+.ecg-hero-tab {
+  border: 1px solid rgba(120, 160, 220, 0.22);
+  background: rgba(255,255,255,0.04);
+  color: #9fb3d0;
+  padding: 5px 10px;
+  border-radius: 999px;
+  font-size: 11.5px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.16s ease;
+}
+.ecg-hero-tab.on {
+  background: rgba(47, 224, 194, 0.18);
+  border-color: #2fe0c2;
+  color: #5cf5d8;
+}
+.ecg-hero-canvas-wrap {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(47, 224, 194, 0.16);
+  background: #040912;
+}
+.ecg-hero-meta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 12px;
+}
+.ecg-live-dot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 10px #4ade80;
+  margin-inline-end: 6px;
+  animation: pulseDot 1.3s ease-in-out infinite;
+}
+@keyframes pulseDot {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.8); }
+}
+
+/* ---- Quick Start 3-Track & Bento Grid ---- */
+.quick-start-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+.track-card {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px;
+  border-radius: 18px;
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  text-align: right;
+  cursor: pointer;
+  transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.track-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--teal);
+  box-shadow: var(--glow-teal);
+}
+.track-badge {
+  display: inline-flex;
+  align-self: flex-start;
+  padding: 3px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 800;
+}
+.track-title { font-size: 15px; font-weight: 800; color: var(--ink); }
+.track-desc { font-size: 12.5px; color: var(--ink-2); line-height: 1.65; }
+
+.bento-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+.bento-card {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: 16px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  cursor: pointer;
+  text-align: right;
+  transition: all 0.18s ease;
+}
+.bento-card.span2 { grid-column: span 2; }
+.bento-card:hover {
+  border-color: var(--teal);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+}
+.bento-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.bento-ico { font-size: 20px; }
+.bento-title { font-size: 14px; font-weight: 800; color: var(--ink); }
+.bento-desc { font-size: 12px; color: var(--ink-2); line-height: 1.6; }
+
+/* ---- Clean Bloom (6-col) & Badges (5-col) Grids ---- */
+.bloom-grid-6 {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+.bloom-cell {
+  text-align: center;
+  padding: 12px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+  transition: border-color 0.15s ease;
+}
+.bloom-cell.on {
+  background: var(--teal-dim);
+  border-color: var(--teal);
+}
+.bloom-num {
+  font-size: 18px;
+  font-weight: 900;
+  font-family: var(--font-mono);
+  line-height: 1.1;
+}
+.bloom-lbl {
+  font-size: 11.5px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.badge-grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+}
+.badge-cell {
+  text-align: center;
+  padding: 12px 8px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--bg-2);
+}
+.badge-cell.on {
+  background: var(--teal-dim);
+  border-color: var(--teal);
+}
+
+/* ---- Patient Monitor Vitals Bar ---- */
+.vitals-bar {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+  padding: 12px;
+  border-radius: 16px;
+  background: #060d18;
+  border: 1px solid rgba(47, 224, 194, 0.25);
+  color: #f2f7ff;
+}
+.vital-tile {
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.vital-lbl { font-size: 11px; color: #9fb3d0; font-weight: 700; }
+.vital-val { font-size: 22px; font-weight: 900; font-family: var(--font-mono); direction: ltr; text-align: right; }
+
+/* ---- Auscultation Dual-Valve & See-Through ---- */
+.dual-valve-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.valve-card {
+  background: var(--grad-glass);
+  border: 1px solid var(--line-2);
+  border-radius: 18px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.valve-anim-box {
+  background: #060d18;
+  border: 1px solid var(--line-2);
+  border-radius: 14px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ---- C-Arm Coronary Angiography 3-Panel Simulator ---- */
+.angio-3col {
+  display: grid;
+  grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr) minmax(0, 0.95fr);
+  gap: 14px;
+  align-items: stretch;
+}
+.fluoro-crt {
+  background: radial-gradient(circle at 50% 48%, #1e293b 0%, #090d14 68%, #03060a 100%);
+  border: 2px solid #263449;
+  border-radius: 18px;
+  padding: 12px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 0 40px rgba(0,0,0,0.85);
+}
+
+/* ---- Cardiology Calculators Hub ---- */
+.calc-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.calc-result-pill {
+  padding: 12px 14px;
+  border-radius: 12px;
+  background: var(--bg-2);
+  border: 1px solid var(--line-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+@media (max-width: 1120px) {
+  .cl-hero { grid-template-columns: 1fr; }
+  .angio-3col { grid-template-columns: 1fr; }
+  .bento-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bloom-grid-6 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .badge-grid-5 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 820px) {
+  .quick-start-grid, .dual-valve-grid, .calc-grid { grid-template-columns: 1fr; }
+  .vitals-bar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .bento-grid { grid-template-columns: 1fr; }
+  .bento-card.span2 { grid-column: span 1; }
+}
+
+/* ---- v3.0 Sidebar Accordions ---- */
+.nav-acc {
+  margin-bottom: 4px;
+}
+.nav-acc-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--ink-2);
+  font: inherit;
+  font-size: 11.5px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: background var(--t-fast) var(--ease), color var(--t-fast) var(--ease);
+}
+.nav-acc-btn:hover {
+  background: rgba(255,255,255,0.04);
+  color: var(--ink);
+}
+.nav-acc-btn.open {
+  color: var(--teal);
+}
+.nav-acc-body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding-inline-start: 4px;
+  margin-bottom: 4px;
+}
+.nav-acc.collapsed .nav-acc-body {
+  display: none;
+}
+
+/* ---- v3.0 Ctrl+K Command Palette Search ---- */
+.cmdk-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(3, 8, 18, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  z-index: 9500;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 64px 16px 20px;
+}
+.cmdk-modal {
+  width: 100%;
+  max-width: 580px;
+  background: var(--bg-1);
+  border: 1px solid var(--line-2);
+  border-radius: 18px;
+  box-shadow: var(--shadow-pop), var(--glow-teal);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+.cmdk-head {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--line);
+}
+.cmdk-input {
+  flex: 1;
+  background: transparent;
+  border: 0;
+  outline: 0;
+  color: var(--ink);
+  font: inherit;
+  font-size: 14px;
+}
+.cmdk-list {
+  max-height: 380px;
+  overflow-y: auto;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.cmdk-item {
+  width: 100%;
+  text-align: inherit;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink);
+  border-radius: 10px;
+  padding: 9px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font: inherit;
+}
+.cmdk-item:hover, .cmdk-item.sel {
+  background: var(--bg-2);
+  border-color: var(--line-glow);
+}

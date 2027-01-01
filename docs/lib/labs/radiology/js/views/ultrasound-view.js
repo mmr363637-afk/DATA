@@ -3,7 +3,7 @@
 // Morphing Body Probe Placement, Calibrated Physics Caliper (48/160/180mm), TGC Depth Control,
 // 3-Step Clinical Diagnostic Reasoning on all 300 cases, and Windowed Case List for instant load.
 
-import { store } from '../core/state.js?v=3.2';
+import { store } from '../core/state.js?v=4.0';
 
 const STORAGE_KEY = 'radiolab_us_progress_v2';
 
@@ -117,7 +117,9 @@ export function renderUltrasoundView(container, ctx) {
   let progress = loadProgress();
 
   // Viewport & PACS physics state
-  let viewTab = 'live'; // 'live' | 'compare'
+  let viewTab = 'live'; // 'live' | 'compare' | 'dualloop'
+  let dualActivePane = 'primary'; // 'primary' | 'normal'
+  let morningMode = false;
   let playbackRate = 1;
   let gainVal = 105;
   let contrastVal = 112;
@@ -133,6 +135,17 @@ export function renderUltrasoundView(container, ctx) {
   let caliperPts = [];
   let activeInspectIdx = 0;
   let activeReasoningStep = 0; // 0..2 for 3-step clinical reasoning
+
+  function findMatchingNormal(c) {
+    const normals = allCases.filter((x) => x.status === 'normal' && x.id !== c.id);
+    if (!normals.length) return allCases[0];
+    const sameCat = normals.filter((x) => x.category === c.category);
+    const pool = sameCat.length ? sameCat : normals;
+    // Prefer matching window keyword if possible
+    const winKey = String(c.window || '').split(' ')[0].toLowerCase();
+    const byWin = pool.find((x) => String(x.window || '').toLowerCase().includes(winKey));
+    return byWin || pool[0];
+  }
 
   function getProbeInfo(c) {
     if (c.probe && typeof c.probe === 'object') return c.probe;
@@ -251,6 +264,7 @@ export function renderUltrasoundView(container, ctx) {
               <button type="button" class="mode-btn ${statusFilter === 'pathological' ? 'active' : ''}" data-us-status="pathological">پاتولوژیک (${pathCount})</button>
             </div>
             <span class="badge emerald" id="usSolvedBadge">حل‌شده: <strong class="mono">${solved.attempted}/${allCases.length}</strong></span>
+            <button type="button" class="btn sm ${morningMode ? 'primary' : ''}" id="usMorningBtn" title="نمای تمام‌عرض برای ارائه مورنینگ">🖥️ ارائه مورنینگ</button>
             <button type="button" class="btn sm" id="usRandomBtn">🎲 تصادفی</button>
           </div>
         </div>
@@ -345,13 +359,16 @@ export function renderUltrasoundView(container, ctx) {
             </div>
           </div>
 
-          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-bottom:8px;background:var(--bg-2);padding:4px;border-radius:10px;border:1px solid var(--border)">
-            <button type="button" class="btn sm emerald" id="usTabLiveBtn" style="width:100%">▶ Ultrasound (پخش زنده)</button>
-            <button type="button" class="btn sm" id="usTabCompareBtn" style="width:100%">◧ مقایسه همان فریم (Slide to Compare)</button>
+          <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:8px;background:var(--bg-2);padding:4px;border-radius:10px;border:1px solid var(--border)">
+            <button type="button" class="btn sm emerald" id="usTabLiveBtn" style="width:100%">▶ پخش زنده</button>
+            <button type="button" class="btn sm" id="usTabCompareBtn" style="width:100%">◧ تفکیک بافت فریم</button>
+            <button type="button" class="btn sm" id="usTabDualLoopBtn" style="width:100%">◫ مقایسه دوگانه نرمال</button>
           </div>
 
           <div style="display:flex;flex-wrap:wrap;gap:5px;align-items:center;margin-bottom:8px;padding:6px 8px;background:var(--bg-2);border:1px solid var(--border);border-radius:10px">
             <button type="button" class="btn sm primary" id="usPlayBtn">⏸ مکث (Space)</button>
+            <button type="button" class="btn sm" id="usPrevFrameBtn" title="یک فریم عقب">◀ 1f</button>
+            <button type="button" class="btn sm" id="usNextFrameBtn" title="یک فریم جلو">▶ 1f</button>
             <div style="display:flex;gap:3px" id="usSpeedBtns">
               ${[0.25, 0.5, 1, 1.5].map((sp) => `
                 <button type="button" class="btn sm ${playbackRate === sp ? 'emerald' : ''}" data-us-speed="${sp}">${sp}×</button>
@@ -363,7 +380,24 @@ export function renderUltrasoundView(container, ctx) {
             <button type="button" class="btn sm" id="usInvertBtn" title="معکوس خاکستری">🌓 نگاتیو</button>
             <button type="button" class="btn sm" id="usMirrorBtn" title="وارونه‌سازی پروب‌مارکر">↔️ پروب‌مارکر</button>
             <button type="button" class="btn sm" id="usCaliperBtn" title="خط‌کش کالیپر کالیبره‌شده">📏 کالیپر</button>
+            <button type="button" class="btn sm" id="usSnapBtn" title="ذخیره تصویر فریم فعلی">📸 فریم PNG</button>
             <button type="button" class="btn sm" id="usResetBtn">↺ ریست</button>
+          </div>
+
+          <div id="usDualWrap" style="display:none;margin-bottom:8px;border-radius:12px;overflow:hidden;border:1px solid var(--border)">
+            <div class="us-dual-grid">
+              <div class="us-dual-pane active" id="usDualPrimaryPane">
+                <span class="us-dual-badge" id="usDualPrimaryTag">کیس فعلی</span>
+                <video id="usDualPrimaryVideo" autoplay loop muted playsinline preload="metadata"></video>
+              </div>
+              <div class="us-dual-pane" id="usDualNormalPane">
+                <span class="us-dual-badge" id="usDualNormalTag" style="border-color:#10b981;color:#6ee7b7">مرجع نرمال هم‌دسته</span>
+                <video id="usDualNormalVideo" autoplay loop muted playsinline preload="metadata"></video>
+              </div>
+            </div>
+            <div class="us-frame-bar">
+              <span style="font-size:11px;color:var(--text-2)" id="usDualCompareInfo">هر دو کلیپ همزمان در حال پخش هستند؛ روی هر کادر کلیک کنید تا هایلایت فعال جابجا شود.</span>
+            </div>
           </div>
 
           <div id="usVideoStage" style="position:relative;width:100%;aspect-ratio:4/3;background:#020617;border-radius:12px;overflow:hidden;border:1px solid var(--border);user-select:none;touch-action:none;cursor:default">
@@ -609,6 +643,27 @@ export function renderUltrasoundView(container, ctx) {
       if (viewTab === 'live') video.play().catch(() => {});
     }
 
+    // Update Dual-Loop Normal-vs-Pathology pane sources
+    const normMatch = findMatchingNormal(c);
+    const dPrim = container.querySelector('#usDualPrimaryVideo');
+    const dNorm = container.querySelector('#usDualNormalVideo');
+    const dPrimTag = container.querySelector('#usDualPrimaryTag');
+    const dNormTag = container.querySelector('#usDualNormalTag');
+    if (dPrimTag) dPrimTag.textContent = `${c.status === 'normal' ? 'نرمال' : 'پاتولوژیک'}: ${revealInfo ? c.title : c.window}`;
+    if (dNormTag && normMatch) dNormTag.textContent = `مرجع نرمال: ${normMatch.title}`;
+    if (dPrim && dPrim.getAttribute('data-loaded-id') !== c.id) {
+      dPrim.setAttribute('data-loaded-id', c.id);
+      dPrim.src = c.videoUrl;
+      dPrim.load();
+      if (viewTab === 'dualloop') dPrim.play().catch(() => {});
+    }
+    if (dNorm && normMatch && dNorm.getAttribute('data-loaded-id') !== normMatch.id) {
+      dNorm.setAttribute('data-loaded-id', normMatch.id);
+      dNorm.src = normMatch.videoUrl;
+      dNorm.load();
+      if (viewTab === 'dualloop') dNorm.play().catch(() => {});
+    }
+
     syncVideoAppearance();
     syncHud();
     renderAnnotationsOnly();
@@ -626,8 +681,18 @@ export function renderUltrasoundView(container, ctx) {
 
     video.playbackRate = playbackRate;
     const sx = mirrorOn ? -zoom : zoom;
+    const flt = `brightness(${gainVal}%) contrast(${contrastVal}%) ${invertOn ? 'invert(1)' : ''}`;
     video.style.transform = `translate(${panX}px, ${panY}px) scale(${sx}, ${zoom})`;
-    video.style.filter = `brightness(${gainVal}%) contrast(${contrastVal}%) ${invertOn ? 'invert(1)' : ''}`;
+    video.style.filter = flt;
+
+    const d1 = container.querySelector('#usDualPrimaryVideo');
+    const d2 = container.querySelector('#usDualNormalVideo');
+    [d1, d2].forEach((dv) => {
+      if (!dv) return;
+      dv.playbackRate = playbackRate;
+      dv.style.filter = flt;
+      dv.style.transform = mirrorOn ? 'scaleX(-1)' : '';
+    });
 
     if (tissueCanvas) {
       tissueCanvas.style.transform = `translate(${panX}px, ${panY}px) scale(${zoom}, ${zoom})`;
@@ -934,12 +999,23 @@ export function renderUltrasoundView(container, ctx) {
 
     function applyTabUi() {
       const isCmp = viewTab === 'compare';
+      const isDual = viewTab === 'dualloop';
+      const dualWrap = container.querySelector('#usDualWrap');
+      if (dualWrap) dualWrap.style.display = isDual ? 'block' : 'none';
+      if (stage) stage.style.display = isDual ? 'none' : 'block';
       container.querySelector('#usCompareOverlay').style.display = isCmp ? 'block' : 'none';
       container.querySelector('#usCompareDivider').style.display = isCmp ? 'block' : 'none';
       container.querySelector('#usCompareNote').style.display = isCmp ? 'block' : 'none';
       container.querySelector('#usCompareSliderRow').style.display = isCmp ? 'flex' : 'none';
-      container.querySelector('#usTabLiveBtn').classList.toggle('emerald', !isCmp);
+      container.querySelector('#usTabLiveBtn').classList.toggle('emerald', viewTab === 'live');
       container.querySelector('#usTabCompareBtn').classList.toggle('emerald', isCmp);
+      container.querySelector('#usTabDualLoopBtn')?.classList.toggle('emerald', isDual);
+      const dPrim = container.querySelector('#usDualPrimaryVideo');
+      const dNorm = container.querySelector('#usDualNormalVideo');
+      if (isDual) {
+        if (dPrim) { dPrim.playbackRate = playbackRate; dPrim.play().catch(() => {}); }
+        if (dNorm) { dNorm.playbackRate = playbackRate; dNorm.play().catch(() => {}); }
+      }
       if (stage) {
         stage.style.cursor = isCmp ? 'ew-resize' : (caliperMode ? 'crosshair' : (zoom > 1 ? 'grab' : 'default'));
       }
@@ -985,8 +1061,85 @@ export function renderUltrasoundView(container, ctx) {
       viewTab = 'compare';
       applyTabUi();
     });
+    container.querySelector('#usTabDualLoopBtn')?.addEventListener('click', () => {
+      viewTab = 'dualloop';
+      applyTabUi();
+    });
+
+    container.querySelector('#usDualPrimaryPane')?.addEventListener('click', () => {
+      dualActivePane = 'primary';
+      container.querySelector('#usDualPrimaryPane')?.classList.add('active');
+      container.querySelector('#usDualNormalPane')?.classList.remove('active');
+    });
+    container.querySelector('#usDualNormalPane')?.addEventListener('click', () => {
+      dualActivePane = 'normal';
+      container.querySelector('#usDualNormalPane')?.classList.add('active');
+      container.querySelector('#usDualPrimaryPane')?.classList.remove('active');
+    });
+
+    container.querySelector('#usPrevFrameBtn')?.addEventListener('click', () => {
+      const target = viewTab === 'dualloop'
+        ? [container.querySelector('#usDualPrimaryVideo'), container.querySelector('#usDualNormalVideo')]
+        : [video];
+      target.forEach((v) => {
+        if (!v || !v.duration) return;
+        v.pause();
+        v.currentTime = Math.max(0, v.currentTime - 1 / 25);
+      });
+    });
+
+    container.querySelector('#usNextFrameBtn')?.addEventListener('click', () => {
+      const target = viewTab === 'dualloop'
+        ? [container.querySelector('#usDualPrimaryVideo'), container.querySelector('#usDualNormalVideo')]
+        : [video];
+      target.forEach((v) => {
+        if (!v || !v.duration) return;
+        v.pause();
+        v.currentTime = Math.min(v.duration, v.currentTime + 1 / 25);
+      });
+    });
+
+    container.querySelector('#usSnapBtn')?.addEventListener('click', () => {
+      if (!video || !video.videoWidth) return;
+      const c = document.createElement('canvas');
+      c.width = video.videoWidth;
+      c.height = video.videoHeight;
+      const ctx2 = c.getContext('2d');
+      ctx2.filter = `brightness(${gainVal}%) contrast(${contrastVal}%) invert(${invertOn ? 1 : 0})`;
+      if (mirrorOn) { ctx2.translate(c.width, 0); ctx2.scale(-1, 1); }
+      ctx2.drawImage(video, 0, 0, c.width, c.height);
+      const a = document.createElement('a');
+      a.href = c.toDataURL('image/png');
+      a.download = `${currentCase().id}-frame.png`;
+      a.click();
+    });
+
+    container.querySelector('#usMorningBtn')?.addEventListener('click', (e) => {
+      morningMode = !morningMode;
+      e.currentTarget.classList.toggle('primary', morningMode);
+      const grid = container.querySelector('.us-workstation-grid');
+      const probeCard = container.querySelector('#usProbePlacementCard');
+      const listCard = container.querySelector('#usCaseList')?.closest('.card');
+      const inspectCard = container.querySelector('#usInspectCard');
+      if (probeCard) probeCard.style.display = morningMode ? 'none' : '';
+      if (listCard) listCard.style.display = morningMode ? 'none' : '';
+      if (inspectCard) inspectCard.style.display = morningMode ? 'none' : '';
+      if (grid) grid.classList.toggle('us-morning', morningMode);
+    });
 
     playBtn?.addEventListener('click', () => {
+      if (viewTab === 'dualloop') {
+        const d1 = container.querySelector('#usDualPrimaryVideo');
+        const d2 = container.querySelector('#usDualNormalVideo');
+        const shouldPlay = d1?.paused;
+        [d1, d2].forEach((v) => {
+          if (!v) return;
+          if (shouldPlay) v.play().catch(() => {});
+          else v.pause();
+        });
+        if (playBtn) playBtn.textContent = shouldPlay ? '⏸ مکث (Space)' : '▶ پخش (Space)';
+        return;
+      }
       if (!video) return;
       if (video.paused) {
         viewTab = 'live';

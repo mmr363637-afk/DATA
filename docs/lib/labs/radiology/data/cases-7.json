@@ -91,7 +91,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-040",
@@ -138,7 +143,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-042",
@@ -185,7 +195,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-043",
@@ -279,7 +294,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-046",
@@ -326,7 +346,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-048",
@@ -373,7 +398,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-049",
@@ -420,7 +450,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-050",
@@ -467,7 +502,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-mammo-051",
@@ -514,7 +554,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-mammo-052",
@@ -561,7 +606,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-053",
@@ -608,7 +658,12 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-054",
@@ -655,7 +710,12 @@
       "پروتز پستان و ارزیابی پارگی در تصویربرداری",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-055",
@@ -796,7 +856,12 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-058",
@@ -843,7 +908,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-059",
@@ -890,7 +960,12 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-060",
@@ -937,7 +1012,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-061",
@@ -984,7 +1064,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-062",
@@ -1031,7 +1116,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-063",
@@ -1078,7 +1168,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-064",
@@ -1125,7 +1220,12 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-065",
@@ -1172,7 +1272,12 @@
       "فیبروآدنوم خوش‌خیم پستان (Mammography / US)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-mammo-067",
@@ -1219,7 +1324,12 @@
       "توده مشکوک / ضایعه پستان (کارسینوم در برابر ضایعات خوش‌خیم پستان)",
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-ultrasound-036",
@@ -2205,7 +2315,12 @@
       "آپاندیسیت حاد (Acute Appendicitis)",
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-061",
@@ -2252,7 +2367,12 @@
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)",
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-062",
@@ -2299,7 +2419,12 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-063",
@@ -2346,7 +2471,12 @@
       "آپاندیسیت حاد (Acute Appendicitis)",
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-064",
@@ -2393,7 +2523,12 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "آپاندیسیت حاد (Acute Appendicitis)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-066",
@@ -2440,7 +2575,12 @@
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)",
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون"
     ],
-    "answer": 0
+    "answer": 0,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-071",
@@ -2487,7 +2627,12 @@
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)",
       "سندرم بوئرهاو — پارگی خودبه‌خودی مری (Boerhaave Syndrome)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-ultrasound-072",
@@ -2534,7 +2679,12 @@
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)",
       "آپاندیسیت حاد (Acute Appendicitis)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-vascular-069",
@@ -2627,7 +2777,12 @@
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)",
       "فیستول آئورتو-انتریک (Aortoenteric Fistula)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-071",
@@ -2768,7 +2923,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "دیسکسیون حاد آئورت در CTA (Intimal Flap)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-075",
@@ -2862,7 +3022,12 @@
       "آشالازی در بلع باریم (Bird's Beak Sign)",
       "فلوروسکوپی دینامیک و مطالعات کنتراست گوارشی/ادراری"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-078",
@@ -2956,7 +3121,14 @@
       "آنوریسم عروق مغزی یا التهاب آئورت (CTA / DSA)",
       "آنسفالیت هرپسی HSV-1 (Herpes Simplex Encephalitis)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-081",
@@ -3003,7 +3175,14 @@
       "آنوریسم عروق مغزی یا التهاب آئورت (CTA / DSA)",
       "کاورتومای مغزی (Cerebral Cavernous Malformation — T2 Popcorn Sign)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-vascular-082",
@@ -3097,7 +3276,14 @@
       "کیست آراکنوئید مغزی (Arachnoid Cyst)",
       "مالفورماسیون دندی-واکر (Dandy-Walker)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-spine-068",
@@ -3473,7 +3659,9 @@
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)",
       "تصویربرداری اختصاصی ستون فقرات (فیوژن ACDF، شکستگی، میلوگرافی یا MRI)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/spine/spine_001_ap_lumbar_xray.webp",
+    "compareLabel": "مقایسه با مهره نرمال"
   },
   {
     "id": "rad-h-spine-079",
@@ -3896,7 +4084,12 @@
       "پاتولوژی غدد بزاقی در سونوگرافی/CT (پاروتیدیت / سنگ)",
       "MRI مفاصل (زانو، شانه، تاندون و منیسک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-msk-105",
@@ -3988,7 +4181,9 @@
       "شکستگی مالت فینگر / بوش (Avulsion DIP)",
       "شکستگی استابولوم: دیوارهٔ خلفی؛ Iliac View"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-110",
@@ -4035,7 +4230,9 @@
       "استئوسارکوم: رادیوتراپی به‌تنهایی و سپس پیگیری بیمار",
       "شکستگی اسکافوئید و دررفتگی لونیت: آزادسازی تونل کارپ به‌تنهایی"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-111",
@@ -4176,7 +4373,12 @@
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی",
       "پرکاری تیروئید گریوز در اسکن تیروئید (Graves Scintigraphy)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-msk-115",
@@ -4222,7 +4424,9 @@
       "شکستگی استابولوم: دیوارهٔ خلفی؛ Iliac View",
       "شکستگی مالت فینگر / بوش (Avulsion DIP)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-116",
@@ -4269,7 +4473,12 @@
       "مهره پروانه‌ای (Butterfly Vertebra — واریانت مادرزادی سگمنتال)",
       "هایپراستوز اسکلتال ایدیوپاتیک منتشر (DISH / بیماری فورستیه)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-msk-117",
@@ -4361,7 +4570,9 @@
       "شکستگی اسمیت (Smith's Fracture — کالیس معکوس)",
       "شکستگی استخوان ترقوه (Clavicle Fracture)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-119",
@@ -4408,7 +4619,9 @@
       "شکستگی کالیس (Colles Fracture — دیستال رادیوس)",
       "راشیتیسم تغذیه‌ای: پایین‌بودن چشمگیر کلسیم سرم"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-121",
@@ -4454,7 +4667,9 @@
       "سارکوم یوئینگ (Ewing Sarcoma — Onion-Skin)",
       "اسپوندیلوآرتروپاتی‌ها: متوتروکسات"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-122",
@@ -4500,7 +4715,9 @@
       "بیماری فرایبرگ (Freiberg's — AVN سر متاتارس دوم)",
       "شکستگی جونز (Jones Fracture — قاعده متاتارس پنجم)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-123",
@@ -4546,7 +4763,9 @@
       "پارگی بسته و خودبه‌خود تاندون‌ها: بستن انگشت به انگشت مجاور و آغاز فوری حرکت هر دو مفصل",
       "بیماری فرایبرگ (Freiberg's — AVN سر متاتارس دوم)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-126",
@@ -4592,7 +4811,9 @@
       "بیماری کین‌باخ (Kienböck's — استئونکروز لونیت)",
       "درد جلوی زانو: بورسیت جلوی کشکک"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-127",
@@ -4638,7 +4859,9 @@
       "استئوسارکوم: رادیوتراپی به‌تنهایی و سپس پیگیری بیمار",
       "نقرس کاذب: رسوب کلسیم پیروفسفات"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-128",
@@ -4684,6 +4907,8 @@
       "سندرم کمپارتمان: انگشتان تنها پس از خم‌کردن مچ دست راست می‌شوند",
       "شکستگی مزونوو (Maisonneuve Fracture)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   }
 ]

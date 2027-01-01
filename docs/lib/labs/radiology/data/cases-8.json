@@ -43,7 +43,9 @@
       "سندرم تونل کارپ: تزریق استروئید در کانال و تکرار آن در صورت عود",
       "شکستگی مزونوو (Maisonneuve Fracture)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-130",
@@ -90,7 +92,9 @@
       "پیس‌میکر قلبی و الکترود داخل دهلیزی روی گرافی قفسهٔ سینه",
       "متاستازهای متعدد توپ‌جنگی (Cannonball Pulmonary Metastases)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "../pulmolab/media/cxr/cxr_normal_pa.jpg",
+    "compareLabel": "مقایسه با CXR نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -137,7 +141,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -278,7 +289,9 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -325,7 +338,14 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -372,7 +392,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -419,7 +446,14 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -466,7 +500,9 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -513,7 +549,9 @@
       "پاتولوژی پیشرفته قفسه سینه در CT (CF، ایمپکشن موکوسی، برونشیولیت، کیلوتوراکس)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -560,7 +598,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-thorax-ct",
@@ -606,7 +651,9 @@
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)",
       "پنوموتوراکس در تصویربرداری توراکس"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال"
   },
   {
     "id": "rad-h-abdomen-070",
@@ -653,7 +700,14 @@
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)",
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-abdomen-077",
@@ -700,7 +754,9 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-078",
@@ -747,7 +803,9 @@
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی",
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-079",
@@ -793,7 +851,9 @@
       "میلولیپوم آدرنال (Adrenal Myelolipoma)",
       "آسیب و پارگی طحال در تروما (Splenic Laceration)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-080",
@@ -840,7 +900,14 @@
       "پانکراتیت حاد (Acute Pancreatitis)",
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-082",
@@ -887,7 +954,14 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "سندرم بوئرهاو — پارگی خودبه‌خودی مری (Boerhaave Syndrome)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "Lipase 820 ↑↑",
+      "Amylase ↑",
+      "WBC 13.8 ↑"
+    ]
   },
   {
     "id": "rad-h-abdomen-083",
@@ -933,7 +1007,9 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "میلولیپوم آدرنال (Adrenal Myelolipoma)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-084",
@@ -980,7 +1056,9 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-085",
@@ -1027,7 +1105,14 @@
       "پاتولوژی قفسه سینه، ناهنجاری عروق ریوی (PAPVR) و تومور ریه",
       "پنوموتوراکس در تصویربرداری توراکس"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-abdomen-086",
@@ -1074,7 +1159,9 @@
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)",
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-087",
@@ -1119,7 +1206,9 @@
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی",
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-088",
@@ -1164,7 +1253,9 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "میلولیپوم آدرنال (Adrenal Myelolipoma)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-089",
@@ -1211,7 +1302,9 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "آسیب و پارگی طحال در تروما (Splenic Laceration)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-090",
@@ -1258,7 +1351,14 @@
       "آپاندیسیت حاد (Acute Appendicitis)",
       "هیدرونفروز کلیوی (اتساع پیلوکالیسیل در سونوگرافی/CT)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-abdomen-091",
@@ -1305,7 +1405,14 @@
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی",
       "سندرم / علامت شیلادیتی (Chilaiditi — کولون بین کبد و دیافراگم)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-abdomen-094",
@@ -1352,7 +1459,9 @@
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-095",
@@ -1399,7 +1508,9 @@
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)",
       "ولولوس سیگموئید / سکوم (Volvulus — دانه قهوه)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-096",
@@ -1493,7 +1604,9 @@
       "مگاکولون توکسیک (Toxic Megacolon)",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال"
   },
   {
     "id": "rad-h-abdomen-100",
@@ -1540,7 +1653,12 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-abdomen-101",
@@ -1587,7 +1705,14 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/abdomen/abdomen_019_medical_x_ray_imaging_aab02_nevit.webp",
+    "compareLabel": "مقایسه با KUB نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-abdomen-102",
@@ -1634,7 +1759,9 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-103",
@@ -1681,7 +1808,9 @@
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)",
       "آپاندیسیت حاد (Acute Appendicitis)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-105",
@@ -1728,7 +1857,9 @@
       "پاتولوژی کبدی-صفراوی، کلیوی و شکم در CT",
       "میلولیپوم آدرنال (Adrenal Myelolipoma)"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-106",
@@ -1775,7 +1906,14 @@
       "کارسینوم سلول کلیوی (RCC) در CT با کنتراست",
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-abdomen-107",
@@ -1869,7 +2007,9 @@
       "سندرم بوئرهاو — پارگی خودبه‌خودی مری (Boerhaave Syndrome)",
       "پاتولوژی اختصاصی شکم، کبد-صفرا، پانکراس و مجاری گوارشی/ادراری"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-110",
@@ -1916,7 +2056,9 @@
       "کارسینوم سلول کلیوی (RCC) در CT با کنتراست",
       "کارسینوم هپاتوسلولار کبد (HCC) در CT چندفازی"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-abdomen-111",
@@ -2290,7 +2432,12 @@
       "دیورتیکولیت یا خونریزی دیورتیکولی کولون",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-fluoro-034",
@@ -2430,7 +2577,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2478,7 +2627,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2524,7 +2675,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2571,7 +2724,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2617,7 +2777,9 @@
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)",
       "آنسفالیت هرپسی HSV-1 (Herpes Simplex Encephalitis)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2664,7 +2826,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2760,7 +2929,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2806,7 +2977,9 @@
       "آمپیم ساب‌دورال حاد (Subdural Empyema — اورژانس نوروسرجری)",
       "آنسفالیت هرپسی HSV-1 (Herpes Simplex Encephalitis)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/mri_sequences/mri_sequences_001_normal_axial_t2_weighted_mr_image_of_the_brain.webp",
+    "compareLabel": "مقایسه با MRI مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2853,7 +3026,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2899,7 +3074,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2946,7 +3123,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -2993,7 +3177,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -3039,7 +3230,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -3085,7 +3278,9 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال"
   },
   {
     "id": "rad-h-neuro-extra",
@@ -3131,7 +3326,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "NIHSS Score",
+      "BP 165/95",
+      "Glucose Check"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -3224,7 +3426,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-nuclear-013",
@@ -3319,7 +3528,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-nuclear-024",
@@ -3366,7 +3580,12 @@
       "اسکن تمام‌بدن FDG PET-CT در انکولوژی و التهاب",
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-pediatric-012",
@@ -3460,7 +3679,14 @@
       "میکروکلسیفیکاسیون‌های پستان در ماموگرافی (DCIS / مشکوک)",
       "پروتز پستان و ارزیابی پارگی در تصویربرداری"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/pacs_expansion/pacs_006_mammogram_showing_normal_fatty_breast.webp",
+    "compareLabel": "مقایسه با پستان نرمال",
+    "labContext": [
+      "LDH ↑",
+      "ESR ↑",
+      "Biopsy Correlation"
+    ]
   },
   {
     "id": "rad-h-spine-040",
@@ -3554,7 +3780,12 @@
       "تصویربرداری سر و گردن / سلا و پاراسلا",
       "MRI مفاصل (زانو، شانه، تاندون و منیسک)"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-ent-hn",
@@ -3646,7 +3877,9 @@
       "بیماری کین‌باخ: نکروز آواسکولار استخوان لونیت",
       "تومور سلول ژانت: آمپوتاسیون ساعد از بالای محل ضایعهٔ استخوانی"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-100",
@@ -3693,7 +3926,9 @@
       "تصویربرداری تخصصی اسکلتی-عضلانی (تروما، آرتریت، آرتروپلاستی، MRI/CT)",
       "بیماری دکوروان: سندرم تونل کارپ"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -3740,7 +3975,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-ultrasound-037",
@@ -3787,7 +4029,12 @@
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)",
       "آپاندیسیت حاد (Acute Appendicitis)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-spine-070",
@@ -3928,7 +4175,9 @@
       "میلوپاتی اسپوندیلوتیک گردنی (CSM)",
       "سیرنگومیلی (Syringomyelia)"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/pacs_expansion/pacs_013_lumbar_mri_t2_tse_rst_sagittal_07.webp",
+    "compareLabel": "مقایسه با کمر نرمال"
   },
   {
     "id": "rad-h-msk-106",
@@ -4068,7 +4317,9 @@
       "شکستگی مالت فینگر / بوش (Avulsion DIP)",
       "تومورهای خوش‌خیم استخوان‌ساز: استئوسارکوم؛ شیمی‌درمانی و برداشتن وسیع"
     ],
-    "answer": 0
+    "answer": 0,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-msk-114",
@@ -4114,7 +4365,9 @@
       "پاچنبری مادرزادی: آغاز اسپلینت Dennis-Browne با همین وضعیت",
       "شکستگی کالیس (Colles Fracture — دیستال رادیوس)"
     ],
-    "answer": 3
+    "answer": 3,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال"
   },
   {
     "id": "rad-h-thorax-ct",
@@ -4161,7 +4414,14 @@
       "افیوژن پلور در CT توراکس (Pleural Effusion)",
       "سارکوئیدوز قفسه سینه (لنفادنوپاتی ناف دوطرفه + ندول پرلنفاتیک)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-abdomen-081",
@@ -4208,7 +4468,9 @@
       "پنوموپریتوئن — هوای آزاد صفاقی (پرفوراسیون احشا)",
       "بیماری کرون در CT / فلوروسکوپی (Comb Sign & Skip Lesions)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال"
   },
   {
     "id": "rad-h-fluoro-025",
@@ -4301,7 +4563,12 @@
       "کارسینوم سلول کلیوی (RCC) در CT با کنتراست",
       "انسداد روده باریک (Small Bowel Obstruction / Ileus)"
     ],
-    "answer": 1
+    "answer": 1,
+    "labContext": [
+      "WBC 15.4 ↑",
+      "CRP 94 ↑",
+      "Neutrophilia"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -4348,7 +4615,12 @@
       "ترومبوز عروقی، مالفورماسیون AVM یا استئونکروز عروقی",
       "افیوژن پریکارد و پری‌میوکاردیت در CT"
     ],
-    "answer": 2
+    "answer": 2,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -4395,7 +4667,12 @@
       "اسکن عملکردی پزشکی هسته‌ای (HIDA / کلیوی DMSA-MAG3 / MIBG)",
       "اسکن PET مغزی در سکته یا تومور گلیال مغزی"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-neuro-extra",
@@ -4442,7 +4719,14 @@
       "الیگودندروگلیوما (Oligodendroglioma — WHO 2021)",
       "خونریزی حاد مخچه (اورژانس جراحی اعصاب)"
     ],
-    "answer": 1
+    "answer": 1,
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "D-dimer ↑",
+      "BP Diff Check",
+      "Troponin"
+    ]
   },
   {
     "id": "rad-h-msk-131",
@@ -4489,7 +4773,14 @@
       "پاتولوژی و ترومای اسکلتی-عضلانی و مفاصل (شانه، آرنج، مچ پا، دیواره سینه، بافت نرم)",
       "درد جلوی پا (متاتارسالژی): استئونکروز سر متاتارس دوم"
     ],
-    "answer": 2
+    "answer": 2,
+    "compareSrc": "media/msk/msk_001_anteroposterior_glenoid_grashey_view_x_ray_of_a_normal.webp",
+    "compareLabel": "مقایسه با مفصل نرمال",
+    "labContext": [
+      "D-dimer ↑↑",
+      "SpO2 88%",
+      "Wells High"
+    ]
   },
   {
     "id": "rad-h-fluoro-037",
@@ -4630,7 +4921,12 @@
       "ادم ریوی حاد آلوئولار (نمای بال خفاشی)",
       "پاتولوژی پارانشیم ریه و قفسه سینه (پنومونی، COVID-19، توده ریه یا آمفیزم زیرجلدی)"
     ],
-    "answer": 3
+    "answer": 3,
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-h-fluoro-040",

@@ -45,7 +45,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-21",
@@ -93,7 +100,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-22",
@@ -141,7 +155,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-23",
@@ -189,7 +210,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-24",
@@ -237,7 +265,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-25",
@@ -285,7 +320,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-26",
@@ -333,7 +375,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-27",
@@ -381,7 +430,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_thorax_ax-28",
@@ -429,7 +485,14 @@
     },
     "curriculumDay": 7,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström (CC0)"
+    "attribution": "Mikael Häggström (CC0)",
+    "compareSrc": "media/ct_thorax/slice_13.webp",
+    "compareLabel": "مقایسه با CT توراکس نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-01",
@@ -477,7 +540,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-02",
@@ -525,7 +595,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-03",
@@ -573,7 +650,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-04",
@@ -621,7 +705,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-05",
@@ -669,7 +760,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-06",
@@ -717,7 +815,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-07",
@@ -765,7 +868,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-08",
@@ -813,7 +923,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-09",
@@ -861,7 +978,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-10",
@@ -909,7 +1033,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-11",
@@ -957,7 +1088,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-12",
@@ -1005,7 +1143,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-13",
@@ -1053,7 +1198,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-14",
@@ -1101,7 +1253,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-15",
@@ -1149,7 +1308,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-16",
@@ -1197,7 +1363,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-17",
@@ -1245,7 +1418,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-18",
@@ -1293,7 +1473,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-19",
@@ -1341,7 +1528,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-20",
@@ -1389,7 +1583,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-21",
@@ -1437,7 +1638,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-22",
@@ -1485,7 +1693,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-23",
@@ -1533,7 +1748,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-24",
@@ -1581,7 +1803,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-25",
@@ -1629,7 +1858,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_ax-26",
@@ -1677,7 +1913,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-01",
@@ -1725,7 +1968,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-02",
@@ -1773,7 +2023,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-03",
@@ -1821,7 +2078,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-04",
@@ -1869,7 +2133,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-05",
@@ -1917,7 +2188,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-06",
@@ -1965,7 +2243,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-07",
@@ -2013,7 +2298,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-08",
@@ -2061,7 +2353,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-09",
@@ -2109,7 +2408,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-10",
@@ -2157,7 +2463,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-11",
@@ -2205,7 +2518,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-12",
@@ -2253,7 +2573,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-13",
@@ -2301,7 +2628,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-14",
@@ -2349,7 +2683,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-15",
@@ -2397,7 +2738,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-16",
@@ -2445,7 +2793,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_cor-17",
@@ -2493,7 +2848,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D. (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-01",
@@ -2541,7 +2903,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-02",
@@ -2589,7 +2958,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-03",
@@ -2637,7 +3013,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-04",
@@ -2685,7 +3068,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-05",
@@ -2733,7 +3123,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-06",
@@ -2781,7 +3178,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-07",
@@ -2829,7 +3233,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-08",
@@ -2877,7 +3288,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-09",
@@ -2925,7 +3343,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-10",
@@ -2973,7 +3398,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-11",
@@ -3021,7 +3453,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-12",
@@ -3069,7 +3508,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-13",
@@ -3117,7 +3563,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-14",
@@ -3165,7 +3618,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_abdomen_sag-15",
@@ -3213,7 +3673,14 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_abdomen_ax/slice_06.webp",
+    "compareLabel": "مقایسه با CT شکم نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-01",
@@ -3261,7 +3728,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-02",
@@ -3309,7 +3783,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-03",
@@ -3357,7 +3838,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-04",
@@ -3405,7 +3893,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-05",
@@ -3453,7 +3948,12 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-06",
@@ -3501,7 +4001,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-07",
@@ -3549,7 +4056,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-08",
@@ -3597,7 +4111,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-09",
@@ -3645,7 +4166,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-10",
@@ -3693,7 +4221,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-11",
@@ -3741,7 +4276,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-12",
@@ -3789,7 +4331,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-13",
@@ -3837,7 +4386,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-14",
@@ -3885,7 +4441,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-15",
@@ -3933,7 +4496,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-16",
@@ -3981,7 +4551,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-17",
@@ -4029,7 +4606,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-18",
@@ -4077,7 +4661,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-ct_brain_ax-19",
@@ -4125,7 +4716,14 @@
     },
     "curriculumDay": 4,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)"
+    "attribution": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None\nMikael Häggström, M.D.Consent note: Wr (CC0)",
+    "compareSrc": "media/ct_brain_ax/slice_05.webp",
+    "compareLabel": "مقایسه با CT مغز نرمال",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-01",
@@ -4173,7 +4771,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-02",
@@ -4221,7 +4824,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-03",
@@ -4269,7 +4877,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-04",
@@ -4317,7 +4930,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-05",
@@ -4365,7 +4983,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-06",
@@ -4413,7 +5036,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-07",
@@ -4461,7 +5089,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-08",
@@ -4509,7 +5142,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-09",
@@ -4557,7 +5195,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-10",
@@ -4605,7 +5248,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-11",
@@ -4653,7 +5301,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-12",
@@ -4701,7 +5354,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-13",
@@ -4749,7 +5407,12 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   },
   {
     "id": "rad-stk-fluoro_swallow-14",
@@ -4797,6 +5460,11 @@
     },
     "curriculumDay": 3,
     "reference": "Mikael Häggström CC0 Multi-Planar Archive · Herring CT Anatomy",
-    "attribution": "Hellerhoff (CC BY 3.0)"
+    "attribution": "Hellerhoff (CC BY 3.0)",
+    "labContext": [
+      "WBC ↑ / CRP ↑",
+      "SpO2 Check",
+      "Fever"
+    ]
   }
 ]
