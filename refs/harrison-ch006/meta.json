@@ -1,0 +1,122 @@
+{
+ "slug": "harrison-ch006",
+ "title_fa": "غربالگری و پیشگیری از بیماری (Screening and Prevention of Disease)",
+ "title_en": "Screening and Prevention of Disease",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "6",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "37-41",
+  "year": "2025",
+  "authors": "Gary J. Martin"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۶ · ص ۳۷-۴۱",
+ "summary_fa": "فصل ۶ هریسون: غربالگری و پیشگیری از بیماری. تعریف خدمات پیشگیرانه و تفاوت آن با مداخلات درمانی، داده‌های ژنومی زایا و امتیازهای خطر چندژنی، داده‌های اُمیک و تصویربرداری در لایه‌بندی خطر، اصول بنیادی غربالگری سازمان جهانی بهداشت (جدول ۶-۱) و بار بیماری‌های شایع (جدول ۶-۲)، فاز پیش‌بالینی و مدت بقا، روش‌های سنجش سودهای سلامت (سوگیری زمان پیش‌رو و زمان طول، نقاط پایانی، شمار لازم برای غربالگری، امید به زندگی؛ جدول ۶-۳)، آسیب‌های غربالگری (مثبت کاذب، تشخیص بیش‌ازحد، اضطراب، پرتو)، سنجش سود در برابر آسیب و نقش کارگروه خدمات پیشگیرانهٔ ایالات متحده (جدول‌های ۶-۴ و ۶-۵)، تصمیم‌گیری مشترک، مشاوره دربارهٔ رفتارهای سالم (جدول ۶-۶)، و اجرای پیشگیری در عمل (جدول ۶-۷).",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۶ (ص ۳۷-۴۱)",
+ "terms": [
+  {
+   "en": "screening",
+   "fa": "غربالگری"
+  },
+  {
+   "en": "preventive services",
+   "fa": "خدمات پیشگیرانه"
+  },
+  {
+   "en": "preventive intervention",
+   "fa": "مداخلهٔ پیشگیرانه"
+  },
+  {
+   "en": "chemoprevention",
+   "fa": "شیمیوپیشگیری"
+  },
+  {
+   "en": "germline mutation",
+   "fa": "جهش زایا"
+  },
+  {
+   "en": "penetrance",
+   "fa": "نفوذ"
+  },
+  {
+   "en": "polygenic risk score",
+   "fa": "امتیاز خطر چندژنی"
+  },
+  {
+   "en": "preclinical phase",
+   "fa": "فاز پیش‌بالینی"
+  },
+  {
+   "en": "lead time bias",
+   "fa": "سوگیری زمان پیش‌رو"
+  },
+  {
+   "en": "length time bias",
+   "fa": "سوگیری زمان طول"
+  },
+  {
+   "en": "disease-free survival",
+   "fa": "بقای بدون بیماری"
+  },
+  {
+   "en": "fecal occult blood testing (FOBT)",
+   "fa": "آزمون خون مخفی در مدفوع"
+  },
+  {
+   "en": "colonoscopy",
+   "fa": "کولونوسکوپی"
+  },
+  {
+   "en": "flexible sigmoidoscopy",
+   "fa": "سیگموئیدوسکوپی انعطاف‌پذیر"
+  },
+  {
+   "en": "false-positive result",
+   "fa": "نتیجهٔ مثبت کاذب"
+  },
+  {
+   "en": "overdiagnosis",
+   "fa": "تشخیص بیش‌ازحد"
+  },
+  {
+   "en": "cost-effectiveness",
+   "fa": "هزینه-اثربخشی"
+  },
+  {
+   "en": "quality-adjusted life-year",
+   "fa": "سال عمر تعدیل‌شده برای کیفیت"
+  },
+  {
+   "en": "U.S. Preventive Services Task Force (USPSTF)",
+   "fa": "کارگروه خدمات پیشگیرانهٔ ایالات متحده"
+  },
+  {
+   "en": "shared decision-making",
+   "fa": "تصمیم‌گیری مشترک"
+  },
+  {
+   "en": "incidentaloma",
+   "fa": "تصادفی‌یافته"
+  },
+  {
+   "en": "electronic health record",
+   "fa": "پروندهٔ الکترونیک سلامت"
+  },
+  {
+   "en": "standing orders",
+   "fa": "دستورهای دائمی"
+  },
+  {
+   "en": "dual-energy x-ray absorptiometry (DEXA)",
+   "fa": "سنجش جذب دو-انرژی پرتو ایکس"
+  },
+  {
+   "en": "pack-year",
+   "fa": "پاکت-سال"
+  }
+ ]
+}

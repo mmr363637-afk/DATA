@@ -24,11 +24,6 @@ package-lock.json
 # دانلودهای موقت از Google Drive (خارج از مخزن می‌مانند)
 google_drive/
 
-# مراجع با حقوق نشرِ محدود (Harrison و مانند آن): متن اصلی و ترجمه‌اش
-# در مخزن عمومی منتشر نمی‌شود؛ فقط در فضای کاری/پیش‌نمایش محلی می‌ماند.
-refs/harrison-*/
-content/refs/harrison-*
-content/refs/media/harrison-*/
-docs/lib/refs/harrison-*.html
-docs/lib/refs/media/harrison-*/
-docs/lib/refs/harrison-*
+# مراجع هریسون: دارندهٔ مجوز بازنشر تأیید کرده است (۲۰۲۵-۱۲-۳۱)، بنابراین
+# صفحه‌ها، متن دوزبانه و تصویرهایشان در مخزن می‌مانند و روی سایت منتشر می‌شوند.
+# فایل PDF خام هر فصل همچنان بیرون از گیت است (google_drive/).

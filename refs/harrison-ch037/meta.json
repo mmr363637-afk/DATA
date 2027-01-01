@@ -1,0 +1,37 @@
+{
+ "slug": "harrison-ch037",
+ "title_fa": "علائم تنفسی فوقانی، شامل گوش‌درد، علائم سینوسی و گلودرد (Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat)",
+ "title_en": "Upper Respiratory Symptoms, Including Earache, Sinus Symptoms, and Sore Throat",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "37",
+  "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 4: Disorders of Eyes, Ears, Nose, and Throat",
+  "pages": "252-259",
+  "year": "2025",
+  "authors": "Rachel L. Amdur, Jeffrey A. Linder"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۳۷ · ص ۲۵۲-۲۵۹",
+ "summary_fa": "فصل ۳۷ هریسون: علائم تنفسی فوقانی. عفونت‌های تنفسی فوقانی و بار مراجعه، SARS-CoV-2؛ بهبود تجویز آنتی‌بیوتیک سرپایی و مدیریت بهینهٔ آنتی‌بیوتیک (عناصر اصلی CDC، مداخلات مؤثر، نسخهٔ تأخیری). سرماخوردگی معمولی: تعریف و اتیولوژی ویروسی، حساسیت فردی، علائم و نشانه‌ها، درمان علامتی و داروهای بی‌اثر. درد گوش: علل ارجاعی (نورالژی سه‌قلو، رامزی هانت، بل، آسیب دندانی و مفصل تمپورومندیبولار، ریفلاکس، انفارکتوس)، پلی‌کندریت عودکننده؛ اوتیت خارجی و بدخیم؛ اوتیت میانی حاد (اپیدمیولوژی، پاتوژن‌ها، معیارهای تشخیص، نشانه‌های آنتی‌بیوتیک، آموکسی‌سیلین با دوز بالا، پیگیری)؛ اوتیت میانی همراه با افیوژن و کولستئاتوما؛ ماستوئیدیت حاد (پاتوژنز، ارزیابی، تشخیص افتراقی، درمان وریدی). علائم سینوسی: سینوزیت حاد (تعریف، معیارهای آنتی‌بیوتیک، عوارض، سینوزیت قارچی تهاجمی و بیمارستانی)، سینوزیت مزمن (سه نوع، پولیپ، رینوسینوزیت قارچی آلرژیک، درمان و جراحی). گلودرد و گردن‌درد: فارنژیت استرپتوکوکی (معیارهای سنتور، آزمون سریع و کشت حلق، پنی‌سیلین و مدت درمان)، فارنژیت غیراسترپتوکوکی (مونونوکلئوز، لمییر، گونوکوک، دیفتری، HIV حاد)، آبسه‌های سر و گردن، اپی‌گلوتیت و لارنژیت.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۳۷ (ص ۲۵۲-۲۵۹)",
+ "terms": [
+  {"en": "upper respiratory infection (URI)", "fa": "عفونت تنفسی فوقانی"},
+  {"en": "antibiotic stewardship", "fa": "مدیریت بهینهٔ آنتی‌بیوتیک"},
+  {"en": "otitis externa", "fa": "اوتیت خارجی"},
+  {"en": "acute otitis media (AOM)", "fa": "اوتیت میانی حاد"},
+  {"en": "otitis media with effusion (OME)", "fa": "اوتیت میانی همراه با افیوژن"},
+  {"en": "mastoiditis", "fa": "ماستوئیدیت"},
+  {"en": "sinusitis", "fa": "سینوزیت"},
+  {"en": "pharyngitis", "fa": "فارنژیت"},
+  {"en": "Centor criteria", "fa": "معیارهای سنتور"},
+  {"en": "group A streptococcus (GAS)", "fa": "استرپتوکوک گروه A"},
+  {"en": "infectious mononucleosis", "fa": "مونونوکلئوز عفونی"},
+  {"en": "Lemierre syndrome", "fa": "سندرم لمییر"},
+  {"en": "epiglottitis", "fa": "اپی‌گلوتیت"},
+  {"en": "laryngitis", "fa": "لارنژیت"},
+  {"en": "peritonsillar abscess", "fa": "آبسهٔ پری‌لوزه‌ای"}
+ ]
+}

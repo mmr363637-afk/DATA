@@ -1,0 +1,138 @@
+{
+ "slug": "harrison-ch005",
+ "title_fa": "پزشکی دقیق و مراقبت بالینی (Precision Medicine and Clinical Care)",
+ "title_en": "Precision Medicine and Clinical Care",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "5",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "29-36",
+  "year": "2025",
+  "authors": "The Editors"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۵ · ص ۲۹-۳۶",
+ "summary_fa": "فصل ۵ هریسون: پزشکی دقیق و مراقبت بالینی. نقد تقلیل‌گرایی و بازگشت به کل‌نگری یکپارچه در طبقه‌بندی بیماری، مفهوم پاتوفنوتیپ و اندوفنوتیپ (شکل ۵-۱)، فنوتیپ‌های همگرا و واگرا (شکل ۵-۲)، الزامات پزشکی دقیق (فنوتیپ‌سازی عمیق، فنوتیپ‌سازی متعامد، پروفایل‌گیری ژنومی و تعیین‌کننده‌های اجتماعی) و جهان شبکه‌ای پزشکی دقیق (شکل ۵-۳)، بیان ژن اندام‌ویژه (شکل ۵-۴)، اینتراکتوم و رتیکولوتایپ (شکل ۵-۵)، بازکاربرد دارو بر پایهٔ شبکه (شکل ۵-۶)، نمونه‌های بالینی (بیماری کسلمن، فشار خون ریوی شریانی، طبقه‌بندی نوین دمانس‌ها، سرطان و درمان‌های هدفمند)، آیندهٔ پزشکی دقیق و داده‌های کلان (شکل ۵-۷)، غنی‌سازی پیش‌آگهی و پیش‌بین در طراحی کارآزمایی (شکل ۵-۸).",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۵ (ص ۲۹-۳۶)",
+ "terms": [
+  {
+   "en": "precision medicine",
+   "fa": "پزشکی دقیق"
+  },
+  {
+   "en": "disease nosology",
+   "fa": "طبقه‌بندی بیماری"
+  },
+  {
+   "en": "pathophenotype",
+   "fa": "پاتوفنوتیپ"
+  },
+  {
+   "en": "endophenotype",
+   "fa": "اندوفنوتیپ"
+  },
+  {
+   "en": "reductionism",
+   "fa": "تقلیل‌گرایی"
+  },
+  {
+   "en": "holism",
+   "fa": "کل‌نگری"
+  },
+  {
+   "en": "Occam's razor",
+   "fa": "تیغ اوکام"
+  },
+  {
+   "en": "convergent phenotypes",
+   "fa": "فنوتیپ‌های همگرا"
+  },
+  {
+   "en": "divergent phenotypes",
+   "fa": "فنوتیپ‌های واگرا"
+  },
+  {
+   "en": "modifier genes",
+   "fa": "ژن‌های تعدیل‌کننده"
+  },
+  {
+   "en": "deep phenotyping",
+   "fa": "فنوتیپ‌سازی عمیق"
+  },
+  {
+   "en": "orthogonal phenotyping",
+   "fa": "فنوتیپ‌سازی متعامد"
+  },
+  {
+   "en": "genomic profiling",
+   "fa": "پروفایل‌گیری ژنومی"
+  },
+  {
+   "en": "epigenome",
+   "fa": "اپی‌ژنوم"
+  },
+  {
+   "en": "metagenome",
+   "fa": "متاژنوم"
+  },
+  {
+   "en": "immunophenotyping",
+   "fa": "ایمونوفنوتایپینگ"
+  },
+  {
+   "en": "interactome",
+   "fa": "شبکهٔ برهمکنش پروتئینی (اینتراکتوم)"
+  },
+  {
+   "en": "disease module",
+   "fa": "ماژول بیماری"
+  },
+  {
+   "en": "reticulotype",
+   "fa": "رتیکولوتایپ"
+  },
+  {
+   "en": "drug repurposing",
+   "fa": "بازکاربرد دارو"
+  },
+  {
+   "en": "induced pluripotent stem cells",
+   "fa": "سلول‌های بنیادی پرتوان القایی"
+  },
+  {
+   "en": "pregenomic era",
+   "fa": "عصر پیش‌ژنومی"
+  },
+  {
+   "en": "postgenomic era",
+   "fa": "عصر پس‌ژنومی"
+  },
+  {
+   "en": "prognostic enrichment",
+   "fa": "غنی‌سازی پیش‌آگهی"
+  },
+  {
+   "en": "predictive enrichment",
+   "fa": "غنی‌سازی پیش‌بین"
+  },
+  {
+   "en": "actionable",
+   "fa": "قابل‌اقدام"
+  },
+  {
+   "en": "overdetermined",
+   "fa": "فرا-تعیین‌شده"
+  },
+  {
+   "en": "machine learning",
+   "fa": "یادگیری ماشین"
+  },
+  {
+   "en": "electronic medical record",
+   "fa": "پروندهٔ الکترونیک پزشکی"
+  }
+ ]
+}

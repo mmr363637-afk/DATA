@@ -1,0 +1,126 @@
+{
+ "slug": "harrison-ch001",
+ "title_fa": "طبابت (The Practice of Medicine)",
+ "title_en": "The Practice of Medicine",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "1",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "1-8",
+  "year": "2025",
+  "authors": "Dennis L. Kasper, Anthony S. Fauci, Stephen L. Hauser, Dan L. Longo, J. Larry Jameson, Joseph Loscalzo"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۱ · ص ۱-۸",
+ "summary_fa": "فصل ۱ هریسون: طبابت، ارزش‌های پایدار حرفهٔ پزشکی و مهارت‌های بالینی. این فصل اصول بنیادین طبابت را شرح می‌دهد: ارزش‌های پایدار حرفه، رابطهٔ بیمار و پزشک، شرح‌حال‌گیری و معاینهٔ بالینی، بررسی‌های تشخیصی، مراقبت تیمی، تفکیک بستری و سرپایی، کاهش استرس بیماری حاد، تصمیم‌گیری پزشکی، راهنماهای بالینی، پزشکی دقیق، ارزیابی پیامدها، خطاها در ارائهٔ مراقبت، رضایت آگاهانه، پروندهٔ الکترونیک پزشکی، رویکرد به پیش‌آگهی‌های وخیم و مرگ، حفظ انسانیت و حرفه‌ای‌گری، عصر اومیکس، جهانی‌شدن پزشکی، پزشکی در اینترنت، انتظارات عمومی و پاسخ‌گویی، اخلاق پزشکی و فناوری‌های نو، آموزش پزشکی و physician به‌عنوان دانشجوی همیشگی و شهروند.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۱ (ص ۱-۸)",
+ "terms": [
+  {
+   "en": "primordial prevention",
+   "fa": "پیشگیری نخستین"
+  },
+  {
+   "en": "tertiary prevention",
+   "fa": "پیشگیری سه‌دمانی"
+  },
+  {
+   "en": "secondary prevention",
+   "fa": "پیشگیری ثانویه"
+  },
+  {
+   "en": "primary prevention",
+   "fa": "پیشگیری اولیه"
+  },
+  {
+   "en": "evidence-based medicine",
+   "fa": "طبابت شواهدمحور"
+  },
+  {
+   "en": "precision medicine",
+   "fa": "طبابت دقیق"
+  },
+  {
+   "en": "practice guideline",
+   "fa": "راهنمای طبابت"
+  },
+  {
+   "en": "differential diagnosis",
+   "fa": "تشخیص افتراقی"
+  },
+  {
+   "en": "iatrogenic",
+   "fa": "یاتروژنیک"
+  },
+  {
+   "en": "sensitivity",
+   "fa": "حساسیت"
+  },
+  {
+   "en": "specificity",
+   "fa": "ویژگی"
+  },
+  {
+   "en": "predictive value",
+   "fa": "ارزش پیش‌بینی‌کننده"
+  },
+  {
+   "en": "Bayes' theorem",
+   "fa": "قضیهٔ بیز"
+  },
+  {
+   "en": "EMR",
+   "fa": "پروندهٔ الکترونیک پزشکی"
+  },
+  {
+   "en": "handoff",
+   "fa": "تحویل بیمار"
+  },
+  {
+   "en": "hospitalist",
+   "fa": "بیمارستان‌گرا"
+  },
+  {
+   "en": "intensivist",
+   "fa": "مراقبت ویژه‌گرا"
+  },
+  {
+   "en": "informed consent",
+   "fa": "رضایت آگاهانه"
+  },
+  {
+   "en": "empathy",
+   "fa": "همدلی"
+  },
+  {
+   "en": "quality of life",
+   "fa": "کیفیت زندگی"
+  },
+  {
+   "en": "epigenetics",
+   "fa": "اپی‌ژنتیک"
+  },
+  {
+   "en": "microbiome",
+   "fa": "میکروبیوم"
+  },
+  {
+   "en": "metabolomics",
+   "fa": "متابولومیکس"
+  },
+  {
+   "en": "exposome",
+   "fa": "اکسپوزوم"
+  },
+  {
+   "en": "systems biology",
+   "fa": "زیست‌شناسی سامانه‌ها"
+  },
+  {
+   "en": "telemedicine",
+   "fa": "پزشکی از راه دور"
+  }
+ ]
+}

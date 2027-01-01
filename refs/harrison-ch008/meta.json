@@ -1,0 +1,214 @@
+{
+ "slug": "harrison-ch008",
+ "title_fa": "ارزش معاینهٔ فیزیکی در پزشکی مدرن (The Value of the Physical Examination in Modern Medicine)",
+ "title_en": "The Value of the Physical Examination in Modern Medicine",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "8",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "46-51",
+  "year": "2025",
+  "authors": "Abraham Verghese, Steven McGee"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۸ · ص ۴۶-۵۱",
+ "summary_fa": "فصل ۸ هریسون: ارزش معاینهٔ فیزیکی در پزشکی مدرن. پیشرفت پزشکی و نقش هوش مصنوعی در برابر تجربهٔ شخصی بیمار، سیر تاریخی معاینهٔ فیزیکی از بقراط و وسالیوس تا دق آونبروگر و ابزارهای جدید بالینی (گوشی پزشکی، افتالموسکوپ، دماسنج، چکش رفلکس و کاف فشار خون)، حکایت جو بل و مهارت بازرسی، پنج دلیل مرتبط‌ماندن معاینهٔ فیزیکی، معاینهٔ فیزیکی به‌مثابه تنها وسیلهٔ تشخیص (جدول ۸-۱)، معاینهٔ فیزیکی مبتنی بر شواهد با قابلیت اعتماد و آمارهٔ کاپا، احتمال پیش‌آزمون و پس‌آزمون (جدول ۸-۲)، نسبت احتمال و تفسیر آن (جدول ۸-۳ و شکل ۸-۱)، علائم فیزیکی به‌مثابه نقاط تصمیم و قواعد توقف (جدول ۸-۴)، یافتن سرنخ‌های اختلالات بدون علامت (جدول ۸-۵)، خطای پزشکی ناشی از غفلت در معاینه و نقش رادیولوژیست‌ها، و معاینهٔ فیزیکی به‌مثابه آیین معنادار برای بیمار و پزشک.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۸ (ص ۴۶-۵۱)",
+ "terms": [
+  {
+   "en": "physical examination",
+   "fa": "معاینهٔ فیزیکی"
+  },
+  {
+   "en": "bedside examination",
+   "fa": "معاینهٔ بالینی"
+  },
+  {
+   "en": "percussion",
+   "fa": "دق"
+  },
+  {
+   "en": "auscultation",
+   "fa": "سمع"
+  },
+  {
+   "en": "palpation",
+   "fa": "لمس"
+  },
+  {
+   "en": "inspection",
+   "fa": "بازرسی"
+  },
+  {
+   "en": "stethoscope",
+   "fa": "گوشی پزشکی"
+  },
+  {
+   "en": "ophthalmoscope",
+   "fa": "افتالموسکوپ"
+  },
+  {
+   "en": "likelihood ratio (LR)",
+   "fa": "نسبت احتمال"
+  },
+  {
+   "en": "pretest probability",
+   "fa": "احتمال پیش‌آزمون"
+  },
+  {
+   "en": "posttest probability",
+   "fa": "احتمال پس‌آزمون"
+  },
+  {
+   "en": "sensitivity",
+   "fa": "حساسیت"
+  },
+  {
+   "en": "specificity",
+   "fa": "ویژگی"
+  },
+  {
+   "en": "interobserver agreement",
+   "fa": "توافق بین مشاهده‌گران"
+  },
+  {
+   "en": "kappa (κ)",
+   "fa": "کاپا"
+  },
+  {
+   "en": "gold standard",
+   "fa": "استاندارد طلایی"
+  },
+  {
+   "en": "evidence-based medicine (EBM)",
+   "fa": "پزشکی مبتنی بر شواهد"
+  },
+  {
+   "en": "hepatopulmonary syndrome (HPS)",
+   "fa": "سندرم کبدی-ریوی"
+  },
+  {
+   "en": "clubbing",
+   "fa": "چماقی شدن انگشتان"
+  },
+  {
+   "en": "cyanosis",
+   "fa": "سیانوز"
+  },
+  {
+   "en": "ascites",
+   "fa": "آسیت"
+  },
+  {
+   "en": "heart failure",
+   "fa": "نارسایی قلب"
+  },
+  {
+   "en": "S3 gallop",
+   "fa": "گالوپ S3"
+  },
+  {
+   "en": "abdominojugular test",
+   "fa": "آزمون شکمی-ژوگولار"
+  },
+  {
+   "en": "HINTS battery",
+   "fa": "باتری HINTS"
+  },
+  {
+   "en": "nystagmus",
+   "fa": "نیستاگموس"
+  },
+  {
+   "en": "posterior circulation stroke",
+   "fa": "سکتهٔ گردش خلفی"
+  },
+  {
+   "en": "goiter",
+   "fa": "گواتر"
+  },
+  {
+   "en": "Grave's disease",
+   "fa": "بیماری گریوز"
+  },
+  {
+   "en": "xanthelasma",
+   "fa": "گزانتالسما"
+  },
+  {
+   "en": "acanthosis nigricans",
+   "fa": "آکانتوز نیگریکانس"
+  },
+  {
+   "en": "Trendelenburg gait",
+   "fa": "راه رفتن ترندلنبورگ"
+  },
+  {
+   "en": "circumduction",
+   "fa": "چرخش پا"
+  },
+  {
+   "en": "hemiplegia",
+   "fa": "همی‌پلژی"
+  },
+  {
+   "en": "petechiae",
+   "fa": "پتشی"
+  },
+  {
+   "en": "ecchymosis",
+   "fa": "اکیموز"
+  },
+  {
+   "en": "Rocky Mountain spotted fever",
+   "fa": "تب خال‌دار کوه‌های راکی"
+  },
+  {
+   "en": "meningococcemia",
+   "fa": "مننگوکوکسمی"
+  },
+  {
+   "en": "Horner's syndrome",
+   "fa": "سندرم هورنر"
+  },
+  {
+   "en": "herpes zoster",
+   "fa": "هرپس زوستر"
+  },
+  {
+   "en": "cellulitis",
+   "fa": "سلولیت"
+  },
+  {
+   "en": "Fournier's gangrene",
+   "fa": "گانگرن فورنیه"
+  },
+  {
+   "en": "gynecomastia",
+   "fa": "ژنیکوماستی"
+  },
+  {
+   "en": "aneurysm",
+   "fa": "آنوریسم"
+  },
+  {
+   "en": "ritual",
+   "fa": "آیین"
+  },
+  {
+   "en": "placebo",
+   "fa": "دارونما"
+  },
+  {
+   "en": "nocebo",
+   "fa": "نوسيبو"
+  },
+  {
+   "en": "apprenticeship",
+   "fa": "شاگردی"
+  }
+ ]
+}

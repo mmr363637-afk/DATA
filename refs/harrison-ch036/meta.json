@@ -1,0 +1,38 @@
+{
+ "slug": "harrison-ch036",
+ "title_fa": "اختلالات شنوایی (Disorders of Hearing)",
+ "title_en": "Disorders of Hearing",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "36",
+  "part": "Part 2: Cardinal Manifestations and Presentation of Diseases, Section 4: Disorders of Eyes, Ears, Nose, and Throat",
+  "pages": "244-251",
+  "year": "2025",
+  "authors": "Anil K. Lalwani"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۳۶ · ص ۲۴۴-۲۵۱",
+ "summary_fa": "فصل ۳۶ هریسون: اختلالات شنوایی. فیزیولوژی شنوایی: تقویت صدا در گوش خارجی و میانی، تطبیق امپدانس پردهٔ صماخ و زنجیرهٔ استخوانچه‌ای، مکانیوترانسداکشن سلول‌های مویی، تقویت‌کنندهٔ حلزونی، غشای پایه و موج سیار، حفظ ویژگی فرکانسی در مسیر شنوایی مرکزی، برتری گوش راست و جانبی‌شدگی پردازش گفتار. اختلالات حس شنوایی: کم‌شنوایی هدایتی (انسداد مجرا، سوراخ‌شدگی پرده، اختلال لولهٔ استاش، کولستئاتوما، اتواسکلروز، پنجرهٔ سوم و دِهیسِنس مجرای نیم‌دایرهٔ فوقانی)، کم‌شنوایی حسی-عصبی (اوتوتوکسیسیته، ترومای استخوان تمپورال، منییر، نوروپاتی شنوایی، تومورهای زاویهٔ پونتوسربلار)، کم‌شنوایی ناشی از صدا و کم‌شنوایی پنهان، پیرگوشی، وزوز، اختلال پردازش شنوایی مرکزی. علل ژنتیکی: HHI غیرسندرمیک و سندرمیک، GJB2/کانکسین ۲۶ و موتاسیون‌های 35delG و 167delT، ژن‌های ساختاری و کانالی، حساسیت میتوکندریایی به آمینوگلیکوزید. رویکرد به بیمار: شرح حال، معاینهٔ گوش و پردهٔ صماخ، آزمون‌های دیاپازون رینه و وبر. ارزیابی آزمایشگاهی: ادیومتری تُن خالص و گفتار، تیمپانومتری و انواع A/B/C/Ad/As، رفلکس آکوستیک، OAE، الکتروکوکلئوگرافی، BAER/ABR، VEMP، CT و MRI. درمان: تیمپانوپلاستی، استاپدکتومی، سمعک، CROS/BAHA/BICROS، کاشت حلزون و هیبریدی، کاشت ساقهٔ مغز، درمان‌های مولکولی و ژن‌درمانی، مدیریت وزوز. پیشگیری: واکسن و آنتی‌بیوتیک در AOM، محافظ شنوایی و استانداردهای OSHA.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۳۶ (ص ۲۴۴-۲۵۱)",
+ "terms": [
+  {"en": "mechanotransduction", "fa": "مکانیوترانسداکشن"},
+  {"en": "cochlear amplifier", "fa": "تقویت‌کنندهٔ حلزونی"},
+  {"en": "presbycusis", "fa": "پیرگوشی"},
+  {"en": "recruitment", "fa": "رکروتمان"},
+  {"en": "otitis media", "fa": "اوتیت میانی"},
+  {"en": "cholesteatoma", "fa": "کولستئاتوما"},
+  {"en": "otosclerosis", "fa": "اتواسکلروز"},
+  {"en": "third window", "fa": "پنجرهٔ سوم"},
+  {"en": "superior semicircular canal dehiscence", "fa": "دِهیسِنس مجرای نیم‌دایرهٔ فوقانی"},
+  {"en": "Ménière's disease", "fa": "بیماری منییر"},
+  {"en": "tinnitus", "fa": "وزوز گوش"},
+  {"en": "cochlear implant", "fa": "کاشت حلزون"},
+  {"en": "bone-anchored hearing aid (BAHA)", "fa": "سمعک استخوان‌کاشت"},
+  {"en": "otoacoustic emissions (OAEs)", "fa": "گسیل‌های اوتوآکوستیک"},
+  {"en": "auditory brainstem response (ABR)", "fa": "پاسخ شنوایی ساقهٔ مغز"},
+  {"en": "vestibular-evoked myogenic potential (VEMP)", "fa": "پتانسیل میوژنیک برانگیختهٔ وستیبولار"}
+ ]
+}

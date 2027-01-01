@@ -1,0 +1,110 @@
+{
+ "slug": "harrison-ch002",
+ "title_fa": "ارتقای سلامت (Promoting Good Health)",
+ "title_en": "Promoting Good Health",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "2",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "8-13",
+  "year": "2025",
+  "authors": "Donald M. Lloyd-Jones, Kathleen M. McKibbin"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۲ · ص ۸-۱۳",
+ "summary_fa": "فصل ۲ هریسون: ارتقای سلامت و پیشگیری. تعریف سطوح پیشگیری (سه‌گانه، ثانویه، اولیه، بنیادین)، فشرده‌سازی ابتلا و «مربع‌کردن منحنی سلامت»، تفکیک پیشگیری از غربالگری، ارتقای سلامت و سنجه‌های Life’s Essential 8، اولویت‌بندی راهبردهای پیشگیری و مصاحبهٔ انگیزشی، ارزیابی‌های دوره‌ای سلامت، الگوهای غذایی سالم و جدول راهنمای تغذیهٔ آمریکا، تحرک بدنی و جدول توصیه‌های فعالیت بدنی، بهداشت خواب و اختلال‌های خواب، مدیریت وزن، ترک تنباکو، ایمن‌سازی، سلامت روان و اعتیاد، الکل و مواد افیونی، حوادث و خودکشی، و رویکرد به بیمار در ویزیت سلامت.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۲ (ص ۸-۱۳)",
+ "terms": [
+  {
+   "en": "health promotion",
+   "fa": "ارتقای سلامت"
+  },
+  {
+   "en": "health span",
+   "fa": "دامنهٔ سلامت"
+  },
+  {
+   "en": "compression of morbidity",
+   "fa": "فشرده‌سازی بیماری‌مندی"
+  },
+  {
+   "en": "primordial prevention",
+   "fa": "پیشگیری نخستین"
+  },
+  {
+   "en": "Life’s Essential 8",
+   "fa": "هشت‌گانهٔ ضروری زندگی"
+  },
+  {
+   "en": "cardiovascular health",
+   "fa": "سلامت قلبی‌عروقی"
+  },
+  {
+   "en": "periodic health evaluation",
+   "fa": "ارزیابی دوره‌ای سلامت"
+  },
+  {
+   "en": "motivational interviewing",
+   "fa": "مصاحبهٔ انگیزشی"
+  },
+  {
+   "en": "dyslipidemia",
+   "fa": "دیس‌لیپیدمی"
+  },
+  {
+   "en": "DASH",
+   "fa": "DASH (رویکردهای رژیمی برای توقف پرفشاری خون)"
+  },
+  {
+   "en": "BMI",
+   "fa": "شاخص تودهٔ بدنی"
+  },
+  {
+   "en": "obstructive sleep apnea",
+   "fa": "آپنهٔ انسدادی خواب"
+  },
+  {
+   "en": "Epworth Sleepiness Scale",
+   "fa": "مقیاس خواب‌آلودگی اپورث"
+  },
+  {
+   "en": "GLP1 receptor agonist",
+   "fa": "آگونیست گیرندهٔ GLP1"
+  },
+  {
+   "en": "nicotine replacement therapy",
+   "fa": "درمان جانشینی نیکوتین"
+  },
+  {
+   "en": "CAGE questionnaire",
+   "fa": "پرسش‌نامهٔ CAGE"
+  },
+  {
+   "en": "Mini-Cog",
+   "fa": "آزمون Mini-Cog"
+  },
+  {
+   "en": "USPSTF",
+   "fa": "کارگروه خدمات پیشگیرانهٔ ایالات متحده"
+  },
+  {
+   "en": "absolute risk",
+   "fa": "خطر مطلق"
+  },
+  {
+   "en": "chemoprevention",
+   "fa": "شیمی‌پیشگیری"
+  },
+  {
+   "en": "wellness visit",
+   "fa": "ویزیت تندرستی"
+  },
+  {
+   "en": "behavioral economics",
+   "fa": "اقتصاد رفتاری"
+  }
+ ]
+}

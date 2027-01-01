@@ -1,0 +1,134 @@
+{
+ "slug": "harrison-ch004",
+ "title_fa": "تصمیم‌گیری در پزشکی بالینی (Decision-Making in Clinical Medicine)",
+ "title_en": "Decision-Making in Clinical Medicine",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "4",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "20-28",
+  "year": "2025",
+  "authors": "Daniel B. Mark, John B. Wong"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۴ · ص ۲۰-۲۸",
+ "summary_fa": "فصل ۴ هریسون: تصمیم‌گیری در پزشکی بالینی. تخصص بالینی و استدلال شهودی در برابر تحلیلی (نظریهٔ دوفرآیندی، تشخیص الگو، میان‌برهای نمایندگی/دسترس‌پذیری/لنگراندازی/سادگی، مدل فرضیه‌ای-استنتاجی، متن‌های بیماری)، تصمیم‌گیری فردی‌شده و تأثیرهای غیربالینی (سبک طبابت، محیط طبابت، نظام‌های پرداخت)، سنجه‌های دقت آزمون تشخیصی (حساسیت، ویژگی، جدول ۴-۱)، منحنی ROC (شکل ۴-۱)، قاعدهٔ بیز و نوموگرام (شکل ۴-۲)، نسبت درست‌نمایی، کاربرد در تشخیص CAD، مدل‌های پیش‌بینی خطر و قاعدهٔ ولز (جدول ۴-۲)، تحلیل تصمیم، نظام‌های پشتیبانی تصمیم و هوش مصنوعی، تشخیص به‌عنوان عنصری از کیفیت مراقبت، پزشکی مبتنی بر شواهد، منابع شواهد (کارآزمایی‌ها و ثبت‌ها)، فراتحلیل و NNT، و راهنماهای طبابت بالینی.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۴ (ص ۲۰-۲۸)",
+ "terms": [
+  {
+   "en": "clinical reasoning",
+   "fa": "استدلال بالینی"
+  },
+  {
+   "en": "dual-process theory",
+   "fa": "نظریهٔ دوفرایندی"
+  },
+  {
+   "en": "System 1 / System 2",
+   "fa": "سیستم ۱ / سیستم ۲"
+  },
+  {
+   "en": "heuristic",
+   "fa": "ابتکار ذهنی"
+  },
+  {
+   "en": "representativeness heuristic",
+   "fa": "ابتکار ذهنی نمایندگی"
+  },
+  {
+   "en": "availability heuristic",
+   "fa": "ابتکار ذهنی دسترس‌پذیری"
+  },
+  {
+   "en": "anchoring heuristic",
+   "fa": "ابتکار ذهنی لنگر انداختن"
+  },
+  {
+   "en": "premature closure",
+   "fa": "بستن پیش‌رسانه"
+  },
+  {
+   "en": "illness script",
+   "fa": "نسخهٔ بیماری"
+  },
+  {
+   "en": "pattern recognition",
+   "fa": "بازشناسی الگو"
+  },
+  {
+   "en": "precision medicine",
+   "fa": "پزشکی دقیق"
+  },
+  {
+   "en": "shared decision-making",
+   "fa": "تصمیم‌گیری مشترک"
+  },
+  {
+   "en": "defensive medicine",
+   "fa": "پزشکی تدافعی"
+  },
+  {
+   "en": "sensitivity",
+   "fa": "حساسیت"
+  },
+  {
+   "en": "specificity",
+   "fa": "ویژگی"
+  },
+  {
+   "en": "positive predictive value",
+   "fa": "ارزش پیش‌بینی‌کنندهٔ مثبت"
+  },
+  {
+   "en": "ROC curve",
+   "fa": "منحنی مشخصهٔ عملکرد گیرنده (ROC)"
+  },
+  {
+   "en": "Bayes’ rule",
+   "fa": "قاعدهٔ بیز"
+  },
+  {
+   "en": "pretest probability",
+   "fa": "احتمال پیش‌آزمون"
+  },
+  {
+   "en": "posttest probability",
+   "fa": "احتمال پس‌آزمون"
+  },
+  {
+   "en": "likelihood ratio",
+   "fa": "نسبت درست‌نمایی"
+  },
+  {
+   "en": "nomogram",
+   "fa": "نوموگرام"
+  },
+  {
+   "en": "risk prediction model",
+   "fa": "الگوی پیش‌بینی خطر"
+  },
+  {
+   "en": "meta-analysis",
+   "fa": "فراتحلیل"
+  },
+  {
+   "en": "number needed to treat (NNT)",
+   "fa": "شمار لازم برای درمان"
+  },
+  {
+   "en": "clinical practice guideline",
+   "fa": "راهنمای طبابت بالینی"
+  },
+  {
+   "en": "evidence-based medicine (EBM)",
+   "fa": "پزشکی مبتنی بر شواهد"
+  },
+  {
+   "en": "large language model",
+   "fa": "الگوی زبانی بزرگ"
+  }
+ ]
+}

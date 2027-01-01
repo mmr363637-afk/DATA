@@ -1,0 +1,122 @@
+{
+ "slug": "harrison-ch007",
+ "title_fa": "ایمنی و کیفیت مراقبت سلامت (The Safety and Quality of Health Care)",
+ "title_en": "The Safety and Quality of Health Care",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "general",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "7",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "42-45",
+  "year": "2025",
+  "authors": "David W. Bates"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۷ · ص ۴۲-۴۵",
+ "summary_fa": "فصل ۷ هریسون: ایمنی و کیفیت مراقبت سلامت. ایمنی و کیفیت به‌مثابه دو بُعد مرکزی مراقبت سلامت و نسبت آن‌ها، نظریهٔ ایمنی (لغزش و اشتباه) و نظریهٔ سامانه‌ها با نمودار «پنیر سوئیسی» (شکل ۷-۱)، عوامل افزایش‌دهندهٔ احتمال خطا (خستگی، استرس، وقفه‌ها، پیچیدگی و گذارها)، فراوانی رویدادهای نامطلوب در مراقبت سلامت بر اساس مطالعهٔ عملکرد پزشکی هاروارد و رویدادهای نامطلوب دارویی، راهبردهای پیشگیری (فهرست‌های وارسی، ورود رایانه‌ای دستور پزشک، بارکدگذاری و پمپ‌های هوشمند)، تصویر ملی ایمنی و سنجش ایمنی، نظریهٔ کیفیت دونابدین (ساختار، فرایند و پیامد)، چرخهٔ برنامه‌ریزی-اجرا-بررسی-اقدام (شکل ۷-۲) و بهبود مستمر کیفیت، داده‌های وضعیت کنونی کیفیت (مطالعهٔ رند و اطلس دارتموث)، راهبردهای بهبود کیفیت در سطح فردی و سامانه‌ای، مدل مراقبت مزمن (شکل ۷-۳)، وضعیت ملی سنجش کیفیت و سنجه‌های بالینی کیفیت الکترونیک، گزارش‌دهی عمومی و پرداخت بر اساس عملکرد.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۷ (ص ۴۲-۴۵)",
+ "terms": [
+  {
+   "en": "safety",
+   "fa": "ایمنی"
+  },
+  {
+   "en": "quality",
+   "fa": "کیفیت"
+  },
+  {
+   "en": "adverse event",
+   "fa": "رویداد نامطلوب"
+  },
+  {
+   "en": "adverse drug event (ADE)",
+   "fa": "رویداد نامطلوب دارویی"
+  },
+  {
+   "en": "slip",
+   "fa": "لغزش"
+  },
+  {
+   "en": "mistake",
+   "fa": "اشتباه"
+  },
+  {
+   "en": "systems theory",
+   "fa": "نظریهٔ سامانه‌ها"
+  },
+  {
+   "en": "computerized physician order entry (CPOE)",
+   "fa": "ورود رایانه‌ای دستور پزشک"
+  },
+  {
+   "en": "clinical decision support",
+   "fa": "پشتیبانی تصمیم بالینی"
+  },
+  {
+   "en": "bar coding",
+   "fa": "بارکدگذاری"
+  },
+  {
+   "en": "smart pumps",
+   "fa": "پمپ‌های هوشمند"
+  },
+  {
+   "en": "readback",
+   "fa": "بازخوانی"
+  },
+  {
+   "en": "structure, process, outcome",
+   "fa": "ساختار، فرایند و پیامد"
+  },
+  {
+   "en": "Plan-Do-Check-Act cycle",
+   "fa": "چرخهٔ برنامه‌ریزی-اجرا-بررسی-اقدام"
+  },
+  {
+   "en": "continuous quality improvement",
+   "fa": "بهبود مستمر کیفیت"
+  },
+  {
+   "en": "control chart",
+   "fa": "نمودار کنترل"
+  },
+  {
+   "en": "rationing",
+   "fa": "سهمیه‌بندی"
+  },
+  {
+   "en": "pay-for-performance",
+   "fa": "پرداخت بر اساس عملکرد"
+  },
+  {
+   "en": "Chronic Care Model",
+   "fa": "مدل مراقبت مزمن"
+  },
+  {
+   "en": "hemoglobin A1c (HbA1c)",
+   "fa": "هموگلوبین A1c"
+  },
+  {
+   "en": "electronic clinical quality measures (ECQMs)",
+   "fa": "سنجه‌های بالینی کیفیت الکترونیک"
+  },
+  {
+   "en": "public reporting",
+   "fa": "گزارش‌دهی عمومی"
+  },
+  {
+   "en": "value-based care",
+   "fa": "مراقبت مبتنی بر ارزش"
+  },
+  {
+   "en": "accountable care",
+   "fa": "مراقبت پاسخ‌گو"
+  },
+  {
+   "en": "health information technology",
+   "fa": "فناوری اطلاعات سلامت"
+  }
+ ]
+}

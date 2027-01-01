@@ -1,0 +1,118 @@
+{
+ "slug": "harrison-ch003",
+ "title_fa": "مخالفت و تردید نسبت به واکسن (Vaccine Opposition and Hesitancy)",
+ "title_en": "Vaccine Opposition and Hesitancy",
+ "kind": "chapter",
+ "rights": "licensed",
+ "subject": "infectious",
+ "source": {
+  "book": "Harrison's Principles of Internal Medicine",
+  "edition": "22",
+  "chapter": "3",
+  "part": "Part 1: The Profession of Medicine",
+  "pages": "15-19",
+  "year": "2025",
+  "authors": "Julie A. Bettinger, Hana Mitchell"
+ },
+ "source_line": "Harrison's Principles of Internal Medicine · ویراست ۲۲ · ۲۰۲۵ · فصل ۳ · ص ۱۵-۱۹",
+ "summary_fa": "فصل ۳ هریسون: مخالفت و تردید نسبت به واکسن. تعریف WHO/SAGE از تردید واکسن، پوشش واکسیناسیون و شیوع‌های سرخک در آمریکای شمالی (جدول ۳-۱)، پیوستار پذیرش واکسن (شکل ۳-۱) و سه تعیین‌کنندهٔ بی‌خیالی، آسودگی و اعتماد، روندهای اجتماعی و فرهنگی (مراقبت فردمحور، فرزندپروری، رسانه‌های سنتی، اینترنت و شبکه‌های اجتماعی و همه‌گیری اطلاعات)، رویکرد به بیمار و مؤلفه‌های توصیهٔ مؤثر واکسن (قدرت توصیه، ارتباط متناسب، شفافیت، منابع در دسترس، تقویت)، نمونه گفت‌وگوها (جدول ۳-۲)، فرصت‌های ازدست‌رفته، رخدادهای ناگوار، نابرابری در دسترسی، مراقبت از نظر فرهنگی ایمن و گفت‌وگو با بیماران ردکنندهٔ واکسن.",
+ "source_text": "هریسون ۲۰۲۵ — فصل ۳ (ص ۱۵-۱۹)",
+ "terms": [
+  {
+   "en": "vaccine hesitancy",
+   "fa": "تردید نسبت به واکسن"
+  },
+  {
+   "en": "vaccine opposition",
+   "fa": "مخالفت با واکسن"
+  },
+  {
+   "en": "herd immunity",
+   "fa": "ایمنی جمعی"
+  },
+  {
+   "en": "vaccine coverage",
+   "fa": "پوشش واکسن"
+  },
+  {
+   "en": "vaccine-preventable diseases",
+   "fa": "بیماری‌های قابل‌پیشگیری با واکسن"
+  },
+  {
+   "en": "health care provider (HCP)",
+   "fa": "ارائه‌دهندهٔ مراقبت سلامت"
+  },
+  {
+   "en": "SAGE Working Group",
+   "fa": "کارگروه SAGE"
+  },
+  {
+   "en": "complacency",
+   "fa": "خودراضی‌بودن"
+  },
+  {
+   "en": "convenience",
+   "fa": "آسودگی دسترسی"
+  },
+  {
+   "en": "confidence",
+   "fa": "اعتماد"
+  },
+  {
+   "en": "active demand",
+   "fa": "تقاضای فعال"
+  },
+  {
+   "en": "echo chamber",
+   "fa": "اتاق پژواک"
+  },
+  {
+   "en": "misinformation",
+   "fa": "اطلاعات نادرست"
+  },
+  {
+   "en": "disinformation",
+   "fa": "گمراه‌سازی"
+  },
+  {
+   "en": "infodemic",
+   "fa": "همه‌گیری اطلاعاتی"
+  },
+  {
+   "en": "MMR vaccine",
+   "fa": "واکسن سرخک-اوریون-سرخجه (MMR)"
+  },
+  {
+   "en": "presumptive/directive approach",
+   "fa": "رویکرد فرضی/دستوری"
+  },
+  {
+   "en": "participatory/guiding approach",
+   "fa": "رویکرد مشارکتی/راهنمایی"
+  },
+  {
+   "en": "missed opportunity",
+   "fa": "فرصت ازدست‌رفته"
+  },
+  {
+   "en": "adverse event following immunization",
+   "fa": "رویداد ناخواستهٔ پس از ایمن‌سازی"
+  },
+  {
+   "en": "cultural safety",
+   "fa": "ایمنی فرهنگی"
+  },
+  {
+   "en": "cultural humility",
+   "fa": "فروتنی فرهنگی"
+  },
+  {
+   "en": "immunocompromised",
+   "fa": "دارای نقص ایمنی"
+  },
+  {
+   "en": "point-of-care vaccination",
+   "fa": "واکسیناسیون در نقطهٔ مراقبت"
+  }
+ ]
+}
