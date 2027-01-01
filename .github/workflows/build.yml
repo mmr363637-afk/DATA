@@ -111,6 +111,9 @@ jobs:
           # درسنامه‌ها از ../../assets ارجاع می‌دهند، پس assets در ریشهٔ سایت هم لازم است.
           cp -r content/assets docs/assets
           touch docs/.nojekyll
+          # لینک‌های خصوصی (harrison-* که در git نیستند) در آینهٔ انتشار ۴۰۴ می‌شدند؛
+          # این گام آن‌ها را به صفحهٔ توضیح refs/local-only.html می‌چرخاند.
+          python3 build/publish_guard.py docs/lib
 
       - name: کامیت خروجی
         if: steps.gate.outputs.should_build == 'true'
