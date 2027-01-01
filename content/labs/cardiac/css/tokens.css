@@ -5,30 +5,30 @@
    layered glassmorphism, cardiac-signature glow, tabular clinical numerics.
    ============================================================ */
 
-/* ---- Typography: Vazirmatn از assets خود مخزن (همان قرارداد NeuroLab) ---- */
+/* ---- Typography: Vazirmatn داخلی (برای اجرای مستقل و درون DATA) ---- */
 @font-face {
   font-family: 'Vazirmatn';
-  src: url('../../../assets/fonts/Vazirmatn-Regular.woff2') format('woff2');
+  src: url('../assets/fonts/Vazirmatn-Regular.woff2') format('woff2');
   font-weight: 400; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: 'Vazirmatn';
-  src: url('../../../assets/fonts/Vazirmatn-Medium.woff2') format('woff2');
+  src: url('../assets/fonts/Vazirmatn-Medium.woff2') format('woff2');
   font-weight: 500; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: 'Vazirmatn';
-  src: url('../../../assets/fonts/Vazirmatn-Bold.woff2') format('woff2');
+  src: url('../assets/fonts/Vazirmatn-Bold.woff2') format('woff2');
   font-weight: 700; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: 'Vazirmatn';
-  src: url('../../../assets/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
+  src: url('../assets/fonts/Vazirmatn-ExtraBold.woff2') format('woff2');
   font-weight: 800; font-style: normal; font-display: swap;
 }
 @font-face {
   font-family: 'Vazirmatn';
-  src: url('../../../assets/fonts/Vazirmatn-Black.woff2') format('woff2');
+  src: url('../assets/fonts/Vazirmatn-Black.woff2') format('woff2');
   font-weight: 900; font-style: normal; font-display: swap;
 }
 
@@ -238,4 +238,80 @@ body::after {
 @keyframes coStarDrift {
   from { background-position: 0 0; }
   to { background-position: 26px 52px; }
+}
+
+/* ---- Light Theme (Dribbble Daylight Clinical Mode) ---- */
+html[data-theme="light"] {
+  --bg-void: #eef2f7;
+  --bg-0: #f4f7fb;
+  --bg-1: #ffffff;
+  --bg-2: #f8fafc;
+  --bg-3: #e8eef6;
+  --bg-4: #dce5f2;
+
+  --glass: rgba(255, 255, 255, 0.86);
+  --glass-strong: rgba(255, 255, 255, 0.96);
+  --glass-soft: rgba(248, 250, 252, 0.78);
+
+  --line: rgba(15, 23, 42, 0.08);
+  --line-2: rgba(15, 23, 42, 0.14);
+  --line-3: rgba(15, 23, 42, 0.24);
+  --line-glow: rgba(13, 148, 136, 0.35);
+
+  --ink: #0f172a;
+  --ink-1: #1e293b;
+  --ink-2: #475569;
+  --ink-3: #64748b;
+  --ink-4: #94a3b8;
+
+  --teal: #0d9488;
+  --teal-bright: #0f766e;
+  --teal-dim: rgba(13, 148, 136, 0.12);
+  --teal-glow: rgba(13, 148, 136, 0.22);
+
+  --crimson: #e11d48;
+  --crimson-bright: #be123c;
+  --crimson-dim: rgba(225, 29, 72, 0.10);
+  --crimson-glow: rgba(225, 29, 72, 0.20);
+
+  --azure: #0284c7;
+  --azure-bright: #0369a1;
+  --azure-dim: rgba(2, 132, 199, 0.10);
+
+  --violet: #7c3aed;
+  --violet-bright: #6d28d9;
+  --violet-dim: rgba(124, 58, 237, 0.10);
+
+  --amber: #d97706;
+  --amber-dim: rgba(217, 119, 6, 0.12);
+
+  --emerald: #16a34a;
+  --emerald-dim: rgba(22, 163, 74, 0.12);
+
+  --grad-glass: linear-gradient(160deg, rgba(255, 255, 255, 0.96), rgba(244, 248, 253, 0.92));
+  --grad-hero-text: linear-gradient(92deg, #0f172a 5%, #0d9488 54%, #0284c7 92%);
+  --shadow-card: 0 12px 32px -16px rgba(15, 23, 42, 0.12), 0 4px 12px -8px rgba(15, 23, 42, 0.06);
+  --shadow-glass: 0 16px 40px -20px rgba(15, 23, 42, 0.14);
+}
+html[data-theme="light"] body {
+  background-image:
+    radial-gradient(900px 600px at 12% -8%, rgba(13, 148, 136, 0.10), transparent 62%),
+    radial-gradient(800px 550px at 92% 4%, rgba(225, 29, 72, 0.06), transparent 60%),
+    radial-gradient(700px 500px at 78% 96%, rgba(124, 58, 237, 0.06), transparent 58%),
+    linear-gradient(180deg, #eef2f7 0%, #f8fafc 100%);
+}
+html[data-theme="light"] body::after { opacity: 0.08; }
+html[data-theme="light"] .btn.primary { color: #ffffff; }
+html[data-theme="light"] .panel::before { background: linear-gradient(180deg, rgba(255,255,255,0.6) 0%, transparent 35%); }
+html[data-theme="light"] .sidebar {
+  background: rgba(255, 255, 255, 0.92);
+  border-inline-end: 1px solid var(--line-2);
+}
+html[data-theme="light"] .sidebar .brand-text strong { color: var(--ink); }
+html[data-theme="light"] .sidebar .brand-text span { color: var(--ink-3); }
+html[data-theme="light"] .nav-item { color: var(--ink-2); }
+html[data-theme="light"] .nav-item:hover { background: var(--bg-2); color: var(--ink); }
+html[data-theme="light"] .nav-item.active {
+  background: linear-gradient(135deg, var(--teal-dim), var(--azure-dim));
+  color: var(--teal-bright);
 }

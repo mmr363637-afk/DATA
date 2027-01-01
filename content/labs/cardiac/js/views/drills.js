@@ -27,6 +27,8 @@ export function mount(root) {
   let qi = 0;
   let picked = null;
   let revealed = false;
+  let attempts = 0;      // تلاش اول (راهنمای تدریجی) vs تلاش دوم (نهایی)
+  let hintText = null;
   let done = 0;
   let good = 0;
 
@@ -43,7 +45,7 @@ export function mount(root) {
     const counts = DRILL_TYPES.map((d) => ({ value: d.id, label: d.fa }));
     const seg = segmented(counts, typeId, (v) => {
       if (v === typeId) return;
-      typeId = v; qi = 0; picked = null; revealed = false; done = 0; good = 0;
+      typeId = v; qi = 0; picked = null; revealed = false; attempts = 0; hintText = null; done = 0; good = 0;
       render();
     }, 'tiny');
     head.append(
@@ -95,9 +97,12 @@ export function mount(root) {
           h('div.small.muted', { style: 'margin:8px 0 14px' }, 'نوار با مدل فیزیولوژیک تولید شده (۲۵ mm/s، ۱۰ mm/mV مگر‌که در سوال ذکر شده).'),
           opts,
           h('div.row', { style: 'margin-top:14px' },
-            h('button.btn.primary', { disabled: picked == null || revealed, onclick: confirm }, 'تأیید پاسخ'),
+            h('button.btn.primary', { disabled: picked == null || revealed, onclick: confirm }, attempts === 1 && !revealed ? 'تأیید تلاش دوم' : 'تأیید پاسخ'),
             h('div.spacer'),
             revealed ? h('button.btn', { onclick: next }, qi + 1 >= qs.length ? 'دیدن نتیجه' : 'پرسش بعدی') : null),
+          hintText && !revealed ? h('div.note.warn', { style: 'margin-top:12px' },
+            h('h4', {}, '💡 راهنمای بالینی (تلاش دوم آزاد است)'),
+            h('div.small.muted', { style: 'line-height:1.9' }, hintText)) : null,
           revealed ? h('div.note' + (picked === q.answer ? '.ok' : '.warn'), { style: 'margin-top:14px' },
             h('h4', {}, picked === q.answer ? '✓ پاسخ درست' : '✗ پاسخ درست: ' + q.options[q.answer]),
             h('div.small.muted', { style: 'line-height:1.9' }, q.why)) : null)));
@@ -111,15 +116,28 @@ export function mount(root) {
 
   function confirm() {
     if (picked == null) return;
-    revealed = true;
     const q = curQs()[qi];
     if (picked === q.answer) {
+      revealed = true;
+      hintText = null;
       good += 1;
-    } else if (optButtons[picked]) {
-      shatterAt(optButtons[picked], { volume: 0.5 });
+      done += 1;
+      render();
+      return;
     }
-    done += 1;
-    render();
+    if (optButtons[picked]) shatterAt(optButtons[picked], { volume: 0.45 });
+    if (attempts === 0) {
+      attempts = 1;
+      const clue = (q.why || '').split(/[؛.]/)[0];
+      hintText = `این گزینه دقیق نبود. سرنخ: ${clue ? 'به «' + clue.slice(0, 68) + '…» توجه کنید' : 'معیارهای محور، ریتم و ارتفاع/شکل موج‌ها را در لیدهای کلیدی بازبینی کنید'} — یک فرصت دیگر دارید.`;
+      picked = null;
+      render();
+    } else {
+      revealed = true;
+      hintText = null;
+      done += 1;
+      render();
+    }
   }
 
   function next() {
@@ -134,6 +152,8 @@ export function mount(root) {
     qi += 1;
     picked = null;
     revealed = false;
+    attempts = 0;
+    hintText = null;
     render();
   }
 

@@ -24,18 +24,18 @@ export const STATIONS = [
   },
   {
     id: 'ep', fa: 'ایستگاهِ الکتروفیزیولوژی', ico: 'activity',
-    desc: 'آزمایشگاه ECG زنده، لیدها و محور، مانیتور و هلتر — نوار را بسازید.',
-    stops: ['lab', 'leads', 'monitor'],
+    desc: 'آزمایشگاه ECG زنده، لیدها و محور، مانیتور، هلتر و آنژیوگرافی C-Arm.',
+    stops: ['lab', 'leads', 'monitor', 'angio'],
   },
   {
     id: 'patterns', fa: 'ایستگاهِ الگوها', ico: 'book',
-    desc: 'کتابخانهٔ ۳۹ الگو و مقایسهٔ دوتایی — تناظرها را ببینید.',
+    desc: 'کتابخانهٔ الگوها و مقایسهٔ دوتایی — تناظرها را ببینید.',
     stops: ['library', 'compare'],
   },
   {
     id: 'clinical', fa: 'ایستگاهِ بالینی', ico: 'steth',
-    desc: 'بانک ۳۰۰ کیس، کیس تعاملی چندگامه و اورژانس‌ها — تمرین تصمیم‌گیری.',
-    stops: ['cases', 'workup'],
+    desc: 'بانک ۳۱۰+ کیس، کیس تعاملی، بیمار مجازی و ماشین‌حساب‌های قلبی.',
+    stops: ['cases', 'workup', 'patient', 'calc'],
   },
   {
     id: 'practice', fa: 'ایستگاهِ تمرین', ico: 'target',

@@ -4,7 +4,7 @@
   {
    "key": "cardiac",
    "name": "آزمایشگاه مجازی قلب و ECG",
-   "nameEn": "Cardiac Observatory",
+   "nameEn": "CardioLab Studio v3.0",
    "type": "modular-pwa",
    "theme": {
     "h": 351,
@@ -15,18 +15,25 @@
    "app": "cardiac/index.html",
    "source": "CardioLab-Studio-Offline.zip",
    "manifest": "cardiac/manifest.webmanifest",
-   "files": 138,
-   "bytes": 22845919,
+   "files": 169,
+   "bytes": 14840862,
    "counts": {
-    "patterns": 63,
+    "patterns": 64,
     "cases": 310,
     "bankCases": 278,
     "emergencies": 20,
-    "sounds": 8,
+    "sounds": 16,
+    "authenticAudioFiles": 17,
+    "authenticMediaFiles": 18,
+    "anatomyViews": 7,
+    "virtualPatients": 6,
     "quizQuestions": 16,
     "drillQuestions": 31,
     "workupCases": 4,
-    "stations": 8
+    "stations": 8,
+    "routes": 23,
+    "angioCases": 6,
+    "calculators": 6
    }
   },
   {
